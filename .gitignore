@@ -1,0 +1,21 @@
+# build artifacts
+build/
+*.tmp
+
+# extracted / generated
+research/*.mo
+research/*.bin
+translations/dfm_catalog.json
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.log
