@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "delay unit 2",
+    "ru": "блок delay 2"
+  },
+  {
+    "msgid": "delay unit 3",
+    "ru": "блок delay 3"
+  },
+  {
+    "msgid": "delete",
+    "ru": "удалить"
+  },
+  {
+    "msgid": "delete %s",
+    "ru": "удалить %s"
+  },
+  {
+    "msgid": "delete all markers",
+    "ru": "удалить все маркеры"
+  },
+  {
+    "msgid": "delete channel ",
+    "ru": "удалить канал "
+  },
+  {
+    "msgid": "delete channels",
+    "ru": "удалить каналы"
+  },
+  {
+    "msgid": "delete download placeholder",
+    "ru": "удалить заполнитель загрузки"
+  },
+  {
+    "msgid": "delete marker",
+    "ru": "удалить маркер"
+  },
+  {
+    "msgid": "delete part after loop",
+    "ru": "удалить часть после цикла"
+  },
+  {
+    "msgid": "delete pattern(s)",
+    "ru": "удалить паттерн(ы)"
+  },
+  {
+    "msgid": "delete playlist arrangement",
+    "ru": "удалить аранжировку плейлиста"
+  },
+  {
+    "msgid": "delete playlist track %s",
+    "ru": "удалить дорожку плейлиста %s"
+  },
+  {
+    "msgid": "delete playlist track(s)",
+    "ru": "удалить дорожку(и) плейлиста"
+  },
+  {
+    "msgid": "delete point",
+    "ru": "удалить точку"
+  },
+  {
+    "msgid": "delete regions",
+    "ru": "удалить области"
+  },
+  {
+    "msgid": "delete space",
+    "ru": "удалить пустое пространство"
+  },
+  {
+    "msgid": "denoise",
+    "ru": "шумоподавление"
+  },
+  {
+    "msgid": "depth",
+    "ru": "глубина"
+  },
+  {
+    "msgid": "deselect",
+    "ru": "снять выделение"
+  },
+  {
+    "msgid": "detect beats",
+    "ru": "определить биты"
+  },
+  {
+    "msgid": "detect pitch regions",
+    "ru": "определить области высоты тона"
+  }
+]

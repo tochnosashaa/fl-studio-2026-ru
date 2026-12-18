@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "^b^aDelay right tap point",
+    "ru": "^b^aDelay точка правого тэпа"
+  },
+  {
+    "msgid": "^b^aDelay stereo",
+    "ru": "^b^aDelay стерео"
+  },
+  {
+    "msgid": "^b^aDelay tone",
+    "ru": "^b^aDelay тон"
+  },
+  {
+    "msgid": "^b^aMode",
+    "ru": "^b^aРежим"
+  },
+  {
+    "msgid": "^b^aReverb  b wet",
+    "ru": "^b^aРеверберация  b wet"
+  },
+  {
+    "msgid": "^b^aReverb active",
+    "ru": "^b^aРеверберация активна"
+  },
+  {
+    "msgid": "^b^aReverb b ER",
+    "ru": "^b^aРеверберация b ER"
+  },
+  {
+    "msgid": "^b^aReverb b dry",
+    "ru": "^b^aРеверберация b dry"
+  },
+  {
+    "msgid": "^b^aReverb b width",
+    "ru": "^b^aРеверберация b ширина"
+  },
+  {
+    "msgid": "^b^aReverb decay",
+    "ru": "^b^aРеверберация затухание"
+  },
+  {
+    "msgid": "^b^aReverb diffusion",
+    "ru": "^b^aРеверберация диффузия"
+  },
+  {
+    "msgid": "^b^aReverb high cut",
+    "ru": "^b^aРеверберация срез высоких"
+  },
+  {
+    "msgid": "^b^aReverb high damp",
+    "ru": "^b^aРеверберация демпфирование высоких"
+  },
+  {
+    "msgid": "^b^aReverb low cut",
+    "ru": "^b^aРеверберация срез низких"
+  },
+  {
+    "msgid": "^b^aReverb predelay",
+    "ru": "^b^aРеверберация predelay"
+  },
+  {
+    "msgid": "^b^aReverb predelay feedback",
+    "ru": "^b^aРеверберация predelay feedback"
+  },
+  {
+    "msgid": "^b^aReverb size",
+    "ru": "^b^aРеверберация размер"
+  },
+  {
+    "msgid": "^b^aTime offset (scratching)",
+    "ru": "^b^aСмещение времени (скретчинг)"
+  },
+  {
+    "msgid": "^b^a^^(shift-click for I + II) ^Mode",
+    "ru": "^b^a^^(shift-click для I + II) ^Режим"
+  },
+  {
+    "msgid": "^b^a^d^^(right click to configure) ^Unassigned",
+    "ru": "^b^a^d^^(правый клик для настройки) ^Не назначено"
+  },
+  {
+    "msgid": "^dCollapse / expand grouped tracks",
+    "ru": "^dСвернуть / развернуть сгруппированные дорожки"
+  },
+  {
+    "msgid": "^dEdit all-purpose envelope",
+    "ru": "^dРедактировать универсальную огибающую"
+  }
+]

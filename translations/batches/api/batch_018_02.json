@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Filter group name",
+    "ru": "Имя группы фильтра"
+  },
+  {
+    "msgid": "Filter resonance",
+    "ru": "Резонанс фильтра"
+  },
+  {
+    "msgid": "Filter shape 1",
+    "ru": "Форма фильтра 1"
+  },
+  {
+    "msgid": "Filter shape 2",
+    "ru": "Форма фильтра 2"
+  },
+  {
+    "msgid": "Filter tracking",
+    "ru": "Tracking фильтра"
+  },
+  {
+    "msgid": "Filter unharmonics - narrow",
+    "ru": "Фильтр негармоник - узкий"
+  },
+  {
+    "msgid": "Filter unharmonics - normal",
+    "ru": "Фильтр негармоник - нормальный"
+  },
+  {
+    "msgid": "Filter unharmonics - wide",
+    "ru": "Фильтр негармоник - широкий"
+  },
+  {
+    "msgid": "Filter unit",
+    "ru": "Блок фильтра"
+  },
+  {
+    "msgid": "Filter...",
+    "ru": "Фильтр..."
+  },
+  {
+    "msgid": "Filtering",
+    "ru": "Фильтрация"
+  },
+  {
+    "msgid": "Filtering mode to use for imported images",
+    "ru": "Режим фильтрации для импортированных изображений"
+  },
+  {
+    "msgid": "Filtering...",
+    "ru": "Фильтрация..."
+  },
+  {
+    "msgid": "Filters high frequencies starting around the cutoff",
+    "ru": "Фильтрует высокие частоты начиная с области среза"
+  },
+  {
+    "msgid": "Filters low frequencies starting at the cutoff",
+    "ru": "Фильтрует низкие частоты начиная со среза"
+  },
+  {
+    "msgid": "Fin low pass",
+    "ru": "Fin low pass"
+  },
+  {
+    "msgid": "Final",
+    "ru": "Final"
+  },
+  {
+    "msgid": "Final output",
+    "ru": "Финальный выход"
+  },
+  {
+    "msgid": "Finalizing",
+    "ru": "Завершение"
+  },
+  {
+    "msgid": "Finalizing...",
+    "ru": "Завершение..."
+  },
+  {
+    "msgid": "Find",
+    "ru": "Найти"
+  },
+  {
+    "msgid": "Find &first empty...",
+    "ru": "Найти &первый пустой..."
+  }
+]

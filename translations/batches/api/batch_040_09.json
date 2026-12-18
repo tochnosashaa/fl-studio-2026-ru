@@ -1,0 +1,18 @@
+[
+  {
+    "msgid": "This project was started on %s.",
+    "ru": "Этот проект был начат %s."
+  },
+  {
+    "msgid": "This sample came with tempo information embedded (|%s| BPM, |%s| beats), so it is advised that you keep the original value.",
+    "ru": "Этот сэмпл содержит встроенную информацию о темпе (|%s| BPM, |%s| долей), поэтому рекомендуется сохранять исходное значение."
+  },
+  {
+    "msgid": "This sample did not come with tempo information, so it is advised that you select a |range| if the estimated tempo (%s BPM, %s beats) doesn't look correct.",
+    "ru": "Этот сэмпл не содержит информации о темпе, поэтому рекомендуется выбрать |диапазон|, если расчетный темп (%s BPM, %s долей) кажется неверным."
+  },
+  {
+    "msgid": "This sample is too short for tempo detection.",
+    "ru": "Этот сэмпл слишком короток для определения темпа."
+  }
+]

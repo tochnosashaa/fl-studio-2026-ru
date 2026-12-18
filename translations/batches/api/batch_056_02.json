@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Mute source clip, track or nothing after separation",
+    "ru": "|Выключить звук исходного клипа, дорожки или ничего после разделения"
+  },
+  {
+    "msgid": "|NOTE|: The plugin database is a standard folder on your disk so feel free to reorganize and or create/delete categories using any file manager.",
+    "ru": "|ПРИМЕЧАНИЕ|: База данных плагинов — это обычная папка на вашем диске, поэтому вы можете свободно реорганизовывать и/или создавать/удалять категории с помощью любого файлового менеджера."
+  },
+  {
+    "msgid": "|Next MIDI drum loop",
+    "ru": "|Следующий MIDI drum loop"
+  },
+  {
+    "msgid": "|Next noise sample",
+    "ru": "|Следующий шумовой сэмпл"
+  },
+  {
+    "msgid": "|Next pad",
+    "ru": "|Следующий pad"
+  },
+  {
+    "msgid": "|Next patch bank",
+    "ru": "|Следующий банк пресетов"
+  },
+  {
+    "msgid": "|Next sequence",
+    "ru": "|Следующая последовательность"
+  },
+  {
+    "msgid": "|No risk of GUI freezing when overloads occur",
+    "ru": "|Нет риска зависания графического интерфейса при перегрузках"
+  },
+  {
+    "msgid": "|Noise",
+    "ru": "|Шум"
+  },
+  {
+    "msgid": "|Noise band level",
+    "ru": "|Уровень шумовой полосы"
+  },
+  {
+    "msgid": "|Noise level",
+    "ru": "|Уровень шума"
+  },
+  {
+    "msgid": "|Normalize impulse loudness",
+    "ru": "|Нормализовать громкость импульса"
+  },
+  {
+    "msgid": "|Normalize sample data",
+    "ru": "|Нормализовать данные сэмпла"
+  },
+  {
+    "msgid": "|Normalize to 0dB",
+    "ru": "|Нормализовать до 0dB"
+  },
+  {
+    "msgid": "|Note color",
+    "ru": "|Цвет ноты"
+  },
+  {
+    "msgid": "|Note color in pattern clips",
+    "ru": "|Цвет нот в клипах паттерна"
+  },
+  {
+    "msgid": "|Note duration strength",
+    "ru": "|Сила длительности ноты"
+  },
+  {
+    "msgid": "|Note fine pitch",
+    "ru": "|Нота: точная настройка высоты"
+  },
+  {
+    "msgid": "|Note fine pitch strength",
+    "ru": "|Сила точной настройки высоты ноты"
+  },
+  {
+    "msgid": "|Note hold time",
+    "ru": "|Время удержания ноты"
+  },
+  {
+    "msgid": "|Note length scaling",
+    "ru": "|Масштабирование длительности ноты"
+  },
+  {
+    "msgid": "|Note length variation",
+    "ru": "|Вариация длительности ноты"
+  }
+]

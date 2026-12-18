@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "^dEdit panning envelope",
+    "ru": "^dРедактировать огибающую панорамирования"
+  },
+  {
+    "msgid": "^dEdit stereo separation envelope",
+    "ru": "^dРедактировать огибающую стереоразделения"
+  },
+  {
+    "msgid": "^dEdit volume envelope",
+    "ru": "^dРедактировать огибающую громкости"
+  },
+  {
+    "msgid": "^dEdit waveform",
+    "ru": "^dРедактировать форму волны"
+  },
+  {
+    "msgid": "^dEnable effect slots / view editors",
+    "ru": "^dВключить слоты эффектов / показать редакторы"
+  },
+  {
+    "msgid": "^dFade in",
+    "ru": "^dНарастание"
+  },
+  {
+    "msgid": "^dFade out",
+    "ru": "^dЗатухание"
+  },
+  {
+    "msgid": "^dGain adjust",
+    "ru": "^dНастроить Gain"
+  },
+  {
+    "msgid": "^dGain value",
+    "ru": "^dЗначение Gain"
+  },
+  {
+    "msgid": "^dMute / solo",
+    "ru": "^dMute / solo"
+  },
+  {
+    "msgid": "^d^^(right click to configure)^Unassigned",
+    "ru": "^d^^(ПКМ для настройки)^Не назначено"
+  },
+  {
+    "msgid": "^d^^Tweak band %d^",
+    "ru": "^d^^Настроить полосу %d^"
+  },
+  {
+    "msgid": "^eError parsing the MIDI data...",
+    "ru": "^eОшибка парсинга MIDI данных..."
+  },
+  {
+    "msgid": "^eThis preset is not for this plugin",
+    "ru": "^eЭтот пресет не подходит для этого плагина"
+  },
+  {
+    "msgid": "^h%d samples / %sms latency",
+    "ru": "^h%d сэмплов / %sms задержка"
+  },
+  {
+    "msgid": "^hError while executing a mapping formula",
+    "ru": "^hОшибка при выполнении формулы маппинга"
+  },
+  {
+    "msgid": "^hFailed autosaving",
+    "ru": "^hОшибка автосохранения"
+  },
+  {
+    "msgid": "^hMIDI input overflow detected",
+    "ru": "^hОбнаружено переполнение MIDI входа"
+  },
+  {
+    "msgid": "^hRemember: save often!",
+    "ru": "^hПомните: сохраняйтесь чаще!"
+  },
+  {
+    "msgid": "^hWaiting for audio input...",
+    "ru": "^hОжидание аудио входа..."
+  },
+  {
+    "msgid": "^hWaiting for project playback...",
+    "ru": "^hОжидание воспроизведения проекта..."
+  },
+  {
+    "msgid": "^hYou didn't tweak any control",
+    "ru": "^hВы не изменили ни одного параметра"
+  }
+]

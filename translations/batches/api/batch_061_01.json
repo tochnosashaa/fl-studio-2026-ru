@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|^^Alt+F7^Touch controller",
+    "ru": "|^^Alt+F7^Сенсорный контроллер"
+  },
+  {
+    "msgid": "|^^Alt+F7^View touch controller",
+    "ru": "|^^Alt+F7^Показать сенсорный контроллер"
+  },
+  {
+    "msgid": "|^^Alt+F8^^dBrowser / Plugin picker",
+    "ru": "|^^Alt+F8^^dБраузер / Выбор плагина"
+  },
+  {
+    "msgid": "|^^Alt+Shift+G^Enable groups",
+    "ru": "|^^Alt+Shift+G^Включить группы"
+  },
+  {
+    "msgid": "|^^Alt+W ^View waveforms",
+    "ru": "|^^Alt+W ^Показать формы волны"
+  },
+  {
+    "msgid": "|^^Amplitude envelope display^",
+    "ru": "|^^Отображение огибающей амплитуды^"
+  },
+  {
+    "msgid": "|^^B^Paint",
+    "ru": "|^^B^Кисть"
+  },
+  {
+    "msgid": "|^^C^Click-free (smooth) editing",
+    "ru": "|^^C^Редактирование без кликов (плавное)"
+  },
+  {
+    "msgid": "|^^C^Cut mode",
+    "ru": "|^^C^Режим резки"
+  },
+  {
+    "msgid": "|^^C^Slice",
+    "ru": "|^^C^Нарезка"
+  },
+  {
+    "msgid": "|^^Click to freeze^Output meter graph",
+    "ru": "|^^Нажмите, чтобы заморозить^График выходного уровня"
+  },
+  {
+    "msgid": "|^^Click to relocate^",
+    "ru": "|^^Нажмите, чтобы переместить^"
+  },
+  {
+    "msgid": "|^^Click to relocate^Image content",
+    "ru": "|^^Нажмите, чтобы переместить^Содержимое изображения"
+  },
+  {
+    "msgid": "|^^Ctrl+B^Blend recorded notes",
+    "ru": "|^^Ctrl+B^Смешать записанные ноты"
+  },
+  {
+    "msgid": "|^^Ctrl+B^Blend recording (overdub)",
+    "ru": "|^^Ctrl+B^Смешивание записи (наложение)"
+  },
+  {
+    "msgid": "|^^Ctrl+C^Copy",
+    "ru": "|^^Ctrl+C^Копировать"
+  },
+  {
+    "msgid": "|^^Ctrl+E^Advanced edit",
+    "ru": "|^^Ctrl+E^Расширенное редактирование"
+  },
+  {
+    "msgid": "|^^Ctrl+E^Step edit",
+    "ru": "|^^Ctrl+E^Пошаговое редактирование"
+  },
+  {
+    "msgid": "|^^Ctrl+E^Step editing mode",
+    "ru": "|^^Ctrl+E^Режим пошагового редактирования"
+  },
+  {
+    "msgid": "|^^Ctrl+F8^^dProject picker / Plugin picker",
+    "ru": "^^Ctrl+F8^^dВыбор проекта / Выбор плагина"
+  },
+  {
+    "msgid": "|^^Ctrl+I^Start on input",
+    "ru": "|^^Ctrl+I^Запуск по входу"
+  },
+  {
+    "msgid": "|^^Ctrl+J^Multilink to controllers",
+    "ru": "|^^Ctrl+J^Мультиссылка на контроллеры"
+  }
+]

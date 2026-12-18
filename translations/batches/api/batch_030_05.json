@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Pitch up beat",
+    "ru": "Повысить высоту бита"
+  },
+  {
+    "msgid": "Pitch up odd beats",
+    "ru": "Повысить высоту нечётных битов"
+  },
+  {
+    "msgid": "Pitch vibrato depth",
+    "ru": "Глубина вибрато высоты тона"
+  },
+  {
+    "msgid": "PitchWheel",
+    "ru": "PitchWheel"
+  },
+  {
+    "msgid": "Pitch[%d]: %s",
+    "ru": "Высота[%d]: %s"
+  },
+  {
+    "msgid": "Pivot slope",
+    "ru": "Наклон точки поворота"
+  },
+  {
+    "msgid": "Pivot the spectrum at 1kHz",
+    "ru": "Повернуть спектр на 1kHz"
+  },
+  {
+    "msgid": "Place &loop",
+    "ru": "Вставить &петлю"
+  },
+  {
+    "msgid": "Plain",
+    "ru": "Простой"
+  },
+  {
+    "msgid": "Plane(s) to work on",
+    "ru": "Плоскость(и) для работы"
+  },
+  {
+    "msgid": "Play Mode",
+    "ru": "Режим воспроизведения"
+  },
+  {
+    "msgid": "Play sample",
+    "ru": "Воспроизвести сэмпл"
+  },
+  {
+    "msgid": "Play truncated notes in clips",
+    "ru": "Воспроизводить усечённые ноты в клипах"
+  },
+  {
+    "msgid": "Play truncated notes on transport",
+    "ru": "Воспроизводить усечённые ноты при транспорте"
+  },
+  {
+    "msgid": "Playback",
+    "ru": "Воспроизведение"
+  },
+  {
+    "msgid": "Playback position is coarse mixer position",
+    "ru": "Позиция воспроизведения — грубая позиция микшера"
+  },
+  {
+    "msgid": "Playback position is estimated",
+    "ru": "Позиция воспроизведения — расчетная"
+  },
+  {
+    "msgid": "Playback position is retrieved from driver",
+    "ru": "Позиция воспроизведения получается от драйвера"
+  },
+  {
+    "msgid": "Playback tracking",
+    "ru": "Отслеживание воспроизведения"
+  },
+  {
+    "msgid": "Player Limitation",
+    "ru": "Ограничение плеера"
+  },
+  {
+    "msgid": "Playlist insert track",
+    "ru": "Вставить дорожку в Плейлист"
+  },
+  {
+    "msgid": "Playlist markers",
+    "ru": "Маркеры Плейлиста"
+  }
+]

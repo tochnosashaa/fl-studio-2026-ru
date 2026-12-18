@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Insert a new mixer track before this track",
+    "ru": "|Вставить новую дорожку микшера перед этой дорожкой"
+  },
+  {
+    "msgid": "|Insert flam before original drum",
+    "ru": "|Вставить flam перед оригинальной барабанной нотой"
+  },
+  {
+    "msgid": "|Insert multiple mixer tracks before this track",
+    "ru": "|Вставить несколько дорожек микшера перед этой дорожкой"
+  },
+  {
+    "msgid": "|Insert or paste over",
+    "ru": "|Вставить или заменить"
+  },
+  {
+    "msgid": "|Installed MIDI input devices",
+    "ru": "|Установленные MIDI-устройства ввода"
+  },
+  {
+    "msgid": "|Installed MIDI output devices",
+    "ru": "|Установленные MIDI-устройства вывода"
+  },
+  {
+    "msgid": "|Installed audio devices",
+    "ru": "|Установленные аудиоустройства"
+  },
+  {
+    "msgid": "|Interactive step sequencer / piano roll overview",
+    "ru": "|Интерактивный обзор Степ-секвенсора / Пиано-ролла"
+  },
+  {
+    "msgid": "|Internal controller",
+    "ru": "|Внутренний контроллер"
+  },
+  {
+    "msgid": "|Interpolate",
+    "ru": "|Интерполировать"
+  },
+  {
+    "msgid": "|Interpolate zoomed waveform",
+    "ru": "|Интерполировать увеличенную форму волны"
+  },
+  {
+    "msgid": "|Interpolation method for sampler channels",
+    "ru": "|Метод интерполяции для каналов семплера"
+  },
+  {
+    "msgid": "|Interprets performance",
+    "ru": "|Интерпретация исполнения"
+  },
+  {
+    "msgid": "|Invert harmonics polarity",
+    "ru": "|Инвертировать полярность гармоник"
+  },
+  {
+    "msgid": "|Invert osc 1",
+    "ru": "|Инвертировать OSC 1"
+  },
+  {
+    "msgid": "|Invert osc 2",
+    "ru": "|Инвертировать OSC 2"
+  },
+  {
+    "msgid": "|Invert osc 3",
+    "ru": "|Инвертировать OSC 3"
+  },
+  {
+    "msgid": "|Invert the functionality of the buttons on the pencil",
+    "ru": "|Инвертировать функции кнопок карандаша"
+  },
+  {
+    "msgid": "|Join FL Studio community",
+    "ru": "|Присоединиться к сообществу FL Studio"
+  },
+  {
+    "msgid": "|Joystick speed",
+    "ru": "|Скорость джойстика"
+  },
+  {
+    "msgid": "|Keep audio data when loading presets",
+    "ru": "|Сохранять аудиоданные при загрузке пресетов"
+  },
+  {
+    "msgid": "|Keep long audio files on disk when available",
+    "ru": "|Сохранять длинные аудиофайлы на диске, если возможно"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Glue",
+    "ru": "Склеить"
+  },
+  {
+    "msgid": "Glue same notes",
+    "ru": "Склеить одинаковые ноты"
+  },
+  {
+    "msgid": "Go back",
+    "ru": "Назад"
+  },
+  {
+    "msgid": "Go to account",
+    "ru": "Перейти в аккаунт"
+  },
+  {
+    "msgid": "Go to the audio distribution website",
+    "ru": "Перейти на сайт дистрибуции аудио"
+  },
+  {
+    "msgid": "Go to website",
+    "ru": "Перейти на сайт"
+  },
+  {
+    "msgid": "Go to your Image-Line account to download a license. Select the validation file when our website asks for it.",
+    "ru": "Перейдите в свой аккаунт Image-Line, чтобы скачать лицензию. Выберите файл валидации, когда наш сайт запросит его."
+  },
+  {
+    "msgid": "Gong",
+    "ru": "Gong"
+  },
+  {
+    "msgid": "Good",
+    "ru": "Хорошо"
+  },
+  {
+    "msgid": "Gradient",
+    "ru": "Градиент"
+  },
+  {
+    "msgid": "Gradient color...",
+    "ru": "Цвет градиента..."
+  },
+  {
+    "msgid": "Gradient colors",
+    "ru": "Цвета градиента"
+  },
+  {
+    "msgid": "Gradient editor",
+    "ru": "Редактор градиента"
+  },
+  {
+    "msgid": "Grain",
+    "ru": "Grain"
+  },
+  {
+    "msgid": "Grainy",
+    "ru": "Зернистый"
+  },
+  {
+    "msgid": "Graph editor",
+    "ru": "Графический редактор"
+  },
+  {
+    "msgid": "Graph editor %s",
+    "ru": "Графический редактор %s"
+  },
+  {
+    "msgid": "Graph editor - remove step",
+    "ru": "Графический редактор — удалить шаг"
+  },
+  {
+    "msgid": "Graph editor add step",
+    "ru": "Графический редактор — добавить шаг"
+  },
+  {
+    "msgid": "GraphEditorForm",
+    "ru": "GraphEditorForm"
+  },
+  {
+    "msgid": "Graphics overloaded",
+    "ru": "Графическая нагрузка превышена"
+  },
+  {
+    "msgid": "Green",
+    "ru": "Зелёный"
+  }
+]

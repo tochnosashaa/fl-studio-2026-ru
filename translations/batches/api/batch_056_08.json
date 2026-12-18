@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Oversampling factor (draft)",
+    "ru": "|Коэффициент оверсемплинга (черновик)"
+  },
+  {
+    "msgid": "|Oversampling factor (rendering)",
+    "ru": "|Коэффициент оверсемплинга (рендеринг)"
+  },
+  {
+    "msgid": "|Overtone",
+    "ru": "|Обертон"
+  },
+  {
+    "msgid": "|Packs mode",
+    "ru": "|Режим паков"
+  },
+  {
+    "msgid": "|Pad color",
+    "ru": "|Цвет пэда"
+  },
+  {
+    "msgid": "|Pad output offset",
+    "ru": "|Смещение выхода пэда"
+  },
+  {
+    "msgid": "|Page selector",
+    "ru": "|Селектор страниц"
+  },
+  {
+    "msgid": "|Pan envelope",
+    "ru": "|Огибающая панорамирования"
+  },
+  {
+    "msgid": "|Panning",
+    "ru": "|Панорамирование"
+  },
+  {
+    "msgid": "|Panning law",
+    "ru": "|Закон панорамирования"
+  },
+  {
+    "msgid": "|Panning will bounce",
+    "ru": "|Панорамирование будет прыгать"
+  },
+  {
+    "msgid": "|Parallel / serial process",
+    "ru": "|Параллельная / последовательная обработка"
+  },
+  {
+    "msgid": "|Partial pitch distribution",
+    "ru": "|Распределение высоты парциалов"
+  },
+  {
+    "msgid": "|Partials safety ceiling",
+    "ru": "|Предел безопасности парциалов"
+  },
+  {
+    "msgid": "|Paste bitmap from clipboard",
+    "ru": "|Вставить битмап из буфера обмена"
+  },
+  {
+    "msgid": "|Paste performance pattern",
+    "ru": "|Вставить паттерн перформанса"
+  },
+  {
+    "msgid": "|Patch name",
+    "ru": "|Имя пресета"
+  },
+  {
+    "msgid": "|Patch selector/Preview ",
+    "ru": "|Селектор/предпросмотр пресета "
+  },
+  {
+    "msgid": "|Pattern",
+    "ru": "|Паттерн"
+  },
+  {
+    "msgid": "|Pattern Length",
+    "ru": "|Длина паттерна"
+  },
+  {
+    "msgid": "|Pattern mode",
+    "ru": "|Режим паттерна"
+  },
+  {
+    "msgid": "|Pattern options",
+    "ru": "|Опции паттерна"
+  }
+]

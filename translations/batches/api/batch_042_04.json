@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Undefined",
+    "ru": "Не определено"
+  },
+  {
+    "msgid": "Under",
+    "ru": "Под"
+  },
+  {
+    "msgid": "UnderColor",
+    "ru": "UnderColor"
+  },
+  {
+    "msgid": "Undo History",
+    "ru": "История отмены"
+  },
+  {
+    "msgid": "Undo backwards",
+    "ru": "Отменить назад"
+  },
+  {
+    "msgid": "Undo history",
+    "ru": "История отмены"
+  },
+  {
+    "msgid": "Undo knob tweaks",
+    "ru": "Отменить изменения ручек"
+  },
+  {
+    "msgid": "Undo mix (envelope)",
+    "ru": "Отменить микс (огибающая)"
+  },
+  {
+    "msgid": "Undo mix (spectral)",
+    "ru": "Отменить микс (спектральный)"
+  },
+  {
+    "msgid": "Undo tests are disabled in Trial mode",
+    "ru": "Тесты отмены отключены в пробном режиме"
+  },
+  {
+    "msgid": "Undo/Redo",
+    "ru": "Отмена/Повтор"
+  },
+  {
+    "msgid": "Undo/redo last, or move down in undo history",
+    "ru": "Отменить/повторить последнее или прокрутить историю отмены"
+  },
+  {
+    "msgid": "Undoing an entry with a take that was discarded",
+    "ru": "Отмена записи с отброшенным дублем"
+  },
+  {
+    "msgid": "Undone",
+    "ru": "Отменено"
+  },
+  {
+    "msgid": "Ungroup from above track",
+    "ru": "Разгруппировать с вышестоящей дорожки"
+  },
+  {
+    "msgid": "Ungroup selected...",
+    "ru": "Разгруппировать выбранное..."
+  },
+  {
+    "msgid": "Uniform",
+    "ru": "Однородный"
+  },
+  {
+    "msgid": "Unipolar product",
+    "ru": "Униполярное произведение"
+  },
+  {
+    "msgid": "Unison",
+    "ru": "Unison"
+  },
+  {
+    "msgid": "Unison index mapping",
+    "ru": "Картирование индекса Unison"
+  },
+  {
+    "msgid": "Unison off",
+    "ru": "Unison выкл."
+  },
+  {
+    "msgid": "Unison order",
+    "ru": "Порядок Unison"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "This feature is not available in DW Player!",
+    "ru": "Эта функция недоступна в DW Player!"
+  },
+  {
+    "msgid": "This feature is not available in DW Player.",
+    "ru": "Эта функция недоступна в DW Player."
+  },
+  {
+    "msgid": "This feature is not available in the trial version of DW..",
+    "ru": "Эта функция недоступна в пробной версии DW.."
+  },
+  {
+    "msgid": "This folder can't be used for user data",
+    "ru": "Эта папка не может быть использована для пользовательских данных"
+  },
+  {
+    "msgid": "This folder is designed for temporary files only, and is periodically cleaned up. Your file will be lost!",
+    "ru": "Эта папка предназначена только для временных файлов и периодически очищается. Ваш файл будет потерян!"
+  },
+  {
+    "msgid": "This folder is not a valid location for user data",
+    "ru": "Эта папка не является допустимым местом для пользовательских данных"
+  },
+  {
+    "msgid": "This is a factory script, it can't be edited.",
+    "ru": "Это заводской скрипт, его нельзя редактировать."
+  },
+  {
+    "msgid": "This is not a serious error, the project will continue to load normally",
+    "ru": "Это не критическая ошибка, проект продолжит загружаться в обычном режиме"
+  },
+  {
+    "msgid": "This is the default text.",
+    "ru": "Это текст по умолчанию."
+  },
+  {
+    "msgid": "This may take a while",
+    "ru": "Это может занять некоторое время"
+  },
+  {
+    "msgid": "This option will cause the resulting file to be |very large| and |unplayable in many video players|.",
+    "ru": "Эта опция приведет к тому, что итоговый файл будет |очень большим| и |невоспроизводимым во многих видеоплеерах|."
+  },
+  {
+    "msgid": "This plugin failed to load:",
+    "ru": "Не удалось загрузить этот плагин:"
+  },
+  {
+    "msgid": "This plugin has expired.",
+    "ru": "Срок действия этого плагина истек."
+  },
+  {
+    "msgid": "This plugin has expired. Please check our forums for a new version.",
+    "ru": "Срок действия этого плагина истек. Пожалуйста, проверьте наши форумы на наличие новой версии."
+  },
+  {
+    "msgid": "This plugin is:",
+    "ru": "Этот плагин:"
+  },
+  {
+    "msgid": "This plugin wasn't found:",
+    "ru": "Этот плагин не был найден:"
+  },
+  {
+    "msgid": "This preset has an invalid ID. Do you want to try to load it anyway?",
+    "ru": "У этого пресета недействительный ID. Вы все равно хотите попытаться его загрузить?"
+  },
+  {
+    "msgid": "This product is discontinued!",
+    "ru": "Этот продукт снят с производства!"
+  },
+  {
+    "msgid": "This project does not have an associated master audio output target.",
+    "ru": "Для этого проекта не назначена целевая шина Master аудиовыхода."
+  },
+  {
+    "msgid": "This project has %d unused sample file(s).",
+    "ru": "В этом проекте %d неиспользуемых(ых) файл(ов) сэмплов."
+  },
+  {
+    "msgid": "This project started on",
+    "ru": "Этот проект был начат"
+  },
+  {
+    "msgid": "This project uses %d Audio Clip Channels.",
+    "ru": "Этот проект использует %d канала(ей) Audio Clip."
+  }
+]

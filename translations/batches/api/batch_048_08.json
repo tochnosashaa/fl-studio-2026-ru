@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "not verified",
+    "ru": "не проверено"
+  },
+  {
+    "msgid": "note",
+    "ru": "нота"
+  },
+  {
+    "msgid": "note color",
+    "ru": "цвет ноты"
+  },
+  {
+    "msgid": "note group",
+    "ru": "группа нот"
+  },
+  {
+    "msgid": "note properties edit",
+    "ru": "редактировать свойства ноты"
+  },
+  {
+    "msgid": "notes",
+    "ru": "ноты"
+  },
+  {
+    "msgid": "nothing",
+    "ru": "ничего"
+  },
+  {
+    "msgid": "nov",
+    "ru": "nov"
+  },
+  {
+    "msgid": "now",
+    "ru": "сейчас"
+  },
+  {
+    "msgid": "oct",
+    "ru": "окт"
+  },
+  {
+    "msgid": "octave",
+    "ru": "октава"
+  },
+  {
+    "msgid": "off",
+    "ru": "выкл"
+  },
+  {
+    "msgid": "offset pitch",
+    "ru": "смещение высоты тона"
+  },
+  {
+    "msgid": "ofs",
+    "ru": "ofs"
+  },
+  {
+    "msgid": "on",
+    "ru": "вкл"
+  },
+  {
+    "msgid": "on disk",
+    "ru": "на диске"
+  },
+  {
+    "msgid": "one-shot",
+    "ru": "one-shot"
+  },
+  {
+    "msgid": "operator 1",
+    "ru": "operator 1"
+  },
+  {
+    "msgid": "operator 2",
+    "ru": "operator 2"
+  },
+  {
+    "msgid": "operator 3",
+    "ru": "operator 3"
+  },
+  {
+    "msgid": "operator 4",
+    "ru": "operator 4"
+  },
+  {
+    "msgid": "operator 5",
+    "ru": "operator 5"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Allow recording of incoming MIDI",
+    "ru": "|Разрешить запись входящих MIDI"
+  },
+  {
+    "msgid": "|Allow smart disable for plugin",
+    "ru": "|Разрешить smart disable для плагина"
+  },
+  {
+    "msgid": "|Allow switching the display filter depending on the context",
+    "ru": "|Разрешить переключение фильтра отображения в зависимости от контекста"
+  },
+  {
+    "msgid": "|Allow the plugin to handle keystrokes before the host does",
+    "ru": "|Разрешить плагину обрабатывать нажатия клавиш раньше хоста"
+  },
+  {
+    "msgid": "|Allowed syntax",
+    "ru": "|Допустимый синтаксис"
+  },
+  {
+    "msgid": "|Allows you to drag windows outside the screen",
+    "ru": "|Позволяет выносить окна за пределы экрана"
+  },
+  {
+    "msgid": "|Also rename the project data folder",
+    "ru": "|Также переименовать папку данных проекта"
+  },
+  {
+    "msgid": "|Alt key modifier",
+    "ru": "|Модификатор клавиши Alt"
+  },
+  {
+    "msgid": "|Alternate 'to target' decay mode",
+    "ru": "|Альтернативный режим затухания \"к цели\""
+  },
+  {
+    "msgid": "|Alternate resonance / bandwidth",
+    "ru": "|Альтернативный резонанс / полоса пропускания"
+  },
+  {
+    "msgid": "|Alternate resonance / bandwidth / mode",
+    "ru": "|Альтернативный резонанс / полоса пропускания / режим"
+  },
+  {
+    "msgid": "|Alternate scale for all peak meters",
+    "ru": "|Альтернативная шкала для всех пиковых метров"
+  },
+  {
+    "msgid": "|Amount",
+    "ru": "|Количество"
+  },
+  {
+    "msgid": "|Amp articulator amount",
+    "ru": "|Количество артикулятора Amp"
+  },
+  {
+    "msgid": "|Amp articulator group",
+    "ru": "|Группа артикулятора Amp"
+  },
+  {
+    "msgid": "|An indicator shows sample load progress",
+    "ru": "|Индикатор показывает прогресс загрузки сэмпла"
+  },
+  {
+    "msgid": "|Analyse progress",
+    "ru": "|Прогресс анализа"
+  },
+  {
+    "msgid": "|Analyses pitch of loaded samples",
+    "ru": "|Анализирует высоту загруженных сэмплов"
+  },
+  {
+    "msgid": "|Animate display",
+    "ru": "|Анимировать дисплей"
+  },
+  {
+    "msgid": "|Animate target link parameter",
+    "ru": "|Анимировать целевой связанный параметр"
+  },
+  {
+    "msgid": "|Append recording to existing project",
+    "ru": "|Добавить запись в существующий проект"
+  },
+  {
+    "msgid": "|Apply a rhythm to the chord sequence in blocks of (4 x Length)",
+    "ru": "|Применить ритм к последовательности аккордов блоками по (4 x Длина)"
+  }
+]

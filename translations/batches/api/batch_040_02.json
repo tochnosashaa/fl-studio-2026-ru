@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "The device |%s| isn't enabled",
+    "ru": "Устройство |%s| не включено"
+  },
+  {
+    "msgid": "The download failed with following error:%s\"%s\"%sVisit the Knowledege Base for more information?",
+    "ru": "Ошибка загрузки: %s\"%s\"%sДля получения дополнительной информации посетите базу знаний?"
+  },
+  {
+    "msgid": "The download failed. Please check your internet connection and try again!",
+    "ru": "Ошибка загрузки. Пожалуйста, проверьте интернет-соединение и попробуйте снова!"
+  },
+  {
+    "msgid": "The download failed. Try later!",
+    "ru": "Ошибка загрузки. Попробуйте позже!"
+  },
+  {
+    "msgid": "The download stopped!",
+    "ru": "Загрузка остановлена!"
+  },
+  {
+    "msgid": "The downloaded license is incorrect.",
+    "ru": "Загруженная лицензия неверна."
+  },
+  {
+    "msgid": "The envelope contains points with curve modes that aren't compatible with decimation.",
+    "ru": "Огибающая содержит точки с режимами кривых, несовместимыми с децимацией."
+  },
+  {
+    "msgid": "The file %s could not be created! Please check whether it is already being used by another application.",
+    "ru": "Не удалось создать файл %s! Пожалуйста, проверьте, не используется ли он другой программой."
+  },
+  {
+    "msgid": "The file already exists. Do you want to overwrite it?",
+    "ru": "Файл уже существует. Вы хотите перезаписать его?"
+  },
+  {
+    "msgid": "The file |%s| already exists and can't be replaced.",
+    "ru": "Файл |%s| уже существует и не может быть заменен."
+  },
+  {
+    "msgid": "The file |%s| already exists.",
+    "ru": "Файл |%s| уже существует."
+  },
+  {
+    "msgid": "The file |%s| could not be found.",
+    "ru": "Файл |%s| не найден."
+  },
+  {
+    "msgid": "The first point of the envelope can't be removed.",
+    "ru": "Первую точку огибающей нельзя удалить."
+  },
+  {
+    "msgid": "The folder you have selected is not a valid plugin search path.",
+    "ru": "Выбранная папка не является допустимым путем поиска плагинов."
+  },
+  {
+    "msgid": "The large number of plugins in this project means you are close to running out of graphics resources (GDI handles).\n\nPlease remove some plugins from the project to avoid crashes.",
+    "ru": "Большое количество плагинов в этом проекте означает, что графические ресурсы (GDI handles) почти исчерпаны.\n\nПожалуйста, удалите некоторые плагины из проекта, чтобы избежать сбоев."
+  },
+  {
+    "msgid": "The license has expired. Open the shop to purchase a new one.",
+    "ru": "Срок действия лицензии истек. Откройте магазин, чтобы приобрести новую."
+  },
+  {
+    "msgid": "The license was copied to all users.",
+    "ru": "Лицензия была скопирована всем пользователям."
+  },
+  {
+    "msgid": "The license was installed.",
+    "ru": "Лицензия установлена."
+  },
+  {
+    "msgid": "The license was not copied.",
+    "ru": "Лицензия не была скопирована."
+  },
+  {
+    "msgid": "The list of images can be changed in Add Content tab",
+    "ru": "Список изображений можно изменить на вкладке Add Content"
+  },
+  {
+    "msgid": "The list of meshes can be changed in Add Content tab",
+    "ru": "Список мешей можно изменить на вкладке Add Content"
+  },
+  {
+    "msgid": "The master audio output target associated with this project is not available.",
+    "ru": "Цель вывода Master-аудио, связанная с этим проектом, недоступна."
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "msgid": "Get track autotimation state",
+    "ru": "Получить состояние автоматизации дорожки"
+  },
+  {
+    "msgid": "Get track color",
+    "ru": "Получить цвет дорожки"
+  },
+  {
+    "msgid": "Get track count",
+    "ru": "Получить количество дорожек"
+  },
+  {
+    "msgid": "Get track enabled state",
+    "ru": "Получить состояние включения дорожки"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Error|Something went wrong when backing up the plugin state for ",
+    "ru": "Ошибка|Что-то пошло не так при резервном копировании состояния плагина для "
+  },
+  {
+    "msgid": "Error|Something went wrong when backing up the state of mixer track ",
+    "ru": "Ошибка|Что-то пошло не так при резервном копировании состояния дорожки микшера "
+  },
+  {
+    "msgid": "Error|The %s plugin |%s| is not supported in Patcher.",
+    "ru": "Ошибка|Плагин %s |%s| не поддерживается в Patcher."
+  },
+  {
+    "msgid": "Error|The OGG encoder could not be initialized. Please restart the program and try again.",
+    "ru": "Ошибка|Не удалось инициализировать OGG-кодировщик. Пожалуйста, перезапустите программу и попробуйте снова."
+  },
+  {
+    "msgid": "Error|The download of the registration code failed.",
+    "ru": "Ошибка|Не удалось загрузить регистрационный код."
+  },
+  {
+    "msgid": "Error|The downloaded registration code is incorrect.",
+    "ru": "Ошибка|Загруженный регистрационный код неверен."
+  },
+  {
+    "msgid": "Error|The file doesn't exist or has been moved.",
+    "ru": "Ошибка|Файл не существует или был перемещён."
+  },
+  {
+    "msgid": "Error|The file |%s| could not be opened.",
+    "ru": "Ошибка|Не удалось открыть файл |%s|."
+  },
+  {
+    "msgid": "Error|The following operation(s) could not be completed:",
+    "ru": "Ошибка|Не удалось выполнить следующие операции:"
+  },
+  {
+    "msgid": "Error|The format of this grid file is obsolete and not supported anymore.",
+    "ru": "Ошибка|Формат этого файла сетки устарел и больше не поддерживается."
+  },
+  {
+    "msgid": "Error|The plugin you want to open is of an unknown type.",
+    "ru": "Ошибка|Плагин, который вы хотите открыть, имеет неизвестный тип."
+  },
+  {
+    "msgid": "Error|The project folder does not exist.",
+    "ru": "Ошибка|Папка проекта не существует."
+  },
+  {
+    "msgid": "Error|The project |%s| wasn't saved correctly. Try again or report it to Technical Support.",
+    "ru": "Ошибка|Проект |%s| был сохранён некорректно. Попробуйте снова или сообщите в службу технической поддержки."
+  },
+  {
+    "msgid": "Error|The registration code is incorrect.",
+    "ru": "Ошибка|Регистрационный код неверен."
+  },
+  {
+    "msgid": "Error|The registration code is outdated.",
+    "ru": "Ошибка|Регистрационный код устарел."
+  },
+  {
+    "msgid": "Error|The selected project folder couldn't be created.",
+    "ru": "Ошибка|Не удалось создать выбранную папку проекта."
+  },
+  {
+    "msgid": "Error|The sheet file could not be created.",
+    "ru": "Ошибка|Не удалось создать файл нот."
+  },
+  {
+    "msgid": "Error|The target mixer track of this channel cannot be linked (tied to an instrument track).",
+    "ru": "Ошибка|Целевая дорожка микшера для этого канала не может быть связана (привязана к дорожке инструмента)."
+  },
+  {
+    "msgid": "Error|The track \"%s\" can't be deleted because it's used for audio recording.",
+    "ru": "Ошибка|Дорожку \"%s\" нельзя удалить, так как она используется для аудиозаписи."
+  },
+  {
+    "msgid": "Error|The |%s| plugin crashed while loading its settings.",
+    "ru": "Ошибка|Плагин |%s| аварийно завершил работу при загрузке настроек."
+  },
+  {
+    "msgid": "Error|The |%s| plugin crashed while saving its settings.",
+    "ru": "Ошибка|Плагин |%s| аварийно завершил работу при сохранении настроек."
+  },
+  {
+    "msgid": "Error|The |%s| plugin has caused a critical error while loading its state.",
+    "ru": "Ошибка|Плагин |%s| вызвал критическую ошибку при загрузке своего состояния."
+  }
+]

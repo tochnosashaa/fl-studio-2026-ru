@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Limit...",
+    "ru": "Лимит..."
+  },
+  {
+    "msgid": "Limiting",
+    "ru": "Лимитирование"
+  },
+  {
+    "msgid": "Line",
+    "ru": "Линия"
+  },
+  {
+    "msgid": "Linear",
+    "ru": "Линейный"
+  },
+  {
+    "msgid": "Linear phase mod precision",
+    "ru": "Точность линейно-фазовой модуляции"
+  },
+  {
+    "msgid": "Linear phase mod speed",
+    "ru": "Скорость линейно-фазовой модуляции"
+  },
+  {
+    "msgid": "Linear-phase &filters (legacy mode)",
+    "ru": "Линейно-фазовые &фильтры (устаревший режим)"
+  },
+  {
+    "msgid": "LinearGlossy",
+    "ru": "LinearGlossy"
+  },
+  {
+    "msgid": "Lines between tracks",
+    "ru": "Линии между дорожками"
+  },
+  {
+    "msgid": "Link",
+    "ru": "Связать"
+  },
+  {
+    "msgid": "Link all parameters...",
+    "ru": "Связать все параметры..."
+  },
+  {
+    "msgid": "Link key to",
+    "ru": "Связать клавишу с"
+  },
+  {
+    "msgid": "Link key to pitch",
+    "ru": "Связать клавишу с высотой тона"
+  },
+  {
+    "msgid": "Link key to timbre seed 1",
+    "ru": "Связать клавишу с тембральным сидом 1"
+  },
+  {
+    "msgid": "Link key to:",
+    "ru": "Связать клавишу с:"
+  },
+  {
+    "msgid": "Link note on velocity to",
+    "ru": "Связать силу нажатия ноты с"
+  },
+  {
+    "msgid": "Link release to release length",
+    "ru": "Связать release с длиной release"
+  },
+  {
+    "msgid": "Link release velocity to",
+    "ru": "Связать velocity release с"
+  },
+  {
+    "msgid": "Link timbre release to volume decay",
+    "ru": "Связать тембральный release с затуханием громкости"
+  },
+  {
+    "msgid": "Link track to channel",
+    "ru": "Связать дорожку с каналом"
+  },
+  {
+    "msgid": "Link velocity",
+    "ru": "Связать velocity"
+  },
+  {
+    "msgid": "Link velocity to attack length",
+    "ru": "Связать velocity с длиной атаки"
+  }
+]

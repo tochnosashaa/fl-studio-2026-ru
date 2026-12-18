@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Select the default bit size for this plugin",
+    "ru": "|Выберите размер битности по умолчанию для этого плагина"
+  },
+  {
+    "msgid": "|Select the first channel with notes when changing patterns",
+    "ru": "|Выбирать первый канал с нотами при смене паттернов"
+  },
+  {
+    "msgid": "|Select the key for this project",
+    "ru": "|Выберите тональность для этого проекта"
+  },
+  {
+    "msgid": "|Select the location of your DirectWave sample library",
+    "ru": "|Выберите расположение вашей библиотеки сэмплов DirectWave"
+  },
+  {
+    "msgid": "|Select the plugin bus to use for MIDI events",
+    "ru": "|Выберите шину плагина для использования MIDI-событий"
+  },
+  {
+    "msgid": "|Select to create a new project folder",
+    "ru": "|Выберите, чтобы создать новую папку проекта"
+  },
+  {
+    "msgid": "|Select voice personality",
+    "ru": "|Выберите характер голоса"
+  },
+  {
+    "msgid": "|Select wave file",
+    "ru": "|Выберите wave-файл"
+  },
+  {
+    "msgid": "|Select which project to use on startup",
+    "ru": "|Выберите проект, который будет использоваться при запуске"
+  },
+  {
+    "msgid": "|Selects the first channel with notes when the pattern changes",
+    "ru": "|Выбирает первый канал с нотами при смене паттерна"
+  },
+  {
+    "msgid": "|Self-convolution amount",
+    "ru": "|Количество самосвертки"
+  },
+  {
+    "msgid": "|Semi-algorithmic riff creator",
+    "ru": "|Полуалгоритмический создатель риффов"
+  },
+  {
+    "msgid": "|Send MIDI panning / volume / pitch CC's",
+    "ru": "|Отправлять MIDI CC панорамирования / громкости / высоты тона"
+  },
+  {
+    "msgid": "|Send Modulation X as polyphonic aftertouch",
+    "ru": "|Отправлять Modulation X как полифонический aftertouch"
+  },
+  {
+    "msgid": "|Send a pitch bend range MIDI RPN",
+    "ru": "|Отправлять MIDI RPN диапазона pitch bend"
+  },
+  {
+    "msgid": "|Send all notes off to this device on init and after render",
+    "ru": "|Отправлять все команды note off на это устройство при инициализации и после рендеринга"
+  },
+  {
+    "msgid": "|Send anonymous usage statistics",
+    "ru": "|Отправлять анонимную статистику использования"
+  },
+  {
+    "msgid": "|Send chorus to effect track number",
+    "ru": "|Отправлять хорус на номер дорожки эффекта"
+  },
+  {
+    "msgid": "|Send master synchronization to this device",
+    "ru": "|Отправлять мастер-синхронизацию на это устройство"
+  },
+  {
+    "msgid": "|Send note color as MIDI channel for note events",
+    "ru": "|Использовать цвет ноты как MIDI-канал для событий нот"
+  },
+  {
+    "msgid": "|Send only, leave input alone",
+    "ru": "|Только посыл, не трогать вход"
+  },
+  {
+    "msgid": "|Send release velocity in note off messages",
+    "ru": "|Отправлять release velocity в сообщениях note off"
+  }
+]

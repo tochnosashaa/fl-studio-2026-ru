@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "This search path is not valid. It can't be enabled.",
+    "ru": "Этот путь поиска недействителен. Его невозможно включить."
+  },
+  {
+    "msgid": "This section is disabled",
+    "ru": "Этот раздел отключен"
+  },
+  {
+    "msgid": "This version has expired, please update to newest version.",
+    "ru": "Срок действия этой версии истек, пожалуйста, обновитесь до последней версии."
+  },
+  {
+    "msgid": "This will add the plugin(s) to %d tracks",
+    "ru": "Это добавит плагин(и) на %d дорожек"
+  },
+  {
+    "msgid": "This will clear all programs. Any unsaved data will be lost.",
+    "ru": "Это очистит все программы. Любые несохраненные данные будут потеряны."
+  },
+  {
+    "msgid": "This will clear the current program. Any unsaved data in it will be lost.",
+    "ru": "Это очистит текущую программу. Любые несохраненные данные в ней будут потеряны."
+  },
+  {
+    "msgid": "This will remove all Image-Line licenses. The program will revert to %s mode.",
+    "ru": "Это удалит все лицензии Image-Line. Программа вернется в режим %s."
+  },
+  {
+    "msgid": "This will remove all Image-Line licenses. The program will revert to trial mode.",
+    "ru": "Это удалит все лицензии Image-Line. Программа вернется в пробный режим."
+  },
+  {
+    "msgid": "This will spare CPU",
+    "ru": "Это разгрузит CPU"
+  },
+  {
+    "msgid": "Threads: %d",
+    "ru": "Потоки: %d"
+  },
+  {
+    "msgid": "Three",
+    "ru": "Три"
+  },
+  {
+    "msgid": "Throw dice",
+    "ru": "Бросить кости"
+  },
+  {
+    "msgid": "Thru",
+    "ru": "Сквозной"
+  },
+  {
+    "msgid": "Thumbnail view",
+    "ru": "Вид с эскизами"
+  },
+  {
+    "msgid": "Thus, a make up delay should be defined in the |source| mixer track instead.",
+    "ru": "Таким образом, вместо этого компенсационную задержку следует задать в дорожке микшера |source|."
+  },
+  {
+    "msgid": "Tick",
+    "ru": "Тик"
+  },
+  {
+    "msgid": "Ticks",
+    "ru": "Тики"
+  },
+  {
+    "msgid": "Timbre",
+    "ru": "Тембр"
+  },
+  {
+    "msgid": "Timbre 1 & 2 mix",
+    "ru": "Микс тембров 1 & 2"
+  },
+  {
+    "msgid": "Timbre 1 harmonic level",
+    "ru": "Гармонический уровень тембра 1"
+  },
+  {
+    "msgid": "Timbre 2 harmonic level",
+    "ru": "Гармонический уровень тембра 2"
+  },
+  {
+    "msgid": "Timbre EQ shifting",
+    "ru": "Сдвиг EQ тембра"
+  }
+]

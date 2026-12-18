@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "reverb unit",
+    "ru": "блок реверберации"
+  },
+  {
+    "msgid": "reverse",
+    "ru": "реверс"
+  },
+  {
+    "msgid": "reverse audio clip",
+    "ru": "реверс аудиоклипа"
+  },
+  {
+    "msgid": "reverse polarity",
+    "ru": "реверс полярности"
+  },
+  {
+    "msgid": "reverse selected audio clips",
+    "ru": "реверс выбранных аудиоклипов"
+  },
+  {
+    "msgid": "riff machine",
+    "ru": "riff machine"
+  },
+  {
+    "msgid": "right",
+    "ru": "право"
+  },
+  {
+    "msgid": "right to mono",
+    "ru": "право в моно"
+  },
+  {
+    "msgid": "ring",
+    "ru": "кольцо"
+  },
+  {
+    "msgid": "rotate",
+    "ru": "вращать"
+  },
+  {
+    "msgid": "rotate steps",
+    "ru": "вращать шаги"
+  },
+  {
+    "msgid": "routed to %s",
+    "ru": "маршрутизировано на %s"
+  },
+  {
+    "msgid": "running",
+    "ru": "работает"
+  },
+  {
+    "msgid": "s.ofs",
+    "ru": "s.ofs"
+  },
+  {
+    "msgid": "safety",
+    "ru": "безопасность"
+  },
+  {
+    "msgid": "same for all maps",
+    "ru": "то же самое для всех карт"
+  },
+  {
+    "msgid": "sample start",
+    "ru": "старт сэмпла"
+  },
+  {
+    "msgid": "samples",
+    "ru": "сэмплы"
+  },
+  {
+    "msgid": "sat",
+    "ru": "сб"
+  },
+  {
+    "msgid": "saturation mode A",
+    "ru": "режим сатурации A"
+  },
+  {
+    "msgid": "saturation mode B",
+    "ru": "режим сатурации B"
+  },
+  {
+    "msgid": "saturday",
+    "ru": "суббота"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Channel button width",
+    "ru": "Ширина кнопки канала"
+  },
+  {
+    "msgid": "Channel envelope preset change",
+    "ru": "Изменение пресета огибающей канала"
+  },
+  {
+    "msgid": "Channel group %d",
+    "ru": "Группа каналов %d"
+  },
+  {
+    "msgid": "Channel isn't active...",
+    "ru": "Канал не активен..."
+  },
+  {
+    "msgid": "Channel name",
+    "ru": "Имя канала"
+  },
+  {
+    "msgid": "Channel name alignment",
+    "ru": "Выравнивание имени канала"
+  },
+  {
+    "msgid": "Channel panning",
+    "ru": "Панорамирование канала"
+  },
+  {
+    "msgid": "Channel pitch",
+    "ru": "Тональность канала"
+  },
+  {
+    "msgid": "Channel sample was changed",
+    "ru": "Сэмпл канала был изменен"
+  },
+  {
+    "msgid": "Channel type",
+    "ru": "Тип канала"
+  },
+  {
+    "msgid": "Channel volume",
+    "ru": "Громкость канала"
+  },
+  {
+    "msgid": "Channels and playlist tracks routed to this track",
+    "ru": "Каналы и дорожки плейлиста, направленные на эту дорожку"
+  },
+  {
+    "msgid": "Channels in selected bus",
+    "ru": "Каналы в выбранной шине"
+  },
+  {
+    "msgid": "Channels routed to this track",
+    "ru": "Каналы, направленные на эту дорожку"
+  },
+  {
+    "msgid": "Channels: %s",
+    "ru": "Каналы: %s"
+  },
+  {
+    "msgid": "Character map",
+    "ru": "Таблица символов"
+  },
+  {
+    "msgid": "Check again",
+    "ru": "Проверить снова"
+  },
+  {
+    "msgid": "Check for launchpad hidden item",
+    "ru": "Проверить наличие скрытых элементов Launchpad"
+  },
+  {
+    "msgid": "Check if all plugins exist",
+    "ru": "Проверить наличие всех плагинов"
+  },
+  {
+    "msgid": "Check its Mixer FX slot and that the Render settings |\"Enable insert effects\"| and |\"Enable master effects\"| options are selected.",
+    "ru": "Проверьте слот Mixer FX и убедитесь, что в настройках Render выбраны опции |\"Enable insert effects\"| и |\"Enable master effects\"|."
+  },
+  {
+    "msgid": "Check its Mixer FX slot and the Render settings |\"Enable insert effects\"| and |\"Enable master effects\"| options are selected.",
+    "ru": "Проверьте слот Mixer FX и то, что в настройках Render выбраны опции |\"Enable insert effects\"| и |\"Enable master effects\"|."
+  },
+  {
+    "msgid": "Check limitations",
+    "ru": "Проверить ограничения"
+  }
+]

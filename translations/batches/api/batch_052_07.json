@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Decimation threshold",
+    "ru": "|Порог децимации"
+  },
+  {
+    "msgid": "|Declick end of sample",
+    "ru": "|Удалить щелчки в конце сэмпла"
+  },
+  {
+    "msgid": "|Declick start of sample",
+    "ru": "|Удалить щелчки в начале сэмпла"
+  },
+  {
+    "msgid": "|Declicker sensitivity",
+    "ru": "|Чувствительность декликера"
+  },
+  {
+    "msgid": "|Declicking method",
+    "ru": "|Метод декликинга"
+  },
+  {
+    "msgid": "|Declipper threshold",
+    "ru": "|Порог деклиппера"
+  },
+  {
+    "msgid": "|Default (project's) tempo",
+    "ru": "|Темп по умолчанию (проекта)"
+  },
+  {
+    "msgid": "|Default all mixer tracks",
+    "ru": "|Сбросить все дорожки микшера по умолчанию"
+  },
+  {
+    "msgid": "|Default layer properties",
+    "ru": "|Свойства слоя по умолчанию"
+  },
+  {
+    "msgid": "|Define your main monitor's pixel density",
+    "ru": "|Определите плотность пикселей вашего основного монитора"
+  },
+  {
+    "msgid": "|Delay",
+    "ru": "|Delay"
+  },
+  {
+    "msgid": "|Delay effect switch",
+    "ru": "|Переключатель эффекта Delay"
+  },
+  {
+    "msgid": "|Delay effect type",
+    "ru": "|Тип эффекта Delay"
+  },
+  {
+    "msgid": "|Delay unit",
+    "ru": "|Модуль Delay"
+  },
+  {
+    "msgid": "|Delete",
+    "ru": "|Удалить"
+  },
+  {
+    "msgid": "|Delete audio files to the recycle bin after undo of a recording or render",
+    "ru": "|Перемещать аудиофайлы в корзину после отмены записи или рендеринга"
+  },
+  {
+    "msgid": "|Delete current layer",
+    "ru": "|Удалить текущий слой"
+  },
+  {
+    "msgid": "|Delete performance pattern",
+    "ru": "|Удалить перформанс-паттерн"
+  },
+  {
+    "msgid": "|Delete preset",
+    "ru": "|Удалить пресет"
+  },
+  {
+    "msgid": "|Delete rhythm preset",
+    "ru": "|Удалить ритм-пресет"
+  },
+  {
+    "msgid": "|Delete search path",
+    "ru": "|Удалить путь поиска"
+  },
+  {
+    "msgid": "|Delete the stored plugin options",
+    "ru": "|Удалить сохранённые настройки плагина"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Copy link",
+    "ru": "Копировать ссылку"
+  },
+  {
+    "msgid": "Copy oscillator settings",
+    "ru": "Копировать настройки OSC"
+  },
+  {
+    "msgid": "Copy part",
+    "ru": "Копировать часть"
+  },
+  {
+    "msgid": "Copy pattern",
+    "ru": "Копировать Паттерн"
+  },
+  {
+    "msgid": "Copy preset",
+    "ru": "Копировать Пресет"
+  },
+  {
+    "msgid": "Copy preset to the Windows clipboard",
+    "ru": "Копировать Пресет в буфер обмена Windows"
+  },
+  {
+    "msgid": "Copy the %d files this project is currently using to...",
+    "ru": "Копировать %d файлов, используемых в этом проекте, в..."
+  },
+  {
+    "msgid": "Copy to MIDI clipboard",
+    "ru": "Копировать в MIDI буфер обмена"
+  },
+  {
+    "msgid": "Copy to all zones",
+    "ru": "Копировать во все зоны"
+  },
+  {
+    "msgid": "Copy to audio clipboard",
+    "ru": "Копировать в аудио буфер обмена"
+  },
+  {
+    "msgid": "Copy to bitmap clipboard",
+    "ru": "Копировать в буфер обмена Bitmap"
+  },
+  {
+    "msgid": "Copy to clipboard",
+    "ru": "Копировать в буфер обмена"
+  },
+  {
+    "msgid": "Copy to image clipboard",
+    "ru": "Копировать в буфер обмена изображениями"
+  },
+  {
+    "msgid": "Copy to part",
+    "ru": "Копировать в часть"
+  },
+  {
+    "msgid": "Copy to part B",
+    "ru": "Копировать в часть B"
+  },
+  {
+    "msgid": "Copy to selected zones",
+    "ru": "Копировать в выбранные зоны"
+  },
+  {
+    "msgid": "Copy to the data folder",
+    "ru": "Копировать в папку данных"
+  },
+  {
+    "msgid": "Copy track modes?|Copy instrument and/or audio tracks settings to the new arrangement?",
+    "ru": "Копировать режимы дорожек?|Копировать настройки инструментальных и/или аудио дорожек в новую аранжировку?"
+  },
+  {
+    "msgid": "Copy used samples to the project folder",
+    "ru": "Копировать использованные сэмплы в папку проекта"
+  },
+  {
+    "msgid": "Copyright Â© 2003-2016 IMAGE-LINE SOFTWARE",
+    "ru": "Copyright Â© 2003-2016 IMAGE-LINE SOFTWARE"
+  },
+  {
+    "msgid": "Copyright: %s",
+    "ru": "Copyright: %s"
+  },
+  {
+    "msgid": "CoreAudio devices",
+    "ru": "Устройства CoreAudio"
+  }
+]

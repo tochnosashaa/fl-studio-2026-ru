@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Information|",
+    "ru": "Информация|"
+  },
+  {
+    "msgid": "Information|Online packs are available to buy for owners of FL Studio",
+    "ru": "Информация|Владельцам FL Studio доступны для покупки онлайн-паки"
+  },
+  {
+    "msgid": "Information|Thank you for your purchase. We will start downloading your packs now!",
+    "ru": "Информация|Благодарим за покупку. Мы начинаем загрузку ваших паков!"
+  },
+  {
+    "msgid": "Information|The project and its data have been saved as a new project template.\nThis new template is the current working project.",
+    "ru": "Информация|Проект и его данные были сохранены как новый шаблон проекта.\nЭтот новый шаблон является текущим рабочим проектом."
+  },
+  {
+    "msgid": "Information|The project and its data have been saved to the new project folder.",
+    "ru": "Информация|Проект и его данные были сохранены в новую папку проекта."
+  },
+  {
+    "msgid": "Information|The startup project has been reset because it crashed the last time the program was opened.",
+    "ru": "Информация|Проект при запуске был сброшен, так как произошел сбой при последнем открытии программы."
+  },
+  {
+    "msgid": "Information|This preset is free for owners of FL Studio. Unlock FL Studio from the about panel if you can't download it.",
+    "ru": "Информация|Этот пресет бесплатен для владельцев FL Studio. Если вы не можете его скачать, разблокируйте FL Studio через панель 'About'."
+  },
+  {
+    "msgid": "Information|Upload aborted by user",
+    "ru": "Информация|Загрузка отменена пользователем"
+  },
+  {
+    "msgid": "Information|Upload successful",
+    "ru": "Информация|Загрузка успешно завершена"
+  },
+  {
+    "msgid": "Information|You have a pending order! Do you want to review status of this order?!",
+    "ru": "Информация|У вас есть ожидающий заказ! Желаете проверить статус этого заказа?!"
+  },
+  {
+    "msgid": "Info|Why not upgrade your Fire edition to one of the following editions:",
+    "ru": "Info|Почему бы не обновить вашу Fire edition до одной из следующих версий:"
+  },
+  {
+    "msgid": "Inherit bandwidth",
+    "ru": "Наследовать полосу пропускания"
+  },
+  {
+    "msgid": "Init",
+    "ru": "Init"
+  },
+  {
+    "msgid": "Init launchmap pages",
+    "ru": "Инициализировать страницы launchmap"
+  },
+  {
+    "msgid": "Initial state",
+    "ru": "Начальное состояние"
+  },
+  {
+    "msgid": "Initialize",
+    "ru": "Инициализировать"
+  },
+  {
+    "msgid": "Initialize controls automatically",
+    "ru": "Автоматически инициализировать элементы управления"
+  },
+  {
+    "msgid": "Initialize real-time processing",
+    "ru": "Инициализировать обработку в реальном времени"
+  },
+  {
+    "msgid": "Initialized controls",
+    "ru": "Инициализированные элементы управления"
+  },
+  {
+    "msgid": "Initializing...",
+    "ru": "Инициализация..."
+  },
+  {
+    "msgid": "Input %d",
+    "ru": "Вход %d"
+  },
+  {
+    "msgid": "Input / output",
+    "ru": "Вход / выход"
+  }
+]

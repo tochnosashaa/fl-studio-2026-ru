@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Loop markers",
+    "ru": "Маркеры цикла"
+  },
+  {
+    "msgid": "Loop off",
+    "ru": "Цикл выкл."
+  },
+  {
+    "msgid": "Loop record",
+    "ru": "Запись цикла"
+  },
+  {
+    "msgid": "Loop start",
+    "ru": "Начало цикла"
+  },
+  {
+    "msgid": "Loop starter",
+    "ru": "Запуск цикла"
+  },
+  {
+    "msgid": "Loop tuner",
+    "ru": "Настройщик цикла"
+  },
+  {
+    "msgid": "Loop tuner - %s%s",
+    "ru": "Настройщик цикла - %s%s"
+  },
+  {
+    "msgid": "Loop type",
+    "ru": "Тип цикла"
+  },
+  {
+    "msgid": "Loop: %s",
+    "ru": "Цикл: %s"
+  },
+  {
+    "msgid": "LoopLen",
+    "ru": "LoopLen"
+  },
+  {
+    "msgid": "Looping bias",
+    "ru": "Смещение цикла"
+  },
+  {
+    "msgid": "Lossy normalize",
+    "ru": "С потерями нормализовать"
+  },
+  {
+    "msgid": "Loud",
+    "ru": "Громко"
+  },
+  {
+    "msgid": "Loudness",
+    "ru": "Громкость"
+  },
+  {
+    "msgid": "Low",
+    "ru": "Низко"
+  },
+  {
+    "msgid": "Low (drums)",
+    "ru": "Низко (барабаны)"
+  },
+  {
+    "msgid": "Low Cut",
+    "ru": "Low Cut"
+  },
+  {
+    "msgid": "Low Note",
+    "ru": "Низкая нота"
+  },
+  {
+    "msgid": "Low band",
+    "ru": "Низкая полоса"
+  },
+  {
+    "msgid": "Low gain",
+    "ru": "Низкий уровень усиления"
+  },
+  {
+    "msgid": "Low key",
+    "ru": "Низкая тональность"
+  },
+  {
+    "msgid": "Low latency",
+    "ru": "Низкая задержка"
+  }
+]

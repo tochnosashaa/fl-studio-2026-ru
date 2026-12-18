@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "start a new loop",
+    "ru": "начать новый цикл"
+  },
+  {
+    "msgid": "start to type to search plugins....",
+    "ru": "начните ввод для поиска плагинов...."
+  },
+  {
+    "msgid": "step",
+    "ru": "шаг"
+  },
+  {
+    "msgid": "step editing",
+    "ru": "пошаговое редактирование"
+  },
+  {
+    "msgid": "step paint",
+    "ru": "пошаговое рисование"
+  },
+  {
+    "msgid": "step record",
+    "ru": "пошаговая запись"
+  },
+  {
+    "msgid": "step seq edit",
+    "ru": "пошаговое редактирование Step Seq"
+  },
+  {
+    "msgid": "steps",
+    "ru": "шаги"
+  },
+  {
+    "msgid": "steps=0, simple thru mode",
+    "ru": "steps=0, простой сквозной режим"
+  },
+  {
+    "msgid": "stereo",
+    "ru": "стерео"
+  },
+  {
+    "msgid": "stop repeat midi event",
+    "ru": "прекратить повтор MIDI события"
+  },
+  {
+    "msgid": "str",
+    "ru": "str"
+  },
+  {
+    "msgid": "str1 damp",
+    "ru": "str1 damp"
+  },
+  {
+    "msgid": "str1 decay",
+    "ru": "str1 decay"
+  },
+  {
+    "msgid": "str1&2 dmp",
+    "ru": "str1&2 dmp"
+  },
+  {
+    "msgid": "str2  damp",
+    "ru": "str2  damp"
+  },
+  {
+    "msgid": "str2 decay",
+    "ru": "str2 decay"
+  },
+  {
+    "msgid": "stretch",
+    "ru": "stretch"
+  },
+  {
+    "msgid": "stri1&2 dec",
+    "ru": "stri1&2 dec"
+  },
+  {
+    "msgid": "strum",
+    "ru": "strum"
+  },
+  {
+    "msgid": "sub",
+    "ru": "sub"
+  },
+  {
+    "msgid": "substitute",
+    "ru": "замена"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Release velocity link target",
+    "ru": "|Цель связи Release Velocity"
+  },
+  {
+    "msgid": "|Reload the plugin",
+    "ru": "|Перезагрузить плагин"
+  },
+  {
+    "msgid": "|Remaster reference A",
+    "ru": "|Ремастер-референс A"
+  },
+  {
+    "msgid": "|Remaster reference B",
+    "ru": "|Ремастер-референс B"
+  },
+  {
+    "msgid": "|Remove DC offset",
+    "ru": "|Удалить DC offset"
+  },
+  {
+    "msgid": "|Remove all current notes",
+    "ru": "|Удалить все текущие ноты"
+  },
+  {
+    "msgid": "|Remove initial silence added by latency compensation",
+    "ru": "|Удалить начальную тишину, добавленную компенсацией задержки"
+  },
+  {
+    "msgid": "|Remove notes in the region of generated notes",
+    "ru": "|Удалить ноты в области сгенерированных нот"
+  },
+  {
+    "msgid": "|Remove sample",
+    "ru": "|Удалить сэмпл"
+  },
+  {
+    "msgid": "|Remove target link",
+    "ru": "|Удалить целевую связь"
+  },
+  {
+    "msgid": "|Removes any silent part at the beginning",
+    "ru": "|Удаляет любую тишину в начале"
+  },
+  {
+    "msgid": "|Rename current page",
+    "ru": "|Переименовать текущую страницу"
+  },
+  {
+    "msgid": "|Rename the current project",
+    "ru": "|Переименовать текущий проект"
+  },
+  {
+    "msgid": "|Render armed mixer tracks to wave files",
+    "ru": "|Рендерить подготовленные к записи дорожки Mixer в wave-файлы"
+  },
+  {
+    "msgid": "|Render selected mixer tracks to wave files",
+    "ru": "|Рендерить выбранные дорожки Mixer в wave-файлы"
+  },
+  {
+    "msgid": "|Render the project to a file and master it",
+    "ru": "|Рендерить проект в файл и сделать мастеринг"
+  },
+  {
+    "msgid": "|Rendering progress (bars)",
+    "ru": "|Прогресс рендеринга (полосы)"
+  },
+  {
+    "msgid": "|Renew license",
+    "ru": "|Обновить лицензию"
+  },
+  {
+    "msgid": "|Renew license after upgrading, unlock with file or redeem a code",
+    "ru": "|Обновить лицензию после обновления, разблокировать файлом или активировать код"
+  },
+  {
+    "msgid": "|Reopen this plugin",
+    "ru": "|Снова открыть этот плагин"
+  },
+  {
+    "msgid": "|Replace basic chord notes with the extensions, or add them as extra notes",
+    "ru": "|Заменить основные ноты аккорда на расширения или добавить их как дополнительные ноты"
+  },
+  {
+    "msgid": "|Resample to this samplerate",
+    "ru": "|Передискретизировать до этой частоты дискретизации"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "-Layouts",
+    "ru": "-Макеты"
+  },
+  {
+    "msgid": "-Legacy elastique",
+    "ru": "-Legacy elastique"
+  },
+  {
+    "msgid": "-Linear (absolute)",
+    "ru": "-Линейный (абсолютный)"
+  },
+  {
+    "msgid": "-Loaded Soundfonts",
+    "ru": "-Загруженные Soundfonts"
+  },
+  {
+    "msgid": "-Locking",
+    "ru": "-Блокировка"
+  },
+  {
+    "msgid": "-Loop category",
+    "ru": "-Категория цикла"
+  },
+  {
+    "msgid": "-Loop point",
+    "ru": "-Точка цикла"
+  },
+  {
+    "msgid": "-Loop type",
+    "ru": "-Тип цикла"
+  },
+  {
+    "msgid": "-Low quality / fastest",
+    "ru": "-Низкое качество / самый быстрый"
+  },
+  {
+    "msgid": "-Macros",
+    "ru": "-Макросы"
+  },
+  {
+    "msgid": "-Major",
+    "ru": "-Мажор"
+  },
+  {
+    "msgid": "-Manage zones",
+    "ru": "-Управление зонами"
+  },
+  {
+    "msgid": "-Mapping",
+    "ru": "-Маппинг"
+  },
+  {
+    "msgid": "-Marker detection",
+    "ru": "-Обнаружение маркеров"
+  },
+  {
+    "msgid": "-Memory usage",
+    "ru": "-Использование памяти"
+  },
+  {
+    "msgid": "-Menu",
+    "ru": "-Меню"
+  },
+  {
+    "msgid": "-Metronome sound",
+    "ru": "-Звук метронома"
+  },
+  {
+    "msgid": "-Middle unit",
+    "ru": "-Средний блок"
+  },
+  {
+    "msgid": "-Midi loop recording (song mode)",
+    "ru": "-MIDI loop запись (режим песни)"
+  },
+  {
+    "msgid": "-Minor",
+    "ru": "-Минор"
+  },
+  {
+    "msgid": "-Misc",
+    "ru": "-Разное"
+  },
+  {
+    "msgid": "-Misc. options",
+    "ru": "-Разные опции"
+  }
+]

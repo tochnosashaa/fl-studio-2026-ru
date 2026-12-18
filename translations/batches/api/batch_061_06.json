@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|^^shift^Turn loop starter mode on or off",
+    "ru": "|^^shift^Включить или выключить режим начала петли"
+  },
+  {
+    "msgid": "|^^www.livesynth.com^",
+    "ru": "|^^www.livesynth.com^"
+  },
+  {
+    "msgid": "|^b^1LFO 2 sync",
+    "ru": "|^b^1LFO 2 sync"
+  },
+  {
+    "msgid": "|^b^a^^(ctrl+)0..9 ^Mute / solo",
+    "ru": "|^b^a^^(ctrl+)0..9 ^Mute / solo"
+  },
+  {
+    "msgid": "|^b^a^^(double-click) ^Target mixer track",
+    "ru": "|^b^a^^(двойной клик) ^Целевая дорожка в Mixer"
+  },
+  {
+    "msgid": "|^b^a^^(shift/ctrl+)0..9 ^Mute / solo",
+    "ru": "|^b^a^^(shift/ctrl+)0..9 ^Mute / solo"
+  },
+  {
+    "msgid": "|^b^a^^Hard / soft ^H Knee",
+    "ru": "|^b^a^^Hard / soft ^H Knee"
+  },
+  {
+    "msgid": "|^b^a^^Hard / soft ^L Knee",
+    "ru": "|^b^a^^Hard / soft ^L Knee"
+  },
+  {
+    "msgid": "|^b^a^^Hard / soft ^M Knee",
+    "ru": "|^b^a^^Hard / soft ^M Knee"
+  },
+  {
+    "msgid": "|^b^a^^M^Mute audio",
+    "ru": "|^b^a^^M^Выключить звук"
+  },
+  {
+    "msgid": "|^b^a^^P ^Play / pause",
+    "ru": "|^b^a^^P ^Воспроизведение / пауза"
+  },
+  {
+    "msgid": "|^b^a^^R ^Record",
+    "ru": "|^b^a^^R ^Запись"
+  },
+  {
+    "msgid": "|^b^a^^Space ^Play / pause",
+    "ru": "|^b^a^^Space ^Воспроизведение / пауза"
+  },
+  {
+    "msgid": "|^d^^(click to activate)^",
+    "ru": "|^d^^(нажмите, чтобы активировать)^"
+  },
+  {
+    "msgid": "|^d^^(click to deactivate)^",
+    "ru": "|^d^^(нажмите, чтобы деактивировать)^"
+  },
+  {
+    "msgid": "|^d^^Alt+Enter^Maximize (over taskbar) / restore",
+    "ru": "|^d^^Alt+Enter^Развернуть (поверх панели задач) / восстановить"
+  },
+  {
+    "msgid": "|^d^^Alt+F8^&Browser / Plugin picker",
+    "ru": "|^d^^Alt+F8^&Browser / выбор плагина"
+  },
+  {
+    "msgid": "|^d^^Alt+F8^View browser / plugin picker",
+    "ru": "|^d^^Alt+F8^Показать Browser / выбор плагина"
+  },
+  {
+    "msgid": "|^d^^BkSp^Main snap / quantization / step edit step",
+    "ru": "|^d^^BkSp^Основная привязка / квантизация / шаг редактирования шагов"
+  },
+  {
+    "msgid": "|^d^^Ctrl+Alt+T ^Trigger impulse to record response",
+    "ru": "|^d^^Ctrl+Alt+T ^Спровоцировать импульс для записи отклика"
+  },
+  {
+    "msgid": "|^d^^Ctrl+C ^Copy to clipboard (+ ALT for summary)",
+    "ru": "|^d^^Ctrl+C ^Копировать в буфер обмена (+ ALT для сводки)"
+  },
+  {
+    "msgid": "|^d^^Ctrl+Enter ^View / swap track inspector",
+    "ru": "|^d^^Ctrl+Enter ^Показать / скрыть инспектор дорожки"
+  }
+]

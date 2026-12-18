@@ -1,0 +1,18 @@
+[
+  {
+    "msgid": "|^^A^Disable autoscrolling",
+    "ru": "|^^A^Отключить автопрокрутку"
+  },
+  {
+    "msgid": "|^^A^Scroll to follow cursor",
+    "ru": "|^^A^Прокрутка за курсором"
+  },
+  {
+    "msgid": "|^^A^Scrolls to reach playback marker",
+    "ru": "|^^A^Прокрутка к маркеру воспроизведения"
+  },
+  {
+    "msgid": "|^^Alt+F1^Gopher (chat assistant)",
+    "ru": "|^^Alt+F1^Gopher (чат-помощник)"
+  }
+]

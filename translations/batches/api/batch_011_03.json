@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Color%s=%s",
+    "ru": "Цвет%s=%s"
+  },
+  {
+    "msgid": "ColorDots",
+    "ru": "Цветные точки"
+  },
+  {
+    "msgid": "ColorDouble",
+    "ru": "Двойной цвет"
+  },
+  {
+    "msgid": "ColorLine",
+    "ru": "Цветная линия"
+  },
+  {
+    "msgid": "ColorMiterSingle",
+    "ru": "Одинарный скошенный цвет"
+  },
+  {
+    "msgid": "ColorRing",
+    "ru": "Цветное кольцо"
+  },
+  {
+    "msgid": "ColorSingle",
+    "ru": "Одинарный цвет"
+  },
+  {
+    "msgid": "Colorful channel controls",
+    "ru": "Цветные элементы управления каналами"
+  },
+  {
+    "msgid": "Colorful loop controls",
+    "ru": "Цветные элементы управления петлёй"
+  },
+  {
+    "msgid": "Colorful mixer",
+    "ru": "Цветной микшер"
+  },
+  {
+    "msgid": "Colorful waveforms",
+    "ru": "Цветные формы волны"
+  },
+  {
+    "msgid": "Colors",
+    "ru": "Цвета"
+  },
+  {
+    "msgid": "Colossus",
+    "ru": "Colossus"
+  },
+  {
+    "msgid": "Comb+",
+    "ru": "Comb+"
+  },
+  {
+    "msgid": "Comb-",
+    "ru": "Comb-"
+  },
+  {
+    "msgid": "Combine 32 and 64 bit versions of a plugin",
+    "ru": "Объединить 32 и 64-битные версии плагина"
+  },
+  {
+    "msgid": "Combine VST and VST3 versions of a plugin",
+    "ru": "Объединить VST и VST3 версии плагина"
+  },
+  {
+    "msgid": "Combined plugins",
+    "ru": "Объединённые плагины"
+  },
+  {
+    "msgid": "Combining mode: %s",
+    "ru": "Режим объединения: %s"
+  },
+  {
+    "msgid": "Command to execute:",
+    "ru": "Команда для выполнения:"
+  },
+  {
+    "msgid": "Comment",
+    "ru": "Комментарий"
+  },
+  {
+    "msgid": "Comments",
+    "ru": "Комментарии"
+  }
+]

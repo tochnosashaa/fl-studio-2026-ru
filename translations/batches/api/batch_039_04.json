@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Subtraction",
+    "ru": "Вычитание"
+  },
+  {
+    "msgid": "Subtractive",
+    "ru": "Субтрактивный"
+  },
+  {
+    "msgid": "Subtractive denoising",
+    "ru": "Субтрактивное шумоподавление"
+  },
+  {
+    "msgid": "Success|The registration succeeded.",
+    "ru": "Успех|Регистрация прошла успешно."
+  },
+  {
+    "msgid": "Success|The registration succeeded. Purchased plugins are registered.",
+    "ru": "Успех|Регистрация прошла успешно. Купленные плагины зарегистрированы."
+  },
+  {
+    "msgid": "Summary",
+    "ru": "Сводка"
+  },
+  {
+    "msgid": "Summary copied to clipboard",
+    "ru": "Сводка скопирована в буфер обмена"
+  },
+  {
+    "msgid": "Support and help here:",
+    "ru": "Поддержка и помощь здесь:"
+  },
+  {
+    "msgid": "Surface",
+    "ru": "Surface"
+  },
+  {
+    "msgid": "Surface Pro hack",
+    "ru": "Взлом Surface Pro"
+  },
+  {
+    "msgid": "Surround",
+    "ru": "Surround"
+  },
+  {
+    "msgid": "Surround flanger",
+    "ru": "Surround flanger"
+  },
+  {
+    "msgid": "Sus",
+    "ru": "Sus"
+  },
+  {
+    "msgid": "Sust. [A]",
+    "ru": "Sust. [A]"
+  },
+  {
+    "msgid": "Sustain / loop end",
+    "ru": "Sustain / конец цикла"
+  },
+  {
+    "msgid": "Sustain level",
+    "ru": "Уровень Sustain"
+  },
+  {
+    "msgid": "Sustained",
+    "ru": "Sustained"
+  },
+  {
+    "msgid": "Sustaining",
+    "ru": "Sustaining"
+  },
+  {
+    "msgid": "Susten.",
+    "ru": "Susten."
+  },
+  {
+    "msgid": "SvgSourceMemo1",
+    "ru": "SvgSourceMemo1"
+  },
+  {
+    "msgid": "Swap &panels",
+    "ru": "Поменять &панели"
+  },
+  {
+    "msgid": "Swap channels",
+    "ru": "Поменять каналы"
+  }
+]

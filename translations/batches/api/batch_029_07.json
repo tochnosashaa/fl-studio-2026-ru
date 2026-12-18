@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Paste (&replace)",
+    "ru": "Вставить (&заменить)"
+  },
+  {
+    "msgid": "Paste Patch",
+    "ru": "Вставить патч"
+  },
+  {
+    "msgid": "Paste Sequence",
+    "ru": "Вставить последовательность"
+  },
+  {
+    "msgid": "Paste bar",
+    "ru": "Вставить такт"
+  },
+  {
+    "msgid": "Paste from bitmap clipboard",
+    "ru": "Вставить из буфера обмена bitmap"
+  },
+  {
+    "msgid": "Paste from image clipboard",
+    "ru": "Вставить из буфера обмена изображением"
+  },
+  {
+    "msgid": "Paste layer",
+    "ru": "Вставить слой"
+  },
+  {
+    "msgid": "Paste oscillator settings",
+    "ru": "Вставить настройки OSC"
+  },
+  {
+    "msgid": "Paste pattern",
+    "ru": "Вставить Паттерн"
+  },
+  {
+    "msgid": "Paste preset",
+    "ru": "Вставить Пресет"
+  },
+  {
+    "msgid": "Paste preset / part",
+    "ru": "Вставить Пресет / часть"
+  },
+  {
+    "msgid": "Paste preset / part from the Windows clipboard",
+    "ru": "Вставить Пресет / часть из буфера обмена Windows"
+  },
+  {
+    "msgid": "Paste preset from the Windows clipboard",
+    "ru": "Вставить Пресет из буфера обмена Windows"
+  },
+  {
+    "msgid": "Paste replace drum",
+    "ru": "Вставить замену барабана"
+  },
+  {
+    "msgid": "Paste stretch",
+    "ru": "Вставить растяжку"
+  },
+  {
+    "msgid": "Paste/ Duplicate",
+    "ru": "Вставить/ Дублировать"
+  },
+  {
+    "msgid": "Patch",
+    "ru": "Патч"
+  },
+  {
+    "msgid": "Patch selector",
+    "ru": "Селектор патчей"
+  },
+  {
+    "msgid": "Patcher received invalid parameter value from FL",
+    "ru": "Patcher получил неверное значение параметра от FL"
+  },
+  {
+    "msgid": "Patcher v0",
+    "ru": "Patcher v0"
+  },
+  {
+    "msgid": "Patcherize",
+    "ru": "Преобразовать в Patcher"
+  },
+  {
+    "msgid": "Patcherize all",
+    "ru": "Преобразовать всё в Patcher"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Wnd1",
+    "ru": "Wnd1"
+  },
+  {
+    "msgid": "Wnd2",
+    "ru": "Wnd2"
+  },
+  {
+    "msgid": "Wobbling",
+    "ru": "Колебание"
+  },
+  {
+    "msgid": "Word rate (WPM)",
+    "ru": "Скорость слов (WPM)"
+  },
+  {
+    "msgid": "Work on existing score",
+    "ru": "Работать с существующей партией"
+  },
+  {
+    "msgid": "Wormhole",
+    "ru": "Червоточина"
+  },
+  {
+    "msgid": "Would you like to help improve FL Studio?",
+    "ru": "Хотите помочь улучшить FL Studio?"
+  },
+  {
+    "msgid": "Would you like to open the cloud accounts manager now, to connect your account?",
+    "ru": "Хотите открыть менеджер облачных аккаунтов сейчас, чтобы подключить свой аккаунт?"
+  },
+  {
+    "msgid": "Would you like to place clip(s) on the next empty playlist track(s)?",
+    "ru": "Разместить клип(и) на следующей пустой дорожке(ах) в Плейлисте?"
+  },
+  {
+    "msgid": "Would you like to place the clip(s) on the next empty playlist track(s)?",
+    "ru": "Разместить клип(и) на следующей пустой дорожке(ах) в Плейлисте?"
+  },
+  {
+    "msgid": "Would you like to send |%s| to the root of the %s database anyway?",
+    "ru": "Все равно отправить |%s| в корень базы данных %s?"
+  },
+  {
+    "msgid": "Would you like to set the master audio output target now?",
+    "ru": "Установить целевой аудиовыход Master сейчас?"
+  },
+  {
+    "msgid": "Would you like to set the project tempo to this value (you might have to adjust decimals manually)?",
+    "ru": "Установить темп проекта на это значение (возможно, вам придется вручную скорректировать десятичные знаки)?"
+  },
+  {
+    "msgid": "Would you like to set the project tempo to this value?",
+    "ru": "Установить темп проекта на это значение?"
+  },
+  {
+    "msgid": "Wrap remainder",
+    "ru": "Перенос остатка"
+  },
+  {
+    "msgid": "Wrap the rendered tail (rendering loops)",
+    "ru": "Перенос отрендеренного хвоста (рендеринг петель)"
+  },
+  {
+    "msgid": "Wrap to top / bottom",
+    "ru": "Перенос на верх / низ"
+  },
+  {
+    "msgid": "WrapperPluginForm",
+    "ru": "WrapperPluginForm"
+  },
+  {
+    "msgid": "Wrench",
+    "ru": "Гаечный ключ"
+  },
+  {
+    "msgid": "Wrong plug index in GetIDName: %d",
+    "ru": "Неверный индекс плагина в GetIDName: %d"
+  },
+  {
+    "msgid": "Wrong track index in GetIDName: %d",
+    "ru": "Неверный индекс дорожки в GetIDName: %d"
+  },
+  {
+    "msgid": "X coordinate",
+    "ru": "Координата X"
+  }
+]

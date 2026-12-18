@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Unarm mixer tracks after recording",
+    "ru": "|Снимать готовность дорожек Mixer после записи"
+  },
+  {
+    "msgid": "|Uncheck for faster response when relocating",
+    "ru": "|Снимите флаг для ускорения отклика при перемещении"
+  },
+  {
+    "msgid": "|Undo ",
+    "ru": "|Отменить "
+  },
+  {
+    "msgid": "|Undo all changes made for this plugin",
+    "ru": "|Отменить все изменения, внесенные для этого плагина"
+  },
+  {
+    "msgid": "|Undo knob tweaks (can affect performances)",
+    "ru": "|Отменить настройки ручек (может повлиять на производительность)"
+  },
+  {
+    "msgid": "|Unipolar / bipolar mode",
+    "ru": "|Однополярный / двухполярный режим"
+  },
+  {
+    "msgid": "|Unipolar / bipolar offset",
+    "ru": "|Однополярное / двухполярное смещение"
+  },
+  {
+    "msgid": "|Unipolar product / bipolar sum combining mode",
+    "ru": "|Режим комбинирования: однополярное произведение / двухполярная сумма"
+  },
+  {
+    "msgid": "|Unique / feedback port number",
+    "ru": "|Уникальный номер порта / порт обратной связи"
+  },
+  {
+    "msgid": "|Unison",
+    "ru": "|Unison"
+  },
+  {
+    "msgid": "|Unison for oscillators only",
+    "ru": "|Unison только для OSC"
+  },
+  {
+    "msgid": "|Units processing order for current part",
+    "ru": "|Порядок обработки модулей для текущей части"
+  },
+  {
+    "msgid": "|Unload",
+    "ru": "|Выгрузить"
+  },
+  {
+    "msgid": "|Unlock the program by providing your account e-mail address and password",
+    "ru": "|Разблокируйте программу, введя e-mail и пароль от вашей учётной записи"
+  },
+  {
+    "msgid": "|Unlock the program with a license file downloaded from your user account",
+    "ru": "|Разблокируйте программу с помощью файла лицензии, загруженного из вашей учётной записи"
+  },
+  {
+    "msgid": "|Unlock the program with your license",
+    "ru": "|Разблокируйте программу с помощью вашей лицензии"
+  },
+  {
+    "msgid": "|Up one octave",
+    "ru": "|На одну октаву вверх"
+  },
+  {
+    "msgid": "|Update plugin UI even when it's hidden",
+    "ru": "|Обновлять интерфейс плагина, даже если он скрыт"
+  },
+  {
+    "msgid": "|Update some plugin properties if they have changed",
+    "ru": "|Обновлять некоторые свойства плагина, если они изменились"
+  },
+  {
+    "msgid": "|Updating impulse",
+    "ru": "|Обновление импульса"
+  },
+  {
+    "msgid": "|Upload the rendered project to a 3rd party service",
+    "ru": "|Загрузить отрендеренный проект в сторонний сервис"
+  },
+  {
+    "msgid": "|Upsample to mixing frequency",
+    "ru": "|Апсемплинг до частоты микширования"
+  }
+]

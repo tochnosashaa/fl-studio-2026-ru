@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Transp",
+    "ru": "Трансп."
+  },
+  {
+    "msgid": "Transp oct",
+    "ru": "Трансп. октав"
+  },
+  {
+    "msgid": "Transp semi",
+    "ru": "Трансп. полутонов"
+  },
+  {
+    "msgid": "Transparent",
+    "ru": "Прозрачный"
+  },
+  {
+    "msgid": "Transparent menus",
+    "ru": "Прозрачные меню"
+  },
+  {
+    "msgid": "Transparent windows",
+    "ru": "Прозрачные окна"
+  },
+  {
+    "msgid": "Transport keystrokes to host",
+    "ru": "Передавать нажатия клавиш хосту"
+  },
+  {
+    "msgid": "Transpose",
+    "ru": "Транспонировать"
+  },
+  {
+    "msgid": "Transpose down",
+    "ru": "Транспонировать вниз"
+  },
+  {
+    "msgid": "Transpose missing notes",
+    "ru": "Транспонировать пропущенные ноты"
+  },
+  {
+    "msgid": "Transpose one octave down",
+    "ru": "Транспонировать на одну октаву вниз"
+  },
+  {
+    "msgid": "Transpose one octave up",
+    "ru": "Транспонировать на одну октаву вверх"
+  },
+  {
+    "msgid": "Transpose selected...",
+    "ru": "Транспонировать выделенное..."
+  },
+  {
+    "msgid": "Transpose semitone",
+    "ru": "Транспонировать на полутон"
+  },
+  {
+    "msgid": "Transpose sequences",
+    "ru": "Транспонировать секвенции"
+  },
+  {
+    "msgid": "Transpose up",
+    "ru": "Транспонировать вверх"
+  },
+  {
+    "msgid": "Transpose...",
+    "ru": "Транспонировать..."
+  },
+  {
+    "msgid": "Trash every",
+    "ru": "Удалить все"
+  },
+  {
+    "msgid": "Treble clef",
+    "ru": "Скрипичный ключ"
+  },
+  {
+    "msgid": "Tree",
+    "ru": "Дерево"
+  },
+  {
+    "msgid": "Tree display",
+    "ru": "Отображение дерева"
+  },
+  {
+    "msgid": "Trial",
+    "ru": "Пробная версия"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Check properties on display change",
+    "ru": "Проверять свойства при изменении отображения"
+  },
+  {
+    "msgid": "CheckBox",
+    "ru": "Флажок"
+  },
+  {
+    "msgid": "Checking for MIDI script updates...",
+    "ru": "Поиск обновлений MIDI-скриптов..."
+  },
+  {
+    "msgid": "Checking for language updates...",
+    "ru": "Поиск обновлений языка..."
+  },
+  {
+    "msgid": "Cherry phaser",
+    "ru": "Cherry phaser"
+  },
+  {
+    "msgid": "Child",
+    "ru": "Child"
+  },
+  {
+    "msgid": "Chimes",
+    "ru": "Chimes"
+  },
+  {
+    "msgid": "Chocolate state variable",
+    "ru": "Chocolate state variable"
+  },
+  {
+    "msgid": "Choirboy",
+    "ru": "Choirboy"
+  },
+  {
+    "msgid": "Choose a clip|There are multiple automation clips linked to that parameter. Please choose the one you want to edit.",
+    "ru": "Выберите клип|К этому параметру привязано несколько клипов автоматизации. Пожалуйста, выберите тот, который вы хотите отредактировать."
+  },
+  {
+    "msgid": "Choose a clip|There are multiple clips that use the dropped file. Please choose one.",
+    "ru": "Выберите клип|Несколько клипов используют перетаскиваемый файл. Пожалуйста, выберите один."
+  },
+  {
+    "msgid": "Choose a description for your track",
+    "ru": "Выберите описание для вашей дорожки"
+  },
+  {
+    "msgid": "Choose a name",
+    "ru": "Выберите имя"
+  },
+  {
+    "msgid": "Choose a title for your track",
+    "ru": "Выберите название для вашей дорожки"
+  },
+  {
+    "msgid": "Choose another folder or click the |Reset| button in the \"User data folder\" section to use the default location.",
+    "ru": "Выберите другую папку или нажмите кнопку |Reset|, чтобы использовать стандартное расположение в разделе \"User data folder\"."
+  },
+  {
+    "msgid": "Choose another project to open",
+    "ru": "Выберите другой проект для открытия"
+  },
+  {
+    "msgid": "Choose to preview final output or a buffer",
+    "ru": "Выберите предварительный просмотр финального выхода или буфера"
+  },
+  {
+    "msgid": "Choose to register or unregister the ReWire device:",
+    "ru": "Выберите регистрацию или отмену регистрации ReWire устройства:"
+  },
+  {
+    "msgid": "Choose whether to make your track public or private",
+    "ru": "Выберите, сделать ли вашу дорожку публичной или приватной"
+  },
+  {
+    "msgid": "Chop",
+    "ru": "Нарезать"
+  },
+  {
+    "msgid": "Chop chords",
+    "ru": "Нарезать аккорды"
+  },
+  {
+    "msgid": "Chop in 16th beats",
+    "ru": "Нарезать на 16-е доли"
+  }
+]

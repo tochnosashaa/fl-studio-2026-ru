@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Ensure minimum safe times",
+    "ru": "|Обеспечить минимальное безопасное время"
+  },
+  {
+    "msgid": "|Enter a new folder name",
+    "ru": "|Введите имя новой папки"
+  },
+  {
+    "msgid": "|Enter a new project name",
+    "ru": "|Введите имя нового проекта"
+  },
+  {
+    "msgid": "|Enter here the text to be synthesized by the engine. ",
+    "ru": "|Введите здесь текст для синтеза движком. "
+  },
+  {
+    "msgid": "|Envelope / LFO target",
+    "ru": "|Цель Огибающая / LFO"
+  },
+  {
+    "msgid": "|Envelope / instrument settings",
+    "ru": "|Огибающая / настройки инструмента"
+  },
+  {
+    "msgid": "|Envelope factor coarse (semitones)",
+    "ru": "|Грубый коэффициент Огибающая (полутоны)"
+  },
+  {
+    "msgid": "|Envelope factor fine (cents)",
+    "ru": "|Точный коэффициент Огибающая (центы)"
+  },
+  {
+    "msgid": "|Envelope factor multiplicator",
+    "ru": "|Множитель коэффициента Огибающая"
+  },
+  {
+    "msgid": "|Envelope granularity",
+    "ru": "|Гранулярность Огибающая"
+  },
+  {
+    "msgid": "|Envelope method",
+    "ru": "|Метод Огибающая"
+  },
+  {
+    "msgid": "|Envelope order",
+    "ru": "|Порядок Огибающая"
+  },
+  {
+    "msgid": "|Envelope release polyphonic scale",
+    "ru": "|Полифоническая шкала затухания Огибающая"
+  },
+  {
+    "msgid": "|Envelope width",
+    "ru": "|Ширина Огибающая"
+  },
+  {
+    "msgid": "|Equalize...",
+    "ru": "|Эквалайзер..."
+  },
+  {
+    "msgid": "|Equalizer mix",
+    "ru": "|Mix эквалайзера"
+  },
+  {
+    "msgid": "|Equalizer target",
+    "ru": "|Цель эквалайзера"
+  },
+  {
+    "msgid": "|Even",
+    "ru": "|Четный"
+  },
+  {
+    "msgid": "|Event LFO creator",
+    "ru": "|Создатель LFO события"
+  },
+  {
+    "msgid": "|Event editor options",
+    "ru": "|Опции редактора событий"
+  },
+  {
+    "msgid": "|Exclude unselected notes",
+    "ru": "|Исключить невыбранные ноты"
+  },
+  {
+    "msgid": "|External controller settings for",
+    "ru": "|Настройки внешнего контроллера для"
+  }
+]

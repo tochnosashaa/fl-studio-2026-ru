@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Try to load it as a 32bit plugin first",
+    "ru": "Сначала попробуйте загрузить это как 32bit плагин"
+  },
+  {
+    "msgid": "Try to load it as a 64bit plugin first",
+    "ru": "Сначала попробуйте загрузить это как 64bit плагин"
+  },
+  {
+    "msgid": "Try to prevent popup windows",
+    "ru": "Попытаться предотвратить появление всплывающих окон"
+  },
+  {
+    "msgid": "Try to upload your %s again. If this error persists, try disconnecting from your account and reconnecting to it.",
+    "ru": "Попробуйте загрузить ваш %s еще раз. Если ошибка повторится, попробуйте выйти из аккаунта и войти снова."
+  },
+  {
+    "msgid": "Ts. Grain",
+    "ru": "Ts. Grain"
+  },
+  {
+    "msgid": "Ts. Smooth",
+    "ru": "Ts. Smooth"
+  },
+  {
+    "msgid": "Ts. Time",
+    "ru": "Ts. Time"
+  },
+  {
+    "msgid": "Tube",
+    "ru": "Tube"
+  },
+  {
+    "msgid": "Tune",
+    "ru": "Тюнинг"
+  },
+  {
+    "msgid": "Tune Request",
+    "ru": "Запрос тюнинга"
+  },
+  {
+    "msgid": "Tune loop...",
+    "ru": "Подстроить петлю..."
+  },
+  {
+    "msgid": "Tune pitch for time offset",
+    "ru": "Подстроить высоту тона для временного смещения"
+  },
+  {
+    "msgid": "Turn EQ into impulse response",
+    "ru": "Преобразовать EQ в импульсный отклик"
+  },
+  {
+    "msgid": "Turn all points smoot&h",
+    "ru": "Сделать все точки плав&ными"
+  },
+  {
+    "msgid": "Turn all points smooth",
+    "ru": "Сделать все точки плавными"
+  },
+  {
+    "msgid": "Turn into audio clip channel",
+    "ru": "Преобразовать в канал аудиоклипа"
+  },
+  {
+    "msgid": "Turn into automation clip...",
+    "ru": "Преобразовать в клип автоматизации..."
+  },
+  {
+    "msgid": "Turn into marker",
+    "ru": "Преобразовать в маркер"
+  },
+  {
+    "msgid": "Turn into region",
+    "ru": "Преобразовать в регион"
+  },
+  {
+    "msgid": "Turn off",
+    "ru": "Выключить"
+  },
+  {
+    "msgid": "Turn on",
+    "ru": "Включить"
+  },
+  {
+    "msgid": "Twins",
+    "ru": "Twins"
+  }
+]

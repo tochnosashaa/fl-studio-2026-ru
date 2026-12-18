@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Cut playing notes",
+    "ru": "Обрезать играющие ноты"
+  },
+  {
+    "msgid": "Cut remainder",
+    "ru": "Обрезать остаток"
+  },
+  {
+    "msgid": "Cut self",
+    "ru": "Обрезать самого себя"
+  },
+  {
+    "msgid": "Cut/split events",
+    "ru": "Обрезать/разделить события"
+  },
+  {
+    "msgid": "Cutoff freq",
+    "ru": "Частота Cutoff"
+  },
+  {
+    "msgid": "Cuts frequencies around the cutoff",
+    "ru": "Срезает частоты вокруг Cutoff"
+  },
+  {
+    "msgid": "Cyan",
+    "ru": "Циан"
+  },
+  {
+    "msgid": "Cycle",
+    "ru": "Цикл"
+  },
+  {
+    "msgid": "Cycle backward",
+    "ru": "Цикл назад"
+  },
+  {
+    "msgid": "Cycle down",
+    "ru": "Цикл вниз"
+  },
+  {
+    "msgid": "Cycle layers",
+    "ru": "Цикл слоёв"
+  },
+  {
+    "msgid": "Cycle up",
+    "ru": "Цикл вверх"
+  },
+  {
+    "msgid": "Cyclic",
+    "ru": "Циклический"
+  },
+  {
+    "msgid": "Cymbal",
+    "ru": "Тарелка"
+  },
+  {
+    "msgid": "D&elete",
+    "ru": "&Удалить"
+  },
+  {
+    "msgid": "D&elete...",
+    "ru": "&Удалить..."
+  },
+  {
+    "msgid": "D&uplicate",
+    "ru": "&Дублировать"
+  },
+  {
+    "msgid": "DAMPING",
+    "ru": "ДЕМПФИРОВАНИЕ"
+  },
+  {
+    "msgid": "DAT / Audio DVD",
+    "ru": "DAT / Audio DVD"
+  },
+  {
+    "msgid": "DC offset removal",
+    "ru": "Удаление DC-смещения"
+  },
+  {
+    "msgid": "DECIMATOR",
+    "ru": "DECIMATOR"
+  },
+  {
+    "msgid": "DECLICK",
+    "ru": "DECLICK"
+  }
+]

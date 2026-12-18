@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Don't show wave content as colors",
+    "ru": "Не отображать содержимое волны цветами"
+  },
+  {
+    "msgid": "Don't slice",
+    "ru": "Не резать"
+  },
+  {
+    "msgid": "Don't stretch",
+    "ru": "Не растягивать"
+  },
+  {
+    "msgid": "Don't unlock",
+    "ru": "Не разблокировать"
+  },
+  {
+    "msgid": "Don't use a data folder",
+    "ru": "Не использовать папку данных"
+  },
+  {
+    "msgid": "Don't warn me",
+    "ru": "Не предупреждать меня"
+  },
+  {
+    "msgid": "Done",
+    "ru": "Готово"
+  },
+  {
+    "msgid": "Done.",
+    "ru": "Готово."
+  },
+  {
+    "msgid": "Donk",
+    "ru": "Donk"
+  },
+  {
+    "msgid": "Dorian",
+    "ru": "Дорийский"
+  },
+  {
+    "msgid": "Dot",
+    "ru": "Точка"
+  },
+  {
+    "msgid": "Double",
+    "ru": "Двойной"
+  },
+  {
+    "msgid": "Double alt",
+    "ru": "Двойной alt"
+  },
+  {
+    "msgid": "Double cone",
+    "ru": "Двойной конус"
+  },
+  {
+    "msgid": "Double curve",
+    "ru": "Двойная кривая"
+  },
+  {
+    "msgid": "Double curve 2",
+    "ru": "Двойная кривая 2"
+  },
+  {
+    "msgid": "Double curve 3",
+    "ru": "Двойная кривая 3"
+  },
+  {
+    "msgid": "Double outline",
+    "ru": "Двойной контур"
+  },
+  {
+    "msgid": "Double saw",
+    "ru": "Двойная пила"
+  },
+  {
+    "msgid": "Double stroke",
+    "ru": "Двойной штрих"
+  },
+  {
+    "msgid": "Double-click on audio clips",
+    "ru": "Двойной клик по аудиоклипам"
+  },
+  {
+    "msgid": "Double-clicking handling for MIDI",
+    "ru": "Обработка двойного клика для MIDI"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Mod X",
+    "ru": "Mod X"
+  },
+  {
+    "msgid": "Mod X speed mapping",
+    "ru": "Назначение скорости Mod X"
+  },
+  {
+    "msgid": "Mod Y",
+    "ru": "Mod Y"
+  },
+  {
+    "msgid": "Mod wheel",
+    "ru": "Mod wheel"
+  },
+  {
+    "msgid": "Mod wheel (Wrapper)",
+    "ru": "Mod wheel (&Обёртка)"
+  },
+  {
+    "msgid": "ModWhl",
+    "ru": "ModWhl"
+  },
+  {
+    "msgid": "Modern",
+    "ru": "Modern"
+  },
+  {
+    "msgid": "Modified by %s",
+    "ru": "Изменено %s"
+  },
+  {
+    "msgid": "Modifier",
+    "ru": "Модификатор"
+  },
+  {
+    "msgid": "Modulation X",
+    "ru": "Modulation X"
+  },
+  {
+    "msgid": "Modulation X mapping",
+    "ru": "Назначение Modulation X"
+  },
+  {
+    "msgid": "Modulation X-mapped",
+    "ru": "Modulation X-mapped"
+  },
+  {
+    "msgid": "Modulation Y",
+    "ru": "Modulation Y"
+  },
+  {
+    "msgid": "Modulation Y mapping",
+    "ru": "Назначение Modulation Y"
+  },
+  {
+    "msgid": "Modulation Y-mapped",
+    "ru": "Modulation Y-mapped"
+  },
+  {
+    "msgid": "Modulation Z",
+    "ru": "Modulation Z"
+  },
+  {
+    "msgid": "Modulation Z mapping",
+    "ru": "Назначение Modulation Z"
+  },
+  {
+    "msgid": "Modulator noise level",
+    "ru": "Уровень шума модулятора"
+  },
+  {
+    "msgid": "Modulator pass-through",
+    "ru": "Пропускание модулятора"
+  },
+  {
+    "msgid": "Modulator pitch shift",
+    "ru": "Сдвиг высоты тона модулятора"
+  },
+  {
+    "msgid": "Module Prototype",
+    "ru": "Прототип модуля"
+  },
+  {
+    "msgid": "Module's dry/wet level",
+    "ru": "Уровень dry/wet модуля"
+  }
+]

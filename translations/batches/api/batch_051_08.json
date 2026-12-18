@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Bin window width",
+    "ru": "|Ширина окна корзины"
+  },
+  {
+    "msgid": "|Bit depth",
+    "ru": "|Разрядность"
+  },
+  {
+    "msgid": "|Block length",
+    "ru": "|Длина блока"
+  },
+  {
+    "msgid": "|Block repeat",
+    "ru": "|Повтор блока"
+  },
+  {
+    "msgid": "|Blur amount",
+    "ru": "|Интенсивность размытия"
+  },
+  {
+    "msgid": "|Blur behind window (Windows VISTA and 7 only)",
+    "ru": "|Размытие позади окна (только Windows VISTA и 7)"
+  },
+  {
+    "msgid": "|Blur gain",
+    "ru": "|Усиление размытия"
+  },
+  {
+    "msgid": "|Blur order",
+    "ru": "|Порядок размытия"
+  },
+  {
+    "msgid": "|Blur scale",
+    "ru": "|Масштаб размытия"
+  },
+  {
+    "msgid": "|Blur...",
+    "ru": "|Размытие..."
+  },
+  {
+    "msgid": "|Boosts the gain",
+    "ru": "|Увеличивает усиление"
+  },
+  {
+    "msgid": "|Brightness",
+    "ru": "|Яркость"
+  },
+  {
+    "msgid": "|Browse envelopes / images",
+    "ru": "|Просмотр огибающих / изображений"
+  },
+  {
+    "msgid": "|Browse packs",
+    "ru": "|Просмотр паков"
+  },
+  {
+    "msgid": "|Browse packs presets",
+    "ru": "|Просмотр пресетов паков"
+  },
+  {
+    "msgid": "|Browser options",
+    "ru": "|Опции Браузера"
+  },
+  {
+    "msgid": "|Browser preview & metronome target mixer track",
+    "ru": "|Целевая дорожка Микшера для предпрослушивания Браузера & метронома"
+  },
+  {
+    "msgid": "|Browser preview target mixer track",
+    "ru": "|Целевая дорожка Микшера для предпрослушивания Браузера"
+  },
+  {
+    "msgid": "|Built-in chorus",
+    "ru": "|Встроенный хорус"
+  },
+  {
+    "msgid": "|Built-in reverb",
+    "ru": "|Встроенная реверберация"
+  },
+  {
+    "msgid": "|Buy FL Studio and upgrades",
+    "ru": "|Купить FL Studio и обновления"
+  },
+  {
+    "msgid": "|Buy selected packs ",
+    "ru": "|Купить выбранные паки "
+  }
+]

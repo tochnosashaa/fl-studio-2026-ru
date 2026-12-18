@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "MTC 25 fps",
+    "ru": "MTC 25 fps"
+  },
+  {
+    "msgid": "MTC 25 fps (EBU)",
+    "ru": "MTC 25 fps (EBU)"
+  },
+  {
+    "msgid": "MTC 29.97 fps (drop)",
+    "ru": "MTC 29.97 fps (drop)"
+  },
+  {
+    "msgid": "MTC 29.97 fps (drop-frame) (NTSC)",
+    "ru": "MTC 29.97 fps (drop-frame) (NTSC)"
+  },
+  {
+    "msgid": "MTC 29.97 fps (non-drop frame) (NTSC)",
+    "ru": "MTC 29.97 fps (non-drop frame) (NTSC)"
+  },
+  {
+    "msgid": "MTC 29.97 fps (non-drop)",
+    "ru": "MTC 29.97 fps (non-drop)"
+  },
+  {
+    "msgid": "MTC 30 fps (drop)",
+    "ru": "MTC 30 fps (drop)"
+  },
+  {
+    "msgid": "MTC 30 fps (drop-frame) (NTSC)",
+    "ru": "MTC 30 fps (drop-frame) (NTSC)"
+  },
+  {
+    "msgid": "MTC 30 fps (non-drop frame) (NTSC)",
+    "ru": "MTC 30 fps (non-drop frame) (NTSC)"
+  },
+  {
+    "msgid": "MTC 30 fps (non-drop)",
+    "ru": "MTC 30 fps (non-drop)"
+  },
+  {
+    "msgid": "MTC Quarter Frame",
+    "ru": "MTC Quarter Frame"
+  },
+  {
+    "msgid": "MUFFLE",
+    "ru": "ГЛУШЕНИЕ"
+  },
+  {
+    "msgid": "MULTI BAND",
+    "ru": "МНОГОПОЛОСНЫЙ"
+  },
+  {
+    "msgid": "MULTI BANK",
+    "ru": "МУЛЬТИ-БАНК"
+  },
+  {
+    "msgid": "MULTIBAND DELAY",
+    "ru": "MULTIBAND DELAY"
+  },
+  {
+    "msgid": "MW AMOUNT",
+    "ru": "MW AMOUNT"
+  },
+  {
+    "msgid": "Ma&nage plugins",
+    "ru": "&Управление плагинами"
+  },
+  {
+    "msgid": "Macro %d",
+    "ru": "Макро %d"
+  },
+  {
+    "msgid": "Macro 1",
+    "ru": "Макро 1"
+  },
+  {
+    "msgid": "Macro 2",
+    "ru": "Макро 2"
+  },
+  {
+    "msgid": "Macro 3",
+    "ru": "Макро 3"
+  },
+  {
+    "msgid": "Macro 4",
+    "ru": "Макро 4"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Current project",
+    "ru": "Текущий проект"
+  },
+  {
+    "msgid": "Current selection",
+    "ru": "Текущее выделение"
+  },
+  {
+    "msgid": "Current time",
+    "ru": "Текущее время"
+  },
+  {
+    "msgid": "Current time (H:M:S:Frame)",
+    "ru": "Текущее время (Ч:М:С:Кадр)"
+  },
+  {
+    "msgid": "Current time (H:M:S:MS)",
+    "ru": "Текущее время (Ч:М:С:мс)"
+  },
+  {
+    "msgid": "Current time hint",
+    "ru": "Подсказка текущего времени"
+  },
+  {
+    "msgid": "Cursors scaling",
+    "ru": "Масштабирование курсоров"
+  },
+  {
+    "msgid": "Cushion_Light_H",
+    "ru": "Cushion_Light_H"
+  },
+  {
+    "msgid": "Cushion_Medium_H",
+    "ru": "Cushion_Medium_H"
+  },
+  {
+    "msgid": "Custom",
+    "ru": "Пользовательский"
+  },
+  {
+    "msgid": "Custom (%s%%)",
+    "ru": "Пользовательский (%s%%)"
+  },
+  {
+    "msgid": "Custom image index",
+    "ru": "Пользовательский индекс изображения"
+  },
+  {
+    "msgid": "Custom mesh index",
+    "ru": "Пользовательский индекс сетки"
+  },
+  {
+    "msgid": "Custom painting",
+    "ru": "Пользовательская раскраска"
+  },
+  {
+    "msgid": "Custom shape 1",
+    "ru": "Пользовательская форма 1"
+  },
+  {
+    "msgid": "Custom shape 2",
+    "ru": "Пользовательская форма 2"
+  },
+  {
+    "msgid": "Custom size",
+    "ru": "Пользовательский размер"
+  },
+  {
+    "msgid": "Custom size...",
+    "ru": "Пользовательский размер..."
+  },
+  {
+    "msgid": "Custom...",
+    "ru": "Пользовательский..."
+  },
+  {
+    "msgid": "Cut By",
+    "ru": "Разрезать по"
+  },
+  {
+    "msgid": "Cut group",
+    "ru": "Разрезать группу"
+  },
+  {
+    "msgid": "Cut mode",
+    "ru": "Режим разрезания"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Only available in the Fruity Edition or above.",
+    "ru": "Доступно только в Fruity Edition или выше."
+  },
+  {
+    "msgid": "Only available in the Producer Edition or above.",
+    "ru": "Доступно только в Producer Edition или выше."
+  },
+  {
+    "msgid": "Only change this from the default if you have a specific reason and have read the manual on what it is for.",
+    "ru": "Изменяйте это значение по умолчанию только при наличии веской причины и после прочтения руководства о его назначении."
+  },
+  {
+    "msgid": "Only expand one layer at a time",
+    "ru": "Разворачивать только один слой за раз"
+  },
+  {
+    "msgid": "Only me",
+    "ru": "Только я"
+  },
+  {
+    "msgid": "Only one",
+    "ru": "Только один"
+  },
+  {
+    "msgid": "Only when recording",
+    "ru": "Только при записи"
+  },
+  {
+    "msgid": "Only with selection",
+    "ru": "Только с выделением"
+  },
+  {
+    "msgid": "Opaque",
+    "ru": "Непрозрачный"
+  },
+  {
+    "msgid": "OpaqueDouble",
+    "ru": "Непрозрачный двойной"
+  },
+  {
+    "msgid": "OpaqueDoubleAlt",
+    "ru": "Непрозрачный двойной альт."
+  },
+  {
+    "msgid": "OpaqueMiterSingle",
+    "ru": "Непрозрачный скошенный одиночный"
+  },
+  {
+    "msgid": "OpaqueSingle",
+    "ru": "Непрозрачный одиночный"
+  },
+  {
+    "msgid": "Open %0:s%1:s",
+    "ru": "Открыть %0:s%1:s"
+  },
+  {
+    "msgid": "Open (new) audio editor",
+    "ru": "Открыть (новый) аудиоредактор"
+  },
+  {
+    "msgid": "Open BeatSlicer / BeatCreator for further editing",
+    "ru": "Открыть BeatSlicer / BeatCreator для дальнейшего редактирования"
+  },
+  {
+    "msgid": "Open Edison for further editing",
+    "ru": "Открыть Edison для дальнейшего редактирования"
+  },
+  {
+    "msgid": "Open FL Cloud Plugins",
+    "ru": "Открыть FL Cloud Plugins"
+  },
+  {
+    "msgid": "Open FL Studio window",
+    "ru": "Открыть окно FL Studio"
+  },
+  {
+    "msgid": "Open NewStuff project",
+    "ru": "Открыть проект NewStuff"
+  },
+  {
+    "msgid": "Open Sample File(s)",
+    "ru": "Открыть файл(ы) сэмпл"
+  },
+  {
+    "msgid": "Open all demo projects",
+    "ru": "Открыть все демо-проекты"
+  }
+]

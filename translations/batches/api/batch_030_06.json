@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Playlist track",
+    "ru": "Дорожка Плейлиста"
+  },
+  {
+    "msgid": "Playlist tracks|One or more mixer tracks that will be deleted are connected to instrument/audio tracks.",
+    "ru": "Дорожки Плейлиста|Одна или несколько дорожек Микшера, которые будут удалены, подключены к инструментальным/аудио дорожкам."
+  },
+  {
+    "msgid": "Please adjust your audio settings.",
+    "ru": "Пожалуйста, настройте параметры аудио."
+  },
+  {
+    "msgid": "Please attach Fire controller and restart %s to open the project",
+    "ru": "Пожалуйста, подключите контроллер Fire и перезапустите %s, чтобы открыть проект"
+  },
+  {
+    "msgid": "Please attach the info below when you share this video",
+    "ru": "Пожалуйста, прикрепляйте следующую информацию при публикации этого видео"
+  },
+  {
+    "msgid": "Please attach your controller and click |Check again|.",
+    "ru": "Пожалуйста, подключите ваш контроллер и нажмите |Проверить снова|."
+  },
+  {
+    "msgid": "Please buy %s to open the project",
+    "ru": "Пожалуйста, купите %s, чтобы открыть проект"
+  },
+  {
+    "msgid": "Please check if you have a license for this version of %s in your user account.",
+    "ru": "Пожалуйста, проверьте, есть ли в вашей учётной записи лицензия на эту версию %s."
+  },
+  {
+    "msgid": "Please check if you have an internet connection and try again.",
+    "ru": "Пожалуйста, проверьте наличие интернет-соединения и попробуйте снова."
+  },
+  {
+    "msgid": "Please check that no other application is currently using it.",
+    "ru": "Пожалуйста, убедитесь, что в данный момент это не использует никакое другое приложение."
+  },
+  {
+    "msgid": "Please check the product information in the help menu.",
+    "ru": "Пожалуйста, ознакомьтесь с информацией о продукте в меню справки."
+  },
+  {
+    "msgid": "Please check your internet connection and try again or use the |Unlock with file| method. Create a support ticket if nothing else works.",
+    "ru": "Пожалуйста, проверьте интернет-соединение и попробуйте снова или используйте метод |Разблокировать с помощью файла|. Если ничего не помогает, создайте запрос в службу поддержки."
+  },
+  {
+    "msgid": "Please choose another project name.",
+    "ru": "Пожалуйста, выберите другое имя проекта."
+  },
+  {
+    "msgid": "Please close and restart the program with an internet connection, or continue in trial mode.",
+    "ru": "Пожалуйста, закройте и перезапустите программу при наличии интернет-соединения или продолжайте в пробном режиме."
+  },
+  {
+    "msgid": "Please consult the help section related to recording impulse responses.",
+    "ru": "Пожалуйста, обратитесь к разделу справки, касающемуся записи импульсных откликов."
+  },
+  {
+    "msgid": "Please contact your plugin's manufacturer about this problem.",
+    "ru": "Пожалуйста, свяжитесь с производителем вашего плагина по поводу этой проблемы."
+  },
+  {
+    "msgid": "Please delete Audio Clip Channels until there are at most %d, or upgrade to a different edition.",
+    "ru": "Пожалуйста, удалите каналы Audio Clip, пока их не останется не более %d, или перейдите на другую редакцию."
+  },
+  {
+    "msgid": "Please don't activate this setting unless you are troubleshooting a plugin behaving badly. Preventing keyboard focus to a plugin may cause it to stop working properly.",
+    "ru": "Пожалуйста, не активируйте эту настройку, если вы не занимаетесь устранением неполадок в работе плагина. Предотвращение фокуса клавиатуры для плагина может привести к его некорректной работе."
+  },
+  {
+    "msgid": "Please don't activate this setting unless you are troubleshooting a plugin behaving badly. Using fixed sized buffers will increase plugin latency.",
+    "ru": "Пожалуйста, не активируйте эту настройку, если вы не занимаетесь устранением неполадок в работе плагина. Использование буферов фиксированного размера увеличит задержку плагина."
+  },
+  {
+    "msgid": "Please download ZGameEditor from www.zgameeditor.org and select file association in settings dialog.",
+    "ru": "Пожалуйста, скачайте ZGameEditor с сайта www.zgameeditor.org и выберите ассоциацию файлов в диалоговом окне настроек."
+  },
+  {
+    "msgid": "Please download it again from your user account.",
+    "ru": "Пожалуйста, скачайте его снова из вашей учётной записи."
+  },
+  {
+    "msgid": "Please download the latest version of %s",
+    "ru": "Пожалуйста, скачайте последнюю версию %s"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Held VT",
+    "ru": "Held VT"
+  },
+  {
+    "msgid": "Held index mapping",
+    "ru": "Удержание сопоставления индексов"
+  },
+  {
+    "msgid": "Help / about",
+    "ru": "Справка / о программе"
+  },
+  {
+    "msgid": "Help us improve FL Studio by sending anonymous usage data",
+    "ru": "Помогите нам улучшить FL Studio, отправляя анонимные данные об использовании"
+  },
+  {
+    "msgid": "Hi-hat",
+    "ru": "Hi-hat"
+  },
+  {
+    "msgid": "Hidden clips",
+    "ru": "Скрытые клипы"
+  },
+  {
+    "msgid": "Hidden clips|Some of the clips you are about to %s are on hidden tracks. Proceed?",
+    "ru": "Скрытые клипы|Некоторые клипы, которые вы собираетесь %s, находятся на скрытых дорожках. Продолжить?"
+  },
+  {
+    "msgid": "Hide",
+    "ru": "Скрыть"
+  },
+  {
+    "msgid": "Hide all developer related tabs",
+    "ru": "Скрыть все вкладки, относящиеся к разработчику"
+  },
+  {
+    "msgid": "Hide all plugin windows",
+    "ru": "Скрыть все окна плагинов"
+  },
+  {
+    "msgid": "Hide all plugin windows on close",
+    "ru": "Скрывать все окна плагинов при закрытии"
+  },
+  {
+    "msgid": "Hide collapsed grouped tracks",
+    "ru": "Скрыть свернутые сгруппированные дорожки"
+  },
+  {
+    "msgid": "Hide plugin window toolbar by default",
+    "ru": "Скрывать панель инструментов окна плагина по умолчанию"
+  },
+  {
+    "msgid": "Hide script tabs",
+    "ru": "Скрыть вкладки скриптов"
+  },
+  {
+    "msgid": "Hide this tab. It can be shown again later",
+    "ru": "Скрыть эту вкладку. Её можно будет показать позже"
+  },
+  {
+    "msgid": "Hide while dragging (when detached)",
+    "ru": "Скрывать при перетаскивании (если откреплено)"
+  },
+  {
+    "msgid": "Hide window",
+    "ru": "Скрыть окно"
+  },
+  {
+    "msgid": "Hiding collapsed tracks",
+    "ru": "Скрытие свернутых дорожек"
+  },
+  {
+    "msgid": "Hiding collapsed tracks|This option hides collapsed Playlist tracks. The parent track will show a down arrow icon to open hidden tracks, and will reflect their activity in its own activity meter. Proceed?",
+    "ru": "Скрытие свернутых дорожек|Эта опция скрывает свернутые дорожки Плейлиста. На родительской дорожке появится значок стрелки вниз для открытия скрытых дорожек, и она будет отображать их активность в своём индикаторе активности. Продолжить?"
+  },
+  {
+    "msgid": "High",
+    "ru": "Высокий"
+  },
+  {
+    "msgid": "High (melodic)",
+    "ru": "Высокий (мелодический)"
+  },
+  {
+    "msgid": "High Cut",
+    "ru": "High Cut"
+  }
+]

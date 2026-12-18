@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Mini view",
+    "ru": "Мини-вид"
+  },
+  {
+    "msgid": "Minimap",
+    "ru": "Миникарта"
+  },
+  {
+    "msgid": "Minimize %s",
+    "ru": "Свернуть %s"
+  },
+  {
+    "msgid": "Minimize track",
+    "ru": "Свернуть дорожку"
+  },
+  {
+    "msgid": "Minimum",
+    "ru": "Минимум"
+  },
+  {
+    "msgid": "Minimum height",
+    "ru": "Минимальная высота"
+  },
+  {
+    "msgid": "Minimum phase mod speed",
+    "ru": "Мин. скорость фазовой модуляции"
+  },
+  {
+    "msgid": "Minisynth",
+    "ru": "Minisynth"
+  },
+  {
+    "msgid": "Minor",
+    "ru": "Минор"
+  },
+  {
+    "msgid": "Minor penta",
+    "ru": "Минорная пентатоника"
+  },
+  {
+    "msgid": "Minute : Second : Centisecond",
+    "ru": "Минута : Секунда : Сотая секунды"
+  },
+  {
+    "msgid": "Minute : Second : Millisecond",
+    "ru": "Минута : Секунда : Миллисекунда"
+  },
+  {
+    "msgid": "Minutes",
+    "ru": "Минуты"
+  },
+  {
+    "msgid": "Mipmap",
+    "ru": "Mipmap"
+  },
+  {
+    "msgid": "Mirror",
+    "ru": "Зеркало"
+  },
+  {
+    "msgid": "Mirror horizontally",
+    "ru": "Отразить по горизонтали"
+  },
+  {
+    "msgid": "Misc",
+    "ru": "Разное"
+  },
+  {
+    "msgid": "Missing",
+    "ru": "Отсутствует"
+  },
+  {
+    "msgid": "Missing FLEX pack",
+    "ru": "Отсутствует FLEX pack"
+  },
+  {
+    "msgid": "Missing data",
+    "ru": "Отсутствуют данные"
+  },
+  {
+    "msgid": "Missing data folders|Some of the samples and files that you located are not in any of the FL Studio search folders. Do you want to add those locations to the list now?",
+    "ru": "Отсутствуют папки с данными|Некоторые из найденных вами сэмплов и файлов не входят в список папок поиска FL Studio. Хотите добавить эти расположения в список сейчас?"
+  },
+  {
+    "msgid": "Missing external input",
+    "ru": "Отсутствует внешний вход"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Enable Spout output",
+    "ru": "Включить вывод Spout"
+  },
+  {
+    "msgid": "Enable Spout output (beta)",
+    "ru": "Включить вывод Spout (бета)"
+  },
+  {
+    "msgid": "Enable Swing?|This project was saved in an older version of FL Studio that only applied Swing to steps in channels and not notes.",
+    "ru": "Включить Свинг?|Этот проект был сохранен в более старой версии FL Studio, где Свинг применялся только к шагам в каналах, а не к нотам."
+  },
+  {
+    "msgid": "Enable automatic crossfades in new projects",
+    "ru": "Включить автоматические кроссфейды в новых проектах"
+  },
+  {
+    "msgid": "Enable debug log",
+    "ru": "Включить журнал отладки"
+  },
+  {
+    "msgid": "Enable device",
+    "ru": "Включить устройство"
+  },
+  {
+    "msgid": "Enable indexing",
+    "ru": "Включить индексацию"
+  },
+  {
+    "msgid": "Enable internal controller parameters that can be used for automation in other plugins",
+    "ru": "Включить внутренние параметры контроллеров, которые можно использовать для автоматизации в других плагинах"
+  },
+  {
+    "msgid": "Enable internal controllers",
+    "ru": "Включить внутренние контроллеры"
+  },
+  {
+    "msgid": "Enable main pitch",
+    "ru": "Включить основную высоту тона"
+  },
+  {
+    "msgid": "Enable note / clip groups",
+    "ru": "Включить группы нот / клипов"
+  },
+  {
+    "msgid": "Enable portamento",
+    "ru": "Включить portamento"
+  },
+  {
+    "msgid": "Enable undo for large samples",
+    "ru": "Включить отмену для больших сэмплов"
+  },
+  {
+    "msgid": "Enable video preloading",
+    "ru": "Включить предварительную загрузку видео"
+  },
+  {
+    "msgid": "Enable/disable layer",
+    "ru": "Включить/выключить слой"
+  },
+  {
+    "msgid": "Encode FLAC",
+    "ru": "Кодировать FLAC"
+  },
+  {
+    "msgid": "Encode M4A",
+    "ru": "Кодировать M4A"
+  },
+  {
+    "msgid": "Encode MIDI",
+    "ru": "Кодировать MIDI"
+  },
+  {
+    "msgid": "Encode MP3",
+    "ru": "Кодировать MP3"
+  },
+  {
+    "msgid": "Encode OGG",
+    "ru": "Кодировать OGG"
+  },
+  {
+    "msgid": "Encode WAV",
+    "ru": "Кодировать WAV"
+  },
+  {
+    "msgid": "Encode media",
+    "ru": "Кодировать медиа"
+  }
+]

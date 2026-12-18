@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Chorus noise gate",
+    "ru": "Шумовой гейт хоруса"
+  },
+  {
+    "msgid": "Chorus speed",
+    "ru": "Скорость хоруса"
+  },
+  {
+    "msgid": "Chromatic",
+    "ru": "Хроматический"
+  },
+  {
+    "msgid": "Chrome",
+    "ru": "Chrome"
+  },
+  {
+    "msgid": "Chrome2",
+    "ru": "Chrome2"
+  },
+  {
+    "msgid": "Chrome3",
+    "ru": "Chrome3"
+  },
+  {
+    "msgid": "Chrome4",
+    "ru": "Chrome4"
+  },
+  {
+    "msgid": "Chrome5",
+    "ru": "Chrome5"
+  },
+  {
+    "msgid": "Chrome6",
+    "ru": "Chrome6"
+  },
+  {
+    "msgid": "ChromeKnob",
+    "ru": "ChromeKnob"
+  },
+  {
+    "msgid": "ChromeKnob2",
+    "ru": "ChromeKnob2"
+  },
+  {
+    "msgid": "Circular",
+    "ru": "Круговой"
+  },
+  {
+    "msgid": "Circular hue picker",
+    "ru": "Круговой выбор оттенка"
+  },
+  {
+    "msgid": "Cl&ear",
+    "ru": "Очи&стить"
+  },
+  {
+    "msgid": "Cl&one...",
+    "ru": "Кл&онировать..."
+  },
+  {
+    "msgid": "ClICK",
+    "ru": "КЛИК"
+  },
+  {
+    "msgid": "Classic",
+    "ru": "Classic"
+  },
+  {
+    "msgid": "Classic band pass",
+    "ru": "Classic полосовой"
+  },
+  {
+    "msgid": "Classic band stop",
+    "ru": "Classic режекторный"
+  },
+  {
+    "msgid": "Classic high pass",
+    "ru": "Classic ФВЧ"
+  },
+  {
+    "msgid": "Classic low pass",
+    "ru": "Classic ФНЧ"
+  },
+  {
+    "msgid": "Classic peak meter",
+    "ru": "Classic пиковый метр"
+  }
+]

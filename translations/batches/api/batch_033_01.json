@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Rename %d tracks",
+    "ru": "Переименовать %d дорожек"
+  },
+  {
+    "msgid": "Rename %s as...",
+    "ru": "Переименовать %s как..."
+  },
+  {
+    "msgid": "Rename all...",
+    "ru": "Переименовать все..."
+  },
+  {
+    "msgid": "Rename data folder",
+    "ru": "Переименовать папку данных"
+  },
+  {
+    "msgid": "Rename group...",
+    "ru": "Переименовать группу..."
+  },
+  {
+    "msgid": "Rename layer",
+    "ru": "Переименовать слой"
+  },
+  {
+    "msgid": "Rename project",
+    "ru": "Переименовать проект"
+  },
+  {
+    "msgid": "Rename the project",
+    "ru": "Переименовать проект"
+  },
+  {
+    "msgid": "Rename, color and icon...",
+    "ru": "Переименовать, цвет и иконка..."
+  },
+  {
+    "msgid": "Rename...",
+    "ru": "Переименовать..."
+  },
+  {
+    "msgid": "Render !",
+    "ru": "Рендер !"
+  },
+  {
+    "msgid": "Render and replace...",
+    "ru": "Рендер и замена..."
+  },
+  {
+    "msgid": "Render as &audio clip...",
+    "ru": "Рендерить как &аудиоклип..."
+  },
+  {
+    "msgid": "Render as audio file...",
+    "ru": "Рендерить как аудиофайл..."
+  },
+  {
+    "msgid": "Render at 2x resolution and downsample",
+    "ru": "Рендер в 2x разрешении и даунсэмплинг"
+  },
+  {
+    "msgid": "Render audio to file",
+    "ru": "Рендерить аудио в файл"
+  },
+  {
+    "msgid": "Render finished. Unload VST Plugin? (Recommended).",
+    "ru": "Рендер завершен. Выгрузить VST плагин? (Рекомендуется)."
+  },
+  {
+    "msgid": "Render minimized",
+    "ru": "Рендер в свернутом окне"
+  },
+  {
+    "msgid": "Render options",
+    "ru": "Параметры рендера"
+  },
+  {
+    "msgid": "Render plugins",
+    "ru": "Рендер плагинов"
+  },
+  {
+    "msgid": "Render selected tracks to wave file(s)...",
+    "ru": "Рендерить выбранные дорожки в wave-файл(ы)..."
+  },
+  {
+    "msgid": "Render to buffer quality (100% means full resolution)",
+    "ru": "Рендер с качеством буфера (100% означает полное разрешение)"
+  }
+]

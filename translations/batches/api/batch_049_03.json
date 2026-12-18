@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "piano roll",
+    "ru": "Пиано-ролл"
+  },
+  {
+    "msgid": "ping-pong",
+    "ru": "пинг-понг"
+  },
+  {
+    "msgid": "pitch",
+    "ru": "высота тона"
+  },
+  {
+    "msgid": "pitch selected audio clips",
+    "ru": "изменить высоту выбранных аудиоклипов"
+  },
+  {
+    "msgid": "pitches",
+    "ru": "высоты тона"
+  },
+  {
+    "msgid": "place key/scale marker",
+    "ru": "поставить маркер тональности/гаммы"
+  },
+  {
+    "msgid": "place song loop marker",
+    "ru": "поставить маркер петли песни"
+  },
+  {
+    "msgid": "playlist",
+    "ru": "Плейлист"
+  },
+  {
+    "msgid": "playlist merge arrangement",
+    "ru": "объединение аранжировки в Плейлисте"
+  },
+  {
+    "msgid": "playlist module",
+    "ru": "модуль Плейлиста"
+  },
+  {
+    "msgid": "please select the folder where your other VST plugins are",
+    "ru": "пожалуйста, выберите папку, в которой находятся ваши другие VST плагины"
+  },
+  {
+    "msgid": "pluck",
+    "ru": "pluck"
+  },
+  {
+    "msgid": "plucked damp",
+    "ru": "затухание pluck"
+  },
+  {
+    "msgid": "plugin",
+    "ru": "плагин"
+  },
+  {
+    "msgid": "poly rel",
+    "ru": "poly rel"
+  },
+  {
+    "msgid": "pong",
+    "ru": "понг"
+  },
+  {
+    "msgid": "port",
+    "ru": "порт"
+  },
+  {
+    "msgid": "porta",
+    "ru": "porta"
+  },
+  {
+    "msgid": "post",
+    "ru": "post"
+  },
+  {
+    "msgid": "post mixer",
+    "ru": "post микшер"
+  },
+  {
+    "msgid": "powered by BLUE ARP",
+    "ru": "на базе BLUE ARP"
+  },
+  {
+    "msgid": "pre",
+    "ru": "pre"
+  }
+]

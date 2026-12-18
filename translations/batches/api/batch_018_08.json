@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Forward all",
+    "ru": "Все вперёд"
+  },
+  {
+    "msgid": "Found %d %s",
+    "ru": "Найдено %d %s"
+  },
+  {
+    "msgid": "Found %d files",
+    "ru": "Найдено %d файлов"
+  },
+  {
+    "msgid": "Found %d slices",
+    "ru": "Найдено %d слайсов"
+  },
+  {
+    "msgid": "Found 1 slice",
+    "ru": "Найдён 1 слайс"
+  },
+  {
+    "msgid": "Four",
+    "ru": "Четыре"
+  },
+  {
+    "msgid": "Frame",
+    "ru": "Кадр"
+  },
+  {
+    "msgid": "Frame rate",
+    "ru": "Частота кадров"
+  },
+  {
+    "msgid": "Frames per second (right-click for custom)",
+    "ru": "Кадров в секунду (ПКМ для настройки)"
+  },
+  {
+    "msgid": "Free",
+    "ru": "Бесплатно"
+  },
+  {
+    "msgid": "Free to download for owners of FL Studio",
+    "ru": "Бесплатно для владельцев FL Studio"
+  },
+  {
+    "msgid": "Freeze",
+    "ru": "Freeze"
+  },
+  {
+    "msgid": "Freeze all",
+    "ru": "Freeze все"
+  },
+  {
+    "msgid": "Freq",
+    "ru": "Freq"
+  },
+  {
+    "msgid": "Freq Offset",
+    "ru": "Freq Offset"
+  },
+  {
+    "msgid": "Freq scale",
+    "ru": "Масштаб Freq"
+  },
+  {
+    "msgid": "Frequency",
+    "ru": "Частота"
+  },
+  {
+    "msgid": "Frequency Shifter",
+    "ru": "Frequency Shifter"
+  },
+  {
+    "msgid": "Frequency precision",
+    "ru": "Точность частоты"
+  },
+  {
+    "msgid": "Frequently (every 5 minutes & before risky operations)",
+    "ru": "Часто (каждые 5 минут & перед рискованными операциями)"
+  },
+  {
+    "msgid": "Frmnt",
+    "ru": "Frmnt"
+  },
+  {
+    "msgid": "From &song start",
+    "ru": "С &начала песни"
+  }
+]

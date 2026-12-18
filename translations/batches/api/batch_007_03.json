@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Always compensate latency when sending this track's output to other tracks",
+    "ru": "Всегда компенсировать задержку при отправке выхода этой дорожки на другие дорожки"
+  },
+  {
+    "msgid": "Always download",
+    "ru": "Всегда скачивать"
+  },
+  {
+    "msgid": "Always edit patterns in the channel rack",
+    "ru": "Всегда редактировать паттерны в Рэк каналов"
+  },
+  {
+    "msgid": "Always edit patterns in the piano roll",
+    "ru": "Всегда редактировать паттерны в Пиано-ролл"
+  },
+  {
+    "msgid": "Always on top",
+    "ru": "Всегда поверх всех"
+  },
+  {
+    "msgid": "Always save to the global folder",
+    "ru": "Всегда сохранять в глобальную папку"
+  },
+  {
+    "msgid": "Always send notes to bus",
+    "ru": "Всегда отправлять ноты на шину"
+  },
+  {
+    "msgid": "Always show MIDI import window",
+    "ru": "Всегда показывать окно импорта MIDI"
+  },
+  {
+    "msgid": "Always show advanced controls",
+    "ru": "Всегда показывать расширенные элементы управления"
+  },
+  {
+    "msgid": "Always show external input levels",
+    "ru": "Всегда показывать уровни внешнего входа"
+  },
+  {
+    "msgid": "Amazon Music",
+    "ru": "Amazon Music"
+  },
+  {
+    "msgid": "Amber",
+    "ru": "Amber"
+  },
+  {
+    "msgid": "Amp",
+    "ru": "Amp"
+  },
+  {
+    "msgid": "Amp Env Att",
+    "ru": "Amp Env Att"
+  },
+  {
+    "msgid": "Amp Env Dec",
+    "ru": "Amp Env Dec"
+  },
+  {
+    "msgid": "Amp Env Rel",
+    "ru": "Amp Env Rel"
+  },
+  {
+    "msgid": "Amp Env Sus",
+    "ru": "Amp Env Sus"
+  },
+  {
+    "msgid": "Amp Follower",
+    "ru": "Amp Follower"
+  },
+  {
+    "msgid": "Amp...",
+    "ru": "Amp..."
+  },
+  {
+    "msgid": "An Image-Line account is required to master this track.",
+    "ru": "Для мастеринга этой дорожки требуется аккаунт Image-Line."
+  },
+  {
+    "msgid": "An error occurred during processing (%d)",
+    "ru": "Произошла ошибка во время обработки (%d)"
+  },
+  {
+    "msgid": "An optional feature was updated.",
+    "ru": "Дополнительная функция была обновлена."
+  }
+]

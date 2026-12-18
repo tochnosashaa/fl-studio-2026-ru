@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "(inactive)",
+    "ru": "(неактивно)"
+  },
+  {
+    "msgid": "(incremental)",
+    "ru": "(инкрементально)"
+  },
+  {
+    "msgid": "(merged)",
+    "ru": "(объединено)"
+  },
+  {
+    "msgid": "(pitch: ",
+    "ru": "(высота: "
+  },
+  {
+    "msgid": "(project)",
+    "ru": "(проект)"
+  },
+  {
+    "msgid": "(unknown)",
+    "ru": "(неизвестно)"
+  },
+  {
+    "msgid": "(unused)",
+    "ru": "(не используется)"
+  },
+  {
+    "msgid": "(with threshold)",
+    "ru": "(с порогом)"
+  },
+  {
+    "msgid": "*.jpg",
+    "ru": "*.jpg"
+  },
+  {
+    "msgid": "*.mp4",
+    "ru": "*.mp4"
+  },
+  {
+    "msgid": "*.wav",
+    "ru": "*.wav"
+  },
+  {
+    "msgid": "*.zla",
+    "ru": "*.zla"
+  },
+  {
+    "msgid": "*code gen",
+    "ru": "*генерация кода"
+  },
+  {
+    "msgid": "+%s octave",
+    "ru": "+%s октава"
+  },
+  {
+    "msgid": "+%s octaves",
+    "ru": "+%s октав"
+  },
+  {
+    "msgid": ", Notes: %d",
+    "ru": ", нот: %d"
+  },
+  {
+    "msgid": ", PL clips: %d",
+    "ru": ", клипов Плейлиста: %d"
+  },
+  {
+    "msgid": ", PL tracks: %d",
+    "ru": ", дорожек Плейлиста: %d"
+  },
+  {
+    "msgid": "- Multiple selection",
+    "ru": "- Множественный выбор"
+  },
+  {
+    "msgid": "- Points selection",
+    "ru": "- Выбор точек"
+  },
+  {
+    "msgid": "- featuring interaction",
+    "ru": "- с учётом взаимодействия"
+  },
+  {
+    "msgid": "- with animation in the first frame",
+    "ru": "- с анимацией на первом кадре"
+  }
+]

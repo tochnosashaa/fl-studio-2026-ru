@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Layer with selected channels",
+    "ru": "|Слой с выбранными каналами"
+  },
+  {
+    "msgid": "|Learn selected chord(s) from midi",
+    "ru": "||Изучить выбранный(ые) аккорд(ы) из MIDI"
+  },
+  {
+    "msgid": "|Leaves some CPU for other applications",
+    "ru": "||Оставляет часть CPU для других приложений"
+  },
+  {
+    "msgid": "|Left (modulator) / right (carrier) interlaced input",
+    "ru": "||Чередующийся вход: левый (modulator) / правый (carrier)"
+  },
+  {
+    "msgid": "|Left channel volume",
+    "ru": "||Громкость левого канала"
+  },
+  {
+    "msgid": "|Left click to preview / Middle click to edit",
+    "ru": "||ЛКМ для предпросмотра / Колесико для редактирования"
+  },
+  {
+    "msgid": "|Left offset",
+    "ru": "||Левый офсет"
+  },
+  {
+    "msgid": "|Left offset polarity (unipolar / bipolar)",
+    "ru": "||Полярность левого офсета (unipolar / bipolar)"
+  },
+  {
+    "msgid": "|Left scale",
+    "ru": "||Левая гамма"
+  },
+  {
+    "msgid": "|Legacy (graphical) plugins scaling factor",
+    "ru": "||Коэффициент масштабирования устаревших (графических) плагинов"
+  },
+  {
+    "msgid": "|Legato, portato, staccato...",
+    "ru": "|Legato, portato, staccato..."
+  },
+  {
+    "msgid": "|Length multiplier",
+    "ru": "||Множитель длительности"
+  },
+  {
+    "msgid": "|Length of the riff, in bars",
+    "ru": "||Длина риффа в тактах"
+  },
+  {
+    "msgid": "|Length variation",
+    "ru": "||Вариация длительности"
+  },
+  {
+    "msgid": "|Let the plugin know about loop start and end points",
+    "ru": "||Сообщать плагину о точках начала и конца петли"
+  },
+  {
+    "msgid": "|Let the plugin know when rendering to audio file",
+    "ru": "||Сообщать плагину при рендеринге в аудиофайл"
+  },
+  {
+    "msgid": "|Level scaling",
+    "ru": "||Масштабирование уровня"
+  },
+  {
+    "msgid": "|Library index",
+    "ru": "||Индекс библиотеки"
+  },
+  {
+    "msgid": "|Lightness",
+    "ru": "||Легкость"
+  },
+  {
+    "msgid": "|Limit for extension notes per chord",
+    "ru": "||Лимит дополнительных нот на аккорд"
+  },
+  {
+    "msgid": "|Limit range to 1 semitone",
+    "ru": "||Ограничить диапазон 1 полутоном"
+  },
+  {
+    "msgid": "|Limit range to 12 semitones",
+    "ru": "||Ограничить диапазон 12 полутонами"
+  }
+]

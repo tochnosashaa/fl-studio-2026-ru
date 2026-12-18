@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Failed to create user data folder: \"%s\"",
+    "ru": "Не удалось создать папку пользовательских данных: \"%s\""
+  },
+  {
+    "msgid": "Failed to download one or more updates (error: %d - %s).",
+    "ru": "Не удалось загрузить одно или несколько обновлений (ошибка: %d - %s)."
+  },
+  {
+    "msgid": "Failed to download one or more updates (error: %s).",
+    "ru": "Не удалось загрузить одно или несколько обновлений (ошибка: %s)."
+  },
+  {
+    "msgid": "Failed to download the license.",
+    "ru": "Не удалось загрузить лицензию."
+  },
+  {
+    "msgid": "Failed to insert new track|It's not possible to insert a new track, as there are no empty tracks that can be removed after this track.",
+    "ru": "Не удалось вставить новую дорожку|Невозможно вставить новую дорожку, так как нет пустых дорожек, которые можно было бы удалить после этой дорожки."
+  },
+  {
+    "msgid": "Failed to insert track",
+    "ru": "Не удалось вставить дорожку"
+  },
+  {
+    "msgid": "Failed to open",
+    "ru": "Ошибка открытия"
+  },
+  {
+    "msgid": "Failed to open an empty project",
+    "ru": "Не удалось открыть пустой проект"
+  },
+  {
+    "msgid": "Failed to open the denoise engine.",
+    "ru": "Не удалось открыть движок шумоподавления."
+  },
+  {
+    "msgid": "Failed to save: ",
+    "ru": "Ошибка сохранения: "
+  },
+  {
+    "msgid": "Failed to save|",
+    "ru": "Ошибка сохранения|"
+  },
+  {
+    "msgid": "Failed to unlock the program.",
+    "ru": "Не удалось разблокировать программу."
+  },
+  {
+    "msgid": "Failure|Contact techsupport",
+    "ru": "Ошибка|Свяжитесь с техподдержкой"
+  },
+  {
+    "msgid": "Fake stereo",
+    "ru": "Fake stereo"
+  },
+  {
+    "msgid": "Fall",
+    "ru": "Fall"
+  },
+  {
+    "msgid": "False",
+    "ru": "Ложь"
+  },
+  {
+    "msgid": "Fancy mode",
+    "ru": "Fancy mode"
+  },
+  {
+    "msgid": "Fast",
+    "ru": "Быстро"
+  },
+  {
+    "msgid": "Fast LP",
+    "ru": "Fast LP"
+  },
+  {
+    "msgid": "Fast declick for cut groups",
+    "ru": "Быстрое устранение щелчков для групп разреза"
+  },
+  {
+    "msgid": "Fast flanger",
+    "ru": "Быстрый flanger"
+  },
+  {
+    "msgid": "Fast forward song pos",
+    "ru": "Перемотка позиции песни вперед"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Show / hide testing keyboard",
+    "ru": "|Показывать / скрывать тестовую клавиатуру"
+  },
+  {
+    "msgid": "|Show ASIO driver's settings panel",
+    "ru": "|Показать панель настроек ASIO драйвера"
+  },
+  {
+    "msgid": "|Show On-Line Help",
+    "ru": "|Показать онлайн-справку"
+  },
+  {
+    "msgid": "|Show all channels in current pattern",
+    "ru": "|Показать все каналы в текущем паттерне"
+  },
+  {
+    "msgid": "|Show all gain envelopes",
+    "ru": "|Показать все огибающие усиления"
+  },
+  {
+    "msgid": "|Show analysis & gain envelopes",
+    "ru": "|Показать огибающие анализа & усиления"
+  },
+  {
+    "msgid": "|Show audio connections",
+    "ru": "|Показать аудиосоединения"
+  },
+  {
+    "msgid": "|Show band analysis envelope",
+    "ru": "|Показать огибающую анализа полосы"
+  },
+  {
+    "msgid": "|Show band gain envelope",
+    "ru": "|Показать огибающую усиления полосы"
+  },
+  {
+    "msgid": "|Show band input peaks",
+    "ru": "|Показать пики входа полосы"
+  },
+  {
+    "msgid": "|Show band level markers",
+    "ru": "|Показать маркеры уровня полосы"
+  },
+  {
+    "msgid": "|Show band output peaks",
+    "ru": "|Показать пики выхода полосы"
+  },
+  {
+    "msgid": "|Show band peaks",
+    "ru": "|Показать пики полосы"
+  },
+  {
+    "msgid": "|Show bitmap preset list",
+    "ru": "|Показать список пресетов с bitmap"
+  },
+  {
+    "msgid": "|Show block diagram",
+    "ru": "|Показать блок-схему"
+  },
+  {
+    "msgid": "|Show event connections",
+    "ru": "|Показать связи событий"
+  },
+  {
+    "msgid": "|Show help for this plugin",
+    "ru": "|Показать справку для этого плагина"
+  },
+  {
+    "msgid": "|Show inactive windows transparent or not",
+    "ru": "|Показывать неактивные окна прозрачными или нет"
+  },
+  {
+    "msgid": "|Show info",
+    "ru": "|Показать инфо"
+  },
+  {
+    "msgid": "|Show information about this wavetable",
+    "ru": "|Показать информацию об этой wavetable"
+  },
+  {
+    "msgid": "|Show input peaks",
+    "ru": "|Показать пики входа"
+  },
+  {
+    "msgid": "|Show items with all tags",
+    "ru": "|Показать элементы со всеми тегами"
+  }
+]

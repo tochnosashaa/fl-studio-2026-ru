@@ -1,0 +1,18 @@
+[
+  {
+    "msgid": "Remove track route warning",
+    "ru": "Убрать предупреждение о маршрутизации дорожки"
+  },
+  {
+    "msgid": "Remove unused",
+    "ru": "Удалить неиспользуемые"
+  },
+  {
+    "msgid": "Remove unused tracks|This will |delete| %d unused mixer track(s). Are you sure?",
+    "ru": "Удалить неиспользуемые дорожки|Это |удалит| %d неиспользуемых дорожек микшера. Вы уверены?"
+  },
+  {
+    "msgid": "Remove your FL Studio license from this computer",
+    "ru": "Удалить лицензию FL Studio с этого компьютера"
+  }
+]

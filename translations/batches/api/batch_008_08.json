@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Base track select",
+    "ru": "Выбор базовой дорожки"
+  },
+  {
+    "msgid": "Based on current Windows font size",
+    "ru": "На основе текущего размера шрифта Windows"
+  },
+  {
+    "msgid": "Based on the free open source ZGameEditor engine ",
+    "ru": "На базе бесплатного движка ZGameEditor с открытым исходным кодом "
+  },
+  {
+    "msgid": "Basic",
+    "ru": "Базовый"
+  },
+  {
+    "msgid": "Basic additionoutput = a knob + b knob + c knob",
+    "ru": "Базовое сложение output = ручка a + ручка b + ручка c"
+  },
+  {
+    "msgid": "Basic item",
+    "ru": "Базовый элемент"
+  },
+  {
+    "msgid": "Basic realtime resampling",
+    "ru": "Базовый ресэмплинг в реальном времени"
+  },
+  {
+    "msgid": "Basic resampling",
+    "ru": "Базовый ресэмплинг"
+  },
+  {
+    "msgid": "Bass clef",
+    "ru": "Басовый ключ"
+  },
+  {
+    "msgid": "Bass: one octave down",
+    "ru": "Бас: на одну октаву вниз"
+  },
+  {
+    "msgid": "Bass: one octave up",
+    "ru": "Бас: на одну октаву вверх"
+  },
+  {
+    "msgid": "Battery",
+    "ru": "Battery"
+  },
+  {
+    "msgid": "Be sure you're using at least DirectX 5.",
+    "ru": "Убедитесь, что вы используете как минимум DirectX 5."
+  },
+  {
+    "msgid": "Bean",
+    "ru": "Bean"
+  },
+  {
+    "msgid": "Bean_Alt_H",
+    "ru": "Bean_Alt_H"
+  },
+  {
+    "msgid": "Bean_H",
+    "ru": "Bean_H"
+  },
+  {
+    "msgid": "Bean_V",
+    "ru": "Bean_V"
+  },
+  {
+    "msgid": "Beat 0",
+    "ru": "Beat 0"
+  },
+  {
+    "msgid": "Beat shuffle",
+    "ru": "Свинг бита"
+  },
+  {
+    "msgid": "Beat sync",
+    "ru": "Синхронизация бита"
+  },
+  {
+    "msgid": "BeatSlicer gap filling",
+    "ru": "Заполнение пробелов BeatSlicer"
+  },
+  {
+    "msgid": "BeatSlicer gap filling, alternate",
+    "ru": "Заполнение пробелов BeatSlicer (альтернативный)"
+  }
+]

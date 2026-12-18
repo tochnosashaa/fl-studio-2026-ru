@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Rotate left",
+    "ru": "Поворот влево"
+  },
+  {
+    "msgid": "Rotate right",
+    "ru": "Поворот вправо"
+  },
+  {
+    "msgid": "Rotate up",
+    "ru": "Поворот вверх"
+  },
+  {
+    "msgid": "Round",
+    "ru": "Округлить"
+  },
+  {
+    "msgid": "Round to square",
+    "ru": "Округлить до квадрата"
+  },
+  {
+    "msgid": "Round(Input)",
+    "ru": "Округление(Вход)"
+  },
+  {
+    "msgid": "Rounded",
+    "ru": "Скругленный"
+  },
+  {
+    "msgid": "Rounded_Full",
+    "ru": "Rounded_Full"
+  },
+  {
+    "msgid": "Rounded_Full_H",
+    "ru": "Rounded_Full_H"
+  },
+  {
+    "msgid": "Rounded_Full_MoreRoom",
+    "ru": "Rounded_Full_MoreRoom"
+  },
+  {
+    "msgid": "Rounded_Full_V",
+    "ru": "Rounded_Full_V"
+  },
+  {
+    "msgid": "Rounded_Light",
+    "ru": "Rounded_Light"
+  },
+  {
+    "msgid": "Rounded_Medium",
+    "ru": "Rounded_Medium"
+  },
+  {
+    "msgid": "Rounded_Rel_Light",
+    "ru": "Rounded_Rel_Light"
+  },
+  {
+    "msgid": "Route selected channels starting from this track",
+    "ru": "Направить выбранные каналы, начиная с этой дорожки"
+  },
+  {
+    "msgid": "Route selected channels to this track",
+    "ru": "Направить выбранные каналы на эту дорожку"
+  },
+  {
+    "msgid": "Route selected to this track",
+    "ru": "Направить выбранное на эту дорожку"
+  },
+  {
+    "msgid": "Route selected to this track only",
+    "ru": "Направить выбранное только на эту дорожку"
+  },
+  {
+    "msgid": "Route this channel to an empty mixer track",
+    "ru": "Направить этот канал на пустую дорожку микшера"
+  },
+  {
+    "msgid": "Route this track to selected",
+    "ru": "Направить эту дорожку на выбранные"
+  },
+  {
+    "msgid": "Route this track to selected only",
+    "ru": "Направить эту дорожку только на выбранные"
+  },
+  {
+    "msgid": "Route to this track",
+    "ru": "Направить на эту дорожку"
+  }
+]

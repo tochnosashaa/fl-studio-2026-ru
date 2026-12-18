@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Snake low pass",
+    "ru": "Snake low pass"
+  },
+  {
+    "msgid": "Snap PR notes to scale",
+    "ru": "Привязка нот Piano Roll к гамме"
+  },
+  {
+    "msgid": "Snap all controls to grid",
+    "ru": "Привязать все элементы управления к сетке"
+  },
+  {
+    "msgid": "Snap downbeat",
+    "ru": "Привязка к сильной доле"
+  },
+  {
+    "msgid": "Snap existing notes",
+    "ru": "Привязка существующих нот"
+  },
+  {
+    "msgid": "Snap fade handles",
+    "ru": "Привязка маркеров затухания"
+  },
+  {
+    "msgid": "Snap handle",
+    "ru": "Привязка маркера"
+  },
+  {
+    "msgid": "Snap incoming MIDI",
+    "ru": "Привязка входящего MIDI"
+  },
+  {
+    "msgid": "Snap on/off",
+    "ru": "Привязка вкл/выкл"
+  },
+  {
+    "msgid": "Snap ruler",
+    "ru": "Привязка линейки"
+  },
+  {
+    "msgid": "Snap to grid",
+    "ru": "Привязка к сетке"
+  },
+  {
+    "msgid": "Snap to grid helping cells",
+    "ru": "Привязка к ячейкам сетки"
+  },
+  {
+    "msgid": "Snap to grid helping lines",
+    "ru": "Привязка к вспомогательным линиям сетки"
+  },
+  {
+    "msgid": "Snap to markers",
+    "ru": "Привязка к маркерам"
+  },
+  {
+    "msgid": "Snap to other events",
+    "ru": "Привязка к другим событиям"
+  },
+  {
+    "msgid": "Snap to pitch period",
+    "ru": "Привязка к периоду высоты тона"
+  },
+  {
+    "msgid": "Snap to regions",
+    "ru": "Привязка к регионам"
+  },
+  {
+    "msgid": "Snap to samples",
+    "ru": "Привязка к сэмплам"
+  },
+  {
+    "msgid": "Snap to scale",
+    "ru": "Привязка к гамме"
+  },
+  {
+    "msgid": "Snap to zero-crossing",
+    "ru": "Привязка к пересечению нуля"
+  },
+  {
+    "msgid": "Snare drum",
+    "ru": "Snare drum"
+  },
+  {
+    "msgid": "Snd #1",
+    "ru": "Snd #1"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Pan fading",
+    "ru": "Панорамирование"
+  },
+  {
+    "msgid": "Pan flute",
+    "ru": "Флейта Пана"
+  },
+  {
+    "msgid": "Panel",
+    "ru": "Панель"
+  },
+  {
+    "msgid": "PanelTab",
+    "ru": "PanelTab"
+  },
+  {
+    "msgid": "Panner",
+    "ru": "Панорамный контроллер"
+  },
+  {
+    "msgid": "Panning law",
+    "ru": "Закон панорамирования"
+  },
+  {
+    "msgid": "Param 1",
+    "ru": "Парам 1"
+  },
+  {
+    "msgid": "Param 2",
+    "ru": "Парам 2"
+  },
+  {
+    "msgid": "Param 3",
+    "ru": "Парам 3"
+  },
+  {
+    "msgid": "Param 4",
+    "ru": "Парам 4"
+  },
+  {
+    "msgid": "Param 5",
+    "ru": "Парам 5"
+  },
+  {
+    "msgid": "Param 6",
+    "ru": "Парам 6"
+  },
+  {
+    "msgid": "Parameter %d",
+    "ru": "Параметр %d"
+  },
+  {
+    "msgid": "Parameter tuning",
+    "ru": "Настройка параметров"
+  },
+  {
+    "msgid": "Parameters",
+    "ru": "Параметры"
+  },
+  {
+    "msgid": "Parameters Bank: %d",
+    "ru": "Банк параметров: %d"
+  },
+  {
+    "msgid": "Parameters randomized",
+    "ru": "Параметры рандомизированы"
+  },
+  {
+    "msgid": "Parent folder",
+    "ru": "Родительская папка"
+  },
+  {
+    "msgid": "Parsing MIDI data...",
+    "ru": "Парсинг MIDI данных..."
+  },
+  {
+    "msgid": "Pass %d/%d: %sdB  %s      ",
+    "ru": "Проход %d/%d: %sdB  %s      "
+  },
+  {
+    "msgid": "Pass thru / no arping",
+    "ru": "Пропуск / без арпеджио"
+  },
+  {
+    "msgid": "Paste &value %s",
+    "ru": "Вставить &значение %s"
+  }
+]

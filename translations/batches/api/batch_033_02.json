@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Rendering %s%s",
+    "ru": "Рендеринг %s%s"
+  },
+  {
+    "msgid": "Rendering instrument...",
+    "ru": "Рендеринг инструмента..."
+  },
+  {
+    "msgid": "Rendering not available",
+    "ru": "Рендеринг недоступен"
+  },
+  {
+    "msgid": "Rendering: %s",
+    "ru": "Рендеринг: %s"
+  },
+  {
+    "msgid": "Rendering: %s/%s",
+    "ru": "Рендеринг: %s/%s"
+  },
+  {
+    "msgid": "Renew",
+    "ru": "Обновить"
+  },
+  {
+    "msgid": "Renew license",
+    "ru": "Обновить лицензию"
+  },
+  {
+    "msgid": "Renewing license",
+    "ru": "Обновление лицензии"
+  },
+  {
+    "msgid": "Repair failed. Check Debug log tab!",
+    "ru": "Ошибка восстановления. Проверьте вкладку Debug log!"
+  },
+  {
+    "msgid": "Repair optional features",
+    "ru": "Восстановить дополнительные функции"
+  },
+  {
+    "msgid": "Repeat",
+    "ru": "Повтор"
+  },
+  {
+    "msgid": "Repeat midi event",
+    "ru": "Повторить MIDI событие"
+  },
+  {
+    "msgid": "Repeat slices four times",
+    "ru": "Повторить слайсы четыре раза"
+  },
+  {
+    "msgid": "Repeat slices twice",
+    "ru": "Повторить слайсы дважды"
+  },
+  {
+    "msgid": "Repeating",
+    "ru": "Повторение"
+  },
+  {
+    "msgid": "Repeats",
+    "ru": "Повторы"
+  },
+  {
+    "msgid": "Replace",
+    "ru": "Заменить"
+  },
+  {
+    "msgid": "Replace %s by %s",
+    "ru": "Заменить %s на %s"
+  },
+  {
+    "msgid": "Replace Samples(s)",
+    "ru": "Заменить сэмпл(ы)"
+  },
+  {
+    "msgid": "Replace all",
+    "ru": "Заменить всё"
+  },
+  {
+    "msgid": "Replace all samples",
+    "ru": "Заменить все сэмплы"
+  },
+  {
+    "msgid": "Replace clashing",
+    "ru": "Заменить конфликтующие"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "MIDI controller support forum",
+    "ru": "Форум поддержки MIDI контроллеров"
+  },
+  {
+    "msgid": "MIDI devices have changed... refreshing...",
+    "ru": "MIDI устройства изменились... обновление..."
+  },
+  {
+    "msgid": "MIDI from clipboard",
+    "ru": "MIDI из буфера обмена"
+  },
+  {
+    "msgid": "MIDI import",
+    "ru": "MIDI импорт"
+  },
+  {
+    "msgid": "MIDI import window",
+    "ru": "Окно MIDI импорта"
+  },
+  {
+    "msgid": "MIDI in ch.",
+    "ru": "MIDI вх. канал"
+  },
+  {
+    "msgid": "MIDI loop recording (take %d)",
+    "ru": "MIDI циклическая запись (дубль %d)"
+  },
+  {
+    "msgid": "MIDI note %d",
+    "ru": "MIDI нота %d"
+  },
+  {
+    "msgid": "MIDI options",
+    "ru": "Параметры MIDI"
+  },
+  {
+    "msgid": "MIDI out ch.",
+    "ru": "MIDI вых. канал"
+  },
+  {
+    "msgid": "MIDI patch",
+    "ru": "MIDI патч"
+  },
+  {
+    "msgid": "MIDI port %d",
+    "ru": "MIDI порт %d"
+  },
+  {
+    "msgid": "MIDI port (channels 1..x)",
+    "ru": "MIDI порт (каналы 1..x)"
+  },
+  {
+    "msgid": "MIDI recording",
+    "ru": "MIDI запись"
+  },
+  {
+    "msgid": "MIDI score export mode",
+    "ru": "Режим экспорта MIDI score"
+  },
+  {
+    "msgid": "MIDIKbPanel",
+    "ru": "MIDIKbPanel"
+  },
+  {
+    "msgid": "MIN DECAY",
+    "ru": "MIN DECAY"
+  },
+  {
+    "msgid": "MIN DEPTH",
+    "ru": "MIN DEPTH"
+  },
+  {
+    "msgid": "MIN LENGTH A",
+    "ru": "MIN LENGTH A"
+  },
+  {
+    "msgid": "MIN TIMES",
+    "ru": "MIN TIMES"
+  },
+  {
+    "msgid": "MIX LEVEL",
+    "ru": "MIX LEVEL"
+  },
+  {
+    "msgid": "MIXER MATRIX",
+    "ru": "MIXER MATRIX"
+  }
+]

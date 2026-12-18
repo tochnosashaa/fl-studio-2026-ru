@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "TRIANGLE",
+    "ru": "ТРЕУГОЛЬНИК"
+  },
+  {
+    "msgid": "TRIG MODE",
+    "ru": "РЕЖИМ TRIG"
+  },
+  {
+    "msgid": "TRIG SYNC:",
+    "ru": "TRIG SYNC:"
+  },
+  {
+    "msgid": "TRIGGER",
+    "ru": "TRIGGER"
+  },
+  {
+    "msgid": "TRIPOW2",
+    "ru": "TRIPOW2"
+  },
+  {
+    "msgid": "TRUE PEAK",
+    "ru": "TRUE PEAK"
+  },
+  {
+    "msgid": "TUNING",
+    "ru": "СТРОЙ"
+  },
+  {
+    "msgid": "TWEAKS",
+    "ru": "ТВИКИ"
+  },
+  {
+    "msgid": "Tab name",
+    "ru": "Имя вкладки"
+  },
+  {
+    "msgid": "Tablet (alternate)",
+    "ru": "Планшет (альтернативный)"
+  },
+  {
+    "msgid": "Tablet (default)",
+    "ru": "Планшет (по умолчанию)"
+  },
+  {
+    "msgid": "Tablet sensors",
+    "ru": "Датчики планшета"
+  },
+  {
+    "msgid": "Tags",
+    "ru": "Теги"
+  },
+  {
+    "msgid": "Tail envelope",
+    "ru": "Огибающая хвоста"
+  },
+  {
+    "msgid": "Tail slope",
+    "ru": "Наклон хвоста"
+  },
+  {
+    "msgid": "Tambourine",
+    "ru": "Бубен"
+  },
+  {
+    "msgid": "Tap",
+    "ru": "Tap"
+  },
+  {
+    "msgid": "Tapping... ",
+    "ru": "Ввод... "
+  },
+  {
+    "msgid": "Target channel",
+    "ru": "Целевой канал"
+  },
+  {
+    "msgid": "Target control",
+    "ru": "Целевой параметр"
+  },
+  {
+    "msgid": "Target links",
+    "ru": "Целевые связи"
+  },
+  {
+    "msgid": "Target links conflict|The clips in the selection aren't all linked to the same parameters, what do you want to do?",
+    "ru": "Конфликт целевых связей|Клипы в выделении привязаны не к одним и тем же параметрам, что вы хотите сделать?"
+  }
+]

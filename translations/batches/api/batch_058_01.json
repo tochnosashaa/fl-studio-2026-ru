@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Reverb color",
+    "ru": "|Цвет Reverb"
+  },
+  {
+    "msgid": "|Reverb decay",
+    "ru": "|Decay Reverb"
+  },
+  {
+    "msgid": "|Reverb diffusion",
+    "ru": "|Диффузия Reverb"
+  },
+  {
+    "msgid": "|Reverb effect switch",
+    "ru": "|Переключатель эффекта Reverb"
+  },
+  {
+    "msgid": "|Reverb high damping",
+    "ru": "|Демпфирование высоких частот Reverb"
+  },
+  {
+    "msgid": "|Reverb highcut",
+    "ru": "|Highcut Reverb"
+  },
+  {
+    "msgid": "|Reverb lowcut",
+    "ru": "|Lowcut Reverb"
+  },
+  {
+    "msgid": "|Reverb predelay",
+    "ru": "|Predelay Reverb"
+  },
+  {
+    "msgid": "|Reverb room size",
+    "ru": "|Размер помещения Reverb"
+  },
+  {
+    "msgid": "|Reverb type ",
+    "ru": "|Тип Reverb "
+  },
+  {
+    "msgid": "|Reverb wet volume",
+    "ru": "|Громкость Wet Reverb"
+  },
+  {
+    "msgid": "|Reverb...",
+    "ru": "|Reverb..."
+  },
+  {
+    "msgid": "|Reverse polarity",
+    "ru": "|Инверсия полярности"
+  },
+  {
+    "msgid": "|Reverse sample",
+    "ru": "|Реверс сэмпла"
+  },
+  {
+    "msgid": "|Reverse selected slice",
+    "ru": "|Реверс выделенного слайса"
+  },
+  {
+    "msgid": "|Riff tempo",
+    "ru": "|Темп риффа"
+  },
+  {
+    "msgid": "|Right channel volume",
+    "ru": "|Громкость правого канала"
+  },
+  {
+    "msgid": "|Right offset",
+    "ru": "|Правый офсет"
+  },
+  {
+    "msgid": "|Right offset polarity (unipolar / bipolar)",
+    "ru": "|Полярность правого офсета (униполярная / биполярная)"
+  },
+  {
+    "msgid": "|Right scale",
+    "ru": "|Правая шкала"
+  },
+  {
+    "msgid": "|Ring modulation frequency",
+    "ru": "|Частота Ring modulation"
+  },
+  {
+    "msgid": "|Ring modulation mix",
+    "ru": "|Mix Ring modulation"
+  }
+]

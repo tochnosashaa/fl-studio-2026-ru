@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Get patterns count",
+    "ru": "Получить кол-во паттернов"
+  },
+  {
+    "msgid": "Get precounr",
+    "ru": "Get precounr"
+  },
+  {
+    "msgid": "Get rec ppb",
+    "ru": "Get rec ppb"
+  },
+  {
+    "msgid": "Get receiver port number",
+    "ru": "Получить номер порта приемника"
+  },
+  {
+    "msgid": "Get recording state",
+    "ru": "Получить состояние записи"
+  },
+  {
+    "msgid": "Get route send state",
+    "ru": "Получить состояние посыла маршрута"
+  },
+  {
+    "msgid": "Get selected channel number",
+    "ru": "Получить номер выбранного канала"
+  },
+  {
+    "msgid": "Get sing tick pos",
+    "ru": "Get sing tick pos"
+  },
+  {
+    "msgid": "Get snap mode",
+    "ru": "Получить режим привязки"
+  },
+  {
+    "msgid": "Get song length",
+    "ru": "Получить длину песни"
+  },
+  {
+    "msgid": "Get song position",
+    "ru": "Получить позицию песни"
+  },
+  {
+    "msgid": "Get song position hint",
+    "ru": "Получить подсказку позиции песни"
+  },
+  {
+    "msgid": "Get song start tick position",
+    "ru": "Получить позицию стартового тика песни"
+  },
+  {
+    "msgid": "Get song step position",
+    "ru": "Получить позицию шага песни"
+  },
+  {
+    "msgid": "Get started",
+    "ru": "С чего начать"
+  },
+  {
+    "msgid": "Get step param",
+    "ru": "Get step param"
+  },
+  {
+    "msgid": "Get the latest version free by registering online",
+    "ru": "Зарегистрируйтесь онлайн и получите последнюю версию бесплатно"
+  },
+  {
+    "msgid": "Get time bar",
+    "ru": "Get time bar"
+  },
+  {
+    "msgid": "Get time step",
+    "ru": "Get time step"
+  },
+  {
+    "msgid": "Get time tick",
+    "ru": "Get time tick"
+  },
+  {
+    "msgid": "Get track activity level",
+    "ru": "Получить уровень активности дорожки"
+  },
+  {
+    "msgid": "Get track armed state",
+    "ru": "Получить состояние готовности дорожки"
+  }
+]

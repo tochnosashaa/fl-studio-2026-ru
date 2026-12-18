@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "pre mixer",
+    "ru": "pre mixer"
+  },
+  {
+    "msgid": "precision",
+    "ru": "точность"
+  },
+  {
+    "msgid": "prepare for performance",
+    "ru": "подготовить к исполнению"
+  },
+  {
+    "msgid": "prepare for smooth editing",
+    "ru": "подготовить к плавному редактированию"
+  },
+  {
+    "msgid": "preserve",
+    "ru": "сохранить"
+  },
+  {
+    "msgid": "preset",
+    "ru": "пресет"
+  },
+  {
+    "msgid": "probabilistic",
+    "ru": "вероятностный"
+  },
+  {
+    "msgid": "project",
+    "ru": "проект"
+  },
+  {
+    "msgid": "prot",
+    "ru": "prot"
+  },
+  {
+    "msgid": "ptch whl",
+    "ru": "ptch whl"
+  },
+  {
+    "msgid": "pulse",
+    "ru": "пульс"
+  },
+  {
+    "msgid": "punch in",
+    "ru": "punch in"
+  },
+  {
+    "msgid": "punch out",
+    "ru": "punch out"
+  },
+  {
+    "msgid": "purge unused audio clips",
+    "ru": "удалить неиспользуемые аудиоклипы"
+  },
+  {
+    "msgid": "quantize",
+    "ru": "квантизация"
+  },
+  {
+    "msgid": "quick chopping",
+    "ru": "быстрое нарезка"
+  },
+  {
+    "msgid": "quick guess tempo",
+    "ru": "быстрое определение темпа"
+  },
+  {
+    "msgid": "quick quantize",
+    "ru": "быстрая квантизация"
+  },
+  {
+    "msgid": "quick quantize start times",
+    "ru": "быстрая квантизация времени начала"
+  },
+  {
+    "msgid": "quick rename regions",
+    "ru": "быстрое переименование регионов"
+  },
+  {
+    "msgid": "quick render pattern",
+    "ru": "быстрый рендеринг паттерна"
+  },
+  {
+    "msgid": "quick render pattern(s)",
+    "ru": "быстрый рендеринг паттернов"
+  }
+]

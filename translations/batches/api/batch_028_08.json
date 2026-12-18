@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Optional feature is installed and ready to be used! Initiate feature from original menu.",
+    "ru": "Дополнительная функция установлена и готова к использованию! Запустите функцию из оригинального меню."
+  },
+  {
+    "msgid": "Optional features",
+    "ru": "Дополнительные функции"
+  },
+  {
+    "msgid": "Options (for this plugin)",
+    "ru": "Опции (для этого плагина)"
+  },
+  {
+    "msgid": "OptionsBtn",
+    "ru": "OptionsBtn"
+  },
+  {
+    "msgid": "OptionsPanel",
+    "ru": "OptionsPanel"
+  },
+  {
+    "msgid": "Orange",
+    "ru": "Orange"
+  },
+  {
+    "msgid": "Orbitron-SemiBold.ttf",
+    "ru": "Orbitron-SemiBold.ttf"
+  },
+  {
+    "msgid": "Order",
+    "ru": "Порядок"
+  },
+  {
+    "msgid": "Order algorithm",
+    "ru": "Алгоритм порядка"
+  },
+  {
+    "msgid": "Organ",
+    "ru": "Орган"
+  },
+  {
+    "msgid": "Original",
+    "ru": "Оригинал"
+  },
+  {
+    "msgid": "Original FL Studio system",
+    "ru": "Оригинальная система FL Studio"
+  },
+  {
+    "msgid": "Original length",
+    "ru": "Оригинальная длина"
+  },
+  {
+    "msgid": "Osc.Modifier",
+    "ru": "Osc.Modifier"
+  },
+  {
+    "msgid": "Osc2 freq",
+    "ru": "Osc2 freq"
+  },
+  {
+    "msgid": "OscEnv",
+    "ru": "OscEnv"
+  },
+  {
+    "msgid": "Oscillator",
+    "ru": "Осциллятор"
+  },
+  {
+    "msgid": "Oscillator 2 frequency",
+    "ru": "Частота Oscillator 2"
+  },
+  {
+    "msgid": "Oscillocope",
+    "ru": "Oscillocope"
+  },
+  {
+    "msgid": "Oscilloscope",
+    "ru": "Осциллограф"
+  },
+  {
+    "msgid": "Oscilloscope ruler",
+    "ru": "Линейка осциллографа"
+  },
+  {
+    "msgid": "Other",
+    "ru": "Другое"
+  }
+]

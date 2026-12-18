@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "KeyTrk",
+    "ru": "KeyTrk"
+  },
+  {
+    "msgid": "Keyboard 1",
+    "ru": "Клавиатура 1"
+  },
+  {
+    "msgid": "Keyboard 2",
+    "ru": "Клавиатура 2"
+  },
+  {
+    "msgid": "Keyboard Splitter",
+    "ru": "Разделитель клавиатуры"
+  },
+  {
+    "msgid": "Keyboard height",
+    "ru": "Высота клавиатуры"
+  },
+  {
+    "msgid": "Keyboard mapping",
+    "ru": "Маппинг клавиатуры"
+  },
+  {
+    "msgid": "Keyboard range %s / transpose %s",
+    "ru": "Диапазон клавиатуры %s / транспонирование %s"
+  },
+  {
+    "msgid": "Keyboard range / transpose",
+    "ru": "Диапазон клавиатуры / транспонирование"
+  },
+  {
+    "msgid": "Keyboard style",
+    "ru": "Стиль клавиатуры"
+  },
+  {
+    "msgid": "Keyboard tracking",
+    "ru": "Трекинг клавиатуры"
+  },
+  {
+    "msgid": "Keys",
+    "ru": "Клавиши"
+  },
+  {
+    "msgid": "Keys per zone",
+    "ru": "Клавиш на зону"
+  },
+  {
+    "msgid": "Kick drum",
+    "ru": "Kick drum"
+  },
+  {
+    "msgid": "Kill all",
+    "ru": "Выключить всё"
+  },
+  {
+    "msgid": "Kill same",
+    "ru": "Выключить такие же"
+  },
+  {
+    "msgid": "KiloBytes",
+    "ru": "KiloBytes"
+  },
+  {
+    "msgid": "Kind",
+    "ru": "Тип"
+  },
+  {
+    "msgid": "Kit name",
+    "ru": "Название кита"
+  },
+  {
+    "msgid": "Knob",
+    "ru": "Ручка"
+  },
+  {
+    "msgid": "Knob / remote control",
+    "ru": "Ручка / дистанционное управление"
+  },
+  {
+    "msgid": "Knobs",
+    "ru": "Ручки"
+  },
+  {
+    "msgid": "Ktrk",
+    "ru": "Ktrk"
+  }
+]

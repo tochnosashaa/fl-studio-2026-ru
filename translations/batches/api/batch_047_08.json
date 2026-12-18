@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "increase %s",
+    "ru": "увеличить %s"
+  },
+  {
+    "msgid": "increase event value",
+    "ru": "увеличить значение события"
+  },
+  {
+    "msgid": "increase nr of mixer tracks",
+    "ru": "увеличить кол-во дорожек Mixer"
+  },
+  {
+    "msgid": "info",
+    "ru": "инфо"
+  },
+  {
+    "msgid": "input",
+    "ru": "вход"
+  },
+  {
+    "msgid": "input envelope follower mapping",
+    "ru": "|mapping входного Envelope Follower"
+  },
+  {
+    "msgid": "input modulation",
+    "ru": "входная модуляция"
+  },
+  {
+    "msgid": "insert audio clip",
+    "ru": "вставить аудиоклип"
+  },
+  {
+    "msgid": "insert channel",
+    "ru": "вставить канал"
+  },
+  {
+    "msgid": "insert current controller value",
+    "ru": "вставить текущее значение контроллера"
+  },
+  {
+    "msgid": "insert effect plugin",
+    "ru": "вставить Effect плагин"
+  },
+  {
+    "msgid": "insert effect plugin on multiple tracks",
+    "ru": "вставить Effect плагин на несколько дорожек"
+  },
+  {
+    "msgid": "insert mixer track from preset",
+    "ru": "вставить дорожку Mixer из пресета"
+  },
+  {
+    "msgid": "insert mixer track(s)",
+    "ru": "вставить дорожку(и) Mixer"
+  },
+  {
+    "msgid": "insert mixer tracks",
+    "ru": "вставить дорожки Mixer"
+  },
+  {
+    "msgid": "insert playlist track(s)",
+    "ru": "вставить дорожку(и) Playlist"
+  },
+  {
+    "msgid": "insert point at locator",
+    "ru": "вставить точку на локаторе"
+  },
+  {
+    "msgid": "insert silence",
+    "ru": "вставить тишину"
+  },
+  {
+    "msgid": "insert space",
+    "ru": "вставить пробел"
+  },
+  {
+    "msgid": "inv",
+    "ru": "inv"
+  },
+  {
+    "msgid": "invert arp",
+    "ru": "инвертировать арп"
+  },
+  {
+    "msgid": "inverted",
+    "ru": "инвертировано"
+  }
+]

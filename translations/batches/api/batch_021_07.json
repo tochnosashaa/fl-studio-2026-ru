@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Inclinometer",
+    "ru": "Инклинометр"
+  },
+  {
+    "msgid": "Included in FL Cloud Pro",
+    "ru": "Включено в FL Cloud Pro"
+  },
+  {
+    "msgid": "Included in FL Cloud subscription",
+    "ru": "Включено в подписку FL Cloud"
+  },
+  {
+    "msgid": "Incompatible time division|The project's time setting will be set to Time signature mode. Proceed?",
+    "ru": "Несовместимое деление времени|Настройка времени проекта будет переключена в режим размера (Time signature). Продолжить?"
+  },
+  {
+    "msgid": "Increase live loop mode",
+    "ru": "Увеличить режим live loop"
+  },
+  {
+    "msgid": "Increase live pos snap",
+    "ru": "Увеличить live pos snap"
+  },
+  {
+    "msgid": "Increase live trig mode",
+    "ru": "Увеличить live trig mode"
+  },
+  {
+    "msgid": "Increase live trig snap",
+    "ru": "Увеличить live trig snap"
+  },
+  {
+    "msgid": "Increase number of tracks to...",
+    "ru": "Увеличить количество дорожек до..."
+  },
+  {
+    "msgid": "Increased frequency precision",
+    "ru": "Повышенная точность частоты"
+  },
+  {
+    "msgid": "Increment",
+    "ru": "Инкремент"
+  },
+  {
+    "msgid": "Increment +%d",
+    "ru": "Инкремент +%d"
+  },
+  {
+    "msgid": "Increment value",
+    "ru": "Увеличить значение"
+  },
+  {
+    "msgid": "Incremental scrolling",
+    "ru": "Пошаговая прокрутка"
+  },
+  {
+    "msgid": "Incremental search",
+    "ru": "Пошаговый поиск"
+  },
+  {
+    "msgid": "Index",
+    "ru": "Индекс"
+  },
+  {
+    "msgid": "Indexing",
+    "ru": "Индексация"
+  },
+  {
+    "msgid": "Infinite",
+    "ru": "Бесконечно"
+  },
+  {
+    "msgid": "Infinite hold",
+    "ru": "Бесконечное удержание"
+  },
+  {
+    "msgid": "Info / settings",
+    "ru": "Инфо / настройки"
+  },
+  {
+    "msgid": "Information",
+    "ru": "Информация"
+  },
+  {
+    "msgid": "Information regarding the error has been copied to the debug log. If you wish, you can also copy this information to the clipboard so that you can post it on FL Studio's forum and get assistance with this issue.",
+    "ru": "Информация об ошибке скопирована в лог отладки. Если хотите, вы можете также скопировать эту информацию в буфер обмена, чтобы опубликовать её на форуме FL Studio и получить помощь по этой проблеме."
+  }
+]

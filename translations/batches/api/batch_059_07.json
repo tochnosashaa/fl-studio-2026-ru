@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Tail slope adjustment",
+    "ru": "|Настройка наклона хвоста"
+  },
+  {
+    "msgid": "|Tail slope smoothing",
+    "ru": "|Сглаживание наклона хвоста"
+  },
+  {
+    "msgid": "|Tap me, or press any key on your MIDI keyboard",
+    "ru": "|Нажмите меня или любую клавишу на вашей MIDI-клавиатуре"
+  },
+  {
+    "msgid": "|Target",
+    "ru": "|Цель"
+  },
+  {
+    "msgid": "|Target control",
+    "ru": "|Управление целью"
+  },
+  {
+    "msgid": "|Target tempo",
+    "ru": "|Целевой BPM"
+  },
+  {
+    "msgid": "|Tell me why I need this",
+    "ru": "|Расскажите, зачем мне это нужно"
+  },
+  {
+    "msgid": "|Tell the plugin to repaint itself when needed",
+    "ru": "|Дать плагину команду перерисовывать интерфейс при необходимости"
+  },
+  {
+    "msgid": "|Tells VST host what zone name a note has",
+    "ru": "|Сообщает VST-хосту имя зоны ноты"
+  },
+  {
+    "msgid": "|Tempo-based period extractor",
+    "ru": "|Экстрактор периодов на основе BPM"
+  },
+  {
+    "msgid": "|Tempo-based predelay",
+    "ru": "|Предварительная задержка на основе BPM"
+  },
+  {
+    "msgid": "|Tempo-based time",
+    "ru": "|Время на основе BPM"
+  },
+  {
+    "msgid": "|Tempo-sync",
+    "ru": "|Синхронизация по BPM"
+  },
+  {
+    "msgid": "|Tension",
+    "ru": "|Натяжение"
+  },
+  {
+    "msgid": "|Test pad range",
+    "ru": "|Тест диапазона пэдов"
+  },
+  {
+    "msgid": "|Text contrast",
+    "ru": "|Контраст текста"
+  },
+  {
+    "msgid": "|The Master mixer track is muted. Rendering may not create any files",
+    "ru": "|Дорожка Master в микшере отключена. При рендеринге файлы могут не создаться"
+  },
+  {
+    "msgid": "|The e-mail used in your user account",
+    "ru": "|E-mail, используемый в вашей учетной записи"
+  },
+  {
+    "msgid": "|The number of chords in the progression",
+    "ru": "|Количество аккордов в прогрессии"
+  },
+  {
+    "msgid": "|The password used in your user account",
+    "ru": "|Пароль, используемый в вашей учетной записи"
+  },
+  {
+    "msgid": "|The plugin will be able to handle dropped files instead of the host",
+    "ru": "|Плагин сможет обрабатывать перетаскиваемые файлы вместо хоста"
+  },
+  {
+    "msgid": "|The user data folder will be set to:",
+    "ru": "|Папка пользовательских данных будет установлена в:"
+  }
+]

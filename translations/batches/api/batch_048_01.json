@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "jan",
+    "ru": "янв"
+  },
+  {
+    "msgid": "jul",
+    "ru": "июл"
+  },
+  {
+    "msgid": "jump ahead",
+    "ru": "перемотать вперед"
+  },
+  {
+    "msgid": "jun",
+    "ru": "июн"
+  },
+  {
+    "msgid": "kb",
+    "ru": "kb"
+  },
+  {
+    "msgid": "kb.t",
+    "ru": "kb.t"
+  },
+  {
+    "msgid": "key limiting",
+    "ru": "ограничение клавиш"
+  },
+  {
+    "msgid": "key num",
+    "ru": "номер клавиши"
+  },
+  {
+    "msgid": "key-held",
+    "ru": "клавиша зажата"
+  },
+  {
+    "msgid": "keyboard mapping",
+    "ru": "маппинг клавиатуры"
+  },
+  {
+    "msgid": "keygroup",
+    "ru": "группа клавиш"
+  },
+  {
+    "msgid": "knob tweak",
+    "ru": "настройка ручки"
+  },
+  {
+    "msgid": "knob tweaks",
+    "ru": "настройки ручек"
+  },
+  {
+    "msgid": "knob tweaks (%s)",
+    "ru": "настройки ручек (%s)"
+  },
+  {
+    "msgid": "large",
+    "ru": "большой"
+  },
+  {
+    "msgid": "large hall",
+    "ru": "большой зал"
+  },
+  {
+    "msgid": "launchmap pages module",
+    "ru": "модуль страниц launchmap"
+  },
+  {
+    "msgid": "layer set children",
+    "ru": "слой: установить дочерние элементы"
+  },
+  {
+    "msgid": "lblVersion",
+    "ru": "lblVersion"
+  },
+  {
+    "msgid": "lblWTAuthor",
+    "ru": "lblWTAuthor"
+  },
+  {
+    "msgid": "lblWTFilesize",
+    "ru": "lblWTFilesize"
+  },
+  {
+    "msgid": "lblWTName",
+    "ru": "lblWTName"
+  }
+]

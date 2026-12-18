@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "oscillator harmonics",
+    "ru": "гармоники OSC"
+  },
+  {
+    "msgid": "other: %.1f%%",
+    "ru": "прочее: %.1f%%"
+  },
+  {
+    "msgid": "out only",
+    "ru": "только выход"
+  },
+  {
+    "msgid": "out+effects",
+    "ru": "выход+эффекты"
+  },
+  {
+    "msgid": "out:",
+    "ru": "выход:"
+  },
+  {
+    "msgid": "output",
+    "ru": "выход"
+  },
+  {
+    "msgid": "pan",
+    "ru": "панорама"
+  },
+  {
+    "msgid": "panning",
+    "ru": "панорамирование"
+  },
+  {
+    "msgid": "parallel",
+    "ru": "параллельно"
+  },
+  {
+    "msgid": "parent channel",
+    "ru": "родительский канал"
+  },
+  {
+    "msgid": "parent pattern",
+    "ru": "родительский паттерн"
+  },
+  {
+    "msgid": "partial",
+    "ru": "частичный тон"
+  },
+  {
+    "msgid": "partial-relative",
+    "ru": "относительно частичного тона"
+  },
+  {
+    "msgid": "partials",
+    "ru": "частичные тона"
+  },
+  {
+    "msgid": "paste",
+    "ru": "вставить"
+  },
+  {
+    "msgid": "paste insert",
+    "ru": "вставить инсерт"
+  },
+  {
+    "msgid": "paste mix",
+    "ru": "вставить микс"
+  },
+  {
+    "msgid": "paste mix (envelope)",
+    "ru": "вставить микс (огибающая)"
+  },
+  {
+    "msgid": "paste mix (spectral)",
+    "ru": "вставить микс (спектральный)"
+  },
+  {
+    "msgid": "paste point value",
+    "ru": "вставить значение точки"
+  },
+  {
+    "msgid": "paste points",
+    "ru": "вставить точки"
+  },
+  {
+    "msgid": "paste replace",
+    "ru": "вставить с заменой"
+  }
+]

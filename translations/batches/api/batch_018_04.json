@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Finish",
+    "ru": "Готово"
+  },
+  {
+    "msgid": "Finished",
+    "ru": "Завершено"
+  },
+  {
+    "msgid": "Finished updating sample pool",
+    "ru": "Обновление пула сэмплов завершено"
+  },
+  {
+    "msgid": "Finishing...",
+    "ru": "Завершение..."
+  },
+  {
+    "msgid": "Fire Edition|%s Fire Edition requires the |Fire controller| to be attached at least once every %d days.",
+    "ru": "Fire Edition|Для %s Fire Edition требуется подключать |Fire controller| хотя бы раз в %d дней."
+  },
+  {
+    "msgid": "Fire: Change ",
+    "ru": "Fire: Изменить "
+  },
+  {
+    "msgid": "Fire: Change step shift",
+    "ru": "Fire: Изменить смещение шага"
+  },
+  {
+    "msgid": "Fire: Step seq edit",
+    "ru": "Fire: Редакт. Step seq"
+  },
+  {
+    "msgid": "First",
+    "ru": "Первый"
+  },
+  {
+    "msgid": "First estimation: %s BPM",
+    "ru": "Первая оценка: %s BPM"
+  },
+  {
+    "msgid": "First half",
+    "ru": "Первая половина"
+  },
+  {
+    "msgid": "First note",
+    "ru": "Первая нота"
+  },
+  {
+    "msgid": "Fist mode",
+    "ru": "Режим кулака"
+  },
+  {
+    "msgid": "Fit",
+    "ru": "Вписать"
+  },
+  {
+    "msgid": "Fit to current tempo",
+    "ru": "Вписать в текущий темп"
+  },
+  {
+    "msgid": "Five",
+    "ru": "Пять"
+  },
+  {
+    "msgid": "Fix generate seed",
+    "ru": "Фиксировать seed генерации"
+  },
+  {
+    "msgid": "Fix unexpected levels",
+    "ru": "Исправить неожиданные уровни"
+  },
+  {
+    "msgid": "Fixed",
+    "ru": "Фиксированный"
+  },
+  {
+    "msgid": "Fixed note",
+    "ru": "Фиксированная нота"
+  },
+  {
+    "msgid": "Fixed, A",
+    "ru": "Фикс, A"
+  },
+  {
+    "msgid": "Fixed, B",
+    "ru": "Фикс, B"
+  }
+]

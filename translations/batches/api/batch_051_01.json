@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "vol",
+    "ru": "vol"
+  },
+  {
+    "msgid": "volume",
+    "ru": "громкость"
+  },
+  {
+    "msgid": "waiting for more...",
+    "ru": "ожидание новых данных..."
+  },
+  {
+    "msgid": "wav",
+    "ru": "wav"
+  },
+  {
+    "msgid": "waveshaper",
+    "ru": "waveshaper"
+  },
+  {
+    "msgid": "waveshaper mix",
+    "ru": "waveshaper mix"
+  },
+  {
+    "msgid": "wed",
+    "ru": "ср"
+  },
+  {
+    "msgid": "wednesday",
+    "ru": "среда"
+  },
+  {
+    "msgid": "wet",
+    "ru": "wet"
+  },
+  {
+    "msgid": "width",
+    "ru": "ширина"
+  },
+  {
+    "msgid": "will be added to",
+    "ru": "будет добавлен в"
+  },
+  {
+    "msgid": "www.flstudio.com",
+    "ru": "www.flstudio.com"
+  },
+  {
+    "msgid": "www.image-line.com",
+    "ru": "www.image-line.com"
+  },
+  {
+    "msgid": "x color",
+    "ru": "x цвет"
+  },
+  {
+    "msgid": "yes",
+    "ru": "да"
+  },
+  {
+    "msgid": "your e-mail address",
+    "ru": "ваш e-mail адрес"
+  },
+  {
+    "msgid": "zero-cross check all regions",
+    "ru": "проверить пересечение нуля во всех регионах"
+  },
+  {
+    "msgid": "| Master effects are disabled in the mixer, so this option won't have any effect",
+    "ru": "| Эффекты Master отключены в Mixer, поэтому эта опция не будет иметь эффекта"
+  },
+  {
+    "msgid": "| Soft clip output",
+    "ru": "| Мягкий клип на выходе"
+  },
+  {
+    "msgid": "|%s| won't record anything unless you select an input!",
+    "ru": "|%s| ничего не запишет, пока вы не выберете вход!"
+  },
+  {
+    "msgid": "|16-point sinc interpolation",
+    "ru": "| 16-точечная sinc-интерполяция"
+  },
+  {
+    "msgid": "|2x oversampling",
+    "ru": "| 2x oversampling"
+  }
+]

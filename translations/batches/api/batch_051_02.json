@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|2x oversampling (mainly for filters)",
+    "ru": "|2x oversampling (в основном для фильтров)"
+  },
+  {
+    "msgid": "|ASIO clock source",
+    "ru": "|Источник тактовой частоты ASIO"
+  },
+  {
+    "msgid": "|About FL Studio",
+    "ru": "|Об FL Studio"
+  },
+  {
+    "msgid": "|About Harmless",
+    "ru": "|О Harmless"
+  },
+  {
+    "msgid": "|About Harmor",
+    "ru": "|О Harmor"
+  },
+  {
+    "msgid": "|Absolute",
+    "ru": "|Абсолютное"
+  },
+  {
+    "msgid": "|Absolute / relative time",
+    "ru": "|Абсолютное / относительное время"
+  },
+  {
+    "msgid": "|Accept",
+    "ru": "|Принять"
+  },
+  {
+    "msgid": "|Accept / compile formula",
+    "ru": "|Принять / скомпилировать формулу"
+  },
+  {
+    "msgid": "|Accept detected controller in remote control box",
+    "ru": "|Принять обнаруженный контроллер в окне дистанционного управления"
+  },
+  {
+    "msgid": "|Access port number",
+    "ru": "|Доступ к номеру порта"
+  },
+  {
+    "msgid": "|Acquire noise profile from selection",
+    "ru": "|Получить профиль шума из выделения"
+  },
+  {
+    "msgid": "|Active range: ",
+    "ru": "|Активный диапазон: "
+  },
+  {
+    "msgid": "|Adaptive width",
+    "ru": "|Адаптивная ширина"
+  },
+  {
+    "msgid": "|Add",
+    "ru": "|Добавить"
+  },
+  {
+    "msgid": "|Add a control",
+    "ru": "|Добавить элемент управления"
+  },
+  {
+    "msgid": "|Add a single entry for plugins that have both VST 2 and 3 versions",
+    "ru": "|Добавить одну запись для плагинов, имеющих версии VST 2 и 3"
+  },
+  {
+    "msgid": "|Add a single entry for plugins that have both a 32 bit and a 64 bit version",
+    "ru": "|Добавить одну запись для плагинов, имеющих 32-битные и 64-битные версии"
+  },
+  {
+    "msgid": "|Add clipping at 0dB",
+    "ru": "|Добавить клиппинг на 0 dB"
+  },
+  {
+    "msgid": "|Add new channel",
+    "ru": "|Добавить новый канал"
+  },
+  {
+    "msgid": "|Add new layer",
+    "ru": "|Добавить новый слой"
+  },
+  {
+    "msgid": "|Add pack to cart",
+    "ru": "|Добавить набор в корзину"
+  }
+]

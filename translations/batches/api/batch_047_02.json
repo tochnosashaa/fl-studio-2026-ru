@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "detect tempo",
+    "ru": "определить темп"
+  },
+  {
+    "msgid": "deterministic",
+    "ru": "детерминированный"
+  },
+  {
+    "msgid": "detune",
+    "ru": "расстройка"
+  },
+  {
+    "msgid": "deverb",
+    "ru": "деверберация"
+  },
+  {
+    "msgid": "device module",
+    "ru": "модуль устройства"
+  },
+  {
+    "msgid": "diff",
+    "ru": "diff"
+  },
+  {
+    "msgid": "disabled",
+    "ru": "отключено"
+  },
+  {
+    "msgid": "discard lengths",
+    "ru": "отбросить длины"
+  },
+  {
+    "msgid": "dock mixer track(s)",
+    "ru": "прикрепить дорожку(и) микшера"
+  },
+  {
+    "msgid": "down",
+    "ru": "вниз"
+  },
+  {
+    "msgid": "drop",
+    "ru": "перетащить"
+  },
+  {
+    "msgid": "drop instrument track",
+    "ru": "перетащить дорожку инструмента"
+  },
+  {
+    "msgid": "drop replace drum",
+    "ru": "перетащить замену барабана"
+  },
+  {
+    "msgid": "drum room",
+    "ru": "drum room"
+  },
+  {
+    "msgid": "dry",
+    "ru": "сухой"
+  },
+  {
+    "msgid": "dual",
+    "ru": "dual"
+  },
+  {
+    "msgid": "duplicate",
+    "ru": "дублировать"
+  },
+  {
+    "msgid": "duplicate points",
+    "ru": "дублировать точки"
+  },
+  {
+    "msgid": "e2 generic",
+    "ru": "e2 generic"
+  },
+  {
+    "msgid": "e2 mono",
+    "ru": "e2 mono"
+  },
+  {
+    "msgid": "e2 speech",
+    "ru": "e2 speech"
+  },
+  {
+    "msgid": "e2 transient",
+    "ru": "e2 transient"
+  }
+]

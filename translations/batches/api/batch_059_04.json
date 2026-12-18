@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Smooth up harmonics",
+    "ru": "|Сгладить гармоники"
+  },
+  {
+    "msgid": "|Smooth up modulation",
+    "ru": "|Сгладить модуляцию"
+  },
+  {
+    "msgid": "|Smoother animation",
+    "ru": "|Более плавная анимация"
+  },
+  {
+    "msgid": "|Smoothing envelope time",
+    "ru": "|Время сглаживания огибающей"
+  },
+  {
+    "msgid": "|Smoothing factor for controls and scrollers",
+    "ru": "|Коэффициент сглаживания для элементов управления и скроллеров"
+  },
+  {
+    "msgid": "|Snap",
+    "ru": "|Привязка"
+  },
+  {
+    "msgid": "|Snap MIDI notes from external controllers",
+    "ru": "|Привязка MIDI нот от внешних контроллеров"
+  },
+  {
+    "msgid": "|Snap current notes to the nearest note in the generated chords",
+    "ru": "|Привязать текущие ноты к ближайшим нотам в сгенерированных аккордах"
+  },
+  {
+    "msgid": "|Snap hue/saturation",
+    "ru": "|Привязка оттенка/насыщенности"
+  },
+  {
+    "msgid": "|Snap notes to selected scale",
+    "ru": "|Привязать ноты к выбранной гамме"
+  },
+  {
+    "msgid": "|Snap panel",
+    "ru": "|Панель привязки"
+  },
+  {
+    "msgid": "|Snap to grid",
+    "ru": "|Привязка к сетке"
+  },
+  {
+    "msgid": "|Snapping to chord",
+    "ru": "|Привязка к аккорду"
+  },
+  {
+    "msgid": "|Soften attack of lower-velocity voices",
+    "ru": "|Смягчить атаку голосов с низкой силой нажатия"
+  },
+  {
+    "msgid": "|Solo current channel",
+    "ru": "|Solo текущего канала"
+  },
+  {
+    "msgid": "|Solo mode",
+    "ru": "|Режим Solo"
+  },
+  {
+    "msgid": "|Solo selected channel",
+    "ru": "|Solo выбранного канала"
+  },
+  {
+    "msgid": "|Some notes will slide",
+    "ru": "|Некоторые ноты будут скользить"
+  },
+  {
+    "msgid": "|Song position",
+    "ru": "|Позиция в песне"
+  },
+  {
+    "msgid": "|Song time will match the host",
+    "ru": "|Время песни будет синхронизировано с хостом"
+  },
+  {
+    "msgid": "|Sort the undo history from new to old",
+    "ru": "|Сортировать историю отмены от новых к старым"
+  },
+  {
+    "msgid": "|Soundfont name",
+    "ru": "|Имя SoundFont"
+  }
+]

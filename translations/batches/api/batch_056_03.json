@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Note modulation X",
+    "ru": "|Модуляция ноты X"
+  },
+  {
+    "msgid": "|Note modulation X strength",
+    "ru": "|Сила модуляции ноты X"
+  },
+  {
+    "msgid": "|Note modulation Y",
+    "ru": "|Модуляция ноты Y"
+  },
+  {
+    "msgid": "|Note modulation Y strength",
+    "ru": "|Сила модуляции ноты Y"
+  },
+  {
+    "msgid": "|Note occurrence probability",
+    "ru": "|Вероятность появления ноты"
+  },
+  {
+    "msgid": "|Note on velocity link target",
+    "ru": "|Цель связи Velocity при нажатии ноты"
+  },
+  {
+    "msgid": "|Note panning",
+    "ru": "|Панорамирование ноты"
+  },
+  {
+    "msgid": "|Note panning strength",
+    "ru": "|Сила панорамирования ноты"
+  },
+  {
+    "msgid": "|Note parameter target",
+    "ru": "|Цель параметра ноты"
+  },
+  {
+    "msgid": "|Note release",
+    "ru": "|Release ноты"
+  },
+  {
+    "msgid": "|Note release strength",
+    "ru": "|Сила Release ноты"
+  },
+  {
+    "msgid": "|Note repeat length",
+    "ru": "|Длительность повтора ноты"
+  },
+  {
+    "msgid": "|Note select options",
+    "ru": "|Параметры выбора нот"
+  },
+  {
+    "msgid": "|Note starting time strength",
+    "ru": "|Сила квантизации времени начала ноты"
+  },
+  {
+    "msgid": "|Note velocity",
+    "ru": "|Velocity ноты"
+  },
+  {
+    "msgid": "|Note velocity strength",
+    "ru": "|Сила Velocity ноты"
+  },
+  {
+    "msgid": "|Number of bands",
+    "ru": "|Количество полос"
+  },
+  {
+    "msgid": "|Number of notes to skip when rendering",
+    "ru": "|Количество нот, пропускаемых при рендеринге"
+  },
+  {
+    "msgid": "|Number of steps",
+    "ru": "|Количество шагов"
+  },
+  {
+    "msgid": "|Number of time intervals of length which make up a loop",
+    "ru": "|Количество временных интервалов, составляющих цикл"
+  },
+  {
+    "msgid": "|Number of velocity splits",
+    "ru": "|Количество разделений Velocity"
+  },
+  {
+    "msgid": "|OSC Kind",
+    "ru": "|Тип OSC"
+  }
+]

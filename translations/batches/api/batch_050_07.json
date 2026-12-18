@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "trial",
+    "ru": "пробный период"
+  },
+  {
+    "msgid": "triangle",
+    "ru": "треугольник"
+  },
+  {
+    "msgid": "trim",
+    "ru": "подрезать"
+  },
+  {
+    "msgid": "trim all noise & slice up",
+    "ru": "подрезать весь шум & нарезать"
+  },
+  {
+    "msgid": "trim side noise",
+    "ru": "подрезать боковой шум"
+  },
+  {
+    "msgid": "trim space",
+    "ru": "подрезать пустоту"
+  },
+  {
+    "msgid": "triple",
+    "ru": "тройной"
+  },
+  {
+    "msgid": "tripletizing",
+    "ru": "преобразование в триоли"
+  },
+  {
+    "msgid": "tue",
+    "ru": "вт"
+  },
+  {
+    "msgid": "tuesday",
+    "ru": "вторник"
+  },
+  {
+    "msgid": "tune loop",
+    "ru": "настроить цикл"
+  },
+  {
+    "msgid": "turn all points smooth",
+    "ru": "сгладить все точки"
+  },
+  {
+    "msgid": "turn events into automation clip",
+    "ru": "преобразовать события в клип автоматизации"
+  },
+  {
+    "msgid": "turn variant into audio clip",
+    "ru": "преобразовать вариант в аудиоклип"
+  },
+  {
+    "msgid": "tweak",
+    "ru": "подстройка"
+  },
+  {
+    "msgid": "type in point value",
+    "ru": "введите значение точки"
+  },
+  {
+    "msgid": "type:",
+    "ru": "тип:"
+  },
+  {
+    "msgid": "uDMX (libusb0)",
+    "ru": "uDMX (libusb0)"
+  },
+  {
+    "msgid": "ui operations module",
+    "ru": "модуль операций UI"
+  },
+  {
+    "msgid": "unassign from audio track(s)",
+    "ru": "отменить назначение на аудиодорожку(и)"
+  },
+  {
+    "msgid": "unassign from instrument track",
+    "ru": "отменить назначение на дорожку инструмента"
+  },
+  {
+    "msgid": "unassign track(s) mode",
+    "ru": "режим отмены назначения дорожки(и)"
+  }
+]

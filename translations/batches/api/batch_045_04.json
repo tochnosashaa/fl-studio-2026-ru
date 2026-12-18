@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Zone Name",
+    "ru": "Имя зоны"
+  },
+  {
+    "msgid": "Zoom in",
+    "ru": "Приблизить"
+  },
+  {
+    "msgid": "Zoom level %d",
+    "ru": "Уровень масштаба %d"
+  },
+  {
+    "msgid": "Zoom on",
+    "ru": "Масштабировать на"
+  },
+  {
+    "msgid": "Zoom on left of selection",
+    "ru": "Масштабировать на левую часть выделения"
+  },
+  {
+    "msgid": "Zoom on performance clips",
+    "ru": "Масштабировать на performance-клипы"
+  },
+  {
+    "msgid": "Zoom on right of selection",
+    "ru": "Масштабировать на правую часть выделения"
+  },
+  {
+    "msgid": "Zoom on selection",
+    "ru": "Масштабировать на выделение"
+  },
+  {
+    "msgid": "Zoom out",
+    "ru": "Отдалить"
+  },
+  {
+    "msgid": "Zoom out far",
+    "ru": "Сильно отдалить"
+  },
+  {
+    "msgid": "Zoom out full",
+    "ru": "Отдалить полностью"
+  },
+  {
+    "msgid": "[ unnamed ]",
+    "ru": "[ безымянный ]"
+  },
+  {
+    "msgid": "[Enable peak meters",
+    "ru": "[Включить пиковые метры"
+  },
+  {
+    "msgid": "[HKEY_CURRENT_USER\\Software\\Image-Line\\Registrations\\FL Studio",
+    "ru": "[HKEY_CURRENT_USER\\Software\\Image-Line\\Registrations\\FL Studio"
+  },
+  {
+    "msgid": "[port=%d msg=%.8x]",
+    "ru": "[port=%d msg=%.8x]"
+  },
+  {
+    "msgid": "^Arpeggiator increment",
+    "ru": "^Шаг арпеджиатора"
+  },
+  {
+    "msgid": "^Click to set noise threshold",
+    "ru": "^Нажмите, чтобы установить порог шума"
+  },
+  {
+    "msgid": "^Duration",
+    "ru": "^Длительность"
+  },
+  {
+    "msgid": "^Endless controller",
+    "ru": "^Бесконечный контроллер"
+  },
+  {
+    "msgid": "^Input latency",
+    "ru": "^Задержка ввода"
+  },
+  {
+    "msgid": "^Latency",
+    "ru": "^Задержка"
+  },
+  {
+    "msgid": "^Off / on / hold / stick",
+    "ru": "^Выкл / вкл / удерживать / привязать"
+  }
+]

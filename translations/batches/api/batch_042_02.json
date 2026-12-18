@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Two",
+    "ru": "Два"
+  },
+  {
+    "msgid": "Type",
+    "ru": "Тип"
+  },
+  {
+    "msgid": "Type a progression",
+    "ru": "Введите прогрессию"
+  },
+  {
+    "msgid": "Type in (BPM)",
+    "ru": "Введите (BPM)"
+  },
+  {
+    "msgid": "Type in (beats)",
+    "ru": "Введите (доли)"
+  },
+  {
+    "msgid": "Type in chord name...",
+    "ru": "Введите название аккорда..."
+  },
+  {
+    "msgid": "Type or paste a sequence of chords, delineated by commas, dashes, or spaces",
+    "ru": "Введите или вставьте последовательность аккордов, разделенную запятыми, тире или пробелами"
+  },
+  {
+    "msgid": "Type to filter",
+    "ru": "Введите для фильтрации"
+  },
+  {
+    "msgid": "Typing Piano",
+    "ru": "Печатное пианино"
+  },
+  {
+    "msgid": "Typing keyboard is now set to octave %d",
+    "ru": "Клавиатура ввода теперь установлена на октаву %d"
+  },
+  {
+    "msgid": "Typing keyboard to piano",
+    "ru": "Клавиатура ввода как пианино"
+  },
+  {
+    "msgid": "Typing keyboard to piano keyboard",
+    "ru": "Клавиатура ввода как клавишная клавиатура"
+  },
+  {
+    "msgid": "U (slider 1)",
+    "ru": "U (слайдер 1)"
+  },
+  {
+    "msgid": "U&ngroup",
+    "ru": "&Nразгруппировать"
+  },
+  {
+    "msgid": "UNISON",
+    "ru": "UNISON"
+  },
+  {
+    "msgid": "UNISON  ",
+    "ru": "UNISON  "
+  },
+  {
+    "msgid": "UNISONO",
+    "ru": "UNISONO"
+  },
+  {
+    "msgid": "UNIT ORDER",
+    "ru": "ПОРЯДОК БЛОКОВ"
+  },
+  {
+    "msgid": "UNKNOWN",
+    "ru": "НЕИЗВЕСТНО"
+  },
+  {
+    "msgid": "UNLINK",
+    "ru": "ОТВЯЗАТЬ"
+  },
+  {
+    "msgid": "UPDATE LOOP A",
+    "ru": "ОБНОВИТЬ LOOP A"
+  },
+  {
+    "msgid": "UPDATE LOOP A/B",
+    "ru": "ОБНОВИТЬ LOOP A/B"
+  }
+]

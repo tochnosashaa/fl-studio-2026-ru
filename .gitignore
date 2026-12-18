@@ -5,7 +5,17 @@ build/
 # extracted / generated
 research/*.mo
 research/*.bin
+research/*.moe
 translations/dfm_catalog.json
+
+# translation backups and scratch runs
+translations/messages_ru.bak_*.json
+translations/batches/*
+!translations/batches/api/
+!translations/batches/api_fixes.json
+!translations/batches/api_review.json
+!translations/batches/skipped.json
+translations/batches_retry/
 
 # python
 __pycache__/

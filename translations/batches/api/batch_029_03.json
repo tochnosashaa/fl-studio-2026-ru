@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "PHASER",
+    "ru": "PHASER"
+  },
+  {
+    "msgid": "PHILTER",
+    "ru": "PHILTER"
+  },
+  {
+    "msgid": "PITCH + PITCH ENV",
+    "ru": "PITCH + ОГИБАЮЩАЯ PITCH"
+  },
+  {
+    "msgid": "PITCH ANALYSIS",
+    "ru": "АНАЛИЗ PITCH"
+  },
+  {
+    "msgid": "PITCH BEND",
+    "ru": "PITCH BEND"
+  },
+  {
+    "msgid": "PITCH SHIFT",
+    "ru": "PITCH SHIFT"
+  },
+  {
+    "msgid": "PLAY MODE",
+    "ru": "РЕЖИМ ВОСПРОИЗВЕДЕНИЯ"
+  },
+  {
+    "msgid": "PLAY TO END",
+    "ru": "ВОСПРОИЗВЕСТИ ДО КОНЦА"
+  },
+  {
+    "msgid": "PLAYER",
+    "ru": "PLAYER"
+  },
+  {
+    "msgid": "PLUCKED!",
+    "ru": "PLUCKED!"
+  },
+  {
+    "msgid": "PORTA MODE",
+    "ru": "РЕЖИМ PORTA"
+  },
+  {
+    "msgid": "PORTAMENTO",
+    "ru": "PORTAMENTO"
+  },
+  {
+    "msgid": "POST FILTER",
+    "ru": "ПОСТ-ФИЛЬТР"
+  },
+  {
+    "msgid": "POST GAIN",
+    "ru": "ПОСТ-УСИЛЕНИЕ"
+  },
+  {
+    "msgid": "PPM style meter",
+    "ru": "Индикатор в стиле PPM"
+  },
+  {
+    "msgid": "PRE DELAY",
+    "ru": "PRE DELAY"
+  },
+  {
+    "msgid": "PRE FEEDBK",
+    "ru": "PRE FEEDBK"
+  },
+  {
+    "msgid": "PRECISION",
+    "ru": "ТОЧНОСТЬ"
+  },
+  {
+    "msgid": "PREDELAY",
+    "ru": "PREDELAY"
+  },
+  {
+    "msgid": "PREDELAY FB",
+    "ru": "PREDELAY FB"
+  },
+  {
+    "msgid": "PRESERVE",
+    "ru": "СОХРАНЯТЬ"
+  },
+  {
+    "msgid": "PRESET",
+    "ru": "ПРЕСЕТ"
+  }
+]

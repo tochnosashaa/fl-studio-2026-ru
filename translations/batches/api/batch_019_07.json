@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Get launchmap items length",
+    "ru": "Получить длину элементов launchmap"
+  },
+  {
+    "msgid": "Get launchmap pages length",
+    "ru": "Получить длину страниц launchmap"
+  },
+  {
+    "msgid": "Get linked control info back or -1 if not linked",
+    "ru": "Вернуть информацию о связанном управлении или -1, если не связано"
+  },
+  {
+    "msgid": "Get live block color",
+    "ru": "Получить цвет live-блока"
+  },
+  {
+    "msgid": "Get live block status",
+    "ru": "Получить статус live-блока"
+  },
+  {
+    "msgid": "Get live block status simple",
+    "ru": "Получить упрощенный статус live-блока"
+  },
+  {
+    "msgid": "Get live block status simplest",
+    "ru": "Получить простейший статус live-блока"
+  },
+  {
+    "msgid": "Get live loop mode",
+    "ru": "Получить режим live-петли"
+  },
+  {
+    "msgid": "Get live pos snap",
+    "ru": "Получить live-привязку позиции"
+  },
+  {
+    "msgid": "Get live status",
+    "ru": "Получить live-статус"
+  },
+  {
+    "msgid": "Get live trig snap",
+    "ru": "Получить live-привязку триггера"
+  },
+  {
+    "msgid": "Get live trigger mode",
+    "ru": "Получить режим live-триггера"
+  },
+  {
+    "msgid": "Get loop mode",
+    "ru": "Получить режим петли"
+  },
+  {
+    "msgid": "Get marker name",
+    "ru": "Получить имя маркера"
+  },
+  {
+    "msgid": "Get max pattern id",
+    "ru": "Получить макс. ID паттерна"
+  },
+  {
+    "msgid": "Get normalized song position",
+    "ru": "Получить нормализованную позицию песни"
+  },
+  {
+    "msgid": "Get normalized value of linked control back or -1 if not linked",
+    "ru": "Вернуть нормализованное значение связанного управления или -1, если не связано"
+  },
+  {
+    "msgid": "Get online assistance by registering your box now",
+    "ru": "Получите онлайн-помощь, зарегистрировав свою версию сейчас"
+  },
+  {
+    "msgid": "Get pattern color",
+    "ru": "Получить цвет паттерна"
+  },
+  {
+    "msgid": "Get pattern length",
+    "ru": "Получить длину паттерна"
+  },
+  {
+    "msgid": "Get pattern name",
+    "ru": "Получить имя паттерна"
+  },
+  {
+    "msgid": "Get pattern selected state",
+    "ru": "Получить состояние выбора паттерна"
+  }
+]

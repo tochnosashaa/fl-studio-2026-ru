@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "1/8 beat",
+    "ru": "1/8 доли"
+  },
+  {
+    "msgid": "1/8 dotted",
+    "ru": "1/8 пунктирная"
+  },
+  {
+    "msgid": "1/8 loop",
+    "ru": "1/8 петля"
+  },
+  {
+    "msgid": "1/8 quint.",
+    "ru": "1/8 квинтоль"
+  },
+  {
+    "msgid": "1/8 triplet",
+    "ru": "1/8 триоль"
+  },
+  {
+    "msgid": "10 minutes",
+    "ru": "10 &минут"
+  },
+  {
+    "msgid": "100 pages for your project notes.",
+    "ru": "100 страниц для заметок к проекту."
+  },
+  {
+    "msgid": "100 to 200",
+    "ru": "от 100 до 200"
+  },
+  {
+    "msgid": "1000 to 5000",
+    "ru": "1000 to 5000"
+  },
+  {
+    "msgid": "100MB (default)",
+    "ru": "100MB (по умолчанию)"
+  },
+  {
+    "msgid": "1024 bands",
+    "ru": "1024 полосы"
+  },
+  {
+    "msgid": "1024px",
+    "ru": "1024px"
+  },
+  {
+    "msgid": "10px",
+    "ru": "10px"
+  },
+  {
+    "msgid": "128 bands",
+    "ru": "128 полос"
+  },
+  {
+    "msgid": "128 steps",
+    "ru": "128 шагов"
+  },
+  {
+    "msgid": "128-point sinc",
+    "ru": "128-точечный sinc"
+  },
+  {
+    "msgid": "128px",
+    "ru": "128px"
+  },
+  {
+    "msgid": "12dB",
+    "ru": "12dB"
+  },
+  {
+    "msgid": "12dB band pass",
+    "ru": "12dB полосовой фильтр"
+  },
+  {
+    "msgid": "12dB band stop",
+    "ru": "12dB режекторный фильтр"
+  },
+  {
+    "msgid": "12dB high pass",
+    "ru": "12dB ФВЧ"
+  },
+  {
+    "msgid": "12dB low pass",
+    "ru": "12dB ФНЧ"
+  }
+]

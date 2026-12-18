@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "&Pitch bend wheel",
+    "ru": "&Колесо Pitch bend"
+  },
+  {
+    "msgid": "&Pitch-correct sample",
+    "ru": "&Коррекция высоты сэмпла"
+  },
+  {
+    "msgid": "&Plain",
+    "ru": "&Простой"
+  },
+  {
+    "msgid": "&Plugin delay compensation",
+    "ru": "&Компенсация задержки плагинов (&P)"
+  },
+  {
+    "msgid": "&Prepare for performance mode",
+    "ru": "&Подготовить к Performance mode (&P)"
+  },
+  {
+    "msgid": "&Presets",
+    "ru": "&Пресеты (&P)"
+  },
+  {
+    "msgid": "&Preview",
+    "ru": "&Предпросмотр (&P)"
+  },
+  {
+    "msgid": "&Preview notes during playback",
+    "ru": "&Предпросмотр нот при воспроизведении (&P)"
+  },
+  {
+    "msgid": "&Project general settings",
+    "ru": "&Общие настройки проекта (&P)"
+  },
+  {
+    "msgid": "&Project info",
+    "ru": "&Информация о проекте (&P)"
+  },
+  {
+    "msgid": "&Quantize song jumps",
+    "ru": "&Квантизация переходов песни (&Q)"
+  },
+  {
+    "msgid": "&Quick render as audio clip",
+    "ru": "&Быстрый рендер как аудиоклип (&Q)"
+  },
+  {
+    "msgid": "&Random",
+    "ru": "&Случайно (&R)"
+  },
+  {
+    "msgid": "&Randomize",
+    "ru": "&Рандомизация... (&R)"
+  },
+  {
+    "msgid": "&Realign",
+    "ru": "&Выровнять (&R)"
+  },
+  {
+    "msgid": "&Recording starts playback",
+    "ru": "&Запись запускает воспроизведение (&R)"
+  },
+  {
+    "msgid": "&Refresh news",
+    "ru": "&Обновить новости (&R)"
+  },
+  {
+    "msgid": "&Regenerate",
+    "ru": "&Регенерировать (&R)"
+  },
+  {
+    "msgid": "&Regions",
+    "ru": "&Регионы (&R)"
+  },
+  {
+    "msgid": "&Reload",
+    "ru": "&Перезагрузить (&R)"
+  },
+  {
+    "msgid": "&Reload Project",
+    "ru": "&Перезагрузить проект (&R)"
+  },
+  {
+    "msgid": "&Remote control",
+    "ru": "&Дистанционное управление (&R)"
+  }
+]

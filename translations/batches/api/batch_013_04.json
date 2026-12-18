@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Declipper|The declipper needs to be downloaded before it can be used.\nDownload it now?",
+    "ru": "Declipper|Сначала необходимо скачать Declipper, чтобы использовать его.\nСкачать сейчас?"
+  },
+  {
+    "msgid": "Declipper|This feature needs to be downloaded before it can be used.",
+    "ru": "Declipper|Эту функцию необходимо сначала скачать, чтобы использовать её."
+  },
+  {
+    "msgid": "Declipper|This feature requires the latest version of declipper module. Please try \"Repair optional features\" in FL Studio File settings, troubleshooting section.",
+    "ru": "Declipper|Для этой функции требуется последняя версия модуля declipper. Пожалуйста, попробуйте функцию \"Repair optional features\" в настройках FL Studio File, в разделе troubleshooting."
+  },
+  {
+    "msgid": "Declipping, please wait...",
+    "ru": "Устранение клиппинга, пожалуйста, подождите..."
+  },
+  {
+    "msgid": "Declipping...",
+    "ru": "Устранение клиппинга..."
+  },
+  {
+    "msgid": "Decoding",
+    "ru": "Декодирование"
+  },
+  {
+    "msgid": "Decrement %d",
+    "ru": "Уменьшение на %d"
+  },
+  {
+    "msgid": "Deep",
+    "ru": "Deep"
+  },
+  {
+    "msgid": "Deep chorus",
+    "ru": "Deep chorus"
+  },
+  {
+    "msgid": "Deeper",
+    "ru": "Deeper"
+  },
+  {
+    "msgid": "Deezer",
+    "ru": "Deezer"
+  },
+  {
+    "msgid": "Default (macOS)",
+    "ru": "По умолчанию (macOS)"
+  },
+  {
+    "msgid": "Default / none",
+    "ru": "По умолчанию / нет"
+  },
+  {
+    "msgid": "Default Kick",
+    "ru": "Kick по умолчанию"
+  },
+  {
+    "msgid": "Default audio device",
+    "ru": "Аудиоустройство по умолчанию"
+  },
+  {
+    "msgid": "Default bus",
+    "ru": "Шина по умолчанию"
+  },
+  {
+    "msgid": "Default child voice",
+    "ru": "Детский голос по умолчанию"
+  },
+  {
+    "msgid": "Default color",
+    "ru": "Цвет по умолчанию"
+  },
+  {
+    "msgid": "Default editor",
+    "ru": "Редактор по умолчанию"
+  },
+  {
+    "msgid": "Default fast 12dB low pass",
+    "ru": "Быстрый ФНЧ 12 дБ по умолчанию"
+  },
+  {
+    "msgid": "Default female voice",
+    "ru": "Женский голос по умолчанию"
+  },
+  {
+    "msgid": "Default increment",
+    "ru": "Инкремент по умолчанию"
+  }
+]

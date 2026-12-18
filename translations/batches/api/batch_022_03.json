@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Interal size of the FFT, higher gives increased accuracy at the expense of latency",
+    "ru": "Внутренний размер FFT, чем выше значение, тем выше точность ценой задержки"
+  },
+  {
+    "msgid": "Internal",
+    "ru": "Внутренний"
+  },
+  {
+    "msgid": "Internal BPM: %s",
+    "ru": "Внутренний BPM: %s"
+  },
+  {
+    "msgid": "Internal FFT precision",
+    "ru": "Внутренняя точность FFT"
+  },
+  {
+    "msgid": "Internal controller",
+    "ru": "Внутренний контроллер"
+  },
+  {
+    "msgid": "Internal controllers",
+    "ru": "Внутренние контроллеры"
+  },
+  {
+    "msgid": "Interpolate",
+    "ru": "Интерполировать"
+  },
+  {
+    "msgid": "Interpolate (white + black)",
+    "ru": "Интерполировать (белый + черный)"
+  },
+  {
+    "msgid": "Interpolate (white only)",
+    "ru": "Интерполировать (только белый)"
+  },
+  {
+    "msgid": "Interpolate 1 to 8",
+    "ru": "Интерполировать с 1 по 8"
+  },
+  {
+    "msgid": "Interpolate between banks 1 and 8",
+    "ru": "Интерполировать между банками 1 и 8"
+  },
+  {
+    "msgid": "Interpreter",
+    "ru": "Интерпретатор"
+  },
+  {
+    "msgid": "Interval",
+    "ru": "Интервал"
+  },
+  {
+    "msgid": "Into &Edison audio editor/recorder",
+    "ru": "В аудиоредактор/рекордер &Edison"
+  },
+  {
+    "msgid": "Into &playlist as an audio clip",
+    "ru": "В &плейлист как аудиоклип"
+  },
+  {
+    "msgid": "Into workspace",
+    "ru": "В рабочую область"
+  },
+  {
+    "msgid": "Inv Saw",
+    "ru": "Инв. пила"
+  },
+  {
+    "msgid": "Inv. stereo",
+    "ru": "Инв. стерео"
+  },
+  {
+    "msgid": "Invalid",
+    "ru": "Недействительно"
+  },
+  {
+    "msgid": "Invalid Edition",
+    "ru": "Недействительное издание"
+  },
+  {
+    "msgid": "Invalid channel|The channel %s is already used by another instrument track in this arrangement.",
+    "ru": "Недействительный канал|Канал %s уже используется другой дорожкой инструмента в этом аранжировке."
+  },
+  {
+    "msgid": "Invalid channel|This channel has its mixer track either initialized, automated or remote controlled. It can't be used as an Instrument track.",
+    "ru": "Недействительный канал|Дорожка микшера этого канала уже инициализирована, автоматизирована или управляется удаленно. Она не может быть использована как дорожка инструмента."
+  }
+]

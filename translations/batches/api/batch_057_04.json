@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Previously used colors",
+    "ru": "|Ранее использованные цвета"
+  },
+  {
+    "msgid": "|Prism add / multiply mode",
+    "ru": "|Режим Prism add / multiply"
+  },
+  {
+    "msgid": "|Process / leave first echo",
+    "ru": "|Обрабатывать / оставлять первое эхо"
+  },
+  {
+    "msgid": "|Process a buffer ahead",
+    "ru": "|Обрабатывать буфер заранее"
+  },
+  {
+    "msgid": "|Process directly in driver's buffer switch",
+    "ru": "|Обрабатывать напрямую в переключении буфера драйвера"
+  },
+  {
+    "msgid": "|Process inputs and outputs marked as inactive",
+    "ru": "|Обрабатывать входы и выходы, отмеченные как неактивные"
+  },
+  {
+    "msgid": "|Processing quality",
+    "ru": "|Качество обработки"
+  },
+  {
+    "msgid": "|Processing settings",
+    "ru": "|Настройки обработки"
+  },
+  {
+    "msgid": "|Program index",
+    "ru": "|Индекс программы"
+  },
+  {
+    "msgid": "|Progress",
+    "ru": "|Прогресс"
+  },
+  {
+    "msgid": "|Project credits",
+    "ru": "|Авторы проекта"
+  },
+  {
+    "msgid": "|Project data size warning trigger limit",
+    "ru": "|Лимит срабатывания предупреждения о размере данных проекта"
+  },
+  {
+    "msgid": "|Pulses (ticks) per quarter",
+    "ru": "|Импульсов (тиков) на четверть"
+  },
+  {
+    "msgid": "|Punches size (rounded / square)",
+    "ru": "|Размер Punch (округлый / квадратный)"
+  },
+  {
+    "msgid": "|Purchase FL Studio, upgrades and plugins.",
+    "ru": "|Купить FL Studio, обновления и плагины."
+  },
+  {
+    "msgid": "|Purchase a license",
+    "ru": "|Купить лицензию"
+  },
+  {
+    "msgid": "|Put each take in a separate pattern",
+    "ru": "|Поместить каждый дубль в отдельный паттерн"
+  },
+  {
+    "msgid": "|Queue clip triggering mode",
+    "ru": "|Режим триггера очереди клипов"
+  },
+  {
+    "msgid": "|Quick fade in",
+    "ru": "|Быстрое нарастание"
+  },
+  {
+    "msgid": "|Quick fade out",
+    "ru": "|Быстрое затухание"
+  },
+  {
+    "msgid": "|Quick note legato",
+    "ru": "|Быстрое легато нот"
+  },
+  {
+    "msgid": "|Quick quantization using the current resolution",
+    "ru": "|Быстрая квантизация с текущим разрешением"
+  }
+]

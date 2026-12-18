@@ -1,0 +1,18 @@
+[
+  {
+    "msgid": "Beats per bar",
+    "ru": "Долей в такте"
+  },
+  {
+    "msgid": "Beats per bar (time signature numerator)",
+    "ru": "Долей в такте (числитель размера)"
+  },
+  {
+    "msgid": "Because Swing is now also applied to notes, it is possible that it will sound different in %s.",
+    "ru": "Так как Swing теперь также применяется к нотам, возможно, что в %s это будет звучать иначе."
+  },
+  {
+    "msgid": "Beep",
+    "ru": "Бип"
+  }
+]

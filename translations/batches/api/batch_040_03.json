@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "The mastered file is being saved",
+    "ru": "Сохранение мастер-файла"
+  },
+  {
+    "msgid": "The mastered file was saved to",
+    "ru": "Мастер-файл был сохранён в"
+  },
+  {
+    "msgid": "The mastered files are being saved",
+    "ru": "Сохранение мастер-файлов"
+  },
+  {
+    "msgid": "The mastered files were saved to",
+    "ru": "Мастер-файлы были сохранены в"
+  },
+  {
+    "msgid": "The new project folder could not be created.",
+    "ru": "Не удалось создать папку нового проекта."
+  },
+  {
+    "msgid": "The new project folder is not empty",
+    "ru": "Новая папка проекта не пуста"
+  },
+  {
+    "msgid": "The new template could not be created.",
+    "ru": "Не удалось создать новый шаблон."
+  },
+  {
+    "msgid": "The number of spectral bands available to the effects",
+    "ru": "Количество спектральных полос, доступных для эффектов"
+  },
+  {
+    "msgid": "The output file is opened in another program. Please select a different output file.",
+    "ru": "Выходной файл открыт в другой программе. Пожалуйста, выберите другой выходной файл."
+  },
+  {
+    "msgid": "The output files already exist.",
+    "ru": "Выходные файлы уже существуют."
+  },
+  {
+    "msgid": "The page selector is automatable, have fun!",
+    "ru": "Селектор страниц поддерживает автоматизацию, развлекайтесь!"
+  },
+  {
+    "msgid": "The plugin failed to initialize. You need a OpenGL 2.0 capable GPU to use the visualizer.",
+    "ru": "Не удалось инициализировать плагин. Для использования визуализатора требуется видеокарта с поддержкой OpenGL 2.0."
+  },
+  {
+    "msgid": "The plugin is disabled because of an error during processing.",
+    "ru": "Плагин отключён из-за ошибки во время обработки."
+  },
+  {
+    "msgid": "The plugin versions of %s have been installed.",
+    "ru": "Версии плагинов %s были установлены."
+  },
+  {
+    "msgid": "The plugin you want to open is of an unknown type.",
+    "ru": "Плагин, который вы хотите открыть, имеет неизвестный тип."
+  },
+  {
+    "msgid": "The plugin |%s| (%s) crashed during processing and was disabled",
+    "ru": "Плагин |%s| (%s) завершил работу с ошибкой во время обработки и был отключён"
+  },
+  {
+    "msgid": "The plugin |%s| couldn't be found or opened.",
+    "ru": "Плагин |%s| не удалось найти или открыть."
+  },
+  {
+    "msgid": "The plugin |%s| crashed when it was opened. Please make sure it was installed correctly.",
+    "ru": "Плагин |%s| аварийно завершил работу при открытии. Пожалуйста, убедитесь, что он установлен правильно."
+  },
+  {
+    "msgid": "The plugin |%s| doesn't support any of  the audio formats used by FL Studio. It can't be opened.",
+    "ru": "Плагин |%s| не поддерживает ни один из аудиоформатов, используемых FL Studio. Он не может быть открыт."
+  },
+  {
+    "msgid": "The plugin |%s| is missing. Please make sure it was installed correctly.",
+    "ru": "Плагин |%s| отсутствует. Пожалуйста, убедитесь, что он установлен правильно."
+  },
+  {
+    "msgid": "The plugin |%s| is not supported. It can't be opened.",
+    "ru": "Плагин |%s| не поддерживается. Он не может быть открыт."
+  },
+  {
+    "msgid": "The preset file \"%s\" couldn't be found.",
+    "ru": "Файл пресета \"%s\" не удалось найти."
+  }
+]

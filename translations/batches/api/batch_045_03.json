@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Your controller has been detected. Please continue.",
+    "ru": "Ваш контроллер обнаружен. Пожалуйста, продолжите."
+  },
+  {
+    "msgid": "Your license has expired",
+    "ru": "Срок действия вашей лицензии истек"
+  },
+  {
+    "msgid": "Your license should be renewed",
+    "ru": "Вашу лицензию необходимо продлить"
+  },
+  {
+    "msgid": "Your license should be updated to download this item. Click the |Update license| button and then try again.",
+    "ru": "Для загрузки этого элемента необходимо обновить лицензию. Нажмите кнопку |Обновить лицензию|, а затем попробуйте снова."
+  },
+  {
+    "msgid": "Your license was renewed",
+    "ru": "Ваша лицензия была продлена"
+  },
+  {
+    "msgid": "Your license will expire in %d days",
+    "ru": "Срок действия вашей лицензии истечет через %d дн."
+  },
+  {
+    "msgid": "Your web browser has been opened.",
+    "ru": "Ваш веб-браузер был открыт."
+  },
+  {
+    "msgid": "Z (throttle)",
+    "ru": "Z (тяга)"
+  },
+  {
+    "msgid": "Z rotation (rudder)",
+    "ru": "Z вращение (руль)"
+  },
+  {
+    "msgid": "ZGameEditor Visualizer",
+    "ru": "ZGameEditor Visualizer"
+  },
+  {
+    "msgid": "Zero-cross check all regions",
+    "ru": "Проверить пересечение нуля во всех регионах"
+  },
+  {
+    "msgid": "Zip used files...",
+    "ru": "Архивировать используемые файлы..."
+  },
+  {
+    "msgid": "ZipSFX.bin",
+    "ru": "ZipSFX.bin"
+  },
+  {
+    "msgid": "Zipping files",
+    "ru": "Архивация файлов"
+  },
+  {
+    "msgid": "Zone",
+    "ru": "Зона"
+  },
+  {
+    "msgid": "Zone %.*d: %s",
+    "ru": "Зона %.*d: %s"
+  },
+  {
+    "msgid": "Zone %d",
+    "ru": "Зона %d"
+  },
+  {
+    "msgid": "Zone 1",
+    "ru": "Зона 1"
+  },
+  {
+    "msgid": "Zone Env 1",
+    "ru": "Огибающая зоны 1"
+  },
+  {
+    "msgid": "Zone Env 2",
+    "ru": "Огибающая зоны 2"
+  },
+  {
+    "msgid": "Zone Lfo 1",
+    "ru": "LFO зоны 1"
+  },
+  {
+    "msgid": "Zone Lfo 2",
+    "ru": "LFO зоны 2"
+  }
+]

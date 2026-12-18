@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "C-1 .. G9 (mid C4)",
+    "ru": "C-1 .. G9 (средняя C4)"
+  },
+  {
+    "msgid": "C-2 .. G8 (mid C3)",
+    "ru": "C-2 .. G8 (средняя C3)"
+  },
+  {
+    "msgid": "C0 .. G10 (mid C5)",
+    "ru": "C0 .. G10 (средняя C5)"
+  },
+  {
+    "msgid": "C:\\Program Files (x86)\\Image-Line\\Shared\\",
+    "ru": "C:\\Program Files (x86)\\Image-Line\\Shared\\"
+  },
+  {
+    "msgid": "CD index",
+    "ru": "Индекс CD"
+  },
+  {
+    "msgid": "CD track",
+    "ru": "Трек CD"
+  },
+  {
+    "msgid": "CEILING",
+    "ru": "ПОТОЛОК"
+  },
+  {
+    "msgid": "CENTER",
+    "ru": "ЦЕНТР"
+  },
+  {
+    "msgid": "CHANNEL",
+    "ru": "КАНАЛ"
+  },
+  {
+    "msgid": "CHANNEL MODE",
+    "ru": "РЕЖИМ КАНАЛА"
+  },
+  {
+    "msgid": "CHARACTER",
+    "ru": "ХАРАКТЕР"
+  },
+  {
+    "msgid": "CHORUS",
+    "ru": "ХОРУС"
+  },
+  {
+    "msgid": "CHROMA LINK",
+    "ru": "CHROMA LINK"
+  },
+  {
+    "msgid": "CLICK TO LOAD SAMPLE",
+    "ru": "НАЖМИТЕ, ЧТОБЫ ЗАГРУЗИТЬ СЭМПЛ"
+  },
+  {
+    "msgid": "CLIPPER",
+    "ru": "CLIPPER"
+  },
+  {
+    "msgid": "COARSE",
+    "ru": "ГРУБО"
+  },
+  {
+    "msgid": "CODE / GRAPHICS :",
+    "ru": "КОД / ГРАФИКА :"
+  },
+  {
+    "msgid": "COLOR FREQ",
+    "ru": "ЧАСТОТА ЦВЕТА"
+  },
+  {
+    "msgid": "COLOR GAIN",
+    "ru": "УСИЛЕНИЕ ЦВЕТА"
+  },
+  {
+    "msgid": "COLOR MODE",
+    "ru": "РЕЖИМ ЦВЕТА"
+  },
+  {
+    "msgid": "COMPARE",
+    "ru": "СРАВНИТЬ"
+  },
+  {
+    "msgid": "COMPRESSION",
+    "ru": "КОМПРЕССИЯ"
+  }
+]

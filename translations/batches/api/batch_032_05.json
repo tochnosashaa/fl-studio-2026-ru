@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Redeem code",
+    "ru": "Активировать код"
+  },
+  {
+    "msgid": "Redeem code...",
+    "ru": "Активировать код..."
+  },
+  {
+    "msgid": "Redirect this layer to a buffer that can be used as image source in other layers",
+    "ru": "Перенаправить этот слой в буфер, который можно использовать как источник изображения в других слоях"
+  },
+  {
+    "msgid": "Redo",
+    "ru": "Повтор"
+  },
+  {
+    "msgid": "Redone",
+    "ru": "Повторено"
+  },
+  {
+    "msgid": "Reducer Bits",
+    "ru": "Reducer Bits"
+  },
+  {
+    "msgid": "Reducer Mix",
+    "ru": "Reducer Mix"
+  },
+  {
+    "msgid": "Reducing PPQ will move notes, automation and samples that are not aligned to the new grid. Are you sure to want to proceed ? This change can't be undone",
+    "ru": "Уменьшение PPQ приведет к перемещению нот, автоматизации и сэмплов, которые не выровнены по новой сетке. Вы уверены, что хотите продолжить? Это действие нельзя отменить"
+  },
+  {
+    "msgid": "Reference",
+    "ru": "Референс"
+  },
+  {
+    "msgid": "Reference A",
+    "ru": "Референс A"
+  },
+  {
+    "msgid": "Reference B",
+    "ru": "Референс B"
+  },
+  {
+    "msgid": "References",
+    "ru": "Референсы"
+  },
+  {
+    "msgid": "Reflect",
+    "ru": "Отражение"
+  },
+  {
+    "msgid": "Reflect / bevel",
+    "ru": "Отражение / фаска"
+  },
+  {
+    "msgid": "Reflection",
+    "ru": "Рефлексия"
+  },
+  {
+    "msgid": "Reflection bottom",
+    "ru": "Рефлексия снизу"
+  },
+  {
+    "msgid": "Reflection top",
+    "ru": "Рефлексия сверху"
+  },
+  {
+    "msgid": "Refresh",
+    "ru": "Обновить"
+  },
+  {
+    "msgid": "Refresh device list",
+    "ru": "Обновить список устройств"
+  },
+  {
+    "msgid": "Refresh list",
+    "ru": "Обновить список"
+  },
+  {
+    "msgid": "Refresh live clips",
+    "ru": "Обновить live clips"
+  },
+  {
+    "msgid": "Refresh plugin list (fast scan)",
+    "ru": "Обновить список плагинов (быстрое сканирование)"
+  }
+]

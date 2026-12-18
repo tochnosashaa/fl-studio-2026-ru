@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Configure script",
+    "ru": "Настроить скрипт"
+  },
+  {
+    "msgid": "Confirm",
+    "ru": "Подтвердить"
+  },
+  {
+    "msgid": "Confirmation",
+    "ru": "Подтверждение"
+  },
+  {
+    "msgid": "Confirm|",
+    "ru": "Подтвердить|"
+  },
+  {
+    "msgid": "Confirm|%d ",
+    "ru": "Подтвердить|%d "
+  },
+  {
+    "msgid": "Confirm|%s audio clip channels will be set to %s mode. Some channels may need manual time adjustment (no undo).",
+    "ru": "Подтвердить|%s аудиоклипов будут переведены в режим %s. Для некоторых каналов может потребоваться ручная корректировка времени (отмена невозможна)."
+  },
+  {
+    "msgid": "Confirm|%s audio clips will be set to %s mode. Some clips may need manual time adjustment (no undo).",
+    "ru": "Подтвердить|%s аудиоклипов будут переведены в режим %s. Для некоторых клипов может потребоваться ручная корректировка времени (отмена невозможна)."
+  },
+  {
+    "msgid": "Confirm|All audio clips will be set to %s mode. Some clips may need manual time adjustment (no undo).",
+    "ru": "Подтвердить|Все аудиоклипы будут переведены в режим %s. Для некоторых клипов может потребоваться ручная корректировка времени (отмена невозможна)."
+  },
+  {
+    "msgid": "Confirm|All of the channels are about to be turned into MIDI Out channels in order to allow output to a MIDI file (no undo).",
+    "ru": "Подтвердить|Все каналы будут преобразованы в каналы MIDI Out для возможности вывода в MIDI-файл (отмена невозможна)."
+  },
+  {
+    "msgid": "Confirm|Are you sure you want to delete ",
+    "ru": "Подтвердить|Вы уверены, что хотите удалить "
+  },
+  {
+    "msgid": "Confirm|Are you sure you want to delete ?",
+    "ru": "Подтвердить|Вы уверены, что хотите удалить?"
+  },
+  {
+    "msgid": "Confirm|Are you sure you want to delete your preset |%s|?",
+    "ru": "Подтвердить|Вы уверены, что хотите удалить свой пресет |%s|?"
+  },
+  {
+    "msgid": "Confirm|Are you sure you want to delete |%s|?",
+    "ru": "Подтвердить|Вы уверены, что хотите удалить |%s|?"
+  },
+  {
+    "msgid": "Confirm|Are you sure you want to reset the entire undo history ?",
+    "ru": "Подтвердить|Вы уверены, что хотите сбросить всю историю отмены?"
+  },
+  {
+    "msgid": "Confirm|No channel is selected. This layer will then be linked to nothing.",
+    "ru": "Подтвердить|Канал не выбран. В этом случае слой не будет ни к чему привязан."
+  },
+  {
+    "msgid": "Confirm|Program nr. %d (%s) will be cleared first. Are you sure?",
+    "ru": "Подтвердить|Сначала будет очищен номер программы %d (%s). Вы уверены?"
+  },
+  {
+    "msgid": "Confirm|Save changes to |%s|?",
+    "ru": "Подтвердить|Сохранить изменения в |%s|?"
+  },
+  {
+    "msgid": "Confirm|The current MIDI remote control mapping",
+    "ru": "Подтвердить|Текущее MIDI-назначение дистанционного управления"
+  },
+  {
+    "msgid": "Confirm|The current arrangement %s will be deleted.",
+    "ru": "Подтвердить|Текущая аранжировка %s будет удалена."
+  },
+  {
+    "msgid": "Confirm|The current preset: %s will be deleted (no undo).",
+    "ru": "Подтвердить|Текущий пресет: %s будет удален (отмена невозможна)."
+  },
+  {
+    "msgid": "Confirm|The project will be tweaked for best results",
+    "ru": "Подтвердить|Проект будет оптимизирован для достижения наилучших результатов"
+  },
+  {
+    "msgid": "Confirm|The selected channel is about to be deleted",
+    "ru": "Подтвердить|Выбранный канал будет удален"
+  }
+]

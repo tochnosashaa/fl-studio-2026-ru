@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Right offset: %s Volt(s)",
+    "ru": "Правый офсет: %s В"
+  },
+  {
+    "msgid": "Right scale, main out",
+    "ru": "Правая гамма, main out"
+  },
+  {
+    "msgid": "Right scale, out 2",
+    "ru": "Правая гамма, out 2"
+  },
+  {
+    "msgid": "Right scale, out 3",
+    "ru": "Правая гамма, out 3"
+  },
+  {
+    "msgid": "Right scale, out 4",
+    "ru": "Правая гамма, out 4"
+  },
+  {
+    "msgid": "Right scale: %s",
+    "ru": "Правая гамма: %s"
+  },
+  {
+    "msgid": "Right voltage",
+    "ru": "Правое напряжение"
+  },
+  {
+    "msgid": "Right-click the record button to display the |recording filter|.",
+    "ru": "Нажмите правой кнопкой мыши на кнопку записи, чтобы отобразить |фильтр записи|."
+  },
+  {
+    "msgid": "Ring Mode Mix",
+    "ru": "Ring Mode Mix"
+  },
+  {
+    "msgid": "Ring Mode Rate",
+    "ru": "Ring Mode Rate"
+  },
+  {
+    "msgid": "Rise",
+    "ru": "Rise"
+  },
+  {
+    "msgid": "Rnd",
+    "ru": "Rnd"
+  },
+  {
+    "msgid": "Robotoid",
+    "ru": "Robotoid"
+  },
+  {
+    "msgid": "Roll",
+    "ru": "Roll"
+  },
+  {
+    "msgid": "Room",
+    "ru": "Room"
+  },
+  {
+    "msgid": "Room Size",
+    "ru": "Размер Room"
+  },
+  {
+    "msgid": "RoomSingle",
+    "ru": "RoomSingle"
+  },
+  {
+    "msgid": "Root",
+    "ru": "Root"
+  },
+  {
+    "msgid": "Root key",
+    "ru": "Основная тональность"
+  },
+  {
+    "msgid": "Root note",
+    "ru": "Основная нота"
+  },
+  {
+    "msgid": "Root note color",
+    "ru": "Цвет основной ноты"
+  },
+  {
+    "msgid": "Root note: %s",
+    "ru": "Основная нота: %s"
+  }
+]

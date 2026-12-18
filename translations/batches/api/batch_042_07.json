@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Up keyboard key",
+    "ru": "Клавиша &вверх на клавиатуре"
+  },
+  {
+    "msgid": "Update MIDI scripts",
+    "ru": "Обновить MIDI скрипты"
+  },
+  {
+    "msgid": "Update for language: %s has been downloaded",
+    "ru": "Обновление языка: %s загружено"
+  },
+  {
+    "msgid": "Update for theme: %s has been downloaded",
+    "ru": "Обновление темы: %s загружено"
+  },
+  {
+    "msgid": "Update graph editor",
+    "ru": "Обновить графический редактор"
+  },
+  {
+    "msgid": "Update launchmap page",
+    "ru": "Обновить страницу launchmap"
+  },
+  {
+    "msgid": "Update license",
+    "ru": "Обновить лицензию"
+  },
+  {
+    "msgid": "Update on close",
+    "ru": "Обновлять при закрытии"
+  },
+  {
+    "msgid": "Update registration",
+    "ru": "Обновить регистрацию"
+  },
+  {
+    "msgid": "Update the MIDI device list when devices have been added or removed",
+    "ru": "Обновлять список MIDI устройств при добавлении или удалении устройств"
+  },
+  {
+    "msgid": "Update when hidden",
+    "ru": "Обновлять при скрытии"
+  },
+  {
+    "msgid": "Update your expired license",
+    "ru": "Обновить просроченную лицензию"
+  },
+  {
+    "msgid": "Update your license",
+    "ru": "Обновить вашу лицензию"
+  },
+  {
+    "msgid": "Update your license before it expires",
+    "ru": "Обновите лицензию до истечения срока действия"
+  },
+  {
+    "msgid": "Updates",
+    "ru": "Обновления"
+  },
+  {
+    "msgid": "Updates and privacy",
+    "ru": "Обновления и конфиденциальность"
+  },
+  {
+    "msgid": "Update|",
+    "ru": "Обновить|"
+  },
+  {
+    "msgid": "Update|You bought this pack in the store. Please install this version to use the pack?",
+    "ru": "Обновить|Вы купили этот пак в магазине. Пожалуйста, установите эту версию, чтобы использовать пак?"
+  },
+  {
+    "msgid": "Update|You need to download this pack to use it.",
+    "ru": "Обновить|Вам нужно скачать этот пак, чтобы использовать его."
+  },
+  {
+    "msgid": "Updating sample pool...",
+    "ru": "Обновление пула сэмплов..."
+  },
+  {
+    "msgid": "Upgrade",
+    "ru": "Upgrade"
+  },
+  {
+    "msgid": "Upgrade Fire to Producer Edition",
+    "ru": "Upgrade с Fire до Producer Edition"
+  }
+]

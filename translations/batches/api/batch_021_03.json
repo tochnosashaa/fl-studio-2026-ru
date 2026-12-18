@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Hours",
+    "ru": "Часы"
+  },
+  {
+    "msgid": "Hours:Minutes:Seconds:Ms",
+    "ru": "Часы:Минуты:Секунды:мс"
+  },
+  {
+    "msgid": "Hue",
+    "ru": "Тон"
+  },
+  {
+    "msgid": "Huge waste of CPU",
+    "ru": "Огромный расход CPU"
+  },
+  {
+    "msgid": "Huge!",
+    "ru": "Огромный!"
+  },
+  {
+    "msgid": "Humanize",
+    "ru": "Humanize"
+  },
+  {
+    "msgid": "Hungarian minor",
+    "ru": "Венгерский минор"
+  },
+  {
+    "msgid": "Hybrid",
+    "ru": "Гибрид"
+  },
+  {
+    "msgid": "Hybrid low pass",
+    "ru": "Гибридный ФНЧ"
+  },
+  {
+    "msgid": "Hybridize",
+    "ru": "Гибридизировать"
+  },
+  {
+    "msgid": "Hyper Chorus",
+    "ru": "Hyper Chorus"
+  },
+  {
+    "msgid": "Hz scale (bipolar)",
+    "ru": "Шкала Hz (биполярная)"
+  },
+  {
+    "msgid": "I Fixed it, Try Again",
+    "ru": "Я это исправил, попробуйте снова"
+  },
+  {
+    "msgid": "I agree to Terms of Use",
+    "ru": "Я согласен с Условиями использования"
+  },
+  {
+    "msgid": "I agree to the Image-Line",
+    "ru": "Я согласен с Image-Line"
+  },
+  {
+    "msgid": "I have a license",
+    "ru": "У меня есть лицензия"
+  },
+  {
+    "msgid": "I'm in",
+    "ru": "Я в деле"
+  },
+  {
+    "msgid": "IGNORE",
+    "ru": "ИГНОРИРОВАТЬ"
+  },
+  {
+    "msgid": "IGNORE TRANSIENTS",
+    "ru": "ИГНОРИРОВАТЬ ТРАНЗИЕНТЫ"
+  },
+  {
+    "msgid": "II PAUSED",
+    "ru": "II ПАУЗА"
+  },
+  {
+    "msgid": "ILGlyphs",
+    "ru": "ILGlyphs"
+  },
+  {
+    "msgid": "IMAGE SRC",
+    "ru": "IMAGE SRC"
+  }
+]

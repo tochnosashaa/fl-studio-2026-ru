@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Warning|Some of the plugins used in this project are |trial| versions.",
+    "ru": "Предупреждение|Некоторые плагины, используемые в этом проекте, являются |trial| версиями."
+  },
+  {
+    "msgid": "Warning|Some of the plugins used in this project are |trial| versions. They will now be |locked| in this project. You can unlock plugins by buying them.",
+    "ru": "Предупреждение|Некоторые плагины, используемые в этом проекте, являются |trial| версиями. Теперь они будут |заблокированы| в этом проекте. Вы можете разблокировать плагины, купив их."
+  },
+  {
+    "msgid": "Warning|Splitting only makes sense if the pattern contains at least two channels that have data.",
+    "ru": "Предупреждение|Разделение имеет смысл только в том случае, если паттерн содержит как минимум два канала с данными."
+  },
+  {
+    "msgid": "Warning|The current pattern isn't empty. Do you want the score log to be merged, or to replace the current content ?",
+    "ru": "Предупреждение|Текущий паттерн не пуст. Вы хотите объединить журнал нот с текущим содержимым или заменить его?"
+  },
+  {
+    "msgid": "Warning|The delay introduced by the current mixer track is |higher| than the delay introduced by the source mixer track.",
+    "ru": "Предупреждение|Задержка, вносимая текущей дорожкой микшера, |выше|, чем задержка, вносимая исходной дорожкой микшера."
+  },
+  {
+    "msgid": "Warning|The impulse should be triggered in another instance, placed before the effect to record the impulse response from.",
+    "ru": "Предупреждение|Импульс должен быть запущен в другом экземпляре, размещенном перед эффектом, для записи импульсного отклика."
+  },
+  {
+    "msgid": "Warning|The input of a mixer track can't be changed while recording.\n\nPlease stop playback and try again.",
+    "ru": "Предупреждение|Вход дорожки микшера нельзя изменить во время записи.\n\nПожалуйста, остановите воспроизведение и попробуйте снова."
+  },
+  {
+    "msgid": "Warning|The needed sample rate (%d Hz) couldn't be set or is not supported by the ASIO driver.",
+    "ru": "Предупреждение|Не удалось установить требуемую частоту дискретизации (%d Hz) или она не поддерживается драйвером ASIO."
+  },
+  {
+    "msgid": "Warning|The plugin is a limited |trial| version and will not load these settings until you buy it.",
+    "ru": "Предупреждение|Плагин является ограниченной |trial| версией и не загрузит эти настройки, пока вы его не купите."
+  },
+  {
+    "msgid": "Warning|The required sample rate (%d Hz) couldn't be set for input by the CoreAudio driver. Input disabled.",
+    "ru": "Предупреждение|Драйвер CoreAudio не смог установить требуемую частоту дискретизации (%d Hz) для входа. Вход отключен."
+  },
+  {
+    "msgid": "Warning|The required sample rate (%d Hz) couldn't be set for output by the CoreAudio driver.",
+    "ru": "Предупреждение|Драйвер CoreAudio не смог установить требуемую частоту дискретизации (%d Hz) для выхода."
+  },
+  {
+    "msgid": "Warning|The required sample rate (%d Hz) is not supported by the CoreAudio output. Please try another sample rate. Closest supported rate by the device is %d Hz.",
+    "ru": "Предупреждение|Выход CoreAudio не поддерживает требуемую частоту дискретизации (%d Hz). Пожалуйста, попробуйте другую частоту. Ближайшая поддерживаемая устройством частота — %d Hz."
+  },
+  {
+    "msgid": "Warning|The sample needs tempo information for the claw machine tool to work.",
+    "ru": "Предупреждение|Для работы инструмента claw machine сэмплу нужна информация о темпе."
+  },
+  {
+    "msgid": "Warning|The score log is empty.",
+    "ru": "Предупреждение|Журнал нот пуст."
+  },
+  {
+    "msgid": "Warning|The selected part seems a bit long. Are you sure it is only noise?",
+    "ru": "Предупреждение|Выбранный фрагмент кажется длинноватым. Вы уверены, что это только шум?"
+  },
+  {
+    "msgid": "Warning|The selected project file already exists.Do you want to replace it?",
+    "ru": "Предупреждение|Выбранный файл проекта уже существует. Вы хотите заменить его?"
+  },
+  {
+    "msgid": "Warning|The selected project folder is not empty.\n\nDo you want to use this folder as your project folder?",
+    "ru": "Предупреждение|Выбранная папка проекта не пуста.\n\nВы хотите использовать эту папку в качестве папки проекта?"
+  },
+  {
+    "msgid": "Warning|This %s has been created using a more recent version of %s (|%s|) than yours (|%s|), and is likely not to open correctly.",
+    "ru": "Предупреждение|Этот %s был создан с использованием более новой версии %s (|%s|), чем ваша (|%s|), и, скорее всего, не откроется корректно."
+  },
+  {
+    "msgid": "Warning|This feature is only available if you have the |Producer Edition| package or the full |DirectWave| plugin.",
+    "ru": "Предупреждение|Эта функция доступна только в пакете |Producer Edition| или при наличии полного плагина |DirectWave|."
+  },
+  {
+    "msgid": "Warning|This feature is only available in the |Fruity Edition| package or above.",
+    "ru": "Предупреждение|Эта функция доступна только в пакете |Fruity Edition| или выше."
+  },
+  {
+    "msgid": "Warning|This feature is only available in the |Producer Edition| package or above",
+    "ru": "Предупреждение|Эта функция доступна только в пакете |Producer Edition| или выше"
+  },
+  {
+    "msgid": "Warning|This feature is only available in the |Producer Edition| package.",
+    "ru": "Предупреждение|Эта функция доступна только в пакете |Producer Edition|."
+  }
+]

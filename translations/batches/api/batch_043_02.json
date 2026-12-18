@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Use main snap setting",
+    "ru": "Использовать основную настройку привязки"
+  },
+  {
+    "msgid": "Use maximum buffer size from host",
+    "ru": "Использовать максимальный размер буфера хоста"
+  },
+  {
+    "msgid": "Use memory (MiB)",
+    "ru": "Использовать память (MiB)"
+  },
+  {
+    "msgid": "Use offline help",
+    "ru": "Использовать автономную справку"
+  },
+  {
+    "msgid": "Use offline help ",
+    "ru": "Использовать автономную справку "
+  },
+  {
+    "msgid": "Use polling",
+    "ru": "Использовать опрос"
+  },
+  {
+    "msgid": "Use polyphase downsampling filter",
+    "ru": "Использовать полифазный фильтр понижения частоты дискретизации"
+  },
+  {
+    "msgid": "Use print-function in script to output text to this log",
+    "ru": "Используйте функцию print в скрипте для вывода текста в этот лог"
+  },
+  {
+    "msgid": "Use project tempo on load",
+    "ru": "Использовать темп проекта при загрузке"
+  },
+  {
+    "msgid": "Use project tempo when loading a sample",
+    "ru": "Использовать темп проекта при загрузке сэмпла"
+  },
+  {
+    "msgid": "Use riff",
+    "ru": "Использовать riff"
+  },
+  {
+    "msgid": "Use sample built-in slicing information",
+    "ru": "Использовать встроенную информацию о нарезке сэмпла"
+  },
+  {
+    "msgid": "Use tablet PC or digitizer stylus",
+    "ru": "Использовать Tablet PC или стилус дигитайзера"
+  },
+  {
+    "msgid": "Use texture compression to fit larger videos in RAM at the cost of some quality",
+    "ru": "Использовать сжатие текстур для размещения больших видео в RAM за счет некоторого снижения качества"
+  },
+  {
+    "msgid": "Use the contents of a FL Studio window as a image source",
+    "ru": "Использовать содержимое окна FL Studio как источник изображения"
+  },
+  {
+    "msgid": "Use the project name",
+    "ru": "Использовать имя проекта"
+  },
+  {
+    "msgid": "Use the same bit size as the host",
+    "ru": "Использовать тот же размер битов, что и у хоста"
+  },
+  {
+    "msgid": "Use the undo button in this tool to restore them.",
+    "ru": "Используйте кнопку отмены в этом инструменте, чтобы восстановить их."
+  },
+  {
+    "msgid": "Use this to spare CPU",
+    "ru": "Использовать для экономии CPU"
+  },
+  {
+    "msgid": "Use time offset",
+    "ru": "Использовать временное смещение"
+  },
+  {
+    "msgid": "Used to relocate items",
+    "ru": "Используется для перемещения элементов"
+  },
+  {
+    "msgid": "User",
+    "ru": "Пользователь"
+  }
+]

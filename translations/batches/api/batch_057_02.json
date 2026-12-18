@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Play from slice to end of sample",
+    "ru": "|Воспроизводить от среза до конца сэмпла"
+  },
+  {
+    "msgid": "|Play notes crossing start position",
+    "de": "|Воспроизводить ноты, пересекающие начальную позицию"
+  },
+  {
+    "msgid": "|Play partial notes in playlist clips",
+    "ru": "|Воспроизводить частичные ноты в клипах Плейлиста"
+  },
+  {
+    "msgid": "|Play sample",
+    "ru": "|Воспроизвести сэмпл"
+  },
+  {
+    "msgid": "|Playback tracking method for synchronization",
+    "ru": "|Метод отслеживания воспроизведения для синхронизации"
+  },
+  {
+    "msgid": "|Playback tracking offset",
+    "ru": "|Смещение отслеживания воспроизведения"
+  },
+  {
+    "msgid": "|Playback volume",
+    "ru": "|Громкость воспроизведения"
+  },
+  {
+    "msgid": "|Playing keyboard",
+    "ru": "|Играющая клавиатура"
+  },
+  {
+    "msgid": "|Playing step",
+    "ru": "|Играемый шаг"
+  },
+  {
+    "msgid": "|Playlist options",
+    "ru": "|Опции Плейлиста"
+  },
+  {
+    "msgid": "|Please leave on unless you have issues with the plugin",
+    "ru": "|Пожалуйста, оставляйте включенным, если нет проблем с плагином"
+  },
+  {
+    "msgid": "|Pluck replaces blur decay",
+    "ru": "|Pluck заменяет затухание Blur"
+  },
+  {
+    "msgid": "|Plucked mode",
+    "ru": "|Режим Pluck"
+  },
+  {
+    "msgid": "|Plugin editor",
+    "ru": "|Редактор плагина"
+  },
+  {
+    "msgid": "|Plugin options",
+    "ru": "|Опции плагина"
+  },
+  {
+    "msgid": "|Plugin type: effect or generator",
+    "ru": "|Тип плагина: эффект или генератор"
+  },
+  {
+    "msgid": "|Pogo effect",
+    "ru": "|Эффект Pogo"
+  },
+  {
+    "msgid": "|Poly paint",
+    "ru": "|Poly paint"
+  },
+  {
+    "msgid": "|Popups / menus GUI scaling factor",
+    "ru": "|Коэффициент масштабирования GUI всплывающих окон / меню"
+  },
+  {
+    "msgid": "|Portamento",
+    "ru": "|Portamento"
+  },
+  {
+    "msgid": "|Portamento mode",
+    "ru": "|Режим Portamento"
+  },
+  {
+    "msgid": "|Position panel",
+    "ru": "|Панель позиции"
+  }
+]

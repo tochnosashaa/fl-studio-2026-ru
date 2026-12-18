@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Add random note to selection",
+    "ru": "|Добавить случайную ноту к выделению"
+  },
+  {
+    "msgid": "|Add root note to triggered note (instead of pitch)",
+    "ru": "|Добавить корневую ноту к вызванной ноте (вместо высоты тона)"
+  },
+  {
+    "msgid": "|Add search path",
+    "ru": "|Добавить путь поиска"
+  },
+  {
+    "msgid": "|Add target links",
+    "ru": "|Добавить ссылки на цель"
+  },
+  {
+    "msgid": "|Add to cart",
+    "ru": "|Добавить в корзину"
+  },
+  {
+    "msgid": "|Add to the plugin database as a favorite plugin",
+    "ru": "|Добавить в базу данных плагинов как избранный плагин"
+  },
+  {
+    "msgid": "|Adding mode",
+    "ru": "|Режим сложения"
+  },
+  {
+    "msgid": "|Additional workaround for DWM problems on Surface Pro computers",
+    "ru": "|Дополнительное решение проблем DWM на компьютерах Surface Pro"
+  },
+  {
+    "msgid": "|Additive blending",
+    "ru": "|Аддитивное смешивание"
+  },
+  {
+    "msgid": "|Adds arpeggiation",
+    "ru": "|Добавляет арпеджирование"
+  },
+  {
+    "msgid": "|Adds groove",
+    "ru": "|Добавляет грув"
+  },
+  {
+    "msgid": "|Adjust room for inserted or deleted events",
+    "ru": "|Подстроить место для вставленных или удаленных событий"
+  },
+  {
+    "msgid": "|Adjust time information reported to a plugin",
+    "ru": "|Подстроить временную информацию, передаваемую плагину"
+  },
+  {
+    "msgid": "|Advanced groove quantization",
+    "ru": "|Продвинутая квантизация грува"
+  },
+  {
+    "msgid": "|Advanced options",
+    "ru": "|Дополнительные параметры"
+  },
+  {
+    "msgid": "|Advanced pattern-based slicing",
+    "ru": "|Продвинутая нарезка на основе паттернов"
+  },
+  {
+    "msgid": "|Advanced settings",
+    "ru": "|Расширенные настройки"
+  },
+  {
+    "msgid": "|Affected by the main pitch?",
+    "ru": "|Влияет на основной pitch?"
+  },
+  {
+    "msgid": "|Algorithm selection",
+    "ru": "|Выбор алгоритма"
+  },
+  {
+    "msgid": "|All presets from all packs",
+    "ru": "|Все пресеты из всех паков"
+  },
+  {
+    "msgid": "|Allow plugin to be multi-threaded by FL Studio",
+    "ru": "|Разрешить FL Studio использовать многопоточность для плагина"
+  },
+  {
+    "msgid": "|Allow recording of automation",
+    "ru": "|Разрешить запись автоматизации"
+  }
+]

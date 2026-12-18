@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Open all native plugins",
+    "ru": "Открыть все нативные плагины"
+  },
+  {
+    "msgid": "Open all panels",
+    "ru": "Открыть все панели"
+  },
+  {
+    "msgid": "Open all presets for all native plugins",
+    "ru": "Открыть все пресеты для всех нативных плагинов"
+  },
+  {
+    "msgid": "Open audio editor",
+    "ru": "Открыть аудиоредактор"
+  },
+  {
+    "msgid": "Open audio file",
+    "ru": "Открыть аудиофайл"
+  },
+  {
+    "msgid": "Open audio logger",
+    "ru": "Открыть аудиологгер"
+  },
+  {
+    "msgid": "Open background image",
+    "ru": "Открыть фоновое изображение"
+  },
+  {
+    "msgid": "Open detached plugins with the FL Studio window",
+    "ru": "Открыть открепленные плагины вместе с окном FL Studio"
+  },
+  {
+    "msgid": "Open event edit",
+    "ru": "Открыть редактирование события"
+  },
+  {
+    "msgid": "Open event editor",
+    "ru": "Открыть редактор событий"
+  },
+  {
+    "msgid": "Open image file",
+    "ru": "Открыть файл изображения"
+  },
+  {
+    "msgid": "Open image file...",
+    "ru": "Открыть файл изображения..."
+  },
+  {
+    "msgid": "Open in &BeatSlicer",
+    "ru": "Открыть в &BeatSlicer"
+  },
+  {
+    "msgid": "Open in &Edison",
+    "ru": "Открыть в &Edison"
+  },
+  {
+    "msgid": "Open in &project browser",
+    "ru": "Открыть в &браузере проекта"
+  },
+  {
+    "msgid": "Open in DirectWave",
+    "ru": "Открыть в DirectWave"
+  },
+  {
+    "msgid": "Open in FL Cloud",
+    "ru": "Открыть в FL Cloud"
+  },
+  {
+    "msgid": "Open in browser",
+    "ru": "Открыть в браузере"
+  },
+  {
+    "msgid": "Open in new FLEX channel",
+    "ru": "Открыть в новом канале FLEX"
+  },
+  {
+    "msgid": "Open in new Fruity Granulizer channel",
+    "ru": "Открыть в новом канале Fruity Granulizer"
+  },
+  {
+    "msgid": "Open in new Fruity Slicer channel",
+    "ru": "Открыть в новом канале Fruity Slicer"
+  },
+  {
+    "msgid": "Open in new Slicex channel",
+    "ru": "Открыть в новом канале Slicex"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Harmonic blur amount",
+    "ru": "Степень гармонического размытия"
+  },
+  {
+    "msgid": "Harmonic clipping",
+    "ru": "Гармонический клиппинг"
+  },
+  {
+    "msgid": "Harmonic clipping threshold",
+    "ru": "Порог гармонического клиппинга"
+  },
+  {
+    "msgid": "Harmonic minor",
+    "ru": "Гармонический минор"
+  },
+  {
+    "msgid": "Harmonic phase",
+    "ru": "Гармоническая фаза"
+  },
+  {
+    "msgid": "Harmonic prism",
+    "ru": "Гармоническая призма"
+  },
+  {
+    "msgid": "Harmonic protection",
+    "ru": "Гармоническая защита"
+  },
+  {
+    "msgid": "Harmonic randomness",
+    "ru": "Гармоническая случайность"
+  },
+  {
+    "msgid": "Harmonic unison pitch",
+    "ru": "Тональность гармонического унисона"
+  },
+  {
+    "msgid": "Harmonics",
+    "ru": "Гармоники"
+  },
+  {
+    "msgid": "Harmonizer",
+    "ru": "Harmonizer"
+  },
+  {
+    "msgid": "Harmonizer distribution",
+    "ru": "Распределение Harmonizer"
+  },
+  {
+    "msgid": "Harmonizer local mask",
+    "ru": "Локальная маска Harmonizer"
+  },
+  {
+    "msgid": "Harmonizer mix",
+    "ru": "Микс Harmonizer"
+  },
+  {
+    "msgid": "Harmonizer width",
+    "ru": "Ширина Harmonizer"
+  },
+  {
+    "msgid": "Harp",
+    "ru": "Арфа"
+  },
+  {
+    "msgid": "Head",
+    "ru": "Голова"
+  },
+  {
+    "msgid": "Header",
+    "ru": "Заголовок"
+  },
+  {
+    "msgid": "Headphones",
+    "ru": "Наушники"
+  },
+  {
+    "msgid": "Heating",
+    "ru": "Нагрев"
+  },
+  {
+    "msgid": "Heatmap position",
+    "ru": "Положение тепловой карты"
+  },
+  {
+    "msgid": "Held ST",
+    "ru": "Удержание ST"
+  }
+]

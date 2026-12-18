@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Replace file",
+    "ru": "Заменить файл"
+  },
+  {
+    "msgid": "Replace missing notes",
+    "ru": "Заменить отсутствующие ноты"
+  },
+  {
+    "msgid": "Replace preset",
+    "ru": "Заменить пресет"
+  },
+  {
+    "msgid": "Replace sample",
+    "ru": "Заменить сэмпл"
+  },
+  {
+    "msgid": "Replace sample(s)...",
+    "ru": "Заменить сэмпл(и)..."
+  },
+  {
+    "msgid": "Replace samples for selected channels",
+    "ru": "Заменить сэмплы для выбранных каналов"
+  },
+  {
+    "msgid": "Replace the channel's sample with a similar other sample",
+    "ru": "Заменить сэмпл канала на другой похожий сэмпл"
+  },
+  {
+    "msgid": "Replace the selected file with another file",
+    "ru": "Заменить выбранный файл другим файлом"
+  },
+  {
+    "msgid": "Replacing samples in all Loop Starter channels",
+    "ru": "Замена сэмплов во всех каналах Loop Starter"
+  },
+  {
+    "msgid": "Replacing samples in the selected Loop Starter channels",
+    "ru": "Замена сэмплов в выбранных каналах Loop Starter"
+  },
+  {
+    "msgid": "Report",
+    "ru": "Сообщить"
+  },
+  {
+    "msgid": "Report Crash",
+    "ru": "Сообщить о сбое"
+  },
+  {
+    "msgid": "Report latency",
+    "ru": "Сообщить о задержке"
+  },
+  {
+    "msgid": "Reread structure",
+    "ru": "Перечитать структуру"
+  },
+  {
+    "msgid": "Reroute channel?|The channel |%s| must be assigned to its own mixer track to be used as an instrument.",
+    "ru": "Перенаправить канал?|Канал |%s| должен быть назначен на отдельную дорожку Mixer, чтобы его можно было использовать как инструмент."
+  },
+  {
+    "msgid": "Reroute channels?|Up to %d channels need to be rerouted to be used as instrument tracks.",
+    "ru": "Перенаправить каналы?|До %d каналов нужно перенаправить, чтобы использовать их как инструментальные дорожки."
+  },
+  {
+    "msgid": "Res",
+    "ru": "Res"
+  },
+  {
+    "msgid": "Resampling quality",
+    "ru": "Качество ресемплинга"
+  },
+  {
+    "msgid": "Resampling to %dHz",
+    "ru": "Ресемплинг до %d Hz"
+  },
+  {
+    "msgid": "Resampling...",
+    "ru": "Ресемплинг..."
+  },
+  {
+    "msgid": "Resampling: %s",
+    "ru": "Ресемплинг: %s"
+  },
+  {
+    "msgid": "Resave all presets",
+    "ru": "Пересохранить все пресеты"
+  }
+]

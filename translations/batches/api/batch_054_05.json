@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|If selected, when you alter a parameter and regenerate the changes will be made incrementally",
+    "ru": "|Если выбрано, то при изменении параметра и повторной генерации изменения будут вноситься постепенно"
+  },
+  {
+    "msgid": "|If the tool is a browser",
+    "ru": "|Если инструмент является браузером"
+  },
+  {
+    "msgid": "|If the tool is an audio editor",
+    "ru": "|Если инструмент является аудиоредактором"
+  },
+  {
+    "msgid": "|If you have an restoring a file from the backup folder, please save it somewhere else.|",
+    "ru": "|Если вы восстанавливаете файл из папки резервных копий, пожалуйста, сохраните его в другом месте.|"
+  },
+  {
+    "msgid": "|If you know the length",
+    "ru": "|Если известна длина"
+  },
+  {
+    "msgid": "|If you know the tempo",
+    "ru": "|Если известен темп"
+  },
+  {
+    "msgid": "|Ignore sample links",
+    "ru": "|Игнорировать ссылки на сэмплы"
+  },
+  {
+    "msgid": "|Image options",
+    "ru": "|Параметры изображения"
+  },
+  {
+    "msgid": "|Import the riff from the preset",
+    "ru": "|Импортировать рифф из пресета"
+  },
+  {
+    "msgid": "|Imports time signatures into the piano roll",
+    "ru": "|Импортирует музыкальные размеры в Piano Roll"
+  },
+  {
+    "msgid": "|Include audio data in the exported preset file",
+    "ru": "|Включать аудиоданные в экспортируемый файл пресета"
+  },
+  {
+    "msgid": "|Increase idle rate (could make some plugins more responsive)",
+    "ru": "|Увеличить idle rate (может сделать некоторые плагины более отзывчивыми)"
+  },
+  {
+    "msgid": "|Increase to encourage chords (and extension notes) which use more out-of-scale notes",
+    "ru": "|Увеличить для поощрения аккордов (и дополнительных нот), использующих больше нот вне гаммы"
+  },
+  {
+    "msgid": "|Increases temporal resolution of all automation",
+    "ru": "|Увеличивает временное разрешение всей автоматизации"
+  },
+  {
+    "msgid": "|Info",
+    "ru": "|Инфо"
+  },
+  {
+    "msgid": "|Info / comments",
+    "ru": "|Инфо / комментарии"
+  },
+  {
+    "msgid": "|Info / settings",
+    "ru": "|Инфо / настройки"
+  },
+  {
+    "msgid": "|Initial length of chords added to the progression",
+    "ru": "|Начальная длина аккордов, добавляемых в прогрессию"
+  },
+  {
+    "msgid": "|Input / output",
+    "ru": "|Вход / выход"
+  },
+  {
+    "msgid": "|Input filter mode",
+    "ru": "|Режим фильтра входа"
+  },
+  {
+    "msgid": "|Input goes to the selected channel / track",
+    "ru": "|Вход направляется на выбранный канал / дорожку"
+  },
+  {
+    "msgid": "|Input to output mapping formula",
+    "ru": "|Формула маппинга входа на выход"
+  }
+]

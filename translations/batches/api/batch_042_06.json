@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Unlock in progress",
+    "ru": "Выполняется разблокировка"
+  },
+  {
+    "msgid": "Unlock on web",
+    "ru": "Разблокировать на сайте"
+  },
+  {
+    "msgid": "Unlock sample",
+    "ru": "Разблокировать сэмпл"
+  },
+  {
+    "msgid": "Unlock with account",
+    "ru": "Разблокировать с помощью аккаунта"
+  },
+  {
+    "msgid": "Unlock with file",
+    "ru": "Разблокировать с помощью файла"
+  },
+  {
+    "msgid": "Unlock with file...",
+    "ru": "Разблокировать с помощью файла..."
+  },
+  {
+    "msgid": "Unmute",
+    "ru": "Включить звук"
+  },
+  {
+    "msgid": "Unmute all",
+    "ru": "Включить звук всех"
+  },
+  {
+    "msgid": "Unmute all clips",
+    "ru": "Включить звук всех клипов"
+  },
+  {
+    "msgid": "Unmute selected",
+    "ru": "Включить звук выделенных"
+  },
+  {
+    "msgid": "Unmute track",
+    "ru": "Включить звук дорожки"
+  },
+  {
+    "msgid": "Unnamed parameter %d",
+    "ru": "Безымянный параметр %d"
+  },
+  {
+    "msgid": "Unrealistic tempo",
+    "ru": "Нереалистичный темп"
+  },
+  {
+    "msgid": "Unregister",
+    "ru": "Деактивировать"
+  },
+  {
+    "msgid": "Unroute tracks routed to the selected track(s)",
+    "ru": "Отменить маршрутизацию дорожек к выделенной(ым) дорожке(ам)"
+  },
+  {
+    "msgid": "Unsupported %d",
+    "ru": "Неподдерживаемый %d"
+  },
+  {
+    "msgid": "Unsupported parameter %d",
+    "ru": "Неподдерживаемый параметр %d"
+  },
+  {
+    "msgid": "Untitled project",
+    "ru": "Без названия"
+  },
+  {
+    "msgid": "Unzip used files...",
+    "ru": "Распаковать использованные файлы..."
+  },
+  {
+    "msgid": "Unzipping files",
+    "ru": "Распаковка файлов"
+  },
+  {
+    "msgid": "Unzipping: %s",
+    "ru": "Распаковка: %s"
+  },
+  {
+    "msgid": "Up",
+    "ru": "Вверх"
+  }
+]

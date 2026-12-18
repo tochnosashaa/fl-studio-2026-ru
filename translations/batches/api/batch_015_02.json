@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "EDITOR OPTIONS",
+    "ru": "ОПЦИИ РЕДАКТОРА"
+  },
+  {
+    "msgid": "EFFECT",
+    "ru": "Эффект"
+  },
+  {
+    "msgid": "EFFECTS",
+    "ru": "Эффекты"
+  },
+  {
+    "msgid": "EG AMOUNT",
+    "ru": "EG AMOUNT"
+  },
+  {
+    "msgid": "EG Amount",
+    "ru": "EG Amount"
+  },
+  {
+    "msgid": "EG1 Amount",
+    "ru": "EG1 Amount"
+  },
+  {
+    "msgid": "EG1 Attack",
+    "ru": "EG1 Attack"
+  },
+  {
+    "msgid": "EG1 Decay",
+    "ru": "EG1 Decay"
+  },
+  {
+    "msgid": "EG2 Amount",
+    "ru": "EG2 Amount"
+  },
+  {
+    "msgid": "EG2 Attack",
+    "ru": "EG2 Attack"
+  },
+  {
+    "msgid": "EG2 Decay",
+    "ru": "EG2 Decay"
+  },
+  {
+    "msgid": "EMPHASIS",
+    "ru": "EMPHASIS"
+  },
+  {
+    "msgid": "EMU volume envelope",
+    "ru": "Огибающая громкости EMU"
+  },
+  {
+    "msgid": "ENABLE",
+    "ru": "ВКЛ"
+  },
+  {
+    "msgid": "ENGINE",
+    "ru": "ENGINE"
+  },
+  {
+    "msgid": "ENV -> DECAY",
+    "ru": "ENV -> DECAY"
+  },
+  {
+    "msgid": "ENVELOPE",
+    "ru": "Огибающая"
+  },
+  {
+    "msgid": "ENVELOPE 2",
+    "ru": "Огибающая 2"
+  },
+  {
+    "msgid": "ENVIROMENT",
+    "ru": "ENVIROMENT"
+  },
+  {
+    "msgid": "ENVIRONMENT",
+    "ru": "Окружение"
+  },
+  {
+    "msgid": "EQUALIZER",
+    "ru": "EQUALIZER"
+  },
+  {
+    "msgid": "ERROR: load Loop Starter sample - a download failed",
+    "ru": "ОШИБКА: загрузка сэмпла Loop Starter не удалась"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Input port",
+    "ru": "Входной порт"
+  },
+  {
+    "msgid": "Input port %d TO \"%s\"",
+    "ru": "Входной порт %d В \"%s\""
+  },
+  {
+    "msgid": "Input range filter",
+    "ru": "Фильтр диапазона входа"
+  },
+  {
+    "msgid": "Input range mode",
+    "ru": "Режим диапазона входа"
+  },
+  {
+    "msgid": "Input range wrap",
+    "ru": "Зацикливание диапазона входа"
+  },
+  {
+    "msgid": "Input stereo separation",
+    "ru": "Стереорасширение входа"
+  },
+  {
+    "msgid": "Input volume",
+    "ru": "Громкость входа"
+  },
+  {
+    "msgid": "Input*0.25",
+    "ru": "Input*0.25"
+  },
+  {
+    "msgid": "Input*0.5",
+    "ru": "Input*0.5"
+  },
+  {
+    "msgid": "Input*0.5+0.5",
+    "ru": "Input*0.5+0.5"
+  },
+  {
+    "msgid": "Input*0.9921875",
+    "ru": "Input*0.9921875"
+  },
+  {
+    "msgid": "Input*1.00793650794",
+    "ru": "Input*1.00793650794"
+  },
+  {
+    "msgid": "Input*2",
+    "ru": "Input*2"
+  },
+  {
+    "msgid": "Input*4",
+    "ru": "Input*4"
+  },
+  {
+    "msgid": "Insert %d",
+    "ru": "Инсерт %d"
+  },
+  {
+    "msgid": "Insert Loop Starter loop channel",
+    "ru": "Вставить канал Loop Starter loop"
+  },
+  {
+    "msgid": "Insert Loop Starter steps channel",
+    "ru": "Вставить канал Loop Starter steps"
+  },
+  {
+    "msgid": "Insert current controller value",
+    "ru": "Вставить текущее значение контроллера"
+  },
+  {
+    "msgid": "Insert from state",
+    "ru": "Вставить из состояния"
+  },
+  {
+    "msgid": "Insert layer",
+    "ru": "Вставить слой"
+  },
+  {
+    "msgid": "Insert multiple...",
+    "ru": "Вставить несколько..."
+  },
+  {
+    "msgid": "Insert new slice here",
+    "ru": "Вставить новый slice здесь"
+  }
+]

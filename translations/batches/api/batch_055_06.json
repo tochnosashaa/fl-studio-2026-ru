@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Maximum polyphony",
+    "ru": "|Максимальная полифония"
+  },
+  {
+    "msgid": "|Maximum recording time",
+    "ru": "|Максимальное время записи"
+  },
+  {
+    "msgid": "|Maximum time to record",
+    "ru": "|Максимальное время для записи"
+  },
+  {
+    "msgid": "|Maximum velocity to be used",
+    "ru": "|Максимальная используемая сила нажатия"
+  },
+  {
+    "msgid": "|May increase CPU performance",
+    "ru": "|Может повысить производительность CPU"
+  },
+  {
+    "msgid": "|Medium color saturation",
+    "ru": "|Средняя насыщенность цвета"
+  },
+  {
+    "msgid": "|Menu",
+    "ru": "|Меню"
+  },
+  {
+    "msgid": "|Menu panel",
+    "ru": "|Панель меню"
+  },
+  {
+    "msgid": "|Menus can be transparent",
+    "ru": "|Меню могут быть прозрачными"
+  },
+  {
+    "msgid": "|Merge following notes of same key",
+    "ru": "|Объединить следующие ноты одной тональности"
+  },
+  {
+    "msgid": "|Merge takes to a single pattern",
+    "ru": "|Объединить дубли в один паттерн"
+  },
+  {
+    "msgid": "|Meter properties",
+    "ru": "|Свойства метра"
+  },
+  {
+    "msgid": "|Metronome target mixer track",
+    "ru": "|Целевая дорожка микшера для метронома"
+  },
+  {
+    "msgid": "|Mid",
+    "ru": "|Mid"
+  },
+  {
+    "msgid": "|Mid / side input",
+    "ru": "|Вход Mid / Side"
+  },
+  {
+    "msgid": "|Mid band state",
+    "ru": "|Состояние полосы Mid"
+  },
+  {
+    "msgid": "|Mid compression",
+    "ru": "|Компрессия Mid"
+  },
+  {
+    "msgid": "|Mid compression applies to whole input",
+    "ru": "|Компрессия Mid применяется ко всему входу"
+  },
+  {
+    "msgid": "|Mid/High Slope",
+    "ru": "|Наклон Mid/High"
+  },
+  {
+    "msgid": "|Middle mapping note",
+    "ru": "|Средняя нота маппинга"
+  },
+  {
+    "msgid": "|Middle value",
+    "ru": "|Среднее значение"
+  },
+  {
+    "msgid": "|Midi external clock sync offset (milliseconds)",
+    "ru": "|Смещение синхронизации MIDI внешнего клока (миллисекунды)"
+  }
+]

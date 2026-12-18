@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "ERROR: load Loop Starter sample - channel index is not valid (%d)",
+    "ru": "ОШИБКА: загрузка сэмпла Loop Starter - неверный индекс канала (%d)"
+  },
+  {
+    "msgid": "EXCITER",
+    "ru": "EXCITER"
+  },
+  {
+    "msgid": "Early double stroke",
+    "ru": "Ранний двойной удар"
+  },
+  {
+    "msgid": "Early flam",
+    "de": "Ранний флэм"
+  },
+  {
+    "msgid": "Echo - classic",
+    "ru": "Echo - classic"
+  },
+  {
+    "msgid": "Echo - ping pong",
+    "ru": "Echo - ping pong"
+  },
+  {
+    "msgid": "Echo delay / fat mode",
+    "ru": "Echo delay / fat mode"
+  },
+  {
+    "msgid": "Echo feedback",
+    "ru": "Echo feedback"
+  },
+  {
+    "msgid": "Echo grains",
+    "ru": "Echo grains"
+  },
+  {
+    "msgid": "Echoes",
+    "ru": "Echoes"
+  },
+  {
+    "msgid": "Edi&t envelope...",
+    "ru": "Редакт&ировать огибающую..."
+  },
+  {
+    "msgid": "Edison (feature)",
+    "ru": "Edison (функция)"
+  },
+  {
+    "msgid": "Edit %s",
+    "ru": "Редактировать %s"
+  },
+  {
+    "msgid": "Edit Strings",
+    "ru": "Редактировать Strings"
+  },
+  {
+    "msgid": "Edit a&utomation clip...",
+    "ru": "Редактировать кл&ип автоматизации..."
+  },
+  {
+    "msgid": "Edit ar&ticulator",
+    "ru": "Редактировать ар&тикулятор"
+  },
+  {
+    "msgid": "Edit clip gain",
+    "ru": "Редактировать громкость клипа"
+  },
+  {
+    "msgid": "Edit effect in ZGameEditor",
+    "ru": "Редактировать эффект в ZGameEditor"
+  },
+  {
+    "msgid": "Edit events in &new window",
+    "ru": "Редактировать события в &новом окне"
+  },
+  {
+    "msgid": "Edit events in new window",
+    "ru": "Редактировать события в новом окне"
+  },
+  {
+    "msgid": "Edit events in piano roll",
+    "ru": "Редактировать события в Piano Roll"
+  },
+  {
+    "msgid": "Edit image",
+    "ru": "Редактировать изображение"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Pattern length",
+    "ru": "Длина паттерна"
+  },
+  {
+    "msgid": "Pattern selector",
+    "ru": "Селектор паттернов"
+  },
+  {
+    "msgid": "Pattern shift",
+    "ru": "Сдвиг паттерна"
+  },
+  {
+    "msgid": "Patterns: %s",
+    "ru": "Паттерны: %s"
+  },
+  {
+    "msgid": "Pause step",
+    "ru": "Пауза шага"
+  },
+  {
+    "msgid": "Paused",
+    "ru": "Пауза"
+  },
+  {
+    "msgid": "Paused at %s",
+    "ru": "Пауза на %s"
+  },
+  {
+    "msgid": "Pb",
+    "ru": "Pb"
+  },
+  {
+    "msgid": "Peak",
+    "ru": "Пик"
+  },
+  {
+    "msgid": "Peak reactivity time/averaging window time",
+    "ru": "Время реакции пика / время усредняющего окна"
+  },
+  {
+    "msgid": "Peak+LFO",
+    "ru": "Peak+LFO"
+  },
+  {
+    "msgid": "Peaking",
+    "ru": "Пиковый"
+  },
+  {
+    "msgid": "Pedestal",
+    "ru": "Pedestal"
+  },
+  {
+    "msgid": "Pencil",
+    "ru": "Карандаш"
+  },
+  {
+    "msgid": "Pending changes",
+    "ru": "Ожидающие изменения"
+  },
+  {
+    "msgid": "Pending order",
+    "ru": "Ожидающий заказ"
+  },
+  {
+    "msgid": "Pentatonic blues",
+    "ru": "Пентатоника блюз"
+  },
+  {
+    "msgid": "Pentatonic major",
+    "ru": "Пентатоника мажор"
+  },
+  {
+    "msgid": "Pentatonic minor",
+    "ru": "Пентатоника минор"
+  },
+  {
+    "msgid": "Pentatonic neutral",
+    "ru": "Пентатоника нейтральная"
+  },
+  {
+    "msgid": "Per part voice",
+    "ru": "Голос на часть"
+  },
+  {
+    "msgid": "Per unison voice",
+    "ru": "Голос на унисон"
+  }
+]

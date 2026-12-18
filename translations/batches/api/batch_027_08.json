@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Nothing to chop",
+    "ru": "Нечего резать"
+  },
+  {
+    "msgid": "Nothing to clone",
+    "ru": "Нечего клонировать"
+  },
+  {
+    "msgid": "Nothing to convert",
+    "ru": "Нечего конвертировать"
+  },
+  {
+    "msgid": "Nothing to undo",
+    "ru": "Нечего отменять"
+  },
+  {
+    "msgid": "Nothing to undo as nothing was recorded during that loop.",
+    "ru": "Нечего отменять, так как во время этого цикла ничего не было записано."
+  },
+  {
+    "msgid": "Notify about parameter changes",
+    "ru": "Уведомлять об изменениях параметров"
+  },
+  {
+    "msgid": "Notify about rendering mode",
+    "ru": "Уведомлять о режиме рендеринга"
+  },
+  {
+    "msgid": "Now",
+    "ru": "Сейчас"
+  },
+  {
+    "msgid": "Nudge clips with mouse wheel",
+    "ru": "Сдвигать клипы колесиком мыши"
+  },
+  {
+    "msgid": "Nudge notes with mouse wheel",
+    "ru": "Сдвигать ноты колесиком мыши"
+  },
+  {
+    "msgid": "Num programs",
+    "ru": "Кол-во программ"
+  },
+  {
+    "msgid": "Number of bands used for the frequency analysis",
+    "ru": "Количество полос, используемых для частотного анализа"
+  },
+  {
+    "msgid": "Number of tracks to add",
+    "ru": "Количество добавляемых дорожек"
+  },
+  {
+    "msgid": "Numerator",
+    "ru": "Числитель"
+  },
+  {
+    "msgid": "O&ff",
+    "ru": "В&кл"
+  },
+  {
+    "msgid": "OCTAVE",
+    "ru": "ОКТАВА"
+  },
+  {
+    "msgid": "OFFSET",
+    "ru": "OFFSET"
+  },
+  {
+    "msgid": "OGG bitrate",
+    "ru": "Битрейт OGG"
+  },
+  {
+    "msgid": "ONLINE CONTENT",
+    "ru": "ОНЛАЙН-КОНТЕНТ"
+  },
+  {
+    "msgid": "OPERATOR [1..6]",
+    "ru": "OPERATOR [1..6]"
+  },
+  {
+    "msgid": "OPTIONS",
+    "ru": "ОПЦИИ"
+  },
+  {
+    "msgid": "OSCILATORS",
+    "ru": "ОСЦИЛЛЯТОРЫ"
+  }
+]

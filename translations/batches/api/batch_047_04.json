@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "envelope",
+    "ru": "Огибающая"
+  },
+  {
+    "msgid": "eq",
+    "ru": "eq"
+  },
+  {
+    "msgid": "equal spread",
+    "ru": "равномерный разброс"
+  },
+  {
+    "msgid": "equalize",
+    "ru": "выровнять"
+  },
+  {
+    "msgid": "equalizer",
+    "ru": "equalizer"
+  },
+  {
+    "msgid": "error\nerror",
+    "ru": "ошибка\nошибка"
+  },
+  {
+    "msgid": "event",
+    "ru": "событие"
+  },
+  {
+    "msgid": "event edit",
+    "ru": "редактировать событие"
+  },
+  {
+    "msgid": "event editor",
+    "ru": "редактор событий"
+  },
+  {
+    "msgid": "events",
+    "ru": "события"
+  },
+  {
+    "msgid": "exe",
+    "ru": "exe"
+  },
+  {
+    "msgid": "extract audio clips from Loop Starter",
+    "ru": "извлечь аудиоклипы из Loop Starter"
+  },
+  {
+    "msgid": "extract stems from sample",
+    "ru": "извлечь стемы из сэмпла"
+  },
+  {
+    "msgid": "fade in",
+    "ru": "нарастание"
+  },
+  {
+    "msgid": "fade out",
+    "ru": "затухание"
+  },
+  {
+    "msgid": "fade-in",
+    "ru": "нарастание"
+  },
+  {
+    "msgid": "failed to load.",
+    "ru": "не удалось загрузить."
+  },
+  {
+    "msgid": "failure",
+    "ru": "ошибка"
+  },
+  {
+    "msgid": "fb",
+    "ru": "fb"
+  },
+  {
+    "msgid": "feb",
+    "ru": "фев"
+  },
+  {
+    "msgid": "files are about to be deleted.",
+    "ru": "файлы будут удалены."
+  },
+  {
+    "msgid": "files created for this project to the folder",
+    "ru": "файлы, созданные для этого проекта, в папку"
+  }
+]

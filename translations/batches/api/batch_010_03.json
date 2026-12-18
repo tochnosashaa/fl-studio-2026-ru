@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Centre",
+    "ru": "Центр"
+  },
+  {
+    "msgid": "Cents",
+    "ru": "Центы"
+  },
+  {
+    "msgid": "Ch 13",
+    "ru": "Ch 13"
+  },
+  {
+    "msgid": "Ch.",
+    "ru": "Канал"
+  },
+  {
+    "msgid": "Chan #%d",
+    "ru": "Канал #%d"
+  },
+  {
+    "msgid": "Chan.Aft",
+    "ru": "Канал.Aft"
+  },
+  {
+    "msgid": "Change LS pattern name",
+    "ru": "Изменить название LS паттерна"
+  },
+  {
+    "msgid": "Change browser directory",
+    "ru": "Изменить директорию Browser"
+  },
+  {
+    "msgid": "Change color",
+    "ru": "Изменить цвет"
+  },
+  {
+    "msgid": "Change declicking for selected channels to",
+    "ru": "Изменить режим устранения щелчков для выбранных каналов на"
+  },
+  {
+    "msgid": "Change declicking mode?|Change the declicking mode of all selected sampler and audio clip channels? (no undo)",
+    "ru": "Изменить режим устранения щелчков?|Изменить режим устранения щелчков для всех выбранных каналов сэмплов и аудиоклипов? (без возможности отмены)"
+  },
+  {
+    "msgid": "Change icon",
+    "ru": "Изменить иконку"
+  },
+  {
+    "msgid": "Change program name",
+    "ru": "Изменить название программы"
+  },
+  {
+    "msgid": "Change project tempo",
+    "ru": "Изменить темп проекта"
+  },
+  {
+    "msgid": "Change to &marker loop",
+    "ru": "Преобразовать в петлю по &маркеру"
+  },
+  {
+    "msgid": "Change to loop channel",
+    "ru": "Переключиться на канал петли"
+  },
+  {
+    "msgid": "Change to steps channel",
+    "ru": "Переключиться на каналы шагов"
+  },
+  {
+    "msgid": "Channel #%d",
+    "ru": "Канал #%d"
+  },
+  {
+    "msgid": "Channel #%d name",
+    "ru": "Название канала #%d"
+  },
+  {
+    "msgid": "Channel Aftertouch",
+    "ru": "Aftertouch канала"
+  },
+  {
+    "msgid": "Channel Vocoder",
+    "ru": "Вокодер канала"
+  },
+  {
+    "msgid": "Channel aftertouch",
+    "ru": "Aftertouch канала"
+  }
+]

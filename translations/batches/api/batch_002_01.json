@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "&Copy to MIDI clipboard...",
+    "ru": "&Копировать в буфер MIDI..."
+  },
+  {
+    "msgid": "&Current pattern",
+    "ru": "&Текущий паттерн"
+  },
+  {
+    "msgid": "&Debugging log",
+    "ru": "&Лог отладки"
+  },
+  {
+    "msgid": "&Decimate points...",
+    "ru": "&Децимация точек..."
+  },
+  {
+    "msgid": "&Default / none",
+    "ru": "&По умолчанию / нет"
+  },
+  {
+    "msgid": "&Delete event",
+    "ru": "&Удалить событие"
+  },
+  {
+    "msgid": "&Delete filter group",
+    "ru": "&Удалить группу фильтров"
+  },
+  {
+    "msgid": "&Delete initial value",
+    "ru": "&Удалить начальное значение"
+  },
+  {
+    "msgid": "&Delete whole mapping",
+    "ru": "&Удалить всё сопоставление"
+  },
+  {
+    "msgid": "&Delete...",
+    "ru": "&Удалить..."
+  },
+  {
+    "msgid": "&Deselect all",
+    "ru": "&Снять выделение со всех"
+  },
+  {
+    "msgid": "&Detached",
+    "ru": "&Откреплённый"
+  },
+  {
+    "msgid": "&Detect modulator noise level",
+    "ru": "&Определить уровень шума модулятора"
+  },
+  {
+    "msgid": "&Detect tempo",
+    "ru": "&Определить темп"
+  },
+  {
+    "msgid": "&Disarm on stop",
+    "ru": "&Снимать готовность к записи при остановке"
+  },
+  {
+    "msgid": "&Disarm recording",
+    "ru": "&Снять готовность к записи"
+  },
+  {
+    "msgid": "&Disk recording",
+    "ru": "&Запись на диск"
+  },
+  {
+    "msgid": "&Distortion",
+    "ru": "&Дисторшн"
+  },
+  {
+    "msgid": "&Dock control panel",
+    "ru": "&Прикрепить панель управления"
+  },
+  {
+    "msgid": "&Double height",
+    "ru": "&Двойная высота"
+  },
+  {
+    "msgid": "&Dull auto-slicing",
+    "ru": "&Грубая авто-нарезка"
+  },
+  {
+    "msgid": "&Edit in audio editor",
+    "ru": "&Редактировать в аудиоредакторе"
+  }
+]

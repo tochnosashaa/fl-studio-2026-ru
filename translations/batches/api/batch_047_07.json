@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "group with above track",
+    "ru": "сгруппировать с дорожкой выше"
+  },
+  {
+    "msgid": "harm",
+    "ru": "гарм"
+  },
+  {
+    "msgid": "harmonic",
+    "ru": "гармонический"
+  },
+  {
+    "msgid": "harmonic (use for PWM)",
+    "ru": "гармонический (используйте для PWM)"
+  },
+  {
+    "msgid": "harmonic mask",
+    "ru": "гармоническая маска"
+  },
+  {
+    "msgid": "hi-cut atk",
+    "ru": "hi-cut atk"
+  },
+  {
+    "msgid": "hi-cut ctf",
+    "ru": "hi-cut ctf"
+  },
+  {
+    "msgid": "hi-cut dec",
+    "ru": "hi-cut dec"
+  },
+  {
+    "msgid": "high",
+    "ru": "высокий"
+  },
+  {
+    "msgid": "high band",
+    "ru": "высокая полоса"
+  },
+  {
+    "msgid": "high pass",
+    "ru": "фильтр высоких частот"
+  },
+  {
+    "msgid": "high quality",
+    "ru": "высокое качество"
+  },
+  {
+    "msgid": "history",
+    "ru": "история"
+  },
+  {
+    "msgid": "hold",
+    "ru": "удерживать"
+  },
+  {
+    "msgid": "hour\u0000hour",
+    "ru": "час\u0000часа"
+  },
+  {
+    "msgid": "image",
+    "ru": "изображение"
+  },
+  {
+    "msgid": "image / resynthesis",
+    "ru": "изображение / ресинтез"
+  },
+  {
+    "msgid": "import flvfx as vfx",
+    "ru": "import flvfx as vfx"
+  },
+  {
+    "msgid": "impulse",
+    "ru": "импульс"
+  },
+  {
+    "msgid": "in",
+    "ru": "вход"
+  },
+  {
+    "msgid": "in RAM",
+    "ru": "в RAM"
+  },
+  {
+    "msgid": "in a live performance situation (no undo).",
+    "ru": "в ситуации живого выступления (отмена невозможна)."
+  }
+]

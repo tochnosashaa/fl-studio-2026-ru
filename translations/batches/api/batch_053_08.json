@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Files & folders",
+    "ru": "|Файлы & папки"
+  },
+  {
+    "msgid": "|Filling method",
+    "ru": "|Метод заполнения"
+  },
+  {
+    "msgid": "|Filter 1 resonance type",
+    "ru": "|Тип резонанса Filter 1"
+  },
+  {
+    "msgid": "|Filter 1 shape",
+    "ru": "|Форма Filter 1"
+  },
+  {
+    "msgid": "|Filter 2 resonance type",
+    "ru": "|Тип резонанса Filter 2"
+  },
+  {
+    "msgid": "|Filter 2 shape",
+    "ru": "|Форма Filter 2"
+  },
+  {
+    "msgid": "|Filter articulator amount",
+    "ru": "|Интенсивность артикулятора Filter"
+  },
+  {
+    "msgid": "|Filter articulator group",
+    "ru": "|Группа артикулятора Filter"
+  },
+  {
+    "msgid": "|Filter cutoff",
+    "ru": "|Срез Filter"
+  },
+  {
+    "msgid": "|Filter cutoff frequency",
+    "ru": "|Частота среза Filter"
+  },
+  {
+    "msgid": "|Filter mode",
+    "ru": "|Режим Filter"
+  },
+  {
+    "msgid": "|Filter order",
+    "ru": "|Порядок Filter"
+  },
+  {
+    "msgid": "|Filter resonance",
+    "ru": "|Резонанс Filter"
+  },
+  {
+    "msgid": "|Filter routing: parallel",
+    "ru": "|Маршрутизация Filter: параллельная"
+  },
+  {
+    "msgid": "|Filter routing: serial",
+    "ru": "|Маршрутизация Filter: последовательная"
+  },
+  {
+    "msgid": "|Filter type",
+    "ru": "|Тип Filter"
+  },
+  {
+    "msgid": "|Filter type selector",
+    "ru": "|Селектор типа Filter"
+  },
+  {
+    "msgid": "|Filter unharmonics (based on middle note)",
+    "ru": "|Негармоники Filter (на основе средней ноты)"
+  },
+  {
+    "msgid": "|Find plugins installed on this computer",
+    "ru": "|Найти плагины, установленные на этом компьютере"
+  },
+  {
+    "msgid": "|Fine bank number (CC #32)",
+    "ru": "|Точный номер банка (CC #32)"
+  },
+  {
+    "msgid": "|Fine tuning",
+    "ru": "|Тонкая настройка"
+  },
+  {
+    "msgid": "|Finished",
+    "ru": "|Готово"
+  }
+]

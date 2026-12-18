@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "View the phase rotation caused by the normal (IIR) filter mode",
+    "ru": "Просмотр фазового вращения, вызванного обычным (IIR) режимом фильтра"
+  },
+  {
+    "msgid": "View touch keyboard",
+    "ru": "Показать сенсорную клавиатуру"
+  },
+  {
+    "msgid": "View voice count",
+    "ru": "Показать количество голосов"
+  },
+  {
+    "msgid": "Vintage",
+    "ru": "Vintage"
+  },
+  {
+    "msgid": "Vintage/R",
+    "ru": "Vintage/R"
+  },
+  {
+    "msgid": "Violin",
+    "ru": "Скрипка"
+  },
+  {
+    "msgid": "Visible",
+    "ru": "Видимый"
+  },
+  {
+    "msgid": "Visible to",
+    "ru": "Видимый для"
+  },
+  {
+    "msgid": "Visit our online shop",
+    "ru": "Посетите наш интернет-магазин"
+  },
+  {
+    "msgid": "Visual",
+    "ru": "Визуальный"
+  },
+  {
+    "msgid": "VisualControlsPanel",
+    "ru": "VisualControlsPanel"
+  },
+  {
+    "msgid": "VisualMenuPanel",
+    "ru": "VisualMenuPanel"
+  },
+  {
+    "msgid": "Vocal",
+    "ru": "Вокал"
+  },
+  {
+    "msgid": "Vocal denoise/isolator...",
+    "ru": "Вокальный шумоподавитель/изолятор..."
+  },
+  {
+    "msgid": "Vocal denoiser",
+    "ru": "Вокальный шумоподавитель"
+  },
+  {
+    "msgid": "Vocal denoiser|This feature is not available in trial.",
+    "ru": "Вокальный шумоподавитель|Эта функция недоступна в пробной версии."
+  },
+  {
+    "msgid": "Vocal denoiser|This feature needs to be downloaded before it can be used.",
+    "ru": "Вокальный шумоподавитель|Перед использованием эту функцию необходимо скачать."
+  },
+  {
+    "msgid": "Vocals",
+    "ru": "Вокал"
+  },
+  {
+    "msgid": "Vocoder",
+    "ru": "Вокодер"
+  },
+  {
+    "msgid": "Voice Gain",
+    "ru": "Усиление голоса"
+  },
+  {
+    "msgid": "Voice Pan",
+    "ru": "Панорама голоса"
+  },
+  {
+    "msgid": "Voice Pitch",
+    "ru": "Высота голоса"
+  }
+]

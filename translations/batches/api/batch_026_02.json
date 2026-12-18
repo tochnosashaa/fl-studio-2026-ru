@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Missing file: \"%s\" (\"%s\")",
+    "ru": "Файл не найден: \"%s\" (\"%s\")"
+  },
+  {
+    "msgid": "Missing plugin: \"%s\"%s",
+    "ru": "Плагин не найден: \"%s\"%s"
+  },
+  {
+    "msgid": "Missing plugins help",
+    "ru": "Помощь при отсутствии плагинов"
+  },
+  {
+    "msgid": "Missing sample",
+    "ru": "Сэмпл не найден"
+  },
+  {
+    "msgid": "Missing samples info",
+    "ru": "Информация об отсутствующих сэмплах"
+  },
+  {
+    "msgid": "Miter",
+    "ru": "Miter"
+  },
+  {
+    "msgid": "MiterDouble",
+    "ru": "MiterDouble"
+  },
+  {
+    "msgid": "MiterSingle",
+    "ru": "MiterSingle"
+  },
+  {
+    "msgid": "Mix in buffer switch",
+    "ru": "Переключатель смешивания в буфере"
+  },
+  {
+    "msgid": "Mix level",
+    "ru": "Уровень микса"
+  },
+  {
+    "msgid": "Mix volume",
+    "ru": "Громкость микса"
+  },
+  {
+    "msgid": "Mixdown amp envelopes",
+    "ru": "Огибающие Amp при микстейпе"
+  },
+  {
+    "msgid": "Mixed view\\x0B",
+    "ru": "Смешанный вид\\x0B"
+  },
+  {
+    "msgid": "Mixer - %s",
+    "ru": "Mixer - %s"
+  },
+  {
+    "msgid": "Mixer track",
+    "ru": "Дорожка микшера"
+  },
+  {
+    "msgid": "Mixer track already in use|The mixer track for this channel is already used.",
+    "ru": "Дорожка микшера уже используется|Дорожка микшера для этого канала уже используется."
+  },
+  {
+    "msgid": "Mixer track number",
+    "ru": "Номер дорожки микшера"
+  },
+  {
+    "msgid": "Mixer track routing",
+    "ru": "Маршрутизация дорожки микшера"
+  },
+  {
+    "msgid": "Mixing...",
+    "ru": "Сведение..."
+  },
+  {
+    "msgid": "Mixolydian",
+    "ru": "Миксолидийский"
+  },
+  {
+    "msgid": "Mmmh files !",
+    "ru": "Mmmh файлы !"
+  },
+  {
+    "msgid": "Mod",
+    "ru": "Mod"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "-Samples",
+    "ru": "-Сэмплы"
+  },
+  {
+    "msgid": "-Scale",
+    "ru": "-Scale"
+  },
+  {
+    "msgid": "-Score logger",
+    "ru": "-Лог MIDI событий"
+  },
+  {
+    "msgid": "-Script",
+    "ru": "-Скрипт"
+  },
+  {
+    "msgid": "-Scripting",
+    "ru": "-Скриптинг"
+  },
+  {
+    "msgid": "-Scripts",
+    "ru": "-Скрипты"
+  },
+  {
+    "msgid": "-Search",
+    "ru": "-Поиск"
+  },
+  {
+    "msgid": "-Selected tracks to this track",
+    "ru": "-Выбранные дорожки на эту дорожку"
+  },
+  {
+    "msgid": "-Selection",
+    "ru": "-Выделение"
+  },
+  {
+    "msgid": "-Sensors",
+    "ru": "-Сенсоры"
+  },
+  {
+    "msgid": "-Sequencing",
+    "ru": "-Секвенсинг"
+  },
+  {
+    "msgid": "-Set to",
+    "ru": "-Установить в"
+  },
+  {
+    "msgid": "-Settings",
+    "ru": "-Настройки"
+  },
+  {
+    "msgid": "-Shaping",
+    "ru": "-Формирование"
+  },
+  {
+    "msgid": "-Shop",
+    "ru": "-Магазин"
+  },
+  {
+    "msgid": "-Size",
+    "ru": "-Размер"
+  },
+  {
+    "msgid": "-Slice",
+    "ru": "-Slice"
+  },
+  {
+    "msgid": "-Solfege",
+    "ru": "-Сольфеджио"
+  },
+  {
+    "msgid": "-Sound",
+    "ru": "-Звук"
+  },
+  {
+    "msgid": "-Spare state",
+    "ru": "-Сохранить состояние"
+  },
+  {
+    "msgid": "-Spectral",
+    "ru": "-Спектральный"
+  },
+  {
+    "msgid": "-Spectral distribution",
+    "ru": "-Спектральное распределение"
+  }
+]

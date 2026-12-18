@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Gain reduction",
+    "ru": "|Снижение усиления"
+  },
+  {
+    "msgid": "|Gap between notes",
+    "ru": "|Пауза между нотами"
+  },
+  {
+    "msgid": "|Gate",
+    "ru": "|Gate"
+  },
+  {
+    "msgid": "|Gate time",
+    "ru": "|Время Gate"
+  },
+  {
+    "msgid": "|Gate time / Channel options",
+    "ru": "|Время Gate / Опции канала"
+  },
+  {
+    "msgid": "|General settings",
+    "ru": "|Общие настройки"
+  },
+  {
+    "msgid": "|Generate a progression to accompany existing notes",
+    "ru": "|Создать прогрессию для сопровождения существующих нот"
+  },
+  {
+    "msgid": "|Generate mode",
+    "ru": "|Режим генерации"
+  },
+  {
+    "msgid": "|Generate new performance pattern",
+    "ru": "|Создать новый перформанс-паттерн"
+  },
+  {
+    "msgid": "|Generate progression ignoring existing notes",
+    "ru": "|Создать прогрессию, игнорируя существующие ноты"
+  },
+  {
+    "msgid": "|Generation progression, replacing existing notes",
+    "ru": "|Создать прогрессию, заменяя существующие ноты"
+  },
+  {
+    "msgid": "|Generator muting mode",
+    "ru": "|Режим приглушения Generator"
+  },
+  {
+    "msgid": "|Get current progression as text",
+    "ru": "|Получить текущую прогрессию в виде текста"
+  },
+  {
+    "msgid": "|Get online support for this controller",
+    "ru": "|Получить онлайн-поддержку для этого контроллера"
+  },
+  {
+    "msgid": "|Get threshold from selected noise part",
+    "ru": "|Получить порог из выбранной части шума"
+  },
+  {
+    "msgid": "|Glide mode",
+    "ru": "|Режим Glide"
+  },
+  {
+    "msgid": "|Global / retriggered LFO",
+    "ru": "|Глобальный / перезапускаемый LFO"
+  },
+  {
+    "msgid": "|Global / retriggered LFO phase",
+    "ru": "|Глобальная / перезапускаемая фаза LFO"
+  },
+  {
+    "msgid": "|Global / retriggered phase",
+    "ru": "|Глобальная / перезапускаемая фаза"
+  },
+  {
+    "msgid": "|Global DC offset removal",
+    "ru": "|Глобальное удаление DC offset"
+  },
+  {
+    "msgid": "|Global EQ mix",
+    "ru": "|Глобальный микс EQ"
+  },
+  {
+    "msgid": "|Global smoothing speed",
+    "ru": "|Глобальная скорость сглаживания"
+  }
+]

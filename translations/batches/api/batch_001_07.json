@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "%s will now restart.",
+    "ru": "%s будет перезапущен."
+  },
+  {
+    "msgid": "%s will use this language the next time you start it.",
+    "ru": "%s будет использовать этот язык при следующем запуске."
+  },
+  {
+    "msgid": "%s%s tracking - ",
+    "ru": "%s%s отслеживание - "
+  },
+  {
+    "msgid": "%s%sms / %s%s%s smp",
+    "ru": "%s%s мс / %s%s%s смп"
+  },
+  {
+    "msgid": "%s, set to %s, %dx2 outputs, %dx2 inputs available",
+    "ru": "%s, установлено на %s, доступно %dx2 выходов, %dx2 входов"
+  },
+  {
+    "msgid": "%sms (auto) ",
+    "ru": "%s мс (авто) "
+  },
+  {
+    "msgid": "%sms (manual) ",
+    "ru": "%s мс (руч) "
+  },
+  {
+    "msgid": "%sms (track) ",
+    "ru": "%s мс (дор) "
+  },
+  {
+    "msgid": "&1 note",
+    "ru": "&1 нота"
+  },
+  {
+    "msgid": "&2 bars",
+    "ru": "&2 такта"
+  },
+  {
+    "msgid": "&2 notes",
+    "ru": "&2 ноты"
+  },
+  {
+    "msgid": "&32Bit float recording",
+    "ru": "&32-битная запись с плавающей запятой"
+  },
+  {
+    "msgid": "&4 bars",
+    "ru": "&4 такта"
+  },
+  {
+    "msgid": "&8 bars",
+    "ru": "&8 тактов"
+  },
+  {
+    "msgid": "&Add filter group",
+    "ru": "&Добавить группу фильтров"
+  },
+  {
+    "msgid": "&Add passing chord",
+    "ru": "&Добавить проходящий аккорд"
+  },
+  {
+    "msgid": "&Add to plugin database (flag as favorite)",
+    "ru": "&Добавить в базу данных плагинов (пометить как избранное)"
+  },
+  {
+    "msgid": "&Advanced looping",
+    "ru": "&Расширенное зацикливание"
+  },
+  {
+    "msgid": "&All playlist tracks",
+    "ru": "&Все дорожки плейлиста"
+  },
+  {
+    "msgid": "&Analyze single-cycle waveform...",
+    "ru": "&Анализ одноцикловой формы волны..."
+  },
+  {
+    "msgid": "&Aqua",
+    "ru": "&Aqua"
+  },
+  {
+    "msgid": "&Articulator",
+    "ru": "&Articulator"
+  }
+]

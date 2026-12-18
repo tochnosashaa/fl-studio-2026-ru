@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Object opacity",
+    "ru": "|Прозрачность объекта"
+  },
+  {
+    "msgid": "|Octave mapping",
+    "ru": "|Октавное соответствие"
+  },
+  {
+    "msgid": "|Octave options",
+    "ru": "|Опции октав"
+  },
+  {
+    "msgid": "|Offset",
+    "ru": "|Смещение"
+  },
+  {
+    "msgid": "|Offset (transpose)",
+    "ru": "|Смещение (транспонирование)"
+  },
+  {
+    "msgid": "|On / off / locked",
+    "ru": "|Вкл / выкл / заблокировано"
+  },
+  {
+    "msgid": "|One channel per track or per MIDI channel?",
+    "ru": "|Один канал на дорожку или на MIDI канал?"
+  },
+  {
+    "msgid": "|One or more patterns are used in an arrangement.|",
+    "ru": "|Один или несколько паттернов используются в аранжировке.|"
+  },
+  {
+    "msgid": "|One-shot (back to first slot once done)",
+    "ru": "|One-shot (возврат к первому слоту после завершения)"
+  },
+  {
+    "msgid": "|Online content & events",
+    "ru": "|Онлайн-контент & события"
+  },
+  {
+    "msgid": "|Online panel",
+    "ru": "|Онлайн-панель"
+  },
+  {
+    "msgid": "|Only change when necessary",
+    "ru": "|Изменять только при необходимости"
+  },
+  {
+    "msgid": "|Only preview up to the selected step",
+    "ru": "|Предпросмотр только до выбранного шага"
+  },
+  {
+    "msgid": "|Only record audio from the selected external input",
+    "ru": "|Записывать аудио только с выбранного внешнего входа"
+  },
+  {
+    "msgid": "|Open MIDI drum loop...",
+    "ru": "|Открыть MIDI drum loop..."
+  },
+  {
+    "msgid": "|Open Plugin Manager application",
+    "ru": "|Открыть приложение Plugin Manager"
+  },
+  {
+    "msgid": "|Open Plugin Manager application. Scan, verify and categorize plugins.",
+    "ru": "|Открыть приложение Plugin Manager. Сканируйте, проверяйте и категоризируйте плагины."
+  },
+  {
+    "msgid": "|Open SoundFont...",
+    "ru": "|Открыть SoundFont..."
+  },
+  {
+    "msgid": "|Open VST editor window",
+    "ru": "|Открыть окно редактора VST"
+  },
+  {
+    "msgid": "|Open Windows shell menu for this folder",
+    "ru": "|Открыть контекстное меню Windows для этой папки"
+  },
+  {
+    "msgid": "|Open a new bank",
+    "ru": "|Открыть новый банк"
+  },
+  {
+    "msgid": "|Open a web browser to log in to your user account and unlock the program",
+    "ru": "|Открыть веб-браузер, чтобы войти в свою учетную запись и разблокировать программу"
+  }
+]

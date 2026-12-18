@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Can't drop on instrument tracks",
+    "ru": "Нельзя перетаскивать на дорожки инструментов"
+  },
+  {
+    "msgid": "Can't export tracks while recording|Exporting playlist tracks isn't possible while recording.\nPlease stop recording to export playlist tracks.",
+    "ru": "Нельзя экспортировать дорожки во время записи|Экспорт дорожек плейлиста невозможен во время записи.\nПожалуйста, остановите запись, чтобы экспортировать дорожки плейлиста."
+  },
+  {
+    "msgid": "Can't extract stems while recording|It isn't possible to extract stems while recording.",
+    "ru": "Нельзя извлекать стемы во время записи|Извлечение стемов во время записи невозможно."
+  },
+  {
+    "msgid": "Can't load more than 20 effect plugins at once.",
+    "ru": "Нельзя загрузить более 20 плагинов эффектов одновременно."
+  },
+  {
+    "msgid": "Can't load more than 20 instruments at once.",
+    "ru": "Нельзя загрузить более 20 инструментов одновременно."
+  },
+  {
+    "msgid": "Can't master while recording|Mastering isn't possible while recording.\nPlease stop recording to master the project.",
+    "ru": "Нельзя делать мастеринг во время записи|Мастеринг невозможен во время записи.\nПожалуйста, остановите запись, чтобы выполнить мастеринг проекта."
+  },
+  {
+    "msgid": "Can't merge",
+    "ru": "Нельзя объединить"
+  },
+  {
+    "msgid": "Can't open a VFX plugin in FL. Use Patcher instead.",
+    "ru": "Нельзя открыть VFX плагин в FL. Используйте Patcher вместо этого."
+  },
+  {
+    "msgid": "Can't perform lossless merge",
+    "ru": "Нельзя выполнить безпотерьное объединение"
+  },
+  {
+    "msgid": "Can't rename|Can't rename \"%s\" group as it's used internally.",
+    "ru": "Нельзя переименовать|Нельзя переименовать группу \"%s\", так как она используется внутри системы."
+  },
+  {
+    "msgid": "Can't switch arrangement|Can't switch to another arrangement during recording.",
+    "ru": "Нельзя переключить аранжировку|Нельзя переключиться на другую аранжировку во время записи."
+  },
+  {
+    "msgid": "Can't write to file",
+    "ru": "Невозможно записать в файл"
+  },
+  {
+    "msgid": "Can't write to files",
+    "ru": "Невозможно записать в файлы"
+  },
+  {
+    "msgid": "Cancel \"Learn\"",
+    "ru": "Отменить \"Learn\""
+  },
+  {
+    "msgid": "Cancel \"Map notes for entire bank\"",
+    "ru": "Отменить \"Map notes for entire bank\""
+  },
+  {
+    "msgid": "Cancel all",
+    "ru": "Отменить всё"
+  },
+  {
+    "msgid": "Cancel all envelopes",
+    "ru": "Отменить все огибающие"
+  },
+  {
+    "msgid": "Cancelled",
+    "ru": "Отменено"
+  },
+  {
+    "msgid": "Cannot paste and replace on a non-continuous selection.",
+    "ru": "Невозможно вставить с заменой при неต่อเนื่องм выделении."
+  },
+  {
+    "msgid": "Cannot set initial user data because there is not enough user data space allocated.",
+    "ru": "Невозможно установить начальные пользовательские данные, так как выделено недостаточно места для пользовательских данных."
+  },
+  {
+    "msgid": "Cannot undo while recording.",
+    "ru": "Нельзя отменять действия во время записи."
+  },
+  {
+    "msgid": "Cap",
+    "ru": "Cap"
+  }
+]

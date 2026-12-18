@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Show window background",
+    "ru": "|Показывать фон окна"
+  },
+  {
+    "msgid": "|Shrink height by 2",
+    "ru": "|Уменьшить высоту на 2"
+  },
+  {
+    "msgid": "|Shrink length by 2",
+    "ru": "|Уменьшить длину на 2"
+  },
+  {
+    "msgid": "|Side processing / invert right channel",
+    "ru": "|Стереообработка / инвертировать правый канал"
+  },
+  {
+    "msgid": "|Silence trimming threshold",
+    "ru": "|Порог обрезки тишины"
+  },
+  {
+    "msgid": "|Sine bank spectrogram for most recent voice",
+    "ru": "|Спектрограмма синусоидального банка для последнего голоса"
+  },
+  {
+    "msgid": "|Sine shaper",
+    "ru": "|Sine shaper"
+  },
+  {
+    "msgid": "|Skew",
+    "ru": "|Skew"
+  },
+  {
+    "msgid": "|Skip to regular file browser",
+    "ru": "|Перейти в обычный Браузер файлов"
+  },
+  {
+    "msgid": "|Slice",
+    "ru": "|Slice"
+  },
+  {
+    "msgid": "|Slice up before stretching",
+    "ru": "|Нарезать перед растягиванием"
+  },
+  {
+    "msgid": "|Slices fade in",
+    "ru": "|Fade in срезов"
+  },
+  {
+    "msgid": "|Slices fade out",
+    "ru": "|Fade out срезов"
+  },
+  {
+    "msgid": "|Slicing",
+    "ru": "|Нарезка"
+  },
+  {
+    "msgid": "|Slide",
+    "ru": "|Slide"
+  },
+  {
+    "msgid": "|Slide remaining points",
+    "ru": "|Сдвинуть оставшиеся точки"
+  },
+  {
+    "msgid": "|Slide succeeding points / regions",
+    "ru": "|Сдвинуть последующие точки / области"
+  },
+  {
+    "msgid": "|Slip",
+    "ru": "|Slip"
+  },
+  {
+    "msgid": "|Slot position synchronization",
+    "ru": "|Синхронизация позиции слота"
+  },
+  {
+    "msgid": "|Slot trigger synchronization",
+    "ru": "|Синхронизация триггера слота"
+  },
+  {
+    "msgid": "|Smooth up XYZ modulation & filter frequency",
+    "ru": "|Сгладить модуляцию XYZ & частоту фильтра"
+  },
+  {
+    "msgid": "|Smooth up final envelope to reduce ringing",
+    "ru": "|Сгладить финальную Огибающую для уменьшения резонанса"
+  }
+]

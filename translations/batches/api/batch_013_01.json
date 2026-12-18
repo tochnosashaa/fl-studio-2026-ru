@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "DELAY MODEL",
+    "ru": "МОДЕЛЬ DELAY"
+  },
+  {
+    "msgid": "DELAY TIME",
+    "ru": "DELAY TIME"
+  },
+  {
+    "msgid": "DELETE",
+    "ru": "УДАЛИТЬ"
+  },
+  {
+    "msgid": "DENSITY",
+    "ru": "ПЛОТНОСТЬ"
+  },
+  {
+    "msgid": "DESTINATION",
+    "ru": "НАЗНАЧЕНИЕ"
+  },
+  {
+    "msgid": "DETECT",
+    "ru": "ОПРЕДЕЛЕНИЕ"
+  },
+  {
+    "msgid": "DETERMINISTIC",
+    "ru": "ДЕTERMINИСТИЧЕСКИЙ"
+  },
+  {
+    "msgid": "DETUNE",
+    "ru": "РАСТРОЙКА"
+  },
+  {
+    "msgid": "DEVICE",
+    "ru": "УСТРОЙСТВО"
+  },
+  {
+    "msgid": "DIFFUSION",
+    "ru": "ДИФФУЗИЯ"
+  },
+  {
+    "msgid": "DISPLAY",
+    "ru": "ДИСПЛЕЙ"
+  },
+  {
+    "msgid": "DISPLAY SECTION",
+    "ru": "СЕКЦИЯ ДИСПЛЕЯ"
+  },
+  {
+    "msgid": "DISTORT",
+    "ru": "ИСКАЖАТЬ"
+  },
+  {
+    "msgid": "DISTORTION",
+    "ru": "ДИСТОРШН"
+  },
+  {
+    "msgid": "DMX Device",
+    "ru": "DMX-устройство"
+  },
+  {
+    "msgid": "DOWNLOAD",
+    "ru": "СКАЧАТЬ"
+  },
+  {
+    "msgid": "DOWNLOADS",
+    "ru": "ЗАГРУЗКИ"
+  },
+  {
+    "msgid": "DPI aware (requires reloading the plugin)",
+    "ru": "Поддержка DPI (требуется перезагрузка плагина)"
+  },
+  {
+    "msgid": "DROP SAMPLE HERE",
+    "ru": "БРОСЬТЕ СЭМПЛ СЮДА"
+  },
+  {
+    "msgid": "DRUMPAD",
+    "ru": "DRUMPAD"
+  },
+  {
+    "msgid": "DRUMSYNTH",
+    "ru": "DRUMSYNTH"
+  },
+  {
+    "msgid": "DURATION",
+    "ru": "ДЛИТЕЛЬНОСТЬ"
+  }
+]

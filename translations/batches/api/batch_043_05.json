@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Vanilla high pass",
+    "ru": "Vanilla high pass"
+  },
+  {
+    "msgid": "Vanilla high shelf",
+    "ru": "Vanilla high shelf"
+  },
+  {
+    "msgid": "Vanilla low pass",
+    "ru": "Vanilla low pass"
+  },
+  {
+    "msgid": "Vanilla low shelf",
+    "ru": "Vanilla low shelf"
+  },
+  {
+    "msgid": "Vanilla peaking",
+    "ru": "Vanilla peaking"
+  },
+  {
+    "msgid": "Variable time",
+    "ru": "Переменное время"
+  },
+  {
+    "msgid": "Variants",
+    "ru": "Варианты"
+  },
+  {
+    "msgid": "Variation",
+    "ru": "Вариация"
+  },
+  {
+    "msgid": "Various",
+    "ru": "Разное"
+  },
+  {
+    "msgid": "VectorTransparent",
+    "ru": "VectorTransparent"
+  },
+  {
+    "msgid": "Vectorscope",
+    "ru": "Vectorscope"
+  },
+  {
+    "msgid": "Vectorscope ruler",
+    "ru": "Линейка Vectorscope"
+  },
+  {
+    "msgid": "Vel",
+    "ru": "Vel"
+  },
+  {
+    "msgid": "Vel Curve",
+    "ru": "Кривая Vel"
+  },
+  {
+    "msgid": "VelTrk",
+    "ru": "VelTrk"
+  },
+  {
+    "msgid": "Velocity filter cutoff",
+    "ru": "Срез фильтра Velocity"
+  },
+  {
+    "msgid": "Velocity lane",
+    "ru": "Дорожка Velocity"
+  },
+  {
+    "msgid": "Velocity layers",
+    "ru": "Слои Velocity"
+  },
+  {
+    "msgid": "Velocity mapping",
+    "ru": "Маппинг Velocity"
+  },
+  {
+    "msgid": "Velocity splits",
+    "ru": "Разделение Velocity"
+  },
+  {
+    "msgid": "Velocity to volume",
+    "ru": "Velocity в громкость"
+  },
+  {
+    "msgid": "Velocity-mapped",
+    "ru": "С маппингом Velocity"
+  }
+]

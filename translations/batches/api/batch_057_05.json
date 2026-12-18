@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Quick slicing using the current resolution",
+    "ru": "|Быстрое нарезка с использованием текущего разрешения"
+  },
+  {
+    "msgid": "|Quick tweak last tweaked parameter",
+    "ru": "|Быстрая настройка последнего измененного параметра"
+  },
+  {
+    "msgid": "|Ramp controllers",
+    "ru": "|Ramp-контроллеры"
+  },
+  {
+    "msgid": "|Ramping time",
+    "ru": "|Время нарастания"
+  },
+  {
+    "msgid": "|Random pattern",
+    "ru": "|Случайный паттерн"
+  },
+  {
+    "msgid": "|Random preset",
+    "ru": "|Случайный пресет"
+  },
+  {
+    "msgid": "|Random safe color",
+    "ru": "|Случайный безопасный цвет"
+  },
+  {
+    "msgid": "|Random selection of Background, Foreground and Identification sections",
+    "ru": "|Случайный выбор разделов Background, Foreground и Identification"
+  },
+  {
+    "msgid": "|Random sequence",
+    "ru": "|Случайная последовательность"
+  },
+  {
+    "msgid": "|Randomize all steps",
+    "ru": "|Рандомизировать все шаги"
+  },
+  {
+    "msgid": "|Randomize length and interval",
+    "ru": "|Рандомизировать длину и интервал"
+  },
+  {
+    "msgid": "|Randomize length and step count",
+    "ru": "|Рандомизировать длину и количество шагов"
+  },
+  {
+    "msgid": "|Randomize progression preset",
+    "ru": "|Рандомизировать пресет прогрессии"
+  },
+  {
+    "msgid": "|Randomize sequence",
+    "ru": "|Рандомизировать последовательность"
+  },
+  {
+    "msgid": "|Randomize this step",
+    "ru": "|Рандомизировать этот шаг"
+  },
+  {
+    "msgid": "|Randomizer / humanizer",
+    "ru": "|Рандомизатор / хуманизатор"
+  },
+  {
+    "msgid": "|Range (octaves)",
+    "ru": "|Диапазон (октавы)"
+  },
+  {
+    "msgid": "|Range mode",
+    "ru": "|Режим диапазона"
+  },
+  {
+    "msgid": "|Razer Chroma Chroma Link enabled ",
+    "ru": "|Razer Chroma Chroma Link включен "
+  },
+  {
+    "msgid": "|Razer Chroma enabled headset",
+    "ru": "|Гарнитура с поддержкой Razer Chroma"
+  },
+  {
+    "msgid": "|Razer Chroma enabled keyboard",
+    "ru": "|Клавиатура с поддержкой Razer Chroma"
+  },
+  {
+    "msgid": "|Razer Chroma enabled keypad",
+    "ru": "|Клавиатура с поддержкой Razer Chroma"
+  }
+]

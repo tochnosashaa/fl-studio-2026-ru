@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "-Mixer track",
+    "ru": "-Дорожка Mixer"
+  },
+  {
+    "msgid": "-Mixer track (%s)",
+    "ru": "-Дорожка Mixer (%s)"
+  },
+  {
+    "msgid": "-Mixer tracks (%d selected)",
+    "ru": "-Дорожки Mixer (%d выбрано)"
+  },
+  {
+    "msgid": "-Monitor external input",
+    "ru": "-Мониторинг внешнего входа"
+  },
+  {
+    "msgid": "-More",
+    "ru": "-Больше"
+  },
+  {
+    "msgid": "-More actions",
+    "ru": "-Больше действий"
+  },
+  {
+    "msgid": "-Motion",
+    "ru": "-Motion"
+  },
+  {
+    "msgid": "-Multi-touch",
+    "ru": "-Мультитач"
+  },
+  {
+    "msgid": "-Navigation history",
+    "ru": "-История навигации"
+  },
+  {
+    "msgid": "-News and notifications",
+    "ru": "-Новости и уведомления"
+  },
+  {
+    "msgid": "-Noise gating",
+    "ru": "-Noise gating"
+  },
+  {
+    "msgid": "-Non chord notes",
+    "ru": "-Ноты вне аккорда"
+  },
+  {
+    "msgid": "-Note properties",
+    "ru": "-Свойства ноты"
+  },
+  {
+    "msgid": "-Notes",
+    "ru": "-Ноты"
+  },
+  {
+    "msgid": "-Number",
+    "ru": "-Номер"
+  },
+  {
+    "msgid": "-Octave",
+    "ru": "-Октава"
+  },
+  {
+    "msgid": "-On reset",
+    "ru": "-При сбросе"
+  },
+  {
+    "msgid": "-One-shot category",
+    "ru": "-Категория One-shot"
+  },
+  {
+    "msgid": "-Online content && events",
+    "ru": "-Онлайн-контент && события"
+  },
+  {
+    "msgid": "-Oscillators",
+    "ru": "-Осцилляторы"
+  },
+  {
+    "msgid": "-Oscilloscope",
+    "ru": "-Осциллограф"
+  },
+  {
+    "msgid": "-Other",
+    "ru": "-Другое"
+  }
+]

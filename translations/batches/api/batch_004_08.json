@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "-Spectrum",
+    "ru": "-Spectrum"
+  },
+  {
+    "msgid": "-Spectrum options",
+    "ru": "-Опции Spectrum"
+  },
+  {
+    "msgid": "-Spectrum precision",
+    "ru": "-Точность Spectrum"
+  },
+  {
+    "msgid": "-Standard Continuous Controllers",
+    "ru": "-Стандартные непрерывные контроллеры"
+  },
+  {
+    "msgid": "-State",
+    "ru": "-Состояние"
+  },
+  {
+    "msgid": "-States",
+    "ru": "-Состояния"
+  },
+  {
+    "msgid": "-Stretching method",
+    "ru": "-Метод растяжения"
+  },
+  {
+    "msgid": "-Structure",
+    "ru": "-Структура"
+  },
+  {
+    "msgid": "-Support",
+    "ru": "-Поддержка"
+  },
+  {
+    "msgid": "-Switches",
+    "ru": "-Переключатели"
+  },
+  {
+    "msgid": "-Synth",
+    "ru": "-Синт"
+  },
+  {
+    "msgid": "-Synthesis",
+    "ru": "-Синтез"
+  },
+  {
+    "msgid": "-System",
+    "ru": "-Система"
+  },
+  {
+    "msgid": "-Text",
+    "ru": "-Текст"
+  },
+  {
+    "msgid": "-This track to selected tracks",
+    "ru": "-Эту дорожку на выбранные дорожки"
+  },
+  {
+    "msgid": "-Timbre equalization",
+    "ru": "-Тембральная эквализация"
+  },
+  {
+    "msgid": "-Time",
+    "ru": "-Время"
+  },
+  {
+    "msgid": "-Tone",
+    "ru": "-Тон"
+  },
+  {
+    "msgid": "-Toolbars",
+    "ru": "-Панели инструментов"
+  },
+  {
+    "msgid": "-Track headers",
+    "ru": "-Заголовки дорожек"
+  },
+  {
+    "msgid": "-Track options",
+    "ru": "-Опции дорожки"
+  },
+  {
+    "msgid": "-Trigger sync",
+    "ru": "-Синхронизация триггеров"
+  }
+]

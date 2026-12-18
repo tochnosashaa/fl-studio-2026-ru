@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|^?170^^d^^Ctrl+J ^Multilink to controllers",
+    "ru": "|^?170^^d^^Ctrl+J ^&Мультисвязь с контроллерами"
+  },
+  {
+    "msgid": "|^?171^^b^aBPM",
+    "ru": "|^?171^^b^aBPM"
+  },
+  {
+    "msgid": "|^?171^^b^aTempo",
+    "ru": "|^?171^^b^aTempo"
+  },
+  {
+    "msgid": "|^?172^^d^^+- ^Pattern selector",
+    "ru": "|^?172^^d^^+- ^Выбор паттерна"
+  },
+  {
+    "msgid": "|^?173^^b^aMaster pitch",
+    "ru": "|^?173^^b^aMaster pitch"
+  },
+  {
+    "msgid": "|^?174^Launch content library",
+    "ru": "|^?174^Открыть библиотеку контента"
+  },
+  {
+    "msgid": "|^?176^One-click audio recording",
+    "ru": "|^?176^Запись аудио в один клик"
+  },
+  {
+    "msgid": "|^?177^^^Ctrl+F5^Tempo tapper",
+    "ru": "|^?177^^^Ctrl+F5^Темпо-таппер"
+  },
+  {
+    "msgid": "|^?177^^^Ctrl+F5^View tempo tapper",
+    "ru": "|^?177^^^Ctrl+F5^Показать темпо-таппер"
+  },
+  {
+    "msgid": "|^?178^^dCPU load",
+    "ru": "|^?178^^dНагрузка CPU"
+  },
+  {
+    "msgid": "|^?178^^dCPU load history",
+    "ru": "|^?178^^dИстория нагрузки CPU"
+  },
+  {
+    "msgid": "|^?179^^^L^Song / pattern mode",
+    "ru": "|^?179^^^L^Режим Song / паттерна"
+  },
+  {
+    "msgid": "|^?49^^b^aMain swing",
+    "ru": "|^?49^^b^aОсновной свинг"
+  },
+  {
+    "msgid": "|^?89^^dMain volume",
+    "ru": "|^?89^^dОсновная громкость"
+  },
+  {
+    "msgid": "|^^%s^%s %s modulation feedback",
+    "ru": "|^^%s^Обратная связь модуляции %s %s"
+  },
+  {
+    "msgid": "|^^%s^%s to %d %s modulation",
+    "ru": "|^^%s^Модуляция %s в %d %s"
+  },
+  {
+    "msgid": "|^^%s^Not available for this operator",
+    "ru": "|^^%s^Недоступно для этого оператора"
+  },
+  {
+    "msgid": "|^^%s^Threaded",
+    "ru": "|^^%s^Потоковый"
+  },
+  {
+    "msgid": "|^^%sms (manual) + %sms (plugin)^Latency",
+    "ru": "|^^%sms (вручную) + %sms (плагин)^Задержка"
+  },
+  {
+    "msgid": "|^^(hold shift for pulse mode)^Step editing",
+    "ru": "|^^(удерживайте Shift для импульсного режима)^Пошаговое редактирование"
+  },
+  {
+    "msgid": "|^^/*+-0^Scrub",
+    "ru": "|^^/*+-0^Scраб"
+  },
+  {
+    "msgid": "|^^/*+-0^Scrub wheel",
+    "ru": "|^^/*+-0^Колесо скраба"
+  }
+]

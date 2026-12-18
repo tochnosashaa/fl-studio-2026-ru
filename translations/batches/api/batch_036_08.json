@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Set track name",
+    "ru": "Установить имя дорожки"
+  },
+  {
+    "msgid": "Set track number",
+    "ru": "Установить номер дорожки"
+  },
+  {
+    "msgid": "Set track pan",
+    "ru": "Установить панораму дорожки"
+  },
+  {
+    "msgid": "Set track selected state",
+    "ru": "Установить состояние выделения дорожки"
+  },
+  {
+    "msgid": "Set trigger/clock pulse length...",
+    "ru": "Установить длину импульса триггера/клока..."
+  },
+  {
+    "msgid": "Set truncate swing notes for selected",
+    "ru": "Установить усечение нот свинга для выбранных"
+  },
+  {
+    "msgid": "Set undo history count",
+    "ru": "Установить количество шагов отмены"
+  },
+  {
+    "msgid": "Set undo history last",
+    "ru": "Установить последний шаг отмены"
+  },
+  {
+    "msgid": "Set undo history position",
+    "ru": "Установить позицию отмены"
+  },
+  {
+    "msgid": "Set video end time",
+    "ru": "Установить время окончания видео"
+  },
+  {
+    "msgid": "Set video start time",
+    "ru": "Установить время начала видео"
+  },
+  {
+    "msgid": "Set viewed zone as loop region",
+    "ru": "Установить просматриваемую зону как область цикла"
+  },
+  {
+    "msgid": "Set width",
+    "ru": "Установить ширину"
+  },
+  {
+    "msgid": "Set...",
+    "ru": "Установить..."
+  },
+  {
+    "msgid": "Settings",
+    "ru": "Настройки"
+  },
+  {
+    "msgid": "Settings...",
+    "ru": "Настройки..."
+  },
+  {
+    "msgid": "Seven",
+    "ru": "Семь"
+  },
+  {
+    "msgid": "Several plugins",
+    "ru": "Несколько плагинов"
+  },
+  {
+    "msgid": "Sexy female",
+    "ru": "Сексуальный женский"
+  },
+  {
+    "msgid": "Shader fail:",
+    "ru": "Ошибка шейдера:"
+  },
+  {
+    "msgid": "Shadow size",
+    "ru": "Размер тени"
+  },
+  {
+    "msgid": "Shaker",
+    "ru": "Shaker"
+  }
+]

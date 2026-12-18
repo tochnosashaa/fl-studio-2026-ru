@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|External controller speed",
+    "ru": "|Скорость внешнего контроллера"
+  },
+  {
+    "msgid": "|Extra functions when holding clicks in piano roll",
+    "ru": "|Доп. функции при удержании клика в Piano Roll"
+  },
+  {
+    "msgid": "|Extra high envelope accuracy",
+    "ru": "|Сверхвысокая точность огибающей"
+  },
+  {
+    "msgid": "|Extra high envelope accuracy (draft)",
+    "ru": "|Сверхвысокая точность огибающей (черновик)"
+  },
+  {
+    "msgid": "|Extra high envelope accuracy (rendering)",
+    "ru": "|Сверхвысокая точность огибающей (рендеринг)"
+  },
+  {
+    "msgid": "|Extra layer functions",
+    "ru": "|Доп. функции слоёв"
+  },
+  {
+    "msgid": "|Extra options",
+    "ru": "|Доп. опции"
+  },
+  {
+    "msgid": "|Extract bass",
+    "ru": "|Извлечь бас"
+  },
+  {
+    "msgid": "|Extract drums",
+    "ru": "|Извлечь ударные"
+  },
+  {
+    "msgid": "|Extract other instruments",
+    "ru": "|Извлечь другие инструменты"
+  },
+  {
+    "msgid": "|Extract stems responsibly",
+    "ru": "|Извлекайте стемы ответственно!"
+  },
+  {
+    "msgid": "|Extract vocals",
+    "ru": "|Извлечь вокал"
+  },
+  {
+    "msgid": "|Extraction progress",
+    "ru": "|Прогресс извлечения"
+  },
+  {
+    "msgid": "|FLAC bit depth",
+    "ru": "|Битность FLAC"
+  },
+  {
+    "msgid": "|FM radio quality",
+    "ru": "|Качество FM-радио"
+  },
+  {
+    "msgid": "|FX Crusher Rate",
+    "ru": "|Rate FX Crusher"
+  },
+  {
+    "msgid": "|FX Crusher Shape",
+    "ru": "|Shape FX Crusher"
+  },
+  {
+    "msgid": "|FX Delay Rate",
+    "ru": "|Rate FX Delay"
+  },
+  {
+    "msgid": "|FX Delay Shape",
+    "ru": "|Shape FX Delay"
+  },
+  {
+    "msgid": "|FX Distortion Rate",
+    "ru": "|Rate FX Distortion"
+  },
+  {
+    "msgid": "|FX Distortion Shape",
+    "ru": "|Shape FX Distortion"
+  },
+  {
+    "msgid": "|FX Ducking Rate",
+    "ru": "|Rate FX Ducking"
+  }
+]

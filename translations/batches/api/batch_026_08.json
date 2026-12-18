@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Multilink...",
+    "ru": "Multilink..."
+  },
+  {
+    "msgid": "Multiple outputs",
+    "ru": "Несколько выходов"
+  },
+  {
+    "msgid": "Multiple patterns",
+    "ru": "Несколько паттернов"
+  },
+  {
+    "msgid": "Multiple project files|There are other project files in this folder that may share project content.\nDo you want to delete content not used by this project?",
+    "ru": "Несколько файлов проекта|В этой папке есть другие файлы проекта, которые могут использовать тот же контент.\nВы хотите удалить контент, который не используется этим проектом?"
+  },
+  {
+    "msgid": "Multiple selection",
+    "ru": "Множественный выбор"
+  },
+  {
+    "msgid": "Multisine",
+    "ru": "Multisine"
+  },
+  {
+    "msgid": "Multithread plugins on this map",
+    "ru": "Многопоточные плагины на этой карте"
+  },
+  {
+    "msgid": "Multithreaded generator processing",
+    "ru": "Многопоточная обработка генераторов"
+  },
+  {
+    "msgid": "Multithreaded mixer processing",
+    "ru": "Многопоточная обработка микшера"
+  },
+  {
+    "msgid": "Multitimbral mode",
+    "ru": "Мультитембральный режим"
+  },
+  {
+    "msgid": "Munchkin",
+    "ru": "Munchkin"
+  },
+  {
+    "msgid": "Mute / solo",
+    "ru": "Mute / solo"
+  },
+  {
+    "msgid": "Mute all",
+    "ru": "Mute все"
+  },
+  {
+    "msgid": "Mute all clips",
+    "ru": "Mute все клипы"
+  },
+  {
+    "msgid": "Mute clip",
+    "ru": "Mute клип"
+  },
+  {
+    "msgid": "Mute group",
+    "ru": "Mute группа"
+  },
+  {
+    "msgid": "Mute selected",
+    "ru": "Mute выделенные"
+  },
+  {
+    "msgid": "Mute source clip",
+    "ru": "Mute исходный клип"
+  },
+  {
+    "msgid": "Mute source track",
+    "ru": "Mute исходная дорожка"
+  },
+  {
+    "msgid": "Mute track",
+    "ru": "Mute дорожка"
+  },
+  {
+    "msgid": "Muted",
+    "ru": "Выключен"
+  },
+  {
+    "msgid": "My account",
+    "ru": "Мой аккаунт"
+  }
+]

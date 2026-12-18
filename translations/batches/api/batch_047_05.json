@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "fill",
+    "ru": "заполнить"
+  },
+  {
+    "msgid": "fill paint",
+    "ru": "заливка кистью"
+  },
+  {
+    "msgid": "filter",
+    "ru": "фильтр"
+  },
+  {
+    "msgid": "filter 1",
+    "ru": "фильтр 1"
+  },
+  {
+    "msgid": "filter 2",
+    "ru": "фильтр 2"
+  },
+  {
+    "msgid": "filter 3",
+    "ru": "фильтр 3"
+  },
+  {
+    "msgid": "filter band",
+    "ru": "полоса фильтра"
+  },
+  {
+    "msgid": "filter cutoff",
+    "ru": "срез фильтра"
+  },
+  {
+    "msgid": "filter cutoff frequency",
+    "ru": "частота среза фильтра"
+  },
+  {
+    "msgid": "filter high",
+    "ru": "фильтр ВЧ"
+  },
+  {
+    "msgid": "filter low / gain / drive",
+    "ru": "фильтр НЧ / усиление / драйв"
+  },
+  {
+    "msgid": "filter resonance",
+    "ru": "резонанс фильтра"
+  },
+  {
+    "msgid": "filter resonance / bw / feedback",
+    "ru": "резонанс фильтра / bw / обратная связь"
+  },
+  {
+    "msgid": "fine",
+    "ru": "точно"
+  },
+  {
+    "msgid": "fine pitches",
+    "ru": "точная настройка высоты тона"
+  },
+  {
+    "msgid": "fit to tempo",
+    "ru": "подстроить под темп"
+  },
+  {
+    "msgid": "flam",
+    "ru": "флэм"
+  },
+  {
+    "msgid": "flip mute",
+    "ru": "переключить mute"
+  },
+  {
+    "msgid": "flip vertically",
+    "ru": "отразить по вертикали"
+  },
+  {
+    "msgid": "flvfx moduleGlobal variable:context  isPlaying  ticks  PPQ  tempo  voices  form  Global functions:  addOutputController(name, defaultvalue)  setOutputController(name, value)  class Voice  Voice([incomingVoice])  # create voice and optionally copy values from incoming voice  pan  velocity  note  finePitch  color  length  releaseVelocity  fcut  fres  output    trigger()  release()  copyFrom(otherVoice)  Functions used in a vfx script:onTriggerVoice(incomingVoice)onReleaseVoice(incomingVoice)onTick()createDialog()See the reference for Piano Roll scripting for how to use the ScriptDialog class.",
+    "ru": "flvfx moduleGlobal variable:context  isPlaying  ticks  PPQ  tempo  voices  form  Global functions:  addOutputController(name, defaultvalue)  setOutputController(name, value)  class Voice  Voice([incomingVoice])  # create voice and optionally copy values from incoming voice  pan  velocity  note  finePitch  color  length  releaseVelocity  fcut  fres  output    trigger()  release()  copyFrom(otherVoice)  Functions used in a vfx script:onTriggerVoice(incomingVoice)onReleaseVoice(incomingVoice)onTick()createDialog()See the reference for Piano Roll scripting for how to use the ScriptDialog class."
+  },
+  {
+    "msgid": "flvfx moduleGlobal variable:context  isPlaying  ticks  PPQ  voices  form  Global functions:  addOutputController(name, defaultvalue)  setOutputController(name, value)  class Voice  pan  velocity  note  color  length  releaseVelocity  fcut  fres  output    trigger()  release()  copyFrom(otherVoice)  Functions used in a vfx script:onTriggerVoice(incomingVoice)onReleaseVoice(incomingVoice)onTick()createDialog()See the reference for Piano Roll scripting for how to use the ScriptDialog class.",
+    "ru": "flvfx moduleGlobal variable:context  isPlaying  ticks  PPQ  voices  form  Global functions:  addOutputController(name, defaultvalue)  setOutputController(name, value)  class Voice  pan  velocity  note  color  length  releaseVelocity  fcut  fres  output    trigger()  release()  copyFrom(otherVoice)  Functions used in a vfx script:onTriggerVoice(incomingVoice)onReleaseVoice(incomingVoice)onTick()createDialog()See the reference for Piano Roll scripting for how to use the ScriptDialog class."
+  },
+  {
+    "msgid": "focus channel editor",
+    "ru": "фокус на редакторе канала"
+  }
+]

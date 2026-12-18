@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Auto-slice",
+    "ru": "Авто-срез"
+  },
+  {
+    "msgid": "Auto-slice with dull sensitivity",
+    "ru": "Авто-срез с низкой чувствительностью"
+  },
+  {
+    "msgid": "Auto-slice with medium sensitivity",
+    "ru": "Авто-срез со средней чувствительностью"
+  },
+  {
+    "msgid": "Auto-slice with sharp sensitivity",
+    "ru": "Авто-срез с высокой чувствительностью"
+  },
+  {
+    "msgid": "Auto-stretch",
+    "ru": "Авто-растяжка"
+  },
+  {
+    "msgid": "AutoChords",
+    "ru": "AutoChords"
+  },
+  {
+    "msgid": "Autodetect",
+    "ru": "Автоопределение"
+  },
+  {
+    "msgid": "Autodetect...",
+    "ru": "Автоопределение..."
+  },
+  {
+    "msgid": "Autogun homepage",
+    "ru": "Главная страница Autogun"
+  },
+  {
+    "msgid": "Automap extra outputs",
+    "ru": "Automap дополнительных выходов"
+  },
+  {
+    "msgid": "Automap zone(s)",
+    "ru": "Automap зоны(ы)"
+  },
+  {
+    "msgid": "Automate event",
+    "ru": "Автоматизировать событие"
+  },
+  {
+    "msgid": "Automatic chord",
+    "ru": "Автоматический аккорд"
+  },
+  {
+    "msgid": "Automatic chord detection",
+    "ru": "Автоматическое определение аккордов"
+  },
+  {
+    "msgid": "Automatic chord detection (sustain if single note)",
+    "ru": "Автоматическое определение аккордов (sustain, если одна нота)"
+  },
+  {
+    "msgid": "Automatic crossfades",
+    "ru": "Автоматические кроссфейды"
+  },
+  {
+    "msgid": "Automatic crossfades (current project)",
+    "ru": "Автоматические кроссфейды (текущий проект)"
+  },
+  {
+    "msgid": "Automatically check for updates",
+    "ru": "Автоматически проверять наличие обновлений"
+  },
+  {
+    "msgid": "Automatically download program updates",
+    "ru": "Автоматически загружать обновления программы"
+  },
+  {
+    "msgid": "Automation / scores",
+    "ru": "Автоматизация / партитуры"
+  },
+  {
+    "msgid": "Automation clip sources",
+    "ru": "Источники клипов автоматизации"
+  },
+  {
+    "msgid": "Automation clips",
+    "ru": "Клипы автоматизации"
+  }
+]

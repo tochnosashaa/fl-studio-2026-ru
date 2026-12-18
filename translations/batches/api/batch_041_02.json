@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Timbre decay EQ",
+    "ru": "EQ затухания тембра"
+  },
+  {
+    "msgid": "Timbre decay time",
+    "ru": "Время затухания тембра"
+  },
+  {
+    "msgid": "Timbre forced harmonics",
+    "ru": "Принудительные гармоники тембра"
+  },
+  {
+    "msgid": "Timbre fullness",
+    "ru": "Полнота тембра"
+  },
+  {
+    "msgid": "Timbre impulse EQ",
+    "ru": "EQ импульса тембра"
+  },
+  {
+    "msgid": "Timbre morphing",
+    "ru": "Морфинг тембра"
+  },
+  {
+    "msgid": "Timbre pre-decay",
+    "ru": "Предзатухание тембра"
+  },
+  {
+    "msgid": "Timbre release EQ",
+    "ru": "EQ высвобождения тембра"
+  },
+  {
+    "msgid": "Timbre release time",
+    "ru": "Время высвобождения тембра"
+  },
+  {
+    "msgid": "Timbre rotation",
+    "ru": "Вращение тембра"
+  },
+  {
+    "msgid": "Time &markers",
+    "ru": "Временные &маркеры"
+  },
+  {
+    "msgid": "Time &selection",
+    "ru": "Выбор &времени"
+  },
+  {
+    "msgid": "Time &selection...",
+    "ru": "Выбор &времени..."
+  },
+  {
+    "msgid": "Time based",
+    "ru": "На основе времени"
+  },
+  {
+    "msgid": "Time dist",
+    "ru": "Искаж. времени"
+  },
+  {
+    "msgid": "Time format",
+    "ru": "Формат времени"
+  },
+  {
+    "msgid": "Time markers",
+    "ru": "Временные маркеры"
+  },
+  {
+    "msgid": "Time settings",
+    "ru": "Настройки времени"
+  },
+  {
+    "msgid": "Time signature conflict|The pattern already has a time signature defined at the start. Do you want replace it?",
+    "ru": "Конфликт размера|В начале паттерна уже определен музыкальный размер. Вы хотите заменить его?"
+  },
+  {
+    "msgid": "Time signature conflict|The playlist already has defined time signatures in that section, do you want to clear them first ?",
+    "ru": "Конфликт размера|В этом разделе плейлиста уже определены музыкальные размеры. Вы хотите сначала очистить их?"
+  },
+  {
+    "msgid": "Time signature conflict|The target pattern already has defined time signatures, do you want to clear them first ?",
+    "ru": "Конфликт размера|В целевом паттерне уже определены музыкальные размеры. Вы хотите сначала очистить их?"
+  },
+  {
+    "msgid": "Time smoothing",
+    "ru": "Сглаживание времени"
+  }
+]

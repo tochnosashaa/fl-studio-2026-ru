@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Green average",
+    "ru": "Зелёное среднее"
+  },
+  {
+    "msgid": "Green/Amber/Red",
+    "ru": "Зелёный/Жёлтый/Красный"
+  },
+  {
+    "msgid": "Green/Orange/Red",
+    "ru": "Зелёный/Оранжевый/Красный"
+  },
+  {
+    "msgid": "Grid contrast",
+    "ru": "Контраст сетки"
+  },
+  {
+    "msgid": "Groove",
+    "ru": "Грув"
+  },
+  {
+    "msgid": "Group",
+    "ru": "Группа"
+  },
+  {
+    "msgid": "Group %d",
+    "ru": "Группа %d"
+  },
+  {
+    "msgid": "Group A",
+    "ru": "Группа A"
+  },
+  {
+    "msgid": "Group B",
+    "ru": "Группа B"
+  },
+  {
+    "msgid": "Group C",
+    "ru": "Группа C"
+  },
+  {
+    "msgid": "Group children...",
+    "ru": "Сгруппировать дочерние элементы..."
+  },
+  {
+    "msgid": "Group loop recorded takes",
+    "ru": "Сгруппировать дубли, записанные в петлю"
+  },
+  {
+    "msgid": "Group name",
+    "ru": "Имя группы"
+  },
+  {
+    "msgid": "Group notes",
+    "ru": "Сгруппировать ноты"
+  },
+  {
+    "msgid": "Group playlist tracks",
+    "ru": "Сгруппировать дорожки Плейлиста"
+  },
+  {
+    "msgid": "Group with above track",
+    "ru": "Сгруппировать с дорожкой выше"
+  },
+  {
+    "msgid": "Grouped tracks",
+    "ru": "Сгруппированные дорожки"
+  },
+  {
+    "msgid": "Guess the length of this clip",
+    "ru": "Определить длину этого клипа"
+  },
+  {
+    "msgid": "Gyrometer",
+    "ru": "Гирометр"
+  },
+  {
+    "msgid": "H-Key",
+    "ru": "H-Key"
+  },
+  {
+    "msgid": "H-Vel",
+    "ru": "H-Vel"
+  },
+  {
+    "msgid": "HARD SYNC",
+    "ru": "HARD SYNC"
+  }
+]

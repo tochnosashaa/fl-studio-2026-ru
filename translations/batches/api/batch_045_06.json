@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "^^1 pole^",
+    "ru": "^^1 полюс^"
+  },
+  {
+    "msgid": "^^3 poles^",
+    "ru": "^^3 полюса^"
+  },
+  {
+    "msgid": "^^Disabled^",
+    "ru": "^^Отключено^"
+  },
+  {
+    "msgid": "^^Empty^",
+    "ru": "^^Пусто^"
+  },
+  {
+    "msgid": "^^External^DirectSound",
+    "ru": "^^Внешний^DirectSound"
+  },
+  {
+    "msgid": "^^External^Plugin - channel %d",
+    "ru": "^^Внешний^плагин - канал %d"
+  },
+  {
+    "msgid": "^^Global = behavior in unison^Voice random",
+    "ru": "^^Глобальный = поведение в унисон^Случайный голос"
+  },
+  {
+    "msgid": "^^In:",
+    "ru": "^^Вход:"
+  },
+  {
+    "msgid": "^^In: %s out: %s^",
+    "ru": "^^Вход: %s выход: %s^"
+  },
+  {
+    "msgid": "^^LFO speed = octave center^Frequency",
+    "ru": "^^Скорость LFO = центр октавы^Частота"
+  },
+  {
+    "msgid": "^^Level %s^%s",
+    "ru": "^^Уровень %s^%s"
+  },
+  {
+    "msgid": "^^Max set to %d levels^Undo history",
+    "ru": "^^Макс. установлено на %d уровней^История отмены"
+  },
+  {
+    "msgid": "^^Shift+Click^Sample preview",
+    "ru": "^^Shift+Клик^Предпросмотр сэмпла^"
+  },
+  {
+    "msgid": "^^Space for preview^",
+    "ru": "^^Пробел для предпросмотра^"
+  },
+  {
+    "msgid": "^^Space for preview^%s",
+    "ru": "^^Пробел для предпросмотра^%s"
+  },
+  {
+    "msgid": "^^Tweak band %d^",
+    "ru": "^^Изменить полосу %d^"
+  },
+  {
+    "msgid": "^^Unassigned^",
+    "ru": "^^Не назначено^"
+  },
+  {
+    "msgid": "^^no automation^",
+    "ru": "^^нет автоматизации^"
+  },
+  {
+    "msgid": "^^updated on release^",
+    "ru": "^^обновлено при отпускании^"
+  },
+  {
+    "msgid": "^`Waiting for input...",
+    "ru": "^`Ожидание ввода..."
+  },
+  {
+    "msgid": "^b^aDelay blur",
+    "ru": "^b^aРазмытие задержки"
+  },
+  {
+    "msgid": "^b^aDelay feedback",
+    "ru": "^b^aОбратная связь задержки"
+  }
+]

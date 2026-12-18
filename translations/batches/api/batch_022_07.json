@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Keep every 4",
+    "ru": "Оставлять каждый 4-й"
+  },
+  {
+    "msgid": "Keep every 5",
+    "ru": "Оставлять каждый 5-й"
+  },
+  {
+    "msgid": "Keep focus",
+    "ru": "Сохранять фокус"
+  },
+  {
+    "msgid": "Keep in front",
+    "ru": "Поверх всех"
+  },
+  {
+    "msgid": "Keep it sober",
+    "ru": "Сдержанно"
+  },
+  {
+    "msgid": "Keep links of the first selected clip",
+    "ru": "Сохранять связи первого выбранного клипа"
+  },
+  {
+    "msgid": "Keep on disk",
+    "ru": "Сохранять на диске"
+  },
+  {
+    "msgid": "Keep preview window visible even when plugin is closed",
+    "ru": "Оставлять окно предпросмотра видимым, даже если плагин закрыт"
+  },
+  {
+    "msgid": "Keep the groove only",
+    "ru": "Сохранять только грув"
+  },
+  {
+    "msgid": "Keep these files or delete them?",
+    "ru": "Оставить эти файлы или удалить их?"
+  },
+  {
+    "msgid": "Key / scale",
+    "ru": "Тональность / гамма"
+  },
+  {
+    "msgid": "Key / scale restriction",
+    "ru": "Ограничение тональности / гаммы"
+  },
+  {
+    "msgid": "Key Aftertouch",
+    "ru": "Aftertouch клавиш"
+  },
+  {
+    "msgid": "Key Mapper",
+    "ru": "Key Mapper"
+  },
+  {
+    "msgid": "Key frame spacing",
+    "ru": "Интервал ключевых кадров"
+  },
+  {
+    "msgid": "Key size",
+    "ru": "Размер клавиши"
+  },
+  {
+    "msgid": "Key step",
+    "ru": "Шаг ноты"
+  },
+  {
+    "msgid": "Key to pitch",
+    "ru": "Клавиша в высоту тона"
+  },
+  {
+    "msgid": "Key to start (sample time, C5 to C7)",
+    "ru": "Клавиша старта (время сэмпла, от C5 до C7)"
+  },
+  {
+    "msgid": "Key to start (song time)",
+    "ru": "Клавиша старта (время песни)"
+  },
+  {
+    "msgid": "Key to start (transient time)",
+    "ru": "Клавиша старта (время транзиента)"
+  },
+  {
+    "msgid": "Key/Scale",
+    "ru": "Тональность/Гамма"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Error message is: %s",
+    "ru": "Сообщение об ошибке: %s"
+  },
+  {
+    "msgid": "Error message: %s",
+    "ru": "Сообщение об ошибке: %s"
+  },
+  {
+    "msgid": "Error processing voice %d out of %d",
+    "ru": "Ошибка при обработке голоса %d из %d"
+  },
+  {
+    "msgid": "Error when deleting preset.",
+    "ru": "Ошибка при удалении пресета."
+  },
+  {
+    "msgid": "Error when updating preset.",
+    "ru": "Ошибка при обновлении пресета."
+  },
+  {
+    "msgid": "Error while accessing the ASIO driver.",
+    "ru": "Ошибка при доступе к ASIO драйверу."
+  },
+  {
+    "msgid": "Error while creating the notification events",
+    "ru": "Ошибка при создании событий уведомления"
+  },
+  {
+    "msgid": "Error while loading the file.",
+    "ru": "Ошибка при загрузке файла."
+  },
+  {
+    "msgid": "Error while saving the file.",
+    "ru": "Ошибка при сохранении файла."
+  },
+  {
+    "msgid": "Error|",
+    "ru": "Ошибка|"
+  },
+  {
+    "msgid": "Error|%s",
+    "ru": "Ошибка|%s"
+  },
+  {
+    "msgid": "Error|%s is not connected to your |%s| account.",
+    "ru": "Ошибка|%s не подключен к вашему аккаунту |%s|."
+  },
+  {
+    "msgid": "Error|%s is not connected to your |%s| account.%sWould you like to open the cloud accounts manager now, to connect your account?",
+    "ru": "Ошибка|%s не подключен к вашему аккаунту |%s|.%sХотите открыть менеджер облачных аккаунтов сейчас, чтобы подключить свой аккаунт?"
+  },
+  {
+    "msgid": "Error|An error occured while opening the zipped project.",
+    "ru": "Ошибка|Произошла ошибка при открытии ZIP-архива проекта."
+  },
+  {
+    "msgid": "Error|An error occurred reading the state of the plugin \"%s\".",
+    "ru": "Ошибка|Произошла ошибка при чтении состояния плагина \"%s\"."
+  },
+  {
+    "msgid": "Error|An error occurred while archiving the project files.",
+    "ru": "Ошибка|Произошла ошибка при архивировании файлов проекта."
+  },
+  {
+    "msgid": "Error|An error occurred while checking if MIDI devices have changed.",
+    "ru": "Ошибка|Произошла ошибка при проверке изменений MIDI устройств."
+  },
+  {
+    "msgid": "Error|An error occurred while loading the spare state.",
+    "ru": "Ошибка|Произошла ошибка при загрузке резервного состояния."
+  },
+  {
+    "msgid": "Error|An error occurred while moving the temporary file.",
+    "ru": "Ошибка|Произошла ошибка при перемещении временного файла."
+  },
+  {
+    "msgid": "Error|An error occurred while reading the FLP file.",
+    "ru": "Ошибка|Произошла ошибка при чтении файла FLP."
+  },
+  {
+    "msgid": "Error|An error occurred while rescanning MIDI devices.",
+    "ru": "Ошибка|Произошла ошибка при повторном сканировании MIDI устройств."
+  },
+  {
+    "msgid": "Error|An error occurred while saving the spare state.",
+    "ru": "Ошибка|Произошла ошибка при сохранении резервного состояния."
+  }
+]

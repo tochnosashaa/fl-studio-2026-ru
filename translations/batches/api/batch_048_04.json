@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "make all markers loop",
+    "ru": "зациклить все маркеры"
+  },
+  {
+    "msgid": "make clip unique",
+    "ru": "сделать клип уникальным"
+  },
+  {
+    "msgid": "make pattern unique",
+    "ru": "сделать паттерн уникальным"
+  },
+  {
+    "msgid": "mar",
+    "ru": "mar"
+  },
+  {
+    "msgid": "marker edit",
+    "ru": "редактировать маркер"
+  },
+  {
+    "msgid": "marker loop",
+    "ru": "петля маркера"
+  },
+  {
+    "msgid": "marker pause",
+    "ru": "пауза маркера"
+  },
+  {
+    "msgid": "marker skip",
+    "ru": "пропуск маркера"
+  },
+  {
+    "msgid": "masked",
+    "ru": "маскированный"
+  },
+  {
+    "msgid": "master",
+    "ru": "Master"
+  },
+  {
+    "msgid": "may",
+    "ru": "may"
+  },
+  {
+    "msgid": "merge automation clips",
+    "ru": "объединить клипы автоматизации"
+  },
+  {
+    "msgid": "merge automation clips (lossy)",
+    "ru": "объединить клипы автоматизации (с потерями)"
+  },
+  {
+    "msgid": "merge pattern clips",
+    "ru": "объединить клипы паттерна"
+  },
+  {
+    "msgid": "merged",
+    "ru": "объединённый"
+  },
+  {
+    "msgid": "mid band",
+    "ru": "средняя полоса"
+  },
+  {
+    "msgid": "midi loop recording (take %d)",
+    "ru": "MIDI-петля записи (дубль %d)"
+  },
+  {
+    "msgid": "min:sec:ms",
+    "ru": "мин:сек:мс"
+  },
+  {
+    "msgid": "mini",
+    "ru": "мини"
+  },
+  {
+    "msgid": "minimum",
+    "ru": "минимум"
+  },
+  {
+    "msgid": "minute\u0000minute",
+    "ru": "минута\u0000минуты"
+  },
+  {
+    "msgid": "mix",
+    "ru": "микс"
+  }
+]

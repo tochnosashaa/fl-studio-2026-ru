@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Default large male voice",
+    "ru": "Стандартный большой мужской голос"
+  },
+  {
+    "msgid": "Default male voice",
+    "ru": "Стандартный мужской голос"
+  },
+  {
+    "msgid": "Default template",
+    "ru": "Стандартный шаблон"
+  },
+  {
+    "msgid": "Default to use MIDI Out",
+    "ru": "По умолчанию использовать MIDI Out"
+  },
+  {
+    "msgid": "Define 1 inch / 2.54 cm",
+    "ru": "Определить 1 дюйм / 2.54 см"
+  },
+  {
+    "msgid": "Define 1 inch / 2.54 cm or set display's PPI",
+    "ru": "Определить 1 дюйм / 2.54 см или установить PPI дисплея"
+  },
+  {
+    "msgid": "Degrade horizontally",
+    "ru": "Ухудшать горизонтально"
+  },
+  {
+    "msgid": "Degrade vertically",
+    "ru": "Ухудшать вертикально"
+  },
+  {
+    "msgid": "Delay Send",
+    "ru": "Задержка посыла"
+  },
+  {
+    "msgid": "Delay audio output",
+    "ru": "Задержать аудиовыход"
+  },
+  {
+    "msgid": "Delay playback until that time",
+    "ru": "Задержать воспроизведение до этого времени"
+  },
+  {
+    "msgid": "Delay the output of this track by the total mixer latency when it has an external output",
+    "ru": "Задержать выход этой дорожки на общую задержку микшера, если у неё есть внешний выход"
+  },
+  {
+    "msgid": "Delayed callbacks",
+    "ru": "Отложенные обратные вызовы"
+  },
+  {
+    "msgid": "Delete &all",
+    "ru": "Удалить &все"
+  },
+  {
+    "msgid": "Delete all children channels",
+    "ru": "Удалить все дочерние каналы"
+  },
+  {
+    "msgid": "Delete all links",
+    "ru": "Удалить все связи"
+  },
+  {
+    "msgid": "Delete all markers",
+    "ru": "Удалить все маркеры"
+  },
+  {
+    "msgid": "Delete all markers|Are you sure you want to delete all markers?",
+    "ru": "Удалить все маркеры|Вы уверены, что хотите удалить все маркеры?"
+  },
+  {
+    "msgid": "Delete all zones",
+    "ru": "Удалить все зоны"
+  },
+  {
+    "msgid": "Delete associated automation and audio clips",
+    "ru": "Удалить связанные клипы автоматизации и аудио"
+  },
+  {
+    "msgid": "Delete automation target link",
+    "ru": "Удалить связь цели автоматизации"
+  },
+  {
+    "msgid": "Delete automations",
+    "ru": "Удалить автоматизации"
+  }
+]

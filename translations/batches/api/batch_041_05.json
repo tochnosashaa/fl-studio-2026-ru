@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Toolbars scaling",
+    "ru": "Масштабирование панелей инструментов"
+  },
+  {
+    "msgid": "Top Left",
+    "ru": "Вверху слева"
+  },
+  {
+    "msgid": "Top Right",
+    "ru": "Вверху справа"
+  },
+  {
+    "msgid": "Top left",
+    "ru": "Вверху слева"
+  },
+  {
+    "msgid": "Top right",
+    "ru": "Вверху справа"
+  },
+  {
+    "msgid": "Total",
+    "ru": "Всего"
+  },
+  {
+    "msgid": "Total time spent on it: %s.",
+    "ru": "Общее время работы: %s."
+  },
+  {
+    "msgid": "Total time:",
+    "ru": "Общее время:"
+  },
+  {
+    "msgid": "Total time: %s",
+    "ru": "Общее время: %s"
+  },
+  {
+    "msgid": "Touch controller",
+    "ru": "Сенсорный контроллер"
+  },
+  {
+    "msgid": "Touch keyboard",
+    "ru": "Сенсорная клавиатура"
+  },
+  {
+    "msgid": "Touch pads",
+    "ru": "Сенсорные панели"
+  },
+  {
+    "msgid": "Touch-sensitive jog in jog mode",
+    "ru": "Сенсорный джог в режиме джога"
+  },
+  {
+    "msgid": "Touch-sensitive jog strip (left .. center .. right)",
+    "ru": "Сенсорная джог-полоса (лево .. центр .. право)"
+  },
+  {
+    "msgid": "Touchscreen",
+    "ru": "Сенсорный экран"
+  },
+  {
+    "msgid": "Tr&ack separators",
+    "ru": "Разделители &д&орожек"
+  },
+  {
+    "msgid": "Track %d",
+    "ru": "Дорожка %d"
+  },
+  {
+    "msgid": "Track %d name",
+    "ru": "Название дорожки %d"
+  },
+  {
+    "msgid": "Track inspector on left side",
+    "ru": "Инспектор дорожки слева"
+  },
+  {
+    "msgid": "Track is empty|This track doesn't produce audio (or is completely muted). There is nothing to consolidate.",
+    "ru": "Дорожка пуста|Эта дорожка не воспроизводит аудио (или полностью заглушена). Нечего консолидировать."
+  },
+  {
+    "msgid": "Track latency",
+    "ru": "Задержка дорожки"
+  },
+  {
+    "msgid": "Track name",
+    "ru": "Название дорожки"
+  }
+]

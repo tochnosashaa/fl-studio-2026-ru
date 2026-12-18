@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Caption",
+    "ru": "Подпись"
+  },
+  {
+    "msgid": "Capture Height",
+    "ru": "Высота захвата"
+  },
+  {
+    "msgid": "Capture Width",
+    "ru": "Ширина захвата"
+  },
+  {
+    "msgid": "Carrier Synthesizer",
+    "ru": "Carrier Synthesizer"
+  },
+  {
+    "msgid": "Carved",
+    "ru": "Вырезанный"
+  },
+  {
+    "msgid": "CarvedLine",
+    "ru": "Вырезанная линия"
+  },
+  {
+    "msgid": "CarvedLine2",
+    "ru": "Вырезанная линия 2"
+  },
+  {
+    "msgid": "Cascade",
+    "ru": "Cascade"
+  },
+  {
+    "msgid": "Categories",
+    "ru": "Категории"
+  },
+  {
+    "msgid": "Categorized",
+    "ru": "Категоризированный"
+  },
+  {
+    "msgid": "Category",
+    "ru": "Категория"
+  },
+  {
+    "msgid": "Cathedral",
+    "ru": "Cathedral"
+  },
+  {
+    "msgid": "Ceil(Input)",
+    "ru": "Ceil(Input)"
+  },
+  {
+    "msgid": "Cell",
+    "ru": "Ячейка"
+  },
+  {
+    "msgid": "Cent",
+    "ru": "Цент"
+  },
+  {
+    "msgid": "Center %s",
+    "ru": "Центр %s"
+  },
+  {
+    "msgid": "Center (-12 dB/Oct)",
+    "ru": "Центр (-12 dB/Oct)"
+  },
+  {
+    "msgid": "Center +%s",
+    "ru": "Центр +%s"
+  },
+  {
+    "msgid": "Center dead zone (large)",
+    "ru": "Мертвая зона центра (большая)"
+  },
+  {
+    "msgid": "Center dead zone (small)",
+    "ru": "Мертвая зона центра (малая)"
+  },
+  {
+    "msgid": "Center panned signal",
+    "ru": "Центрированный панорамный сигнал"
+  },
+  {
+    "msgid": "Centered",
+    "ru": "Центрировано"
+  }
+]

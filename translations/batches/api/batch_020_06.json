@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "HQ rendering",
+    "ru": "HQ рендеринг"
+  },
+  {
+    "msgid": "HQ resampling",
+    "ru": "HQ ресэмплинг"
+  },
+  {
+    "msgid": "HRasterBlend",
+    "ru": "HRasterBlend"
+  },
+  {
+    "msgid": "HYPER CHORUS",
+    "ru": "HYPER CHORUS"
+  },
+  {
+    "msgid": "Half",
+    "ru": "Половина"
+  },
+  {
+    "msgid": "Half cosine",
+    "ru": "Половинный косинус"
+  },
+  {
+    "msgid": "Half height row",
+    "ru": "Строка в полвысоты"
+  },
+  {
+    "msgid": "Half sine",
+    "ru": "Половинный синус"
+  },
+  {
+    "msgid": "Half width column",
+    "ru": "Столбец в полширины"
+  },
+  {
+    "msgid": "Handle",
+    "ru": "Ручка"
+  },
+  {
+    "msgid": "Handles: %s",
+    "ru": "Ручки: %s"
+  },
+  {
+    "msgid": "Happy",
+    "ru": "Счастливый"
+  },
+  {
+    "msgid": "Hard",
+    "ru": "Жесткий"
+  },
+  {
+    "msgid": "Hard low threshold",
+    "ru": "Жесткий низкий порог"
+  },
+  {
+    "msgid": "Hard/R",
+    "ru": "Hard/R"
+  },
+  {
+    "msgid": "HardGlossy",
+    "ru": "HardGlossy"
+  },
+  {
+    "msgid": "Hardware refresh mixer track",
+    "ru": "Аппаратное обновление дорожки микшера"
+  },
+  {
+    "msgid": "Harm up",
+    "ru": "Повышение гармоник"
+  },
+  {
+    "msgid": "Harm up +1",
+    "ru": "Повышение гармоник +1"
+  },
+  {
+    "msgid": "Harmonic",
+    "ru": "Гармонический"
+  },
+  {
+    "msgid": "Harmonic %d",
+    "ru": "Гармонический %d"
+  },
+  {
+    "msgid": "Harmonic bins",
+    "ru": "Гармонические корзины"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "msgid": "Pattern controls",
+    "ru": "Управление Паттерном"
+  },
+  {
+    "msgid": "Pattern group name",
+    "ru": "Имя группы Паттерна"
+  },
+  {
+    "msgid": "Pattern group: ",
+    "ru": "Группа Паттерна: "
+  },
+  {
+    "msgid": "Pattern group: %s",
+    "ru": "Группа Паттерна: %s"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Down",
+    "ru": "Вниз"
+  },
+  {
+    "msgid": "Down ",
+    "ru": "Вниз "
+  },
+  {
+    "msgid": "Down keyboard key",
+    "ru": "Клавиша клавиатуры Вниз"
+  },
+  {
+    "msgid": "Down-up",
+    "ru": "Вниз-вверх"
+  },
+  {
+    "msgid": "Downbeat",
+    "ru": "Downbeat"
+  },
+  {
+    "msgid": "Download All",
+    "ru": "Скачать всё"
+  },
+  {
+    "msgid": "Download FLEX pack",
+    "ru": "Скачать FLEX pack"
+  },
+  {
+    "msgid": "Download a new license",
+    "ru": "Скачать новую лицензию"
+  },
+  {
+    "msgid": "Download all",
+    "ru": "Скачать всё"
+  },
+  {
+    "msgid": "Download and install",
+    "ru": "Скачать и установить"
+  },
+  {
+    "msgid": "Download cancelled",
+    "ru": "Загрузка отменена"
+  },
+  {
+    "msgid": "Download extraction failed",
+    "ru": "Ошибка распаковки загруженного файла"
+  },
+  {
+    "msgid": "Download failed",
+    "ru": "Ошибка загрузки"
+  },
+  {
+    "msgid": "Download finished",
+    "ru": "Загрузка завершена"
+  },
+  {
+    "msgid": "Download finished!",
+    "ru": "Загрузка завершена!"
+  },
+  {
+    "msgid": "Download finished, extracting",
+    "ru": "Загрузка завершена, распаковка"
+  },
+  {
+    "msgid": "Download free demo",
+    "ru": "Скачать бесплатную демо-версию"
+  },
+  {
+    "msgid": "Download from FL CLoud",
+    "ru": "Скачать из FL Cloud"
+  },
+  {
+    "msgid": "Download it now?",
+    "ru": "Скачать сейчас?"
+  },
+  {
+    "msgid": "Download latest beta",
+    "ru": "Скачать последнюю бету"
+  },
+  {
+    "msgid": "Download of a Loop Starter sample failed",
+    "ru": "Ошибка загрузки сэмпла Loop Starter"
+  },
+  {
+    "msgid": "Download pack",
+    "ru": "Скачать пак"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Remove 1 note",
+    "ru": "Удалить 1 ноту"
+  },
+  {
+    "msgid": "Remove Edison instances|Are you sure you want to remove all Edison instances from the project ? (No undo)",
+    "ru": "Удалить экземпляры Edison|Вы уверены, что хотите удалить все экземпляры Edison из проекта? (Действие нельзя отменить)"
+  },
+  {
+    "msgid": "Remove Gibbs phenomenon",
+    "ru": "Убрать эффект Гиббса"
+  },
+  {
+    "msgid": "Remove all &Edison instances",
+    "ru": "Удалить все экземпляры &Edison"
+  },
+  {
+    "msgid": "Remove all image sources that are not currenty used",
+    "ru": "Удалить все неиспользуемые источники изображений"
+  },
+  {
+    "msgid": "Remove background picture",
+    "ru": "Удалить фоновое изображение"
+  },
+  {
+    "msgid": "Remove clips",
+    "ru": "Удалить клипы"
+  },
+  {
+    "msgid": "Remove conflicts",
+    "ru": "Устранить конфликты"
+  },
+  {
+    "msgid": "Remove embedded surface preset",
+    "ru": "Удалить встроенный пресет Surface"
+  },
+  {
+    "msgid": "Remove every 2",
+    "ru": "Удалять каждый 2-й"
+  },
+  {
+    "msgid": "Remove every 3",
+    "ru": "Удалять каждый 3-й"
+  },
+  {
+    "msgid": "Remove every 4",
+    "ru": "Удалять каждый 4-й"
+  },
+  {
+    "msgid": "Remove every 5",
+    "ru": "Удалять каждый 5-й"
+  },
+  {
+    "msgid": "Remove folder from tab",
+    "ru": "Удалить папку с вкладки"
+  },
+  {
+    "msgid": "Remove link",
+    "ru": "Удалить ссылку"
+  },
+  {
+    "msgid": "Remove meshes",
+    "ru": "Удалить меши"
+  },
+  {
+    "msgid": "Remove notification",
+    "ru": "Удалить уведомление"
+  },
+  {
+    "msgid": "Remove ringing ripples",
+    "ru": "Убрать звонкие искажения (ringing ripples)"
+  },
+  {
+    "msgid": "Remove selected",
+    "ru": "Удалить выбранное"
+  },
+  {
+    "msgid": "Remove selected slice",
+    "ru": "Удалить выбранный слайс"
+  },
+  {
+    "msgid": "Remove short notes",
+    "ru": "Удалить короткие ноты"
+  },
+  {
+    "msgid": "Remove target link?|Are you sure you want to remove the selected target link?",
+    "ru": "Удалить ссылку на цель?|Вы уверены, что хотите удалить выбранную ссылку на цель?"
+  }
+]

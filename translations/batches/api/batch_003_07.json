@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "- nudge",
+    "ru": "- nudge"
+  },
+  {
+    "msgid": "-%s - mono",
+    "ru": "-%s - моно"
+  },
+  {
+    "msgid": "-3rd party services",
+    "ru": "-Сторонние сервисы"
+  },
+  {
+    "msgid": "-ADSR section",
+    "ru": "-Секция ADSR"
+  },
+  {
+    "msgid": "-Action",
+    "ru": "-Действие"
+  },
+  {
+    "msgid": "-Action buttons",
+    "ru": "-Кнопки действий"
+  },
+  {
+    "msgid": "-Actions",
+    "ru": "-Действия"
+  },
+  {
+    "msgid": "-Add",
+    "ru": "-Добавить"
+  },
+  {
+    "msgid": "-Add control",
+    "ru": "-Добавить управление"
+  },
+  {
+    "msgid": "-Amp",
+    "ru": "-Amp"
+  },
+  {
+    "msgid": "-Amplitude EG",
+    "ru": "-Огибающая амплитуды"
+  },
+  {
+    "msgid": "-Analysis",
+    "ru": "-Анализ"
+  },
+  {
+    "msgid": "-Arpeggiator break",
+    "ru": "-Пауза арпеджиатора"
+  },
+  {
+    "msgid": "-Articulation",
+    "ru": "-Артикуляция"
+  },
+  {
+    "msgid": "-Audio",
+    "ru": "-Audio"
+  },
+  {
+    "msgid": "-Audio track",
+    "ru": "-Аудиодорожка"
+  },
+  {
+    "msgid": "-Automatic",
+    "ru": "-Автоматически"
+  },
+  {
+    "msgid": "-Automation",
+    "ru": "-Автоматизация"
+  },
+  {
+    "msgid": "-Average quality",
+    "ru": "-Среднее качество"
+  },
+  {
+    "msgid": "-Band 1",
+    "ru": "-Band 1"
+  },
+  {
+    "msgid": "-Bank",
+    "ru": "-Банк"
+  },
+  {
+    "msgid": "-Bank %s",
+    "ru": "-Банк %s"
+  }
+]

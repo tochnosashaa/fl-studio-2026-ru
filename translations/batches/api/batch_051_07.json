@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Automatic preview when controls are modified",
+    "ru": "|Автоматический предпросмотр при изменении параметров"
+  },
+  {
+    "msgid": "|Automatically change tempo to fit genre",
+    "ru": "|Автоматически изменять BPM под жанр"
+  },
+  {
+    "msgid": "|Automatically create crossfades between clips",
+    "ru": "|Автоматически создавать кроссфейды между клипами"
+  },
+  {
+    "msgid": "|Automatically download the installer when a new version of the program is available",
+    "ru": "|Автоматически скачивать установщик при появлении новой версии программы"
+  },
+  {
+    "msgid": "|Automation clip",
+    "ru": "|Клип автоматизации"
+  },
+  {
+    "msgid": "|Automation target links",
+    "ru": "|Ссылки на цели автоматизации"
+  },
+  {
+    "msgid": "|Back",
+    "ru": "|Назад"
+  },
+  {
+    "msgid": "|Backward compatibility for velocity handling",
+    "ru": "|Обратная совместимость обработки Velocity"
+  },
+  {
+    "msgid": "|Band count",
+    "ru": "|Количество дорожек"
+  },
+  {
+    "msgid": "|Band solo on shift",
+    "ru": "|Solo дорожки при нажатии Shift"
+  },
+  {
+    "msgid": "|Band target",
+    "ru": "|Цель дорожки"
+  },
+  {
+    "msgid": "|Band-limit waveform",
+    "ru": "|Ограничение формы волны полосой"
+  },
+  {
+    "msgid": "|Bandwidth",
+    "ru": "|Ширина полосы"
+  },
+  {
+    "msgid": "|Bank",
+    "ru": "|Банк"
+  },
+  {
+    "msgid": "|Base key",
+    "ru": "|Основная тональность"
+  },
+  {
+    "msgid": "|Base note",
+    "ru": "|Основная нота"
+  },
+  {
+    "msgid": "|Base octave",
+    "ru": "|Основная октава"
+  },
+  {
+    "msgid": "|Base octave of the progression",
+    "ru": "|Основная октава прогрессии"
+  },
+  {
+    "msgid": "|Bass",
+    "ru": "|Bass"
+  },
+  {
+    "msgid": "|Batch export mixer tracks into separate wave files",
+    "ru": "|Пакетный экспорт дорожек Mixer в отдельные WAV-файлы"
+  },
+  {
+    "msgid": "|Beats per bar",
+    "ru": "|Долей на такт"
+  },
+  {
+    "msgid": "|Bevel size / reflection opacity",
+    "ru": "|Размер фаски / непрозрачность отражения"
+  }
+]

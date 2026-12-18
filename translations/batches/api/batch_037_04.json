@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Show info on opening",
+    "ru": "Показывать инфо при открытии"
+  },
+  {
+    "msgid": "Show labels",
+    "ru": "Показывать метки"
+  },
+  {
+    "msgid": "Show levels on audio tracks",
+    "ru": "Показывать уровни на аудиодорожках"
+  },
+  {
+    "msgid": "Show levels on instrument tracks",
+    "ru": "Показывать уровни на инструментальных дорожках"
+  },
+  {
+    "msgid": "Show library tree",
+    "ru": "Показывать дерево библиотеки"
+  },
+  {
+    "msgid": "Show license information in the hint panel",
+    "ru": "Показывать информацию о лицензии в панели подсказок"
+  },
+  {
+    "msgid": "Show load progress",
+    "ru": "Показывать прогресс загрузки"
+  },
+  {
+    "msgid": "Show me",
+    "ru": "Показать мне"
+  },
+  {
+    "msgid": "Show me some more help",
+    "ru": "Показать мне больше помощи"
+  },
+  {
+    "msgid": "Show missing files",
+    "ru": "Показать отсутствующие файлы"
+  },
+  {
+    "msgid": "Show none",
+    "ru": "Не показывать"
+  },
+  {
+    "msgid": "Show note names in host",
+    "ru": "Показывать названия нот в хосте"
+  },
+  {
+    "msgid": "Show on right side",
+    "ru": "Показать справа"
+  },
+  {
+    "msgid": "Show only one folder content",
+    "ru": "Показывать содержимое только одной папки"
+  },
+  {
+    "msgid": "Show only one panel",
+    "ru": "Показывать только одну панель"
+  },
+  {
+    "msgid": "Show pack in Sounds tab",
+    "ru": "Показывать пак во вкладке Sounds"
+  },
+  {
+    "msgid": "Show pack in sounds tab",
+    "ru": "Показывать пак во вкладке Sounds"
+  },
+  {
+    "msgid": "Show panel",
+    "ru": "Показать панель"
+  },
+  {
+    "msgid": "Show panel locks",
+    "ru": "Показывать блокировки панелей"
+  },
+  {
+    "msgid": "Show parent folders",
+    "ru": "Показывать родительские папки"
+  },
+  {
+    "msgid": "Show parent folders in search results",
+    "ru": "Показывать родительские папки в результатах поиска"
+  },
+  {
+    "msgid": "Show plugin database",
+    "ru": "Показать базу данных плагинов"
+  }
+]

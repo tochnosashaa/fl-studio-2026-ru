@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "mono paint",
+    "ru": "моно-кисть"
+  },
+  {
+    "msgid": "monophonic",
+    "ru": "монофонический"
+  },
+  {
+    "msgid": "motion t.",
+    "ru": "моц. т."
+  },
+  {
+    "msgid": "move",
+    "ru": "переместить"
+  },
+  {
+    "msgid": "move %s",
+    "ru": "переместить %s"
+  },
+  {
+    "msgid": "move channel(s)",
+    "ru": "переместить канал(ы)"
+  },
+  {
+    "msgid": "move channels",
+    "ru": "переместить каналы"
+  },
+  {
+    "msgid": "move effect plugin",
+    "ru": "переместить эффект плагин"
+  },
+  {
+    "msgid": "move marker",
+    "ru": "переместить маркер"
+  },
+  {
+    "msgid": "move marker content %s",
+    "ru": "переместить содержимое маркера %s"
+  },
+  {
+    "msgid": "move mixer track",
+    "ru": "переместить дорожку Mixer"
+  },
+  {
+    "msgid": "move mixer track(s)",
+    "ru": "переместить дорожку(и) Mixer"
+  },
+  {
+    "msgid": "move pattern(s)",
+    "ru": "переместить паттерн(ы)"
+  },
+  {
+    "msgid": "move playlist track(s)",
+    "ru": "переместить дорожку(и) Playlist"
+  },
+  {
+    "msgid": "move point",
+    "ru": "переместить точку"
+  },
+  {
+    "msgid": "move tension",
+    "ru": "переместить натяжение"
+  },
+  {
+    "msgid": "mul",
+    "ru": "мульт."
+  },
+  {
+    "msgid": "multi-sin",
+    "ru": "multi-sin"
+  },
+  {
+    "msgid": "multi-sin^3",
+    "ru": "multi-sin^3"
+  },
+  {
+    "msgid": "mute",
+    "ru": "выключить звук"
+  },
+  {
+    "msgid": "mute/unmute clip",
+    "ru": "выкл./вкл. звук клипа"
+  },
+  {
+    "msgid": "mute/unmute clips",
+    "ru": "выкл./вкл. звук клипов"
+  }
+]

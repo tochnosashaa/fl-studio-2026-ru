@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Apply changes and close",
+    "ru": "|Применить изменения и закрыть"
+  },
+  {
+    "msgid": "|Apply changes made for this plugin",
+    "ru": "|Применить изменения, сделанные для этого плагина"
+  },
+  {
+    "msgid": "|Apply changes to current theme",
+    "ru": "|Применить изменения к текущей теме"
+  },
+  {
+    "msgid": "|Apply default color",
+    "ru": "|Применить цвет по умолчанию"
+  },
+  {
+    "msgid": "|Apply steps for manual editing",
+    "ru": "|Применить шаги для ручного редактирования"
+  },
+  {
+    "msgid": "|Apply the speech preset to the generator/effect selected",
+    "ru": "|Применить пресет speech к выбранному генератору/эффекту"
+  },
+  {
+    "msgid": "|Arm/disarm recording",
+    "ru": "|Включить/выключить запись"
+  },
+  {
+    "msgid": "|Arpeggiator ",
+    "ru": "|Арпеджиатор "
+  },
+  {
+    "msgid": "|Arpeggio slide mode",
+    "ru": "|Режим слайда арпеджио"
+  },
+  {
+    "msgid": "|Arrange",
+    "ru": "|Упорядочить"
+  },
+  {
+    "msgid": "|Articulator group",
+    "ru": "|Группа артикуляторов"
+  },
+  {
+    "msgid": "|Articulator number",
+    "ru": "|Номер артикулятора"
+  },
+  {
+    "msgid": "|Articulator part",
+    "ru": "|Часть артикулятора"
+  },
+  {
+    "msgid": "|Articulator tools",
+    "ru": "|Инструменты артикуляции"
+  },
+  {
+    "msgid": "|Ask Gopher anything about FL Studio",
+    "ru": "|Спросите Gopher о чем угодно в FL Studio"
+  },
+  {
+    "msgid": "|Assign all inputs incrementally",
+    "ru": "|Назначить все входы инкрементально"
+  },
+  {
+    "msgid": "|Assign all outputs incrementally",
+    "ru": "|Назначить все выходы инкрементально"
+  },
+  {
+    "msgid": "|Assign homonymous regions to same note",
+    "ru": "|Назначить омонимичные регионы на ту же ноту"
+  },
+  {
+    "msgid": "|Assign memory to test behaviour under stress",
+    "ru": "|Назначить память для тестирования поведения под нагрузкой"
+  },
+  {
+    "msgid": "|Assign mixer tracks to available input sources",
+    "ru": "|Назначить дорожки микшера доступным источникам входа"
+  },
+  {
+    "msgid": "|Assign mixer tracks to available output targets",
+    "ru": "|Назначить дорожки микшера доступным целям выхода"
+  },
+  {
+    "msgid": "|Assign selections in both decks to same note",
+    "ru": "|Назначить выделения в обоих деках на ту же ноту"
+  }
+]

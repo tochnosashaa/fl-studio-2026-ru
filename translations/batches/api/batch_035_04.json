@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Scaling",
+    "ru": "Масштабирование"
+  },
+  {
+    "msgid": "Scaling: %s%%",
+    "ru": "Масштабирование: %s%%"
+  },
+  {
+    "msgid": "Scan options",
+    "ru": "Параметры сканирования"
+  },
+  {
+    "msgid": "Scanning channels...",
+    "ru": "Сканирование каналов..."
+  },
+  {
+    "msgid": "Scanning patterns...",
+    "ru": "Сканирование паттернов..."
+  },
+  {
+    "msgid": "Scanning plugin database (effects)...",
+    "ru": "Сканирование базы данных плагинов (эффекты)..."
+  },
+  {
+    "msgid": "Scanning plugin database (generators)...",
+    "ru": "Сканирование базы данных плагинов (генераторы)..."
+  },
+  {
+    "msgid": "Scanning...",
+    "ru": "Сканирование..."
+  },
+  {
+    "msgid": "Scanning... [%s] %s",
+    "ru": "Сканирование... [%s] %s"
+  },
+  {
+    "msgid": "Scanning: %s",
+    "ru": "Сканирование: %s"
+  },
+  {
+    "msgid": "Scissors",
+    "ru": "Ножницы"
+  },
+  {
+    "msgid": "Score",
+    "ru": "Партитура"
+  },
+  {
+    "msgid": "Scratch (envelope)",
+    "ru": "Scratch (огибающая)"
+  },
+  {
+    "msgid": "Scratcher|The Timecode cd wave file is already downloaded.\nPlease follow the instructions in the help file!\nOpen the file's folder?",
+    "ru": "Scratcher|Файл Timecode cd wave уже загружен.\nПожалуйста, следуйте инструкциям в файле справки!\nОткрыть папку с файлом?"
+  },
+  {
+    "msgid": "Script",
+    "ru": "Скрипт"
+  },
+  {
+    "msgid": "Script 1",
+    "ru": "Скрипт 1"
+  },
+  {
+    "msgid": "Script 2",
+    "ru": "Скрипт 2"
+  },
+  {
+    "msgid": "Script 3",
+    "ru": "Скрипт 3"
+  },
+  {
+    "msgid": "Script 4",
+    "ru": "Скрипт 4"
+  },
+  {
+    "msgid": "Script editor",
+    "ru": "Редактор скриптов"
+  },
+  {
+    "msgid": "Script message",
+    "ru": "Сообщение скрипта"
+  },
+  {
+    "msgid": "Script output",
+    "ru": "Вывод скрипта"
+  }
+]

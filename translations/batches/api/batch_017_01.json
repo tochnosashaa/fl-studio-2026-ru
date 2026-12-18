@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Expression",
+    "ru": "Экспрессия"
+  },
+  {
+    "msgid": "Extensions",
+    "ru": "Расширения"
+  },
+  {
+    "msgid": "External",
+    "ru": "Внешний"
+  },
+  {
+    "msgid": "External and mixer input",
+    "ru": "Внешний и вход микшера"
+  },
+  {
+    "msgid": "External and mixer input only",
+    "ru": "Только внешний и вход микшера"
+  },
+  {
+    "msgid": "External clock sync",
+    "ru": "Синхронизация с внешним тактовым генератором"
+  },
+  {
+    "msgid": "External input only",
+    "ru": "Только внешний вход"
+  },
+  {
+    "msgid": "External sync",
+    "ru": "Внешняя синхронизация"
+  },
+  {
+    "msgid": "External sync offset (milliseconds)",
+    "ru": "Смещение внешней синхронизации (мс)"
+  },
+  {
+    "msgid": "External tools",
+    "ru": "Внешние инструменты"
+  },
+  {
+    "msgid": "External window",
+    "ru": "Внешнее окно"
+  },
+  {
+    "msgid": "Extra color",
+    "ru": "Дополнительный цвет"
+  },
+  {
+    "msgid": "Extra data",
+    "ru": "Дополнительные данные"
+  },
+  {
+    "msgid": "Extra large",
+    "ru": "Очень большой"
+  },
+  {
+    "msgid": "Extra small",
+    "ru": "Очень маленький"
+  },
+  {
+    "msgid": "Extract",
+    "ru": "Извлечь"
+  },
+  {
+    "msgid": "Extract root key from filename",
+    "ru": "Извлечь корневую тональность из имени файла"
+  },
+  {
+    "msgid": "Extract stems from sample",
+    "ru": "Извлечь стемы из сэмпла"
+  },
+  {
+    "msgid": "Extract stems|This feature needs to be downloaded before it can be used.",
+    "ru": "Извлечь стемы|Эту функцию нужно сначала скачать, прежде чем использовать."
+  },
+  {
+    "msgid": "Extreme HQ",
+    "ru": "Extreme HQ"
+  },
+  {
+    "msgid": "F&ormat",
+    "ru": "&Формат"
+  },
+  {
+    "msgid": "FAVORITES",
+    "ru": "ИЗБРАННОЕ"
+  }
+]

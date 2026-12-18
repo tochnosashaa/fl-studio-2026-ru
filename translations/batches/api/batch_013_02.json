@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "DX not found",
+    "ru": "DX не найден"
+  },
+  {
+    "msgid": "DX7 preset VERY APPROXIMATE conversion",
+    "ru": "Пресет DX7: ОЧЕНЬ ПРИБЛИЗЕННАЯ конвертация"
+  },
+  {
+    "msgid": "DXi",
+    "ru": "DXi"
+  },
+  {
+    "msgid": "DXi Test - Editor 1",
+    "ru": "DXi Test - Editor 1"
+  },
+  {
+    "msgid": "Daily download limit reached. Please try again tomorrow",
+    "ru": "Дневной лимит загрузки исчерпан. Пожалуйста, попробуйте завтра снова"
+  },
+  {
+    "msgid": "Damp",
+    "ru": "Демпфирование"
+  },
+  {
+    "msgid": "Dance move",
+    "ru": "Танцевальное движение"
+  },
+  {
+    "msgid": "Dark",
+    "ru": "Темный"
+  },
+  {
+    "msgid": "Dark Blue",
+    "ru": "Темно-синий"
+  },
+  {
+    "msgid": "DarkBlue",
+    "ru": "DarkBlue"
+  },
+  {
+    "msgid": "Darker",
+    "ru": "Темнее"
+  },
+  {
+    "msgid": "DatEnt",
+    "ru": "DatEnt"
+  },
+  {
+    "msgid": "Data folder",
+    "ru": "Папка данных"
+  },
+  {
+    "msgid": "Data not multiple of Block Size",
+    "ru": "Данные не кратны размеру блока"
+  },
+  {
+    "msgid": "Data usage permission",
+    "ru": "Разрешение на использование данных"
+  },
+  {
+    "msgid": "Date",
+    "ru": "Дата"
+  },
+  {
+    "msgid": "Deactivate",
+    "ru": "Деактивировать"
+  },
+  {
+    "msgid": "Deactivate all",
+    "ru": "Деактивировать все"
+  },
+  {
+    "msgid": "Debug",
+    "ru": "Отладка"
+  },
+  {
+    "msgid": "Debug log",
+    "ru": "Лог отладки"
+  },
+  {
+    "msgid": "Debug version, NOT FINAL ",
+    "ru": "Отладочная версия, НЕ ФИНАЛЬНАЯ "
+  },
+  {
+    "msgid": "Dec",
+    "ru": "Dec"
+  }
+]

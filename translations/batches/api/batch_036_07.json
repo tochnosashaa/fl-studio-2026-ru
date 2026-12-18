@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Set map item destination target",
+    "ru": "Установить целевой объект элемента карты"
+  },
+  {
+    "msgid": "Set midi note on for channel",
+    "ru": "Установить MIDI note on для канала"
+  },
+  {
+    "msgid": "Set mixer tracks for new channels",
+    "ru": "Настроить дорожки Mixer для новых каналов"
+  },
+  {
+    "msgid": "Set normalized song position",
+    "ru": "Установить нормализованную позицию песни"
+  },
+  {
+    "msgid": "Set pattern color",
+    "ru": "Установить цвет паттерна"
+  },
+  {
+    "msgid": "Set pattern name",
+    "ru": "Установить имя паттерна"
+  },
+  {
+    "msgid": "Set pitch",
+    "ru": "Установить pitch"
+  },
+  {
+    "msgid": "Set pitch...",
+    "ru": "Установить pitch..."
+  },
+  {
+    "msgid": "Set playback speed",
+    "ru": "Установить скорость воспроизведения"
+  },
+  {
+    "msgid": "Set route to",
+    "ru": "Направить на"
+  },
+  {
+    "msgid": "Set song position",
+    "ru": "Установить позицию песни"
+  },
+  {
+    "msgid": "Set swing mix for selected",
+    "ru": "Установить Swing mix для выбранного"
+  },
+  {
+    "msgid": "Set tempo-sync",
+    "ru": "Установить темп-синхронизацию"
+  },
+  {
+    "msgid": "Set the master audio output target",
+    "ru": "Установить целевой объект Master аудиовыхода"
+  },
+  {
+    "msgid": "Set to %d BPM",
+    "ru": "Установить %d BPM"
+  },
+  {
+    "msgid": "Set to %s BPM",
+    "ru": "Установить %s BPM"
+  },
+  {
+    "msgid": "Set to current",
+    "ru": "Установить текущее"
+  },
+  {
+    "msgid": "Set to current project's folder",
+    "ru": "Установить папку текущего проекта"
+  },
+  {
+    "msgid": "Set to default patch",
+    "ru": "Установить пресет по умолчанию"
+  },
+  {
+    "msgid": "Set to next bar",
+    "ru": "Установить на следующий такт"
+  },
+  {
+    "msgid": "Set to next beat",
+    "ru": "Установить на следующую долю"
+  },
+  {
+    "msgid": "Set track color",
+    "ru": "Установить цвет дорожки"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Small grid-slicing",
+    "ru": "Малое нарезание сетки"
+  },
+  {
+    "msgid": "Small scrollbars in editors",
+    "ru": "Малые полосы прокрутки в редакторах"
+  },
+  {
+    "msgid": "Small studio",
+    "ru": "Малая студия"
+  },
+  {
+    "msgid": "Small text in plugin list",
+    "ru": "Мелкий текст в списке плагинов"
+  },
+  {
+    "msgid": "SmallBold",
+    "ru": "SmallBold"
+  },
+  {
+    "msgid": "Smart bend",
+    "ru": "Умный бенд"
+  },
+  {
+    "msgid": "Smart disable",
+    "ru": "Умное отключение"
+  },
+  {
+    "msgid": "Smoo&th up abrupt changes",
+    "ru": "С&глаживать резкие изменения"
+  },
+  {
+    "msgid": "Smooth",
+    "ru": "Гладко"
+  },
+  {
+    "msgid": "Smooth (bleeding)",
+    "ru": "Гладко (с наложением)"
+  },
+  {
+    "msgid": "Smooth curve",
+    "ru": "Гладкая кривая"
+  },
+  {
+    "msgid": "Smooth fade",
+    "ru": "Плавное затухание"
+  },
+  {
+    "msgid": "Smooth pulse",
+    "ru": "Гладкий импульс"
+  },
+  {
+    "msgid": "Smooth saw",
+    "ru": "Гладная пила"
+  },
+  {
+    "msgid": "Smooth sawtooth",
+    "ru": "Гладная пила"
+  },
+  {
+    "msgid": "Smooth stairs",
+    "ru": "Сглаженные ступени"
+  },
+  {
+    "msgid": "Smooth up",
+    "ru": "Сглаживание"
+  },
+  {
+    "msgid": "Smooth up (hard)",
+    "ru": "Сглаживание (жесткое)"
+  },
+  {
+    "msgid": "Smooth up (soft)",
+    "ru": "Сглаживание (мягкое)"
+  },
+  {
+    "msgid": "Smooth up...",
+    "ru": "Сглаживание..."
+  },
+  {
+    "msgid": "SmoothGlossy",
+    "ru": "SmoothGlossy"
+  },
+  {
+    "msgid": "Smoothing attack compensation",
+    "ru": "Компенсация атаки при сглаживании"
+  }
+]

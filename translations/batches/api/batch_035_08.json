@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Select from %s",
+    "ru": "Выбрать из %s"
+  },
+  {
+    "msgid": "Select from %s to %s",
+    "ru": "Выбрать от %s до %s"
+  },
+  {
+    "msgid": "Select from playlist/channel rack",
+    "ru": "Выбрать из Playlist/Channel Rack"
+  },
+  {
+    "msgid": "Select in playlist",
+    "ru": "Выбрать в Playlist"
+  },
+  {
+    "msgid": "Select linked channels",
+    "ru": "Выбрать связанные каналы"
+  },
+  {
+    "msgid": "Select melodic patch for channel %d",
+    "ru": "Выбрать мелодический патч для канала %d"
+  },
+  {
+    "msgid": "Select mixer tracks for the selected channels",
+    "ru": "Выбрать дорожки Mixer для выбранных каналов"
+  },
+  {
+    "msgid": "Select mod LFO 1 waveform",
+    "ru": "Выбрать форму волны mod LFO 1"
+  },
+  {
+    "msgid": "Select mod LFO 2 waveform",
+    "ru": "Выбрать форму волны mod LFO 2"
+  },
+  {
+    "msgid": "Select more at &random",
+    "ru": "Выбрать больше &случайно"
+  },
+  {
+    "msgid": "Select next region",
+    "ru": "Выбрать следующую область"
+  },
+  {
+    "msgid": "Select one at &random",
+    "ru": "Выбрать один &случайно"
+  },
+  {
+    "msgid": "Select one or more meshes",
+    "ru": "Выбрать одну или несколько сеток"
+  },
+  {
+    "msgid": "Select one or more videos",
+    "ru": "Выбрать одно или несколько видео"
+  },
+  {
+    "msgid": "Select or create a project folder",
+    "ru": "Выбрать или создать папку проекта"
+  },
+  {
+    "msgid": "Select overlapping clips",
+    "ru": "Выбрать перекрывающиеся клипы"
+  },
+  {
+    "msgid": "Select overlapping notes",
+    "ru": "Выбрать перекрывающиеся ноты"
+  },
+  {
+    "msgid": "Select patch",
+    "ru": "Выбрать патч"
+  },
+  {
+    "msgid": "Select pattern",
+    "ru": "Выбрать Паттерн"
+  },
+  {
+    "msgid": "Select percussive patch",
+    "ru": "Выбрать перкуссионный патч"
+  },
+  {
+    "msgid": "Select play mode",
+    "ru": "Выбрать режим воспроизведения"
+  },
+  {
+    "msgid": "Select presets to import",
+    "ru": "Выбрать пресеты для импорта"
+  }
+]

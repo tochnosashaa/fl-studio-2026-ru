@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Track number",
+    "ru": "Номер дорожки"
+  },
+  {
+    "msgid": "Track options",
+    "ru": "Опции дорожки"
+  },
+  {
+    "msgid": "Track origin",
+    "ru": "Источник дорожки"
+  },
+  {
+    "msgid": "Track routing",
+    "ru": "Маршрутизация дорожки"
+  },
+  {
+    "msgid": "Track/Channel",
+    "ru": "Дорожка/канал"
+  },
+  {
+    "msgid": "Tracking",
+    "ru": "Трекинг"
+  },
+  {
+    "msgid": "Tracklist",
+    "ru": "Список дорожек"
+  },
+  {
+    "msgid": "Tracklist -",
+    "ru": "Список дорожек -"
+  },
+  {
+    "msgid": "Tracks are empty|These tracks produce no audio (or are completely muted). There is nothing to consolidate.",
+    "ru": "Дорожки пусты|Эти дорожки не воспроизводят аудио (или полностью заглушены). Объединять нечего."
+  },
+  {
+    "msgid": "Tracks routed to this one",
+    "ru": "Дорожки, направленные на эту"
+  },
+  {
+    "msgid": "Tracks skipped while rendering",
+    "ru": "Дорожки пропущены при рендеринге"
+  },
+  {
+    "msgid": "Tracks skipped|Some tracks were skipped because they didn't have audio or were completely muted.",
+    "ru": "Дорожки пропущены|Некоторые дорожки были пропущены, так как в них нет аудио или они полностью заглушены."
+  },
+  {
+    "msgid": "Tracks this one is routed to",
+    "ru": "Дорожки, на которые направлена эта"
+  },
+  {
+    "msgid": "Traditional time signatures",
+    "ru": "Традиционные музыкальные размеры"
+  },
+  {
+    "msgid": "Traktor Skratch Mk1, Side A",
+    "ru": "Traktor Skratch Mk1, Side A"
+  },
+  {
+    "msgid": "Traktor Skratch Mk1, Side B",
+    "ru": "Traktor Skratch Mk1, Side B"
+  },
+  {
+    "msgid": "Traktor Skratch Mk2, Side A",
+    "ru": "Traktor Skratch Mk2, Side A"
+  },
+  {
+    "msgid": "Traktor Skratch Mk2, Side B",
+    "ru": "Traktor Skratch Mk2, Side B"
+  },
+  {
+    "msgid": "Transient",
+    "ru": "Транзиент"
+  },
+  {
+    "msgid": "Transient (bleeding)",
+    "ru": "Транзиент (&b;bleeding)"
+  },
+  {
+    "msgid": "Transient (no bleeding)",
+    "ru": "Транзиент (&b;no bleeding)"
+  },
+  {
+    "msgid": "Transient source",
+    "ru": "Источник транзиента"
+  }
+]

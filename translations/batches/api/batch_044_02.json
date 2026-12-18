@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Warm",
+    "ru": "Тёплый"
+  },
+  {
+    "msgid": "Warmer",
+    "ru": "Тёплее"
+  },
+  {
+    "msgid": "Warming",
+    "ru": "Разогрев"
+  },
+  {
+    "msgid": "Warmth",
+    "ru": "Теплота"
+  },
+  {
+    "msgid": "Warning",
+    "ru": "Предупреждение"
+  },
+  {
+    "msgid": "Warning - Wrong mixer track index:",
+    "ru": "Предупреждение — неверный индекс дорожки Mixer:"
+  },
+  {
+    "msgid": "Warning!",
+    "ru": "Предупреждение!"
+  },
+  {
+    "msgid": "Warning: the TS404 module is now deprecated.\n\nWhile its internal engine is still working, its GUI has disappeared,\nand the whole module won't be present in future versions.\n\nPlease use other plugins instead.",
+    "ru": "Предупреждение: модуль TS404 устарел.\n\nХотя его внутренний движок всё ещё работает, графический интерфейс исчез,\nи в будущих версиях модуль будет полностью удалён.\n\nПожалуйста, используйте вместо него другие плагины."
+  },
+  {
+    "msgid": "Warning|",
+    "ru": "Предупреждение|"
+  },
+  {
+    "msgid": "Warning| %s ",
+    "ru": "Предупреждение| %s "
+  },
+  {
+    "msgid": "Warning|%s",
+    "ru": "Предупреждение|%s"
+  },
+  {
+    "msgid": "Warning|%s is in |trial| mode.",
+    "ru": "Предупреждение|%s работает в |trial| режиме."
+  },
+  {
+    "msgid": "Warning|An invalid time signature was found in the imported MIDI data (%d/%d). It will be converted to %d/16, so the project might sound different.",
+    "ru": "Предупреждение|В импортированных MIDI-данных обнаружен неверный музыкальный размер (%d/%d). Он будет преобразован в %d/16, поэтому звучание проекта может измениться."
+  },
+  {
+    "msgid": "Warning|Couldn't find any suitable CoreAudio device.",
+    "ru": "Предупреждение|Не удалось найти подходящее устройство CoreAudio."
+  },
+  {
+    "msgid": "Warning|Empty patterns were ignored.",
+    "ru": "Предупреждение|Пустые паттерны были проигнорированы."
+  },
+  {
+    "msgid": "Warning|Export failed: ",
+    "ru": "Предупреждение|Ошибка экспорта: "
+  },
+  {
+    "msgid": "Warning|One plugin in this project is a |trial| version.",
+    "ru": "Предупреждение|Один плагин в этом проекте является |trial| версией."
+  },
+  {
+    "msgid": "Warning|One plugin used in this project is a |trial| version.",
+    "ru": "Предупреждение|Один плагин, используемый в этом проекте, является |trial| версией."
+  },
+  {
+    "msgid": "Warning|Pattern is empty, nothing to render.",
+    "ru": "Предупреждение|Паттерн пуст, нечего рендерить."
+  },
+  {
+    "msgid": "Warning|Please don't activate this setting unless you are troubleshooting a plugin behaving badly. Preventing keyboard focus to a plugin may cause it to stop working properly.\n\nAre you sure you want to enable this feature?",
+    "ru": "Предупреждение|Пожалуйста, не активируйте эту настройку, если вы не занимаетесь поиском неисправностей в некорректно работающем плагине. Блокировка фокуса клавиатуры для плагина может привести к его неправильной работе.\n\nВы уверены, что хотите включить эту функцию?"
+  },
+  {
+    "msgid": "Warning|Reducing the PPQ might result in a loss of data, are you sure to want to proceed ? (No undo)",
+    "ru": "Предупреждение|Снижение PPQ может привести к потере данных. Вы уверены, что хотите продолжить? (Отмена невозможна)"
+  },
+  {
+    "msgid": "Warning|Some audio clips of this channel have custom stretch settings. This isn't supported by this stretch mode. Reset all audio clips stretch factors for this channel?",
+    "ru": "Предупреждение|Некоторые аудиоклипы этого канала имеют пользовательские настройки растяжения. Этот режим растяжения их не поддерживает. Сбросить коэффициенты растяжения всех аудиоклипов для этого канала?"
+  }
+]

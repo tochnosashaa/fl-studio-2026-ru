@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|^^Press to convert^Channels",
+    "ru": "|^^Нажмите для конвертации^Каналы"
+  },
+  {
+    "msgid": "|^^R ^Record impulse response",
+    "ru": "|^^R ^Запись импульсного отклика"
+  },
+  {
+    "msgid": "|^^Refresh alternative chords",
+    "ru": "|^^Обновить альтернативные аккорды"
+  },
+  {
+    "msgid": "|^^Right / pitch bend^Nudge tempo to align time",
+    "ru": "|^^Вправо / pitch bend^Сдвиг темпа для выравнивания времени"
+  },
+  {
+    "msgid": "|^^Right-click / shift+enter for alternate size^",
+    "ru": "|^^ПКМ / shift+enter для альтернативного размера^"
+  },
+  {
+    "msgid": "|^^Right-click for alternate size^Resize browser",
+    "ru": "|^^ПКМ для альтернативного размера^Изменить размер Браузера"
+  },
+  {
+    "msgid": "|^^S^Set current position as start time",
+    "ru": "|^^S^Установить текущую позицию как время начала"
+  },
+  {
+    "msgid": "|^^S^Slide",
+    "ru": "|^^S^Slide"
+  },
+  {
+    "msgid": "|^^S^Slip",
+    "ru": "|^^S^Slip"
+  },
+  {
+    "msgid": "|^^See middle note^Period snap",
+    "ru": "|^^См. среднюю ноту^Привязка периода"
+  },
+  {
+    "msgid": "|^^Shift+Alt+G^Enable note / clip groups",
+    "ru": "|^^Shift+Alt+G^Включить группы нот / клипов"
+  },
+  {
+    "msgid": "|^^Shift+Click^Sample preview",
+    "ru": "|^^Shift+Клик^Предпросмотр сэмпла"
+  },
+  {
+    "msgid": "|^^Shift+Enter^Hide panel / meters - controls aspect",
+    "ru": "|^^Shift+Enter^Скрыть панель / индикаторы - управление видом"
+  },
+  {
+    "msgid": "|^^Shift+M^Stretch audio when resizing audio clips",
+    "ru": "|^^Shift+M^Растягивать аудио при изменении размера аудиоклипов"
+  },
+  {
+    "msgid": "|^^Shift+P^Stop",
+    "ru": "|^^Shift+P^Стоп"
+  },
+  {
+    "msgid": "|^^Space ^Stop",
+    "ru": "|^^Пробел ^Стоп"
+  },
+  {
+    "msgid": "|^^Space^Play / pause",
+    "ru": "|^^Пробел^Воспроизведение / пауза"
+  },
+  {
+    "msgid": "|^^Space^Stop",
+    "ru": "|^^Пробел^Стоп"
+  },
+  {
+    "msgid": "|^^T^Mute",
+    "ru": "|^^T^Mute"
+  },
+  {
+    "msgid": "|^^Up/Down^Select",
+    "ru": "|^^Вверх/Вниз^Выбор"
+  },
+  {
+    "msgid": "|^^Up^Current part",
+    "ru": "|^^Вверх^Текущая часть"
+  },
+  {
+    "msgid": "|^^Y^Playback",
+    "ru": "|^^Y^Воспроизведение"
+  }
+]

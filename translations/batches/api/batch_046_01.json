@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "acquire noise profile",
+    "ru": "получить профиль шума"
+  },
+  {
+    "msgid": "active",
+    "ru": "активен"
+  },
+  {
+    "msgid": "adapt",
+    "ru": "адаптировать"
+  },
+  {
+    "msgid": "adaptive",
+    "ru": "адаптивный"
+  },
+  {
+    "msgid": "add",
+    "ru": "добавить"
+  },
+  {
+    "msgid": "add audio clip",
+    "ru": "добавить аудиоклип"
+  },
+  {
+    "msgid": "add marker",
+    "ru": "добавить маркер"
+  },
+  {
+    "msgid": "add markers",
+    "ru": "добавить маркеры"
+  },
+  {
+    "msgid": "add mixer track from preset",
+    "ru": "добавить дорожку микшера из пресета"
+  },
+  {
+    "msgid": "add new automation clip target link",
+    "ru": "добавить новую связь цели клипа автоматизации"
+  },
+  {
+    "msgid": "add playlist arrangement",
+    "ru": "добавить аранжировку плейлиста"
+  },
+  {
+    "msgid": "add point",
+    "ru": "добавить точку"
+  },
+  {
+    "msgid": "add region",
+    "ru": "добавить регион"
+  },
+  {
+    "msgid": "add song time change marker",
+    "ru": "добавить маркер изменения размера песни"
+  },
+  {
+    "msgid": "add stamp",
+    "ru": "добавить штамп"
+  },
+  {
+    "msgid": "add step",
+    "ru": "добавить шаг"
+  },
+  {
+    "msgid": "add time signature change",
+    "ru": "добавить изменение размера"
+  },
+  {
+    "msgid": "add two markers",
+    "ru": "добавить два маркера"
+  },
+  {
+    "msgid": "add/replace audio clip",
+    "ru": "добавить/заменить аудиоклип"
+  },
+  {
+    "msgid": "adding",
+    "ru": "добавление"
+  },
+  {
+    "msgid": "advanced",
+    "ru": "расширенные"
+  },
+  {
+    "msgid": "aftch",
+    "ru": "aftch"
+  }
+]

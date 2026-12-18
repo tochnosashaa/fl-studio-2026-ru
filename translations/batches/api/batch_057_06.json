@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Razer Chroma enabled mouse",
+    "ru": "|Мышь с поддержкой Razer Chroma"
+  },
+  {
+    "msgid": "|Razer Chroma enabled mouse mat",
+    "ru": "|Коврик для мыши с поддержкой Razer Chroma"
+  },
+  {
+    "msgid": "|Read tempo information stored in samples",
+    "ru": "|Считывать информацию о темпе из сэмплов"
+  },
+  {
+    "msgid": "|Recently used presets",
+    "ru": "|Недавно использованные пресеты"
+  },
+  {
+    "msgid": "|Reconfigure when the plugin requests it",
+    "ru": "|Перенастраивать, когда это запрашивает плагин"
+  },
+  {
+    "msgid": "|Record / render to audio clip (song mode only)",
+    "ru": "|Записать / отрендерить в аудиоклип (только в режиме Song)"
+  },
+  {
+    "msgid": "|Record audio after EQ has been processed",
+    "ru": "|Записывать аудио после обработки EQ"
+  },
+  {
+    "msgid": "|Record audio after effects have been processed",
+    "ru": "|Записывать аудио после обработки эффектов"
+  },
+  {
+    "msgid": "|Record audio after the entire track has been processed",
+    "ru": "|Записывать аудио после обработки всей дорожки"
+  },
+  {
+    "msgid": "|Record audio after volume and panning have been processed",
+    "ru": "|Записывать аудио после обработки громкости и панорамирования"
+  },
+  {
+    "msgid": "|Record audio from the selected external input as well as any other audio coming into the track",
+    "ru": "|Записывать аудио с выбранного внешнего входа, а также любое другое аудио, поступающее на дорожку"
+  },
+  {
+    "msgid": "|Record parameter changes as automation",
+    "ru": "|Записывать изменения параметров как автоматизацию"
+  },
+  {
+    "msgid": "|Recording and monitoring settings",
+    "ru": "|Настройки записи и мониторинга"
+  },
+  {
+    "msgid": "|Redo",
+    "ru": "|Вернуть"
+  },
+  {
+    "msgid": "|Redownload all optional features",
+    "ru": "|Перекачать все дополнительные функции"
+  },
+  {
+    "msgid": "|Refresh",
+    "ru": "|Обновить"
+  },
+  {
+    "msgid": "|Refresh inputs and outputs (after a change in the plugin)",
+    "ru": "|Обновить входы и выходы (после изменения в плагине)"
+  },
+  {
+    "msgid": "|Refresh the list of plugins",
+    "ru": "|Обновить список плагинов"
+  },
+  {
+    "msgid": "|Regions",
+    "ru": "|Регионы"
+  },
+  {
+    "msgid": "|Register a serial number on the website",
+    "ru": "|Зарегистрировать серийный номер на сайте"
+  },
+  {
+    "msgid": "|Release slope",
+    "ru": "|Наклон Release"
+  },
+  {
+    "msgid": "|Release time",
+    "ru": "|Время Release"
+  }
+]

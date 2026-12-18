@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Entertain me",
+    "ru": "Развлеки меня"
+  },
+  {
+    "msgid": "Enttec DMX USB Pro Mk2",
+    "ru": "Enttec DMX USB Pro Mk2"
+  },
+  {
+    "msgid": "Enttec OpenDMX USB",
+    "ru": "Enttec OpenDMX USB"
+  },
+  {
+    "msgid": "Env Amt",
+    "ru": "Ампл. огибающей"
+  },
+  {
+    "msgid": "EnvTest",
+    "ru": "EnvTest"
+  },
+  {
+    "msgid": "Envelope Follower",
+    "ru": "Envelope Follower"
+  },
+  {
+    "msgid": "Envelope Level",
+    "ru": "Уровень огибающей"
+  },
+  {
+    "msgid": "Envelope attack",
+    "ru": "Атака огибающей"
+  },
+  {
+    "msgid": "Envelope editor",
+    "ru": "Редактор огибающей"
+  },
+  {
+    "msgid": "Envelope negative",
+    "ru": "Отрицательная огибающая"
+  },
+  {
+    "msgid": "Envelope positive",
+    "ru": "Положительная огибающая"
+  },
+  {
+    "msgid": "Envelope release",
+    "ru": "Затухание огибающей"
+  },
+  {
+    "msgid": "Equalize...",
+    "ru": "Эквалайзер..."
+  },
+  {
+    "msgid": "Error",
+    "ru": "Ошибка"
+  },
+  {
+    "msgid": "Error compiling expression",
+    "ru": "Ошибка компиляции выражения"
+  },
+  {
+    "msgid": "Error during execution - processing now disabled",
+    "ru": "Ошибка при выполнении — обработка отключена"
+  },
+  {
+    "msgid": "Error from MIDI driver|%s",
+    "ru": "Ошибка MIDI драйвера|%s"
+  },
+  {
+    "msgid": "Error in MixThread",
+    "ru": "Ошибка в MixThread"
+  },
+  {
+    "msgid": "Error loading mastered sample",
+    "ru": "Ошибка загрузки мастеринг-сэмпла"
+  },
+  {
+    "msgid": "Error loading plugin's test project",
+    "ru": "Ошибка загрузки тестового проекта плагина"
+  },
+  {
+    "msgid": "Error loading sample...",
+    "ru": "Ошибка загрузки сэмпла..."
+  },
+  {
+    "msgid": "Error message is:",
+    "ru": "Сообщение об ошибке:"
+  }
+]

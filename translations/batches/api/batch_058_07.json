@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Send reverb to effect track number",
+    "ru": "|Послать реверберацию на номер дорожки эффекта"
+  },
+  {
+    "msgid": "|Send the audio loops and the pattern to the playlist",
+    "ru": "|Отправить аудиопетли и паттерн в плейлист"
+  },
+  {
+    "msgid": "|Send to playlist",
+    "ru": "|Отправить в плейлист"
+  },
+  {
+    "msgid": "|Send track number",
+    "ru": "|Номер дорожки посыла"
+  },
+  {
+    "msgid": "|Sequence length in steps",
+    "ru": "|Длина секвенции в степах"
+  },
+  {
+    "msgid": "|Set",
+    "ru": "|Установить"
+  },
+  {
+    "msgid": "|Set a snap resolution for chord movements",
+    "ru": "|Установить разрешение привязки для движения аккордов"
+  },
+  {
+    "msgid": "|Set all inputs and outputs to their default values",
+    "ru": "|Установить все входы и выходы на значения по умолчанию"
+  },
+  {
+    "msgid": "|Set custom VST folder...",
+    "ru": "|Установить пользовательскую папку VST..."
+  },
+  {
+    "msgid": "|Set custom shortcuts for various actions",
+    "ru": "|Установить пользовательские горячие клавиши для различных действий"
+  },
+  {
+    "msgid": "|Set data folder...",
+    "ru": "|Установить папку данных..."
+  },
+  {
+    "msgid": "|Set fixed or intelligent recording length",
+    "ru": "|Установить фиксированную или интеллектуальную длину записи"
+  },
+  {
+    "msgid": "|Set hue/saturation",
+    "ru": "|Установить цветовой тон/насыщенность"
+  },
+  {
+    "msgid": "|Set luminance",
+    "ru": "|Установить яркость"
+  },
+  {
+    "msgid": "|Set options for fixed size buffers",
+    "ru": "|Установить параметры для буферов фиксированного размера"
+  },
+  {
+    "msgid": "|Set pitch in sample properties",
+    "ru": "|Установить высоту тона в свойствах сэмпла"
+  },
+  {
+    "msgid": "|Set python script editor...",
+    "ru": "|Выбрать редактор Python-скриптов..."
+  },
+  {
+    "msgid": "|Set selected notes to current color",
+    "ru": "|Применить текущий цвет к выбранным нотам"
+  },
+  {
+    "msgid": "|Set the amount of reference",
+    "ru": "|Установить количество референса"
+  },
+  {
+    "msgid": "|Set the loudness value used for mastering",
+    "ru": "|Установить значение громкости для mastering"
+  },
+  {
+    "msgid": "|Set the project author",
+    "ru": "|Установить автора проекта"
+  },
+  {
+    "msgid": "|Set the project name",
+    "ru": "|Установить имя проекта"
+  }
+]

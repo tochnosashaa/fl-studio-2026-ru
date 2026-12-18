@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Couldn't find an empty pattern for rendering",
+    "ru": "Не удалось найти пустой паттерн для рендеринга"
+  },
+  {
+    "msgid": "Couldn't init the ASIO driver.",
+    "ru": "Не удалось инициализировать ASIO драйвер."
+  },
+  {
+    "msgid": "Couldn't link to the plugin.",
+    "ru": "Не удалось связаться с плагином."
+  },
+  {
+    "msgid": "Couldn't open ILVideo library",
+    "ru": "Не удалось открыть библиотеку ILVideo"
+  },
+  {
+    "msgid": "Couldn't open the ASIO driver.",
+    "ru": "Не удалось открыть ASIO драйвер."
+  },
+  {
+    "msgid": "Couldn't open the plugin for an unknown reason.",
+    "ru": "Не удалось открыть плагин по неизвестной причине."
+  },
+  {
+    "msgid": "Couldn't set the DirectSound cooperative level.",
+    "ru": "Не удалось установить кооперативный уровень DirectSound."
+  },
+  {
+    "msgid": "Count",
+    "ru": "Количество"
+  },
+  {
+    "msgid": "Count: %s",
+    "ru": "Количество: %s"
+  },
+  {
+    "msgid": "Countdown before recording",
+    "ru": "Обратный отсчёт перед записью"
+  },
+  {
+    "msgid": "Cowbell",
+    "ru": "Cowbell"
+  },
+  {
+    "msgid": "Crash in param change",
+    "ru": "Сбой при изменении параметра"
+  },
+  {
+    "msgid": "Crash now!",
+    "ru": "Сбой сейчас!"
+  },
+  {
+    "msgid": "Crash on loading",
+    "ru": "Сбой при загрузке"
+  },
+  {
+    "msgid": "Crash processing",
+    "ru": "Сбой обработки"
+  },
+  {
+    "msgid": "Crash resume",
+    "ru": "Сбой возобновления"
+  },
+  {
+    "msgid": "Crash set blocksize",
+    "ru": "Сбой установки размера блока"
+  },
+  {
+    "msgid": "Crash suspend",
+    "ru": "Сбой приостановки"
+  },
+  {
+    "msgid": "Crazy",
+    "ru": "Безумный"
+  },
+  {
+    "msgid": "Create",
+    "ru": "Создать"
+  },
+  {
+    "msgid": "Create &automation clip",
+    "ru": "Создать &клип автоматизации"
+  },
+  {
+    "msgid": "Create &automation clips",
+    "ru": "Создать &клипы автоматизации"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "File exists|The file \"%s\" already exists. Do you want to overwrite it?",
+    "ru": "Файл существует|Файл \"%s\" уже существует. Вы хотите его перезаписать?"
+  },
+  {
+    "msgid": "File missing: %s",
+    "ru": "Файл отсутствует: %s"
+  },
+  {
+    "msgid": "File name and location",
+    "ru": "Имя файла и расположение"
+  },
+  {
+    "msgid": "File not found",
+    "ru": "Файл не найден"
+  },
+  {
+    "msgid": "File saved",
+    "ru": "Файл сохранён"
+  },
+  {
+    "msgid": "Filename",
+    "ru": "Имя файла"
+  },
+  {
+    "msgid": "Filenames that appear in red already exist. They will be overwritten!",
+    "ru": "Имена файлов, выделенные красным, уже существуют. Они будут перезаписаны!"
+  },
+  {
+    "msgid": "Files exist|Some files with the same name already exist. Do you want to overwrite them?",
+    "ru": "Файлы существуют|Некоторые файлы с таким же именем уже существуют. Вы хотите их перезаписать?"
+  },
+  {
+    "msgid": "Fill",
+    "ru": "Заполнить"
+  },
+  {
+    "msgid": "Fill color",
+    "ru": "Цвет заливки"
+  },
+  {
+    "msgid": "Fill each &2 steps",
+    "ru": "Заполнять каждый &2-й шаг"
+  },
+  {
+    "msgid": "Fill each &4 steps",
+    "ru": "Заполнять каждый &4-й шаг"
+  },
+  {
+    "msgid": "Fill each &8 steps",
+    "ru": "Заполнять каждый &8-й шаг"
+  },
+  {
+    "msgid": "Fill every",
+    "ru": "Заполнять каждый"
+  },
+  {
+    "msgid": "Fill gaps",
+    "ru": "Заполнить пробелы"
+  },
+  {
+    "msgid": "Fill rail",
+    "ru": "Заполнить рельс"
+  },
+  {
+    "msgid": "Fill ruler",
+    "ru": "Заполнить линейку"
+  },
+  {
+    "msgid": "Fill type",
+    "ru": "Тип заливки"
+  },
+  {
+    "msgid": "Filling",
+    "ru": "Заполнение"
+  },
+  {
+    "msgid": "Filte&r...",
+    "ru": "Филь&тр..."
+  },
+  {
+    "msgid": "Filter %d",
+    "ru": "Фильтр %d"
+  },
+  {
+    "msgid": "Filter 1",
+    "ru": "Фильтр 1"
+  }
+]

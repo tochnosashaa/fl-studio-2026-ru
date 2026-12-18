@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Reson.",
+    "ru": "Резон."
+  },
+  {
+    "msgid": "Resonance shape 1",
+    "ru": "Форма резонанса 1"
+  },
+  {
+    "msgid": "Resonance shape 2",
+    "ru": "Форма резонанса 2"
+  },
+  {
+    "msgid": "Respect recording filter",
+    "ru": "Учитывать фильтр записи"
+  },
+  {
+    "msgid": "Restart",
+    "ru": "Перезапуск"
+  },
+  {
+    "msgid": "Restart on",
+    "ru": "Перезапуск при"
+  },
+  {
+    "msgid": "Restart on new block",
+    "ru": "Перезапуск на новом блоке"
+  },
+  {
+    "msgid": "Restart on new chord",
+    "ru": "Перезапуск на новом аккорде"
+  },
+  {
+    "msgid": "Restart required",
+    "ru": "Требуется перезапуск"
+  },
+  {
+    "msgid": "Restart the program.",
+    "ru": "Перезапустить программу."
+  },
+  {
+    "msgid": "Restart the script without resetting the user interface",
+    "ru": "Перезапустить скрипт без сброса пользовательского интерфейса"
+  },
+  {
+    "msgid": "Restart without saving",
+    "ru": "Перезапуск без сохранения"
+  },
+  {
+    "msgid": "Restore %s",
+    "ru": "Восстановить %s"
+  },
+  {
+    "msgid": "Restore previous state after solo",
+    "ru": "Восстановить предыдущее состояние после solo"
+  },
+  {
+    "msgid": "Restore undo",
+    "ru": "Восстановить undo"
+  },
+  {
+    "msgid": "Restore undo by level",
+    "ru": "Восстановить undo по уровням"
+  },
+  {
+    "msgid": "Restoring %s...",
+    "ru": "Восстановление %s..."
+  },
+  {
+    "msgid": "Resulting delays visualization",
+    "ru": "Визуализация результирующих задержек"
+  },
+  {
+    "msgid": "Resynchronizing to %s",
+    "ru": "Ресинхронизация с %s"
+  },
+  {
+    "msgid": "Retrieving registration code, please wait...",
+    "ru": "Получение регистрационного кода, пожалуйста, подождите..."
+  },
+  {
+    "msgid": "Retrieving...",
+    "ru": "Получение..."
+  },
+  {
+    "msgid": "Retrig",
+    "ru": "Retrig"
+  }
+]

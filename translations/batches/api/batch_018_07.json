@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Folder",
+    "ru": "Папка"
+  },
+  {
+    "msgid": "Font",
+    "ru": "Шрифт"
+  },
+  {
+    "msgid": "Fonts:",
+    "ru": "Шрифты:"
+  },
+  {
+    "msgid": "Foot",
+    "ru": "Нога"
+  },
+  {
+    "msgid": "Foot pedal controls note off ",
+    "ru": "Ножная педаль управляет Note Off "
+  },
+  {
+    "msgid": "For common use...",
+    "ru": "Для общего использования..."
+  },
+  {
+    "msgid": "For easier recording",
+    "ru": "Для более простой записи"
+  },
+  {
+    "msgid": "For sampler use...",
+    "ru": "Для использования в сэмплере..."
+  },
+  {
+    "msgid": "Forbidden",
+    "ru": "Запрещено"
+  },
+  {
+    "msgid": "Forbidden filename",
+    "ru": "Запрещённое имя файла"
+  },
+  {
+    "msgid": "Force boolean",
+    "ru": "Принудительное логическое значение"
+  },
+  {
+    "msgid": "Force high performance power plan",
+    "ru": "Принудительный план электропитания «Высокая производительность»"
+  },
+  {
+    "msgid": "Force refreshes",
+    "ru": "Принудительное обновление"
+  },
+  {
+    "msgid": "Force to scale: mode",
+    "ru": "Принудительная привязка к гамме: режим"
+  },
+  {
+    "msgid": "Force to scale: root note",
+    "ru": "Принудительная привязка к гамме: тоника"
+  },
+  {
+    "msgid": "Force to scale: scale",
+    "ru": "Принудительная привязка к гамме: гамма"
+  },
+  {
+    "msgid": "Foreground",
+    "ru": "Передний план"
+  },
+  {
+    "msgid": "Forever",
+    "ru": "Навсегда"
+  },
+  {
+    "msgid": "Form",
+    "ru": "Форма"
+  },
+  {
+    "msgid": "Formant preservation",
+    "ru": "Сохранение форманты"
+  },
+  {
+    "msgid": "Formula",
+    "ru": "Формула"
+  },
+  {
+    "msgid": "Forward",
+    "ru": "Вперёд"
+  }
+]

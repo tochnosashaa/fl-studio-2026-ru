@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Delete unused files and save project",
+    "ru": "Удалить неиспользуемые файлы и сохранить проект"
+  },
+  {
+    "msgid": "Delete zone(s)",
+    "ru": "Удалить зону(ы)"
+  },
+  {
+    "msgid": "Deleting channels...",
+    "ru": "Удаление каналов..."
+  },
+  {
+    "msgid": "Demo",
+    "ru": "Демо"
+  },
+  {
+    "msgid": "Demo projects",
+    "ru": "Демо-проекты"
+  },
+  {
+    "msgid": "Denoiser",
+    "ru": "Denoiser"
+  },
+  {
+    "msgid": "Denoising...",
+    "ru": "Подавление шума..."
+  },
+  {
+    "msgid": "Denominator",
+    "ru": "Знаменатель"
+  },
+  {
+    "msgid": "Dent",
+    "ru": "Вмятина"
+  },
+  {
+    "msgid": "Dented",
+    "ru": "Вмятый"
+  },
+  {
+    "msgid": "Dephased saw",
+    "ru": "Dephased saw"
+  },
+  {
+    "msgid": "Dephased saw 2",
+    "ru": "Dephased saw 2"
+  },
+  {
+    "msgid": "Deprecated.",
+    "ru": "Устарело."
+  },
+  {
+    "msgid": "Description",
+    "ru": "Описание"
+  },
+  {
+    "msgid": "Deselect",
+    "ru": "Снять выделение"
+  },
+  {
+    "msgid": "Deselect all channels",
+    "ru": "Снять выделение со всех каналов"
+  },
+  {
+    "msgid": "Deselect all patterns",
+    "ru": "Снять выделение со всех паттернов"
+  },
+  {
+    "msgid": "Deselect all tracks",
+    "ru": "Снять выделение со всех дорожек"
+  },
+  {
+    "msgid": "Desktop (alternate)",
+    "ru": "Рабочий стол (альтернативный)"
+  },
+  {
+    "msgid": "Desktop (default)",
+    "ru": "Рабочий стол (стандартный)"
+  },
+  {
+    "msgid": "Destination",
+    "ru": "Назначение"
+  },
+  {
+    "msgid": "Destroy refresh thread",
+    "ru": "Уничтожить поток обновления"
+  }
+]

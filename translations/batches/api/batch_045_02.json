@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "You have the maximum number of layers",
+    "ru": "Вы достигли максимального количества слоев"
+  },
+  {
+    "msgid": "You have to accept the new terms to download a new license.",
+    "ru": "Чтобы загрузить новую лицензию, вы должны принять новые условия."
+  },
+  {
+    "msgid": "You must agree to \"Image-Line Terms of Use\" to proceed.",
+    "ru": "Чтобы продолжить, вы должны согласиться с \"Условиями использования Image-Line\"."
+  },
+  {
+    "msgid": "You must agree to the \"Image-Line Terms of Use\" to proceed.",
+    "ru": "Чтобы продолжить, вы должны согласиться с \"Условиями использования Image-Line\"."
+  },
+  {
+    "msgid": "You must have a least one chord selected.",
+    "ru": "Вы должны выбрать хотя бы один аккорд."
+  },
+  {
+    "msgid": "You must have exactly one chord selected to enable MIDI learn.",
+    "ru": "Чтобы включить MIDI learn, необходимо выбрать ровно один аккорд."
+  },
+  {
+    "msgid": "You must select at least 2 points to duplicate a selection.",
+    "ru": "Чтобы продублировать выделение, необходимо выбрать как минимум 2 точки."
+  },
+  {
+    "msgid": "You must stop recording to rename the project.",
+    "ru": "Чтобы переименовать проект, необходимо остановить запись."
+  },
+  {
+    "msgid": "You need Windows 64bit to load this plugin:",
+    "ru": "Для загрузки этого плагина требуется Windows 64bit:"
+  },
+  {
+    "msgid": "You should restart %s for the change to take effect.",
+    "ru": "Чтобы изменения вступили в силу, следует перезапустить %s."
+  },
+  {
+    "msgid": "You should update to the latest %s version.",
+    "ru": "Рекомендуется обновиться до последней версии %s."
+  },
+  {
+    "msgid": "You tried to open an effect plugin into a channel. Open the plugin |%s| in the mixer instead.",
+    "ru": "Вы попытались открыть эффект-плагин в канале. Вместо этого откройте плагин |%s| в микшере."
+  },
+  {
+    "msgid": "You will be notified when it is ready to use.",
+    "ru": "Вы получите уведомление, когда он будет готов к использованию."
+  },
+  {
+    "msgid": "You will be notified when the download has finished",
+    "ru": "Вы получите уведомление по завершении загрузки"
+  },
+  {
+    "msgid": "You will find a backup history of your projects in the |Backup| folder in the browser.",
+    "ru": "Историю резервных копий ваших проектов можно найти в папке |Backup| в браузере."
+  },
+  {
+    "msgid": "You will need this file to download a license. ",
+    "ru": "Этот файл понадобится вам для загрузки лицензии. "
+  },
+  {
+    "msgid": "YouTube",
+    "ru": "YouTube"
+  },
+  {
+    "msgid": "Your %s was uploaded successfully.",
+    "ru": "Ваш %s был успешно загружен."
+  },
+  {
+    "msgid": "Your account doesn't include a license for %s!",
+    "ru": "Ваша учетная запись не содержит лицензии для %s!"
+  },
+  {
+    "msgid": "Your account doesn't include a license for this version of %s.",
+    "ru": "Ваша учетная запись не содержит лицензии для этой версии %s."
+  },
+  {
+    "msgid": "Your account password is insecure and should be changed.",
+    "ru": "Пароль вашей учетной записи небезопасен, и его следует изменить."
+  },
+  {
+    "msgid": "Your audio device is set to FL Studio ASIO. This can cause inaccurate MIDI sync timing.",
+    "ru": "Ваше аудиоустройство настроено на FL Studio ASIO. Это может привести к неточности синхронизации MIDI."
+  }
+]

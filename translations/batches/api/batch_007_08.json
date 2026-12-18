@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Assign selected to free mixer track(s)",
+    "ru": "Назначить выделенное на свободные дорожки микшера"
+  },
+  {
+    "msgid": "Assign to a free track",
+    "ru": "Назначить на свободную дорожку"
+  },
+  {
+    "msgid": "Assign to free mixer track",
+    "ru": "Назначить на свободную дорожку микшера"
+  },
+  {
+    "msgid": "Assign to free tracks",
+    "ru": "Назначить на свободные дорожки"
+  },
+  {
+    "msgid": "Assign to new instrument track",
+    "ru": "Назначить на новую дорожку инструмента"
+  },
+  {
+    "msgid": "Assign trigger notes to all...",
+    "ru": "Назначить ноты триггера на все..."
+  },
+  {
+    "msgid": "Associate project files with application",
+    "ru": "Ассоциировать файлы проекта с приложением"
+  },
+  {
+    "msgid": "Atk",
+    "ru": "Atk"
+  },
+  {
+    "msgid": "Attached",
+    "ru": "Прикреплено"
+  },
+  {
+    "msgid": "Attack level",
+    "ru": "Уровень атаки"
+  },
+  {
+    "msgid": "Attention",
+    "ru": "Внимание"
+  },
+  {
+    "msgid": "Attenuate Gibbs phenomenon",
+    "ru": "Подавить эффект Гиббса"
+  },
+  {
+    "msgid": "Attenuate ringing ripples",
+    "ru": "Подавить звон (ringing ripples)"
+  },
+  {
+    "msgid": "Au&tomations",
+    "ru": "Авто&матизация"
+  },
+  {
+    "msgid": "Audio &track(s)",
+    "ru": "Аудио&дорожки"
+  },
+  {
+    "msgid": "Audio CD",
+    "ru": "Audio CD"
+  },
+  {
+    "msgid": "Audio Clip",
+    "ru": "Аудио-клип"
+  },
+  {
+    "msgid": "Audio DVD",
+    "ru": "Audio DVD"
+  },
+  {
+    "msgid": "Audio and automation clips use note colors",
+    "ru": "Аудио- и клипы автоматизации используют цвета нот"
+  },
+  {
+    "msgid": "Audio bitrate",
+    "ru": "Битрейт аудио"
+  },
+  {
+    "msgid": "Audio clip",
+    "ru": "Аудио-клип"
+  },
+  {
+    "msgid": "Audio clip group: %s",
+    "ru": "Группа аудио-клипов: %s"
+  }
+]

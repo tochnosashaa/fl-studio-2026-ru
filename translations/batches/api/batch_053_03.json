@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Effects",
+    "ru": "|Эффекты"
+  },
+  {
+    "msgid": "|Effects position",
+    "ru": "|Позиция эффектов"
+  },
+  {
+    "msgid": "|Effects processing order",
+    "ru": "|Порядок обработки эффектов"
+  },
+  {
+    "msgid": "|Embeds tempo information into the exported file",
+    "ru": "|Встраивать информацию о темпе в экспортируемый файл"
+  },
+  {
+    "msgid": "|Enable",
+    "ru": "|Включить"
+  },
+  {
+    "msgid": "|Enable / display LFO",
+    "ru": "|Включить / отображать LFO"
+  },
+  {
+    "msgid": "|Enable LFO",
+    "ru": "|Включить LFO"
+  },
+  {
+    "msgid": "|Enable automatic control initialization when automating",
+    "ru": "|Включить автоматическую инициализацию управления при автоматизации"
+  },
+  {
+    "msgid": "|Enable automation smoothing",
+    "ru": "|Включить сглаживание автоматизации"
+  },
+  {
+    "msgid": "|Enable built-in chorus",
+    "ru": "|Включить встроенный хорус"
+  },
+  {
+    "msgid": "|Enable built-in reverb",
+    "ru": "|Включить встроенную реверберацию"
+  },
+  {
+    "msgid": "|Enable click-and-drag rearranging (otherwise use Shift+mouse wheel)",
+    "ru": "|Разрешить перетаскивание мышью для изменения порядка (иначе используйте Shift+колесо мыши)"
+  },
+  {
+    "msgid": "|Enable declicker",
+    "ru": "|Включить декликкер"
+  },
+  {
+    "msgid": "|Enable declipper",
+    "ru": "|Включить деклиппер"
+  },
+  {
+    "msgid": "|Enable delay",
+    "ru": "|Включить delay"
+  },
+  {
+    "msgid": "|Enable denoiser",
+    "ru": "|Включить шумоподавитель"
+  },
+  {
+    "msgid": "|Enable editing",
+    "ru": "|Включить редактирование"
+  },
+  {
+    "msgid": "|Enable effects on the input channel",
+    "ru": "|Включить эффекты на входном канале"
+  },
+  {
+    "msgid": "|Enable effects on the master track",
+    "ru": "|Включить эффекты на дорожке Master"
+  },
+  {
+    "msgid": "|Enable end",
+    "ru": "|Включить завершение"
+  },
+  {
+    "msgid": "|Enable envelope",
+    "ru": "|Включить огибающую"
+  },
+  {
+    "msgid": "|Enable input from this device",
+    "ru": "|Разрешить вход с этого устройства"
+  }
+]

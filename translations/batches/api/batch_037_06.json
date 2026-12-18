@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Sidechain selected to this track",
+    "ru": "Направить выбранный сайдчейн на этот трек"
+  },
+  {
+    "msgid": "Sidechain selected to this track only",
+    "ru": "Направить выбранный сайдчейн только на этот трек"
+  },
+  {
+    "msgid": "Sidechain this track to selected",
+    "ru": "Использовать этот трек как сайдчейн для выбранных"
+  },
+  {
+    "msgid": "Sidechain this track to selected only",
+    "ru": "Использовать этот трек как сайдчейн только для выбранных"
+  },
+  {
+    "msgid": "Sidechain to this track only",
+    "ru": "Сайдчейн только на этот трек"
+  },
+  {
+    "msgid": "Sign in and unlock",
+    "ru": "Войти и разблокировать"
+  },
+  {
+    "msgid": "Sign in to your account to activate FL Studio.",
+    "ru": "Войдите в свою учетную запись, чтобы активировать FL Studio."
+  },
+  {
+    "msgid": "Sign up or unlock",
+    "ru": "Зарегистрироваться или разблокировать"
+  },
+  {
+    "msgid": "Signature",
+    "ru": "Signature"
+  },
+  {
+    "msgid": "Signature Bundle",
+    "ru": "Signature Bundle"
+  },
+  {
+    "msgid": "Silence",
+    "ru": "Тишина"
+  },
+  {
+    "msgid": "Silent startup",
+    "ru": "Бесшумный запуск"
+  },
+  {
+    "msgid": "SimSynth",
+    "ru": "SimSynth"
+  },
+  {
+    "msgid": "Similar to a bass EQ",
+    "ru": "Похож на бас EQ"
+  },
+  {
+    "msgid": "Simple",
+    "ru": "Простой"
+  },
+  {
+    "msgid": "SimpleEqKnob",
+    "ru": "SimpleEqKnob"
+  },
+  {
+    "msgid": "Simpler Grid",
+    "ru": "Simpler Grid"
+  },
+  {
+    "msgid": "Sincrush",
+    "ru": "Sincrush"
+  },
+  {
+    "msgid": "Sine",
+    "ru": "Синусоида"
+  },
+  {
+    "msgid": "Sine (for FM operators)",
+    "ru": "Синусоида (для FM операторов)"
+  },
+  {
+    "msgid": "Sinewave",
+    "ru": "Синусоида"
+  },
+  {
+    "msgid": "Sing",
+    "ru": "Петь"
+  }
+]

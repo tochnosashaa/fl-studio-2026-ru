@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "End",
+    "ru": "Конец"
+  },
+  {
+    "msgid": "End time (H:M:S:Frame)",
+    "ru": "Время окончания (Ч:М:С:Кадр)"
+  },
+  {
+    "msgid": "End time (H:M:S:MS)",
+    "ru": "Время окончания (Ч:М:С:Мс)"
+  },
+  {
+    "msgid": "Endless controller",
+    "ru": "Бесконечный контроллер"
+  },
+  {
+    "msgid": "Engine",
+    "ru": "Движок"
+  },
+  {
+    "msgid": "English",
+    "ru": "English"
+  },
+  {
+    "msgid": "Enhanced frequency",
+    "ru": "Улучшенная частота"
+  },
+  {
+    "msgid": "Enhanced time",
+    "ru": "Улучшенное время"
+  },
+  {
+    "msgid": "Enigmatic",
+    "ru": "Enigmatic"
+  },
+  {
+    "msgid": "Enjoy all features and FL Cloud after signing up for free",
+    "ru": "Пользуйтесь всеми функциями и FL Cloud после бесплатной регистрации"
+  },
+  {
+    "msgid": "Ensure Valid Note Record",
+    "ru": "Обеспечить корректную запись нот"
+  },
+  {
+    "msgid": "Ensure processor state in callbacks",
+    "ru": "Обеспечить состояние процессора в колбэках"
+  },
+  {
+    "msgid": "Ensure small gap between notes",
+    "ru": "Обеспечить небольшой промежуток между нотами"
+  },
+  {
+    "msgid": "Enter",
+    "ru": "Enter"
+  },
+  {
+    "msgid": "Enter URL to stream",
+    "ru": "Введите URL для стриминга"
+  },
+  {
+    "msgid": "Enter a list of values that correspond to cue point in the video texture (seconds, with or without decimals). Then use MIDI notes (port as selected in Settings tab, channel different for each layer: Layer \"A\" is 1, \"B\" is 2 etc.) to trigger the cue points. Check the log window while a video texture is active and MIDI notes are played to see which cue point is being triggered for a particular note. \n\nUse special cues \"stop\" and \"play\" to control playback.\n\nTip: to reduce seek time to a cue, make sure your video is \"keyframes only\".\n\nTip: As an alternative to cue points you can also control the playback position and speed of a video using the \"Video Controller\" effect, under Internal Controllers.",
+    "ru": "Введите список значений, соответствующих точкам перехода в видеотекстуре (секунды, с десятичными дробями или без). Затем используйте MIDI ноты (порт, выбранный на вкладке Settings, канал разный для каждого слоя: слой \"A\" — 1, \"B\" — 2 и т. д.) для активации точек перехода. Проверяйте окно лога, пока видеотекстура активна и играют MIDI ноты, чтобы увидеть, какая точка перехода активируется для конкретной ноты. \n\nИспользуйте специальные команды \"stop\" и \"play\" для управления воспроизведением.\n\nСовет: чтобы сократить время перехода к точке, убедитесь, что ваше видео содержит \"только ключевые кадры\".\n\nСовет: в качестве альтернативы точкам перехода вы также можете управлять позицией и скоростью воспроизведения видео с помощью эффекта \"Video Controller\" в разделе Internal Controllers."
+  },
+  {
+    "msgid": "Enter a template name",
+    "ru": "Введите название шаблона"
+  },
+  {
+    "msgid": "Enter password",
+    "ru": "Введите пароль"
+  },
+  {
+    "msgid": "Enter preset name",
+    "ru": "Введите название пресета"
+  },
+  {
+    "msgid": "Enter preset number...",
+    "ru": "Введите номер пресета..."
+  },
+  {
+    "msgid": "Enter random preset number...",
+    "ru": "Введите случайный номер пресета..."
+  },
+  {
+    "msgid": "Enter rhythm preset name",
+    "ru": "Введите название ритмического пресета"
+  }
+]

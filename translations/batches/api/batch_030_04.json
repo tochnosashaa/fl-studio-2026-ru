@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Piano roll - score flipper",
+    "ru": "Piano Roll - зеркальное отражение нот"
+  },
+  {
+    "msgid": "Piano roll - strumizer",
+    "ru": "Piano Roll - струммайзер"
+  },
+  {
+    "msgid": "Piano roll or event editor",
+    "ru": "Piano Roll или редактор событий"
+  },
+  {
+    "msgid": "Piano roll script",
+    "ru": "Скрипт Piano Roll"
+  },
+  {
+    "msgid": "Pickup (takeover mode)",
+    "ru": "Pickup (режим перехвата)"
+  },
+  {
+    "msgid": "Pinch",
+    "ru": "Щипок"
+  },
+  {
+    "msgid": "Ping pong",
+    "ru": "Ping pong"
+  },
+  {
+    "msgid": "Ping pong loop",
+    "ru": "Ping pong loop"
+  },
+  {
+    "msgid": "Ping-Pong",
+    "ru": "Ping-Pong"
+  },
+  {
+    "msgid": "Ping-pong",
+    "ru": "Ping-pong"
+  },
+  {
+    "msgid": "Pitch Bend",
+    "ru": "Pitch Bend"
+  },
+  {
+    "msgid": "Pitch Shifter",
+    "ru": "Pitch Shifter"
+  },
+  {
+    "msgid": "Pitch Tune",
+    "ru": "Настройка тональности"
+  },
+  {
+    "msgid": "Pitch analysis after sample load",
+    "ru": "Анализ высоты тона после загрузки сэмпла"
+  },
+  {
+    "msgid": "Pitch coarse",
+    "ru": "Грубая настройка высоты тона"
+  },
+  {
+    "msgid": "Pitch scale",
+    "ru": "Гамма высоты тона"
+  },
+  {
+    "msgid": "Pitch scaling factor",
+    "ru": "Коэффициент масштабирования высоты тона"
+  },
+  {
+    "msgid": "Pitch selected audio clips one semitone down",
+    "ru": "Понизить высоту выбранных аудиоклипов на один полутон"
+  },
+  {
+    "msgid": "Pitch selected audio clips one semitone up",
+    "ru": "Повысить высоту выбранных аудиоклипов на один полутон"
+  },
+  {
+    "msgid": "Pitch selected clips one semitone down",
+    "ru": "Понизить высоту выбранных клипов на один полутон"
+  },
+  {
+    "msgid": "Pitch selected clips one semitone up",
+    "ru": "Повысить высоту выбранных клипов на один полутон"
+  },
+  {
+    "msgid": "Pitch slide",
+    "ru": "Pitch slide"
+  }
+]

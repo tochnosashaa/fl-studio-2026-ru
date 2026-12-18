@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "SAMPLING RATIO",
+    "ru": "ЧАСТОТА ПЕРЕНДИБОК"
+  },
+  {
+    "msgid": "SATURATION",
+    "ru": "НАСЫЩЕНИЕ"
+  },
+  {
+    "msgid": "SAW+SQUARE",
+    "ru": "PIALA+КВАДРАТ"
+  },
+  {
+    "msgid": "SCALE STEP",
+    "ru": "ШАГ ГАММЫ"
+  },
+  {
+    "msgid": "SELECTED",
+    "ru": "ВЫБРАНО"
+  },
+  {
+    "msgid": "SELECTION",
+    "ru": "ВЫБОР"
+  },
+  {
+    "msgid": "SEND ONLY",
+    "ru": "ТОЛЬКО ПОСЫЛ"
+  },
+  {
+    "msgid": "SENSITIVITY",
+    "ru": "ЧУВСТВИТЕЛЬНОСТЬ"
+  },
+  {
+    "msgid": "SEQUENCE",
+    "ru": "ПОСЛЕДОВАТЕЛЬНОСТЬ"
+  },
+  {
+    "msgid": "SEQUENCER",
+    "ru": "СЕКВЕНСОР"
+  },
+  {
+    "msgid": "SERIAL",
+    "ru": "ПОСЛЕДОВАТЕЛЬНЫЙ"
+  },
+  {
+    "msgid": "SHAPER",
+    "ru": "ШЕЙПЕР"
+  },
+  {
+    "msgid": "SHARPNESS",
+    "ru": "РЕЗКОСТЬ"
+  },
+  {
+    "msgid": "SHOW PEAKMETERS",
+    "ru": "ПОКАЗАТЬ ПИКОВЫЕ ИНДИКАТОРЫ"
+  },
+  {
+    "msgid": "SHOW PEAKS",
+    "ru": "ПОКАЗАТЬ ПИКИ"
+  },
+  {
+    "msgid": "SHUFFLE",
+    "ru": "SHUFFLE"
+  },
+  {
+    "msgid": "SIDEBAND",
+    "ru": "БОКОВАЯ ПОЛОСА"
+  },
+  {
+    "msgid": "SIDECHAIN",
+    "ru": "САЙДЧЕЙН"
+  },
+  {
+    "msgid": "SIDECHAIN INPUT",
+    "ru": "ВХОД САЙДЧЕЙНА"
+  },
+  {
+    "msgid": "SLICER",
+    "ru": "SLICER"
+  },
+  {
+    "msgid": "SMOOTH",
+    "ru": "ПЛАВНО"
+  },
+  {
+    "msgid": "SMOOTHING",
+    "ru": "СГЛАЖИВАНИЕ"
+  }
+]

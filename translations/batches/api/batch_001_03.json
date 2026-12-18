@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "\"Extra line 3\",",
+    "ru": "\"Дополнительная строка 3\","
+  },
+  {
+    "msgid": "\"Extra line 4\",",
+    "ru": "\"Дополнительная строка 4\","
+  },
+  {
+    "msgid": "\"Extra line 5\",",
+    "ru": "\"Дополнительная строка 5\","
+  },
+  {
+    "msgid": "\"Extra line 6\",",
+    "ru": "\"Дополнительная строка 6\","
+  },
+  {
+    "msgid": "\"Extra line 7\",",
+    "ru": "\"Дополнительная строка 7\","
+  },
+  {
+    "msgid": "\"Extra line 8\",",
+    "ru": "\"Дополнительная строка 8\","
+  },
+  {
+    "msgid": "\"Extra line 9\",",
+    "ru": "\"Дополнительная строка 9\","
+  },
+  {
+    "msgid": "\"Uncompressed\" only allowed for .mp4 and .mov video file extensions",
+    "ru": "\"Uncompressed\" разрешено только для расширений видеофайлов .mp4 и .mov"
+  },
+  {
+    "msgid": "% of visualizer window resolution",
+    "ru": "% разрешения окна визуализатора"
+  },
+  {
+    "msgid": "% wet",
+    "ru": "% wet"
+  },
+  {
+    "msgid": "%.0f cents",
+    "ru": "%.0f центов"
+  },
+  {
+    "msgid": "%.0f samples",
+    "ru": "%.0f сэмплов"
+  },
+  {
+    "msgid": "%.0f%% (pan)",
+    "ru": "%.0f%% (pan)"
+  },
+  {
+    "msgid": "%.0f%% (tremelo)",
+    "ru": "%.0f%% (tremelo)"
+  },
+  {
+    "msgid": "%.1f cents",
+    "ru": "%.1f центов"
+  },
+  {
+    "msgid": "%.1f steps",
+    "ru": "%.1f шагов"
+  },
+  {
+    "msgid": "%.1f%% dry / %.1f%% wet",
+    "ru": "%.1f%% dry / %.1f%% wet"
+  },
+  {
+    "msgid": "%.3f (Steps)",
+    "ru": "%.3f (Steps)"
+  },
+  {
+    "msgid": "%d File(s) Selected",
+    "ru": "Выбрано файлов: %d"
+  },
+  {
+    "msgid": "%d bars",
+    "ru": "%d тактов"
+  },
+  {
+    "msgid": "%d beats",
+    "ru": "%d долей"
+  },
+  {
+    "msgid": "%d cent",
+    "ru": "%d центов"
+  }
+]

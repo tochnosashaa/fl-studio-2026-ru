@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Noise Band",
+    "ru": "Полоса шума"
+  },
+  {
+    "msgid": "Noise profile acquired",
+    "ru": "Профиль шума получен"
+  },
+  {
+    "msgid": "Noise profile not acquired",
+    "ru": "Профиль шума не получен"
+  },
+  {
+    "msgid": "Noise profile required",
+    "ru": "Требуется профиль шума"
+  },
+  {
+    "msgid": "Non-Diatonic notes",
+    "ru": "Недиатонические ноты"
+  },
+  {
+    "msgid": "Non-Registered Parameter",
+    "ru": "Незарегистрированный параметр"
+  },
+  {
+    "msgid": "Non-registered parameter",
+    "ru": "Незарегистрированный параметр"
+  },
+  {
+    "msgid": "None (0 V)",
+    "ru": "Нет (0 В)"
+  },
+  {
+    "msgid": "Normal",
+    "ru": "Нормальный"
+  },
+  {
+    "msgid": "Normal voicing",
+    "ru": "Нормальное расположение"
+  },
+  {
+    "msgid": "NormalBold",
+    "ru": "NormalBold"
+  },
+  {
+    "msgid": "NormalLight",
+    "ru": "NormalLight"
+  },
+  {
+    "msgid": "Normalize 100%",
+    "ru": "Нормализация 100%"
+  },
+  {
+    "msgid": "Normalize 50%",
+    "ru": "Нормализация 50%"
+  },
+  {
+    "msgid": "Normalize all regions",
+    "ru": "Нормализовать все регионы"
+  },
+  {
+    "msgid": "Normalize layered region levels",
+    "ru": "Нормализовать уровни слоистых регионов"
+  },
+  {
+    "msgid": "Normalize levels",
+    "ru": "Нормализовать уровни"
+  },
+  {
+    "msgid": "Normalize loudness",
+    "ru": "Нормализовать громкость"
+  },
+  {
+    "msgid": "Not Connected",
+    "ru": "Не подключено"
+  },
+  {
+    "msgid": "Not Used",
+    "ru": "Не используется"
+  },
+  {
+    "msgid": "Not enough ASIO output channels available. At least 2 channels are needed.",
+    "ru": "Недостаточно выходных каналов ASIO. Требуется как минимум 2 канала."
+  },
+  {
+    "msgid": "Not supported",
+    "ru": "Не поддерживается"
+  }
+]

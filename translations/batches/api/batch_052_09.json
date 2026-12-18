@@ -1,0 +1,18 @@
+[
+  {
+    "msgid": "|Display waveform as background",
+    "ru": "|Отображать форму волны как фон"
+  },
+  {
+    "msgid": "|Distortion A effect switch",
+    "ru": "|Переключатель эффекта Distortion A"
+  },
+  {
+    "msgid": "|Distortion B effect switch",
+    "ru": "|Переключатель эффекта Distortion B"
+  },
+  {
+    "msgid": "|Distortion algorithm selection",
+    "ru": "|Выбор алгоритма Distortion"
+  }
+]

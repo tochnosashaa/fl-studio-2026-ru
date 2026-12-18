@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Window sensivity",
+    "ru": "|Чувствительность окна"
+  },
+  {
+    "msgid": "|Work as effect on the existing score",
+    "ru": "|Работать как эффект на существующей партитуре"
+  },
+  {
+    "msgid": "|Work with chord progression presets",
+    "ru": "|Работать с пресетами аккордовых последовательностей"
+  },
+  {
+    "msgid": "|Wrap notes to the highest or lowest octave in the selected range",
+    "ru": "|Перенести ноты в самую высокую или низкую октаву в выбранном диапазоне"
+  },
+  {
+    "msgid": "|X / Y / Z modulation",
+    "ru": "|X / Y / Z модуляция"
+  },
+  {
+    "msgid": "|X / Y modulation",
+    "ru": "|X / Y модуляция"
+  },
+  {
+    "msgid": "|X / Y position",
+    "ru": "|X / Y позиция"
+  },
+  {
+    "msgid": "|X value",
+    "ru": "|Значение X"
+  },
+  {
+    "msgid": "|Y value",
+    "ru": "|Значение Y"
+  },
+  {
+    "msgid": "|Z value",
+    "ru": "|Значение Z"
+  },
+  {
+    "msgid": "|Zip empty channels on pattern change",
+    "ru": "|Сворачивать пустые каналы при смене паттерна"
+  },
+  {
+    "msgid": "|Zone mod LFO tempo sync",
+    "ru": "|Синхронизация темпа LFO модуляции зоны"
+  },
+  {
+    "msgid": "|Zone trigger frequency",
+    "ru": "|Частота триггера зоны"
+  },
+  {
+    "msgid": "|Zone trigger group",
+    "ru": "|Группа триггера зоны"
+  },
+  {
+    "msgid": "|Zone trigger overlap",
+    "ru": "|Перекрытие триггера зоны"
+  },
+  {
+    "msgid": "|Zone trigger type",
+    "ru": "|Тип триггера зоны"
+  },
+  {
+    "msgid": "|Zoom",
+    "ru": "|Масштаб"
+  },
+  {
+    "msgid": "|Zoom out full",
+    "ru": "|Масштаб уменьшен полностью"
+  },
+  {
+    "msgid": "|Zoom to fit all chords across the viewer",
+    "ru": "|Показать все аккорды в окне просмотра"
+  },
+  {
+    "msgid": "|Zoom value",
+    "ru": "|Значение масштаба"
+  },
+  {
+    "msgid": "|^?169^^d^^R ^Record",
+    "ru": "|^?169^^d^^R ^Запись"
+  },
+  {
+    "msgid": "|^?169^^d^^R ^Record %s",
+    "ru": "|^?169^^d^^R ^Запись %s"
+  }
+]

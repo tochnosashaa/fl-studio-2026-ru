@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Download this time",
+    "ru": "Скачать в этот раз"
+  },
+  {
+    "msgid": "Download updated version",
+    "ru": "Скачать обновленную версию"
+  },
+  {
+    "msgid": "Downloading ",
+    "ru": "Загрузка "
+  },
+  {
+    "msgid": "Downloading %s",
+    "ru": "Загрузка %s"
+  },
+  {
+    "msgid": "Downloading ...",
+    "ru": "Загрузка ..."
+  },
+  {
+    "msgid": "Downloading FL Studio update ...",
+    "ru": "Загрузка обновления FL Studio ..."
+  },
+  {
+    "msgid": "Downloading an update for %s...",
+    "ru": "Загрузка обновления для %s..."
+  },
+  {
+    "msgid": "Downloading and installing your license",
+    "ru": "Загрузка и установка вашей лицензии"
+  },
+  {
+    "msgid": "Downloading optional features...",
+    "ru": "Загрузка дополнительных функций..."
+  },
+  {
+    "msgid": "Downloading sample, please wait…",
+    "ru": "Загрузка сэмпла, пожалуйста, подождите…"
+  },
+  {
+    "msgid": "Downloading...",
+    "ru": "Загрузка..."
+  },
+  {
+    "msgid": "Downloading…",
+    "ru": "Загрузка…"
+  },
+  {
+    "msgid": "Downloads",
+    "ru": "Загрузки"
+  },
+  {
+    "msgid": "Draft",
+    "ru": "Черновик"
+  },
+  {
+    "msgid": "Drag Down (-24 dB/Oct)",
+    "ru": "Тянуть вниз (-24 dB/Oct)"
+  },
+  {
+    "msgid": "Drag Down (-36 dB/Oct)",
+    "ru": "Тянуть вниз (-36 dB/Oct)"
+  },
+  {
+    "msgid": "Drag Down (-48 dB/Oct)",
+    "ru": "Тянуть вниз (-48 dB/Oct)"
+  },
+  {
+    "msgid": "Drag Up (-24 dB/Oct)",
+    "ru": "Тянуть вверх (-24 dB/Oct)"
+  },
+  {
+    "msgid": "Drag Up (-36 dB/Oct)",
+    "ru": "Тянуть вверх (-36 dB/Oct)"
+  },
+  {
+    "msgid": "Drag Up (-48 dB/Oct)",
+    "ru": "Тянуть вверх (-48 dB/Oct)"
+  },
+  {
+    "msgid": "Drag and drop feature not available",
+    "ru": "Функция перетаскивания недоступна"
+  },
+  {
+    "msgid": "Drag controls to and from the toolbar",
+    "ru": "Перетаскивайте элементы управления на панель инструментов и обратно"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Peak meter",
+    "ru": "|Пиковый метр"
+  },
+  {
+    "msgid": "|Peak meter (master)",
+    "ru": "|Пиковый метр (Master)"
+  },
+  {
+    "msgid": "|Perform a fast plugin scan. Click \"Manage plugins\" for more options.",
+    "ru": "|Выполнить быстрое сканирование плагинов. Нажмите \"Manage plugins\" для получения дополнительных параметров."
+  },
+  {
+    "msgid": "|Perform windowing before FFT",
+    "ru": "|Применить оконную функцию перед FFT"
+  },
+  {
+    "msgid": "|Performance settings",
+    "ru": "|Настройки производительности"
+  },
+  {
+    "msgid": "|Performance type",
+    "ru": "|Тип производительности"
+  },
+  {
+    "msgid": "|Period extractor",
+    "ru": "|Экстрактор периодов"
+  },
+  {
+    "msgid": "|Periodically check if a new version of the program is available",
+    "ru": "|Периодически проверять наличие новой версии программы"
+  },
+  {
+    "msgid": "|Phaser type",
+    "ru": "|Тип Phaser"
+  },
+  {
+    "msgid": "|Piano roll options",
+    "ru": "|Опции Piano Roll"
+  },
+  {
+    "msgid": "|Pick color...",
+    "ru": "|Выбрать цвет..."
+  },
+  {
+    "msgid": "|Pinch sides of waveform",
+    "ru": "|Сжать края формы волны"
+  },
+  {
+    "msgid": "|Pitch",
+    "ru": "|Высота тона"
+  },
+  {
+    "msgid": "|Pitch bend range (semitones)",
+    "ru": "|Диапазон Pitch bend (в полутонах)"
+  },
+  {
+    "msgid": "|Pitch detector quality",
+    "ru": "|Качество детектора высоты тона"
+  },
+  {
+    "msgid": "|Pitch knob range (semitones)",
+    "ru": "|Диапазон ручки Pitch (в полутонах)"
+  },
+  {
+    "msgid": "|Pitch panel",
+    "ru": "|Панель Pitch"
+  },
+  {
+    "msgid": "|Pitch shift",
+    "ru": "|Сдвиг высоты тона"
+  },
+  {
+    "msgid": "|Pitch shift coarse (semitones)",
+    "ru": "|Грубый сдвиг высоты тона (в полутонах)"
+  },
+  {
+    "msgid": "|Pitch shift fine (cents)",
+    "ru": "|Точный сдвиг высоты тона (в центах)"
+  },
+  {
+    "msgid": "|Pitch shift multiplicator",
+    "ru": "|Множитель сдвига высоты тона"
+  },
+  {
+    "msgid": "|Play",
+    "ru": "|Play"
+  }
+]

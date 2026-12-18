@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Product information",
+    "ru": "Информация о продукте"
+  },
+  {
+    "msgid": "Profile: %sdB EQ: %sdB",
+    "ru": "Профиль: %sdB EQ: %sdB"
+  },
+  {
+    "msgid": "Prog",
+    "ru": "Пр&#ог"
+  },
+  {
+    "msgid": "Program",
+    "ru": "Программа"
+  },
+  {
+    "msgid": "Program Change",
+    "ru": "Смена программы"
+  },
+  {
+    "msgid": "Program Lfo 1",
+    "ru": "Программа LFO 1"
+  },
+  {
+    "msgid": "Program Lfo 2",
+    "ru": "Программа LFO 2"
+  },
+  {
+    "msgid": "Program:",
+    "ru": "Программа:"
+  },
+  {
+    "msgid": "Progress",
+    "ru": "Прогресс"
+  },
+  {
+    "msgid": "Progression",
+    "ru": "Прогрессия"
+  },
+  {
+    "msgid": "Project &bones...",
+    "ru": "Основы &проекта..."
+  },
+  {
+    "msgid": "Project &data files...",
+    "ru": "Файлы &данных проекта..."
+  },
+  {
+    "msgid": "Project data",
+    "ru": "Данные проекта"
+  },
+  {
+    "msgid": "Project data size warning",
+    "ru": "Предупреждение о размере данных проекта"
+  },
+  {
+    "msgid": "Project folder",
+    "ru": "Папка проекта"
+  },
+  {
+    "msgid": "Project loaded...",
+    "ru": "Проект загружен..."
+  },
+  {
+    "msgid": "Project loading and FL Cloud will be disabled",
+    "ru": "Загрузка проекта и FL Cloud будут отключены"
+  },
+  {
+    "msgid": "Project name",
+    "ru": "Имя проекта"
+  },
+  {
+    "msgid": "Project picker",
+    "ru": "Выбор проекта"
+  },
+  {
+    "msgid": "Project size warning",
+    "ru": "Предупреждение о размере проекта"
+  },
+  {
+    "msgid": "Project tempo",
+    "ru": "Темп проекта"
+  },
+  {
+    "msgid": "Project type",
+    "ru": "Тип проекта"
+  }
+]

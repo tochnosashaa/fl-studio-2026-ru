@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Language (requires a restart to take effect)",
+    "ru": "Язык (требуется перезагрузка для применения)"
+  },
+  {
+    "msgid": "Large",
+    "ru": "Крупный"
+  },
+  {
+    "msgid": "Large grid-slicing",
+    "ru": "Крупная нарезка сетки"
+  },
+  {
+    "msgid": "Large hall",
+    "ru": "Большой зал"
+  },
+  {
+    "msgid": "Large male",
+    "ru": "Крупный мужской"
+  },
+  {
+    "msgid": "LargeBold",
+    "ru": "LargeBold"
+  },
+  {
+    "msgid": "LargeTitleBar",
+    "ru": "LargeTitleBar"
+  },
+  {
+    "msgid": "Last",
+    "ru": "Последний"
+  },
+  {
+    "msgid": "Last 10 minutes",
+    "ru": "Последние 10 минут"
+  },
+  {
+    "msgid": "Last 2 minutes",
+    "ru": "Последние 2 минуты"
+  },
+  {
+    "msgid": "Last 2 tweaked parameters",
+    "ru": "Последние 2 изменённые параметра"
+  },
+  {
+    "msgid": "Last 20 minutes",
+    "ru": "Последние 20 минут"
+  },
+  {
+    "msgid": "Last 30 minutes",
+    "ru": "Последние 30 минут"
+  },
+  {
+    "msgid": "Last 5 minutes",
+    "ru": "Последние 5 минут"
+  },
+  {
+    "msgid": "Last exported format(s)...",
+    "ru": "Последний(ие) экспортированный(ые) формат(ы)..."
+  },
+  {
+    "msgid": "Last half",
+    "ru": "Последняя половина"
+  },
+  {
+    "msgid": "Last hit",
+    "ru": "Последний удар"
+  },
+  {
+    "msgid": "Last hit (%s)",
+    "ru": "Последний удар (%s)"
+  },
+  {
+    "msgid": "Last note",
+    "ru": "Последняя нота"
+  },
+  {
+    "msgid": "Last reset",
+    "ru": "Последний сброс"
+  },
+  {
+    "msgid": "Last tweaked",
+    "ru": "Последнее изменение"
+  },
+  {
+    "msgid": "Last used project",
+    "ru": "Последний использованный проект"
+  }
+]

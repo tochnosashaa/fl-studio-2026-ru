@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Set the project title",
+    "ru": "|Установить название проекта"
+  },
+  {
+    "msgid": "|Set the project web link",
+    "ru": "|Установить веб-ссылку проекта"
+  },
+  {
+    "msgid": "|Set the safeness / unusualness of the generated progression",
+    "ru": "|Установить предсказуемость / необычность генерируемой прогрессии"
+  },
+  {
+    "msgid": "|Set the speed of the voice in words / minute",
+    "ru": "|Установить скорость голоса в словах / минуту"
+  },
+  {
+    "msgid": "|Set the system power plan to high performance",
+    "ru": "|Установить план электропитания системы на высокую производительность"
+  },
+  {
+    "msgid": "|Set title font / title",
+    "ru": "|Установить шрифт заголовка / заголовок"
+  },
+  {
+    "msgid": "|Set to default before randomizing",
+    "ru": "|Сбросить к значениям по умолчанию перед рандомизацией"
+  },
+  {
+    "msgid": "|Set to default project root folder",
+    "ru": "|Установить корневую папку проекта по умолчанию"
+  },
+  {
+    "msgid": "|Set to the value of the next bar",
+    "ru": "|Установить на значение следующего такта"
+  },
+  {
+    "msgid": "|Set to the value of the next beat",
+    "ru": "|Установить на значение следующей доли"
+  },
+  {
+    "msgid": "|Set window clickable",
+    "ru": "|Сделать окно кликабельным"
+  },
+  {
+    "msgid": "|Sets the current playlist time signature to this pattern's time signature",
+    "ru": "|Устанавливает размер текущего Плейлиста равным размеру этого Паттерна"
+  },
+  {
+    "msgid": "|Sets the pattern time signature to the current playlist time signature",
+    "ru": "|Устанавливает размер Паттерна равным текущему размеру Плейлиста"
+  },
+  {
+    "msgid": "|Sets the sample root key from the file name",
+    "ru": "|Устанавливает основную тональность сэмпла по имени файла"
+  },
+  {
+    "msgid": "|Settings",
+    "ru": "|Настройки"
+  },
+  {
+    "msgid": "|Settings related to problems with plugins",
+    "ru": "|Настройки, связанные с проблемами плагинов"
+  },
+  {
+    "msgid": "|Shape",
+    "ru": "|Форма"
+  },
+  {
+    "msgid": "|Shaping gain reduction",
+    "ru": "|Формирование снижения усиления"
+  },
+  {
+    "msgid": "|Shared / retriggered envelope",
+    "ru": "|Общая / перезапускаемая Огибающая"
+  },
+  {
+    "msgid": "|Shell plugin list",
+    "ru": "|Список Shell-плагинов"
+  },
+  {
+    "msgid": "|Shift key modifier",
+    "ru": "|Модификатор клавиши Shift"
+  },
+  {
+    "msgid": "|Shifts the frequency balance",
+    "ru": "|Сдвигает частотный баланс"
+  }
+]

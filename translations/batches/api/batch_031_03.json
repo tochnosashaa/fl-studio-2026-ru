@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Pre-FX phase",
+    "ru": "Фаза перед FX"
+  },
+  {
+    "msgid": "Pre-filter",
+    "ru": "Pre-filter"
+  },
+  {
+    "msgid": "Pre-phaser",
+    "ru": "Pre-phaser"
+  },
+  {
+    "msgid": "Pre-pluck",
+    "ru": "Pre-pluck"
+  },
+  {
+    "msgid": "Precomputed effects",
+    "ru": "Предварительно вычисленные эффекты"
+  },
+  {
+    "msgid": "Precounting...",
+    "ru": "Предварительный подсчет..."
+  },
+  {
+    "msgid": "Predelay",
+    "ru": "Предзадержка"
+  },
+  {
+    "msgid": "Preload video clips to RAM when possible for improved performance and sync",
+    "ru": "Предварительно загружать видеоклипы в RAM, если это возможно, для повышения производительности и синхронизации"
+  },
+  {
+    "msgid": "Preload: ",
+    "ru": "Предзагрузка: "
+  },
+  {
+    "msgid": "Preloading video...",
+    "ru": "Предзагрузка видео..."
+  },
+  {
+    "msgid": "Prepare for &MIDI export",
+    "ru": "Подготовить к &MIDI экспорту"
+  },
+  {
+    "msgid": "Prepare for smooth editing",
+    "ru": "Подготовить для плавного редактирования"
+  },
+  {
+    "msgid": "Prepare time envelope",
+    "ru": "Подготовить временную огибающую"
+  },
+  {
+    "msgid": "Prepare time envelope for drumloop",
+    "ru": "Подготовить временную огибающую для drumloop"
+  },
+  {
+    "msgid": "Preparing Download",
+    "ru": "Подготовка загрузки"
+  },
+  {
+    "msgid": "Preparing resynthesis...",
+    "ru": "Подготовка ресинтеза..."
+  },
+  {
+    "msgid": "Preserve controller default mode",
+    "ru": "Сохранить стандартный режим контроллера"
+  },
+  {
+    "msgid": "Preserve end",
+    "ru": "Сохранить конец"
+  },
+  {
+    "msgid": "Preserve start times",
+    "ru": "Сохранить время начала"
+  },
+  {
+    "msgid": "Preset - %s",
+    "ru": "Пресет - %s"
+  },
+  {
+    "msgid": "Preset colors",
+    "ru": "Цвета пресета"
+  },
+  {
+    "msgid": "Preset filename",
+    "ru": "Имя файла пресета"
+  }
+]

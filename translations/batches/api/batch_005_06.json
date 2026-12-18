@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "2. Click the dice to replace samples",
+    "ru": "2. Нажмите на кубики, чтобы заменить сэмплы"
+  },
+  {
+    "msgid": "2048 bands",
+    "ru": "2048 полос"
+  },
+  {
+    "msgid": "20px",
+    "ru": "20px"
+  },
+  {
+    "msgid": "24-Bit",
+    "ru": "24-Bit"
+  },
+  {
+    "msgid": "24-point sinc",
+    "ru": "24-точечный sinc"
+  },
+  {
+    "msgid": "24Bit int",
+    "ru": "24Bit int"
+  },
+  {
+    "msgid": "24Bit integer format",
+    "ru": "24-битный целочисленный формат"
+  },
+  {
+    "msgid": "24Bit integer format (will load as 32bit float in FL Studio)",
+    "ru": "24-битный целочисленный формат (будет загружен как 32-битный float в FL Studio)"
+  },
+  {
+    "msgid": "24dB",
+    "ru": "24dB"
+  },
+  {
+    "msgid": "24dB low pass",
+    "ru": "24dB ФНЧ"
+  },
+  {
+    "msgid": "24dB low pass SVF",
+    "ru": "24dB SVF ФНЧ"
+  },
+  {
+    "msgid": "256 bands",
+    "ru": "256 полос"
+  },
+  {
+    "msgid": "256 steps",
+    "ru": "256 шагов"
+  },
+  {
+    "msgid": "256-point sinc",
+    "ru": "256-точечный sinc"
+  },
+  {
+    "msgid": "256px",
+    "ru": "256px"
+  },
+  {
+    "msgid": "2x bigger increment",
+    "ru": "шаг в 2 раза больше"
+  },
+  {
+    "msgid": "2x smaller increment",
+    "ru": "шаг в 2 раза меньше"
+  },
+  {
+    "msgid": "2x supersample",
+    "ru": "2x суперсэмплирование"
+  },
+  {
+    "msgid": "3 bars",
+    "ru": "3 такта"
+  },
+  {
+    "msgid": "3 dB/oct",
+    "ru": "3 dB/окт"
+  },
+  {
+    "msgid": "3 note on/off",
+    "ru": "3 ноты on/off"
+  },
+  {
+    "msgid": "3 note on/thru",
+    "ru": "3 ноты on/thru"
+  }
+]

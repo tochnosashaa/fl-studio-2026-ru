@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Author: Ville Krumlinde (@VilleKrum)",
+    "ru": "Автор: Ville Krumlinde (@VilleKrum)"
+  },
+  {
+    "msgid": "Authorinfo",
+    "ru": "Информация об авторе"
+  },
+  {
+    "msgid": "Auto (sustain)",
+    "ru": "Авто (sustain)"
+  },
+  {
+    "msgid": "Auto accept detected controller",
+    "ru": "Автоматически принимать обнаруженный контроллер"
+  },
+  {
+    "msgid": "Auto clip",
+    "ru": "Авто-клип"
+  },
+  {
+    "msgid": "Auto close",
+    "ru": "Автозакрытие"
+  },
+  {
+    "msgid": "Auto color group",
+    "ru": "Автораскраска группы"
+  },
+  {
+    "msgid": "Auto contrast text",
+    "ru": "Автоконтраст текста"
+  },
+  {
+    "msgid": "Auto detect",
+    "ru": "Автоопределение"
+  },
+  {
+    "msgid": "Auto dump score",
+    "ru": "Авто-дамп партитуры"
+  },
+  {
+    "msgid": "Auto fill",
+    "ru": "Автозаполнение"
+  },
+  {
+    "msgid": "Auto group patterns/channels",
+    "ru": "Автогруппировка паттернов/каналов"
+  },
+  {
+    "msgid": "Auto keep long audio on disk",
+    "ru": "Автосохранение длинного аудио на диске"
+  },
+  {
+    "msgid": "Auto learn next chord",
+    "ru": "Автоматическое изучение следующего аккорда"
+  },
+  {
+    "msgid": "Auto locate",
+    "ru": "Автолокация"
+  },
+  {
+    "msgid": "Auto loudness",
+    "ru": "Автогромкость"
+  },
+  {
+    "msgid": "Auto map",
+    "ru": "Авто-маппинг"
+  },
+  {
+    "msgid": "Auto map (white + black)",
+    "ru": "Авто-маппинг (белые + черные)"
+  },
+  {
+    "msgid": "Auto map (white only)",
+    "ru": "Авто-маппинг (только белые)"
+  },
+  {
+    "msgid": "Auto map inputs",
+    "ru": "Авто-маппинг входов"
+  },
+  {
+    "msgid": "Auto map outputs",
+    "ru": "Авто-маппинг выходов"
+  },
+  {
+    "msgid": "Auto name &clips",
+    "ru": "Авто-именование &клипов"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Speakers",
+    "ru": "Динамики"
+  },
+  {
+    "msgid": "Spectrogram",
+    "ru": "Спектрограмма"
+  },
+  {
+    "msgid": "Spectrogram band count",
+    "ru": "Количество полос спектрограммы"
+  },
+  {
+    "msgid": "Spectrum",
+    "ru": "Спектр"
+  },
+  {
+    "msgid": "Spectrum gradient",
+    "ru": "Градиент спектра"
+  },
+  {
+    "msgid": "Spectrum gradient color 1",
+    "ru": "Цвет градиента спектра 1"
+  },
+  {
+    "msgid": "Spectrum gradient color 2",
+    "ru": "Цвет градиента спектра 2"
+  },
+  {
+    "msgid": "Spectrum gradient color 3",
+    "ru": "Цвет градиента спектра 3"
+  },
+  {
+    "msgid": "Spectrum gradient color 4",
+    "ru": "Цвет градиента спектра 4"
+  },
+  {
+    "msgid": "Spectrum gradient color 5",
+    "ru": "Цвет градиента спектра 5"
+  },
+  {
+    "msgid": "Spectrum view",
+    "ru": "Вид спектра"
+  },
+  {
+    "msgid": "Speech",
+    "ru": "Речь"
+  },
+  {
+    "msgid": "Speech properties",
+    "ru": "Свойства речи"
+  },
+  {
+    "msgid": "Speed",
+    "ru": "Скорость"
+  },
+  {
+    "msgid": "Split Balance",
+    "ru": "Разделение баланса"
+  },
+  {
+    "msgid": "Split Frequency",
+    "ru": "Разделение частот"
+  },
+  {
+    "msgid": "Split children",
+    "ru": "Разделить дочерние элементы"
+  },
+  {
+    "msgid": "Splitting",
+    "ru": "Разделение"
+  },
+  {
+    "msgid": "Spotify",
+    "ru": "Spotify"
+  },
+  {
+    "msgid": "Spr1",
+    "ru": "Spr1"
+  },
+  {
+    "msgid": "Spr2",
+    "ru": "Spr2"
+  },
+  {
+    "msgid": "Spr3",
+    "ru": "Spr3"
+  }
+]

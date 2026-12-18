@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Overwrite file",
+    "ru": "Перезаписать файл"
+  },
+  {
+    "msgid": "Overwrite files",
+    "ru": "Перезаписать файлы"
+  },
+  {
+    "msgid": "P&atterns",
+    "ru": "&Паттерны"
+  },
+  {
+    "msgid": "P&iano roll",
+    "ru": "&Пиано-ролл"
+  },
+  {
+    "msgid": "P&laylist to pattern",
+    "ru": "&Плейлист в паттерн"
+  },
+  {
+    "msgid": "P&recise time indicator",
+    "ru": "&Точный индикатор времени"
+  },
+  {
+    "msgid": "PAN + PAN ENV",
+    "ru": "PAN + PAN ENV"
+  },
+  {
+    "msgid": "PANNING",
+    "ru": "ПАННИНГ"
+  },
+  {
+    "msgid": "PARAMETER",
+    "ru": "ПАРАМЕТР"
+  },
+  {
+    "msgid": "PARAMETRIC",
+    "ru": "ПАРАМЕТРИЧЕСКИЙ"
+  },
+  {
+    "msgid": "PARENT",
+    "ru": "РОДИТЕЛЬСКИЙ"
+  },
+  {
+    "msgid": "PATCH NAME",
+    "ru": "ИМЯ ПРЕЗЕТА"
+  },
+  {
+    "msgid": "PATTERN",
+    "ru": "ПАТТЕРН"
+  },
+  {
+    "msgid": "PATTERN BAR",
+    "ru": "ТАКТ ПАТТЕРНА"
+  },
+  {
+    "msgid": "PB Rng",
+    "ru": "PB Rng"
+  },
+  {
+    "msgid": "PEAK FREQ",
+    "ru": "PEAK FREQ"
+  },
+  {
+    "msgid": "PEAK GAIN",
+    "ru": "PEAK GAIN"
+  },
+  {
+    "msgid": "PERFORMANCE vs QUALITY",
+    "ru": "ПРОИЗВОДИТЕЛЬНОСТЬ vs КАЧЕСТВО"
+  },
+  {
+    "msgid": "PHASE + PHASE ENV",
+    "ru": "PHASE + PHASE ENV"
+  },
+  {
+    "msgid": "PHASE OFFSET",
+    "ru": "СМЕЩЕНИЕ ФАЗЫ"
+  },
+  {
+    "msgid": "PHASE OFS",
+    "ru": "СМЕЩЕНИЕ ФАЗЫ"
+  },
+  {
+    "msgid": "PHASE RAND",
+    "ru": "СЛУЧАЙНАЯ ФАЗА"
+  }
+]

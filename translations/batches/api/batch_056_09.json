@@ -1,0 +1,18 @@
+[
+  {
+    "msgid": "|Pattern panel",
+    "ru": "|Панель паттернов"
+  },
+  {
+    "msgid": "|Pattern shift (left):",
+    "ru": "|Сдвиг паттерна (влево):"
+  },
+  {
+    "msgid": "|Pattern shift (right):",
+    "ru": "|Сдвиг паттерна (вправо):"
+  },
+  {
+    "msgid": "|Pattern-based arpeggiator",
+    "ru": "|Арпеджиатор на основе паттерна"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Transport panel",
+    "ru": "|Панель управления"
+  },
+  {
+    "msgid": "|Trigger key",
+    "ru": "|Клавиша активации"
+  },
+  {
+    "msgid": "|Trigger mode",
+    "ru": "|Режим активации"
+  },
+  {
+    "msgid": "|Trigger notes ahead",
+    "ru": "|Активация нот наперед"
+  },
+  {
+    "msgid": "|Trigger one of the children at random",
+    "ru": "|Активировать случайного дочернего элемент"
+  },
+  {
+    "msgid": "|Trigger one of the children in sequential order",
+    "ru": "|Активировать дочерние элементы по порядку"
+  },
+  {
+    "msgid": "|Trim parts outside playlist selection",
+    "ru": "|Обрезать части вне выделения в Плейлисте"
+  },
+  {
+    "msgid": "|Try this to improve performances",
+    "ru": "|Попробуйте это для повышения производительности"
+  },
+  {
+    "msgid": "|Try this with old banks/songs that have 'volume' issues",
+    "ru": "|Попробуйте это со старыми банками/песнями, где есть проблемы с громкостью"
+  },
+  {
+    "msgid": "|Try to verify plugins that failed in a previous scan",
+    "ru": "|Попробовать проверить плагины, которые не прошли предыдущее сканирование"
+  },
+  {
+    "msgid": "|Tune",
+    "ru": "|Настройка"
+  },
+  {
+    "msgid": "|Tune theme for light mode",
+    "ru": "|Настроить тему для светлого режима"
+  },
+  {
+    "msgid": "|Turn to mono format if both channels are equal",
+    "ru": "|Переключить в моно, если оба канала идентичны"
+  },
+  {
+    "msgid": "|Turns into chord progression",
+    "ru": "|Превращается в последовательность аккордов"
+  },
+  {
+    "msgid": "|Tweaked parameter won't change until the controller matches the current control's value",
+    "ru": "|Изменяемый параметр не изменится, пока значение контроллера не совпадет с текущим значением управления"
+  },
+  {
+    "msgid": "|Type",
+    "ru": "|Тип"
+  },
+  {
+    "msgid": "|Type in HTML color value",
+    "ru": "|Введите значение цвета HTML"
+  },
+  {
+    "msgid": "|Type in normalized value (0-1) or %",
+    "ru": "|Введите нормализованное значение (0-1) или %"
+  },
+  {
+    "msgid": "|Type in value as:",
+    "ru": "|Введите значение как:"
+  },
+  {
+    "msgid": "|Type of controller",
+    "ru": "|Тип контроллера"
+  },
+  {
+    "msgid": "|Type of controller attached",
+    "ru": "|Тип подключенного контроллера"
+  },
+  {
+    "msgid": "|Type of fill",
+    "ru": "|Тип заполнения"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Monophonic",
+    "ru": "|Монофонический"
+  },
+  {
+    "msgid": "|Monophonic mode",
+    "ru": "|Монофонический режим"
+  },
+  {
+    "msgid": "|More region settings",
+    "ru": "|Больше настроек региона"
+  },
+  {
+    "msgid": "|Move layer down",
+    "ru": "|Переместить слой вниз"
+  },
+  {
+    "msgid": "|Move layer up",
+    "ru": "|Переместить слой вверх"
+  },
+  {
+    "msgid": "|Move module left",
+    "ru": "|Переместить модуль влево"
+  },
+  {
+    "msgid": "|Move module right",
+    "ru": "|Переместить модуль вправо"
+  },
+  {
+    "msgid": "|Move the content search toolbar to the top of the Browser",
+    "ru": "|Переместить панель поиска содержимого в верхнюю часть Браузера"
+  },
+  {
+    "msgid": "|Multi-touch control",
+    "ru": "|Мультисенсорное управление"
+  },
+  {
+    "msgid": "|Multi-touch preview keyboard",
+    "ru": "|Мультисенсорная клавиатура предварительного просмотра"
+  },
+  {
+    "msgid": "|Multiband compression",
+    "ru": "|Многополосная компрессия"
+  },
+  {
+    "msgid": "|Multiband processsing",
+    "ru": "|Многополосная обработка"
+  },
+  {
+    "msgid": "|Multiplier",
+    "ru": "|Множитель"
+  },
+  {
+    "msgid": "|Multiply envelope level",
+    "ru": "|Умножить уровень огибающей"
+  },
+  {
+    "msgid": "|Multiply with envelope level",
+    "ru": "|Умножить на уровень огибающей"
+  },
+  {
+    "msgid": "|Music genre",
+    "ru": "|Музыкальный жанр"
+  },
+  {
+    "msgid": "|Mute",
+    "ru": "|Выключить звук"
+  },
+  {
+    "msgid": "|Mute all audio during first taps (during playback)",
+    "ru": "|Выключить весь звук во время первых нажатий (при воспроизведении)"
+  },
+  {
+    "msgid": "|Mute clip",
+    "ru": "|Выключить клип"
+  },
+  {
+    "msgid": "|Mute now, for a few bars (during playback)",
+    "ru": "|Выключить звук сейчас на несколько тактов (при воспроизведении)"
+  },
+  {
+    "msgid": "|Mute output sound",
+    "ru": "|Выключить выходной звук"
+  },
+  {
+    "msgid": "|Mute removed steps instead of deleting them",
+    "ru": "|Выключать удаляемые шаги вместо их удаления"
+  }
+]

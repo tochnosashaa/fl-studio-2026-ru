@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Add Window",
+    "ru": "Добавить окно"
+  },
+  {
+    "msgid": "Add audio time marker",
+    "ru": "Добавить временный маркер аудио"
+  },
+  {
+    "msgid": "Add audio track",
+    "ru": "Добавить аудиодорожку"
+  },
+  {
+    "msgid": "Add aut&o",
+    "ru": "Добавить &aвто"
+  },
+  {
+    "msgid": "Add content",
+    "ru": "Добавить содержимое"
+  },
+  {
+    "msgid": "Add control",
+    "ru": "Добавить элемент управления"
+  },
+  {
+    "msgid": "Add controls to the Surface tab to show items here",
+    "ru": "Добавьте элементы управления на вкладку Surface, чтобы отображать их здесь"
+  },
+  {
+    "msgid": "Add folder to tab",
+    "ru": "Добавить папку на вкладку"
+  },
+  {
+    "msgid": "Add from state",
+    "ru": "Добавить из состояния"
+  },
+  {
+    "msgid": "Add jump to next bar",
+    "ru": "Добавить переход к следующему такту"
+  },
+  {
+    "msgid": "Add key marker",
+    "ru": "Добавить маркер тональности"
+  },
+  {
+    "msgid": "Add marker...",
+    "ru": "Добавить маркер..."
+  },
+  {
+    "msgid": "Add meshes",
+    "ru": "Добавить сетки"
+  },
+  {
+    "msgid": "Add missing search folders",
+    "ru": "Добавить недостающие папки поиска"
+  },
+  {
+    "msgid": "Add multiple...",
+    "ru": "Добавить несколько..."
+  },
+  {
+    "msgid": "Add new chord",
+    "ru": "Добавить новый аккорд"
+  },
+  {
+    "msgid": "Add notes to PR",
+    "ru": "Добавить ноты в Piano Roll"
+  },
+  {
+    "msgid": "Add one",
+    "ru": "Добавить один"
+  },
+  {
+    "msgid": "Add one &every",
+    "ru": "Добавить каждые &e"
+  },
+  {
+    "msgid": "Add pictures",
+    "ru": "Добавить изображения"
+  },
+  {
+    "msgid": "Add plugins",
+    "ru": "Добавить плагины"
+  },
+  {
+    "msgid": "Add points at audio markers",
+    "ru": "Добавить точки на аудиомаркерах"
+  }
+]

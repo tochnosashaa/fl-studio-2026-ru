@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Buy / register",
+    "ru": "Купить / зарегистрировать"
+  },
+  {
+    "msgid": "Buy FL Studio",
+    "ru": "Купить FL Studio"
+  },
+  {
+    "msgid": "Buy FL Studio and upgrades",
+    "ru": "Купить FL Studio и обновления"
+  },
+  {
+    "msgid": "Buy Upgrade",
+    "ru": "Купить обновление"
+  },
+  {
+    "msgid": "Buy now...",
+    "ru": "Купить сейчас..."
+  },
+  {
+    "msgid": "Buy this pack",
+    "ru": "Купить этот пак"
+  },
+  {
+    "msgid": "By",
+    "ru": "По"
+  },
+  {
+    "msgid": "By &color",
+    "ru": "По &цвету"
+  },
+  {
+    "msgid": "By &name",
+    "ru": "По &имени"
+  },
+  {
+    "msgid": "By mixer &track number",
+    "ru": "По &номеру дорожки микшера"
+  },
+  {
+    "msgid": "By pitch",
+    "ru": "По высоте тона"
+  },
+  {
+    "msgid": "By pitch down",
+    "ru": "По понижению тона"
+  },
+  {
+    "msgid": "By velocity",
+    "ru": "По силе нажатия"
+  },
+  {
+    "msgid": "By velocity down",
+    "ru": "По понижению силы нажатия"
+  },
+  {
+    "msgid": "Bypass declicker",
+    "ru": "Обход декликкера"
+  },
+  {
+    "msgid": "Bypass strum",
+    "ru": "Обход strum"
+  },
+  {
+    "msgid": "Bytes",
+    "ru": "Байты"
+  },
+  {
+    "msgid": "C&olor selected",
+    "ru": "&Цвет выделенного"
+  },
+  {
+    "msgid": "C&ompile",
+    "ru": "&Компилировать"
+  },
+  {
+    "msgid": "C&onsolidate this track",
+    "ru": "&Консолидировать эту дорожку"
+  },
+  {
+    "msgid": "C&onsolidate track(s)",
+    "ru": "&Консолидировать дорожку(и)"
+  },
+  {
+    "msgid": "C&opy",
+    "ru": "&Копировать"
+  }
+]

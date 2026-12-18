@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "bar override",
+    "ru": "переопределение такта"
+  },
+  {
+    "msgid": "bar:beat:tick",
+    "ru": "такт:доля:тик"
+  },
+  {
+    "msgid": "beat",
+    "ru": "доля"
+  },
+  {
+    "msgid": "bevel",
+    "ru": "скос"
+  },
+  {
+    "msgid": "bit\u0000bit",
+    "ru": "бит\u0000бит"
+  },
+  {
+    "msgid": "blur",
+    "ru": "размытие"
+  },
+  {
+    "msgid": "bpm",
+    "ru": "BPM"
+  },
+  {
+    "msgid": "burn all loops",
+    "ru": "запечь все лупы"
+  },
+  {
+    "msgid": "burn all selected loops",
+    "ru": "запечь все выбранные лупы"
+  },
+  {
+    "msgid": "burn loop",
+    "ru": "запечь луп"
+  },
+  {
+    "msgid": "burn midi to pattern",
+    "ru": "преобразовать MIDI в паттерн"
+  },
+  {
+    "msgid": "burn selected channels loops",
+    "ru": "запечь лупы выбранных каналов"
+  },
+  {
+    "msgid": "bypassed",
+    "ru": "в обход"
+  },
+  {
+    "msgid": "cancel envelope",
+    "ru": "отменить огибающую"
+  },
+  {
+    "msgid": "cathedral",
+    "ru": "cathedral"
+  },
+  {
+    "msgid": "cent",
+    "ru": "цент"
+  },
+  {
+    "msgid": "center",
+    "ru": "центр"
+  },
+  {
+    "msgid": "centered",
+    "ru": "отцентровано"
+  },
+  {
+    "msgid": "cents",
+    "ru": "центов"
+  },
+  {
+    "msgid": "change ",
+    "ru": "изменить "
+  },
+  {
+    "msgid": "change %s",
+    "ru": "изменить %s"
+  },
+  {
+    "msgid": "change LFO phase",
+    "ru": "изменить фазу LFO"
+  }
+]

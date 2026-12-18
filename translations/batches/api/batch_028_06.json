@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Open in new channel",
+    "ru": "Открыть в новом канале"
+  },
+  {
+    "msgid": "Open in new sampler channel",
+    "ru": "Открыть в новом канале семплера"
+  },
+  {
+    "msgid": "Open optional feature",
+    "ru": "Открыть дополнительную функцию"
+  },
+  {
+    "msgid": "Open other...",
+    "ru": "Открыть другое..."
+  },
+  {
+    "msgid": "Open parent folder",
+    "ru": "Открыть родительскую папку"
+  },
+  {
+    "msgid": "Open plugin / project picker",
+    "ru": "Открыть выбор плагина / проекта"
+  },
+  {
+    "msgid": "Open program / bank...",
+    "ru": "Открыть программу / банк..."
+  },
+  {
+    "msgid": "Open program or bank file",
+    "ru": "Открыть файл программы или банка"
+  },
+  {
+    "msgid": "Open project / plugin picker",
+    "ru": "Открыть выбор проекта / плагина"
+  },
+  {
+    "msgid": "Open script folder...",
+    "ru": "Открыть папку скриптов..."
+  },
+  {
+    "msgid": "Open script in external editor",
+    "ru": "Открыть скрипт во внешнем редакторе"
+  },
+  {
+    "msgid": "Open shop",
+    "ru": "Открыть магазин"
+  },
+  {
+    "msgid": "Open single-cycle audio file",
+    "ru": "Открыть аудиофайл одноцикловой волны"
+  },
+  {
+    "msgid": "Open the FL Cloud Plugins application",
+    "ru": "Открыть приложение FL Cloud Plugins"
+  },
+  {
+    "msgid": "Open the FL Cloud Plugins application.",
+    "ru": "Открыть приложение FL Cloud Plugins."
+  },
+  {
+    "msgid": "Open the FL Cloud section of the account page on the website",
+    "ru": "Открыть раздел FL Cloud на странице аккаунта на сайте"
+  },
+  {
+    "msgid": "Open the Unlock window.",
+    "ru": "Открыть окно разблокировки."
+  },
+  {
+    "msgid": "Open the plugin instance that you want to export and click the \"Export\" button to export video.",
+    "ru": "Откройте экземпляр плагина, который вы хотите экспортировать, и нажмите кнопку \"Export\", чтобы экспортировать видео."
+  },
+  {
+    "msgid": "Open the project",
+    "ru": "Открыть проект"
+  },
+  {
+    "msgid": "Open the support forums in a web browser",
+    "ru": "Открыть форумы поддержки в веб-браузере"
+  },
+  {
+    "msgid": "Open the unlock window to create an account or download a license",
+    "ru": "Открыть окно разблокировки, чтобы создать аккаунт или скачать лицензию"
+  },
+  {
+    "msgid": "Open the unlock window to download a license",
+    "ru": "Открыть окно разблокировки, чтобы скачать лицензию"
+  }
+]

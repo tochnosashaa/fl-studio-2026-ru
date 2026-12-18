@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Control settings",
+    "ru": "Настройки управления"
+  },
+  {
+    "msgid": "Controller",
+    "ru": "Контроллер"
+  },
+  {
+    "msgid": "Controller help",
+    "ru": "Справка по контроллеру"
+  },
+  {
+    "msgid": "Controller plugins",
+    "ru": "Плагины контроллера"
+  },
+  {
+    "msgid": "Controller type",
+    "ru": "Тип контроллера"
+  },
+  {
+    "msgid": "Conventional",
+    "ru": "Обычный"
+  },
+  {
+    "msgid": "Convert left channel to mono",
+    "ru": "Конвертировать левый канал в моно"
+  },
+  {
+    "msgid": "Convert mono signal to mono format",
+    "ru": "Конвертировать моно-сигнал в моно-формат"
+  },
+  {
+    "msgid": "Convert old presets",
+    "ru": "Конвертировать старые пресеты"
+  },
+  {
+    "msgid": "Convert right channel to mono",
+    "ru": "Конвертировать правый канал в моно"
+  },
+  {
+    "msgid": "Convert shape to sine harmonics",
+    "ru": "Конвертировать форму в синусоидальные гармоники"
+  },
+  {
+    "msgid": "Convert to automation",
+    "ru": "Конвертировать в автоматизацию"
+  },
+  {
+    "msgid": "Convert to image synthesis mode",
+    "ru": "Конвертировать в режим синтеза изображений"
+  },
+  {
+    "msgid": "Convert to score and dump to piano roll",
+    "ru": "Конвертировать в партитуру и выгрузить в Piano Roll"
+  },
+  {
+    "msgid": "Converting sample format",
+    "ru": "Конвертация формата сэмпла"
+  },
+  {
+    "msgid": "Convolution reverb",
+    "ru": "Реверберация сверточной"
+  },
+  {
+    "msgid": "Convolution reverb...",
+    "ru": "Реверберация сверточной..."
+  },
+  {
+    "msgid": "Coordinates",
+    "ru": "Координаты"
+  },
+  {
+    "msgid": "Cop&y",
+    "ru": "Копи&ровать"
+  },
+  {
+    "msgid": "Copy Patch",
+    "ru": "Копировать патч"
+  },
+  {
+    "msgid": "Copy Sequence",
+    "ru": "Копировать последовательность"
+  },
+  {
+    "msgid": "Copy bar",
+    "ru": "Копировать такт"
+  }
+]

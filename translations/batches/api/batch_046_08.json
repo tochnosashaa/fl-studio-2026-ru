@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "create automation clip",
+    "ru": "создать клип автоматизации"
+  },
+  {
+    "msgid": "create instrument track",
+    "ru": "создать дорожку инструмента"
+  },
+  {
+    "msgid": "create pad harmonics",
+    "ru": "создать гармоники пэда"
+  },
+  {
+    "msgid": "create sequence",
+    "ru": "создать секвенцию"
+  },
+  {
+    "msgid": "cross",
+    "ru": "перекрестный"
+  },
+  {
+    "msgid": "curve",
+    "ru": "кривая"
+  },
+  {
+    "msgid": "custom",
+    "ru": "!!!БОЛЬШЕ НЕ СУЩЕСТВУЕТ!!!!"
+  },
+  {
+    "msgid": "cut",
+    "ru": "резать"
+  },
+  {
+    "msgid": "cut pattern",
+    "ru": "разрезать паттерн"
+  },
+  {
+    "msgid": "cut points",
+    "ru": "точки разреза"
+  },
+  {
+    "msgid": "dB range",
+    "ru": "диапазон dB"
+  },
+  {
+    "msgid": "damp",
+    "ru": "демпфирование"
+  },
+  {
+    "msgid": "dec",
+    "ru": "dec"
+  },
+  {
+    "msgid": "decimate points",
+    "ru": "уменьшить количество точек"
+  },
+  {
+    "msgid": "declick",
+    "ru": "удаление щелчков"
+  },
+  {
+    "msgid": "declick in",
+    "ru": "удаление щелчков на входе"
+  },
+  {
+    "msgid": "declick in all regions",
+    "ru": "удалить щелчки на входе во всех регионах"
+  },
+  {
+    "msgid": "declick out",
+    "ru": "удаление щелчков на выходе"
+  },
+  {
+    "msgid": "declick out all regions",
+    "ru": "удалить щелчки на выходе во всех регионах"
+  },
+  {
+    "msgid": "decrease %s",
+    "ru": "уменьшить %s"
+  },
+  {
+    "msgid": "default",
+    "ru": "по умолчанию"
+  },
+  {
+    "msgid": "default tension",
+    "ru": "стандартное натяжение"
+  }
+]

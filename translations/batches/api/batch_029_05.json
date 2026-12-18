@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Pad %d volume",
+    "ru": "Громкость Pad %d"
+  },
+  {
+    "msgid": "Pad %d volume attack",
+    "ru": "Атака громкости Pad %d"
+  },
+  {
+    "msgid": "Pad %d volume decay",
+    "ru": "Спад громкости Pad %d"
+  },
+  {
+    "msgid": "Pad %d volume release",
+    "ru": "Затухание громкости Pad %d"
+  },
+  {
+    "msgid": "Pad %d volume sustain",
+    "ru": "Удержание громкости Pad %d"
+  },
+  {
+    "msgid": "Pad 1",
+    "ru": "Pad 1"
+  },
+  {
+    "msgid": "Pad 1/16",
+    "ru": "Pad 1/16"
+  },
+  {
+    "msgid": "Pad_Cut",
+    "ru": "Pad_Cut"
+  },
+  {
+    "msgid": "Pad_Full",
+    "ru": "Pad_Full"
+  },
+  {
+    "msgid": "Pad_Light",
+    "ru": "Pad_Light"
+  },
+  {
+    "msgid": "Pad_Medium",
+    "ru": "Pad_Medium"
+  },
+  {
+    "msgid": "Pad_Soft",
+    "ru": "Pad_Soft"
+  },
+  {
+    "msgid": "Padlock",
+    "ru": "Padlock"
+  },
+  {
+    "msgid": "Pads",
+    "ru": "Pads"
+  },
+  {
+    "msgid": "Page",
+    "ru": "Страница"
+  },
+  {
+    "msgid": "Page %d",
+    "ru": "Страница %d"
+  },
+  {
+    "msgid": "Page lock",
+    "ru": "Блокировка страницы"
+  },
+  {
+    "msgid": "Page selector",
+    "ru": "Селектор страниц"
+  },
+  {
+    "msgid": "Palette",
+    "ru": "Палитра"
+  },
+  {
+    "msgid": "Palette editor",
+    "ru": "Редактор палитры"
+  },
+  {
+    "msgid": "Pan",
+    "ru": "Панорама"
+  },
+  {
+    "msgid": "Pan [A]",
+    "ru": "Pan [A]"
+  }
+]

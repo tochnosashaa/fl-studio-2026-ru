@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "mixdown amp envelopes",
+    "ru": "сведение огибающих Amp"
+  },
+  {
+    "msgid": "mixer module",
+    "ru": "модуль Mixer"
+  },
+  {
+    "msgid": "mixer state",
+    "ru": "состояние Mixer"
+  },
+  {
+    "msgid": "mixer track\u0000mixer track",
+    "ru": "дорожка Mixer\u0000дорожки Mixer"
+  },
+  {
+    "msgid": "mixer track map",
+    "ru": "карта дорожек Mixer"
+  },
+  {
+    "msgid": "mixer track separator(s)",
+    "ru": "разделитель(и) дорожек Mixer"
+  },
+  {
+    "msgid": "mixer track(s) routing",
+    "ru": "маршрутизация дорожек Mixer"
+  },
+  {
+    "msgid": "mod X",
+    "ru": "mod X"
+  },
+  {
+    "msgid": "mod Y",
+    "ru": "mod Y"
+  },
+  {
+    "msgid": "mod whl",
+    "ru": "mod whl"
+  },
+  {
+    "msgid": "mode",
+    "ru": "режим"
+  },
+  {
+    "msgid": "mode A",
+    "ru": "режим A"
+  },
+  {
+    "msgid": "mode B",
+    "ru": "режим B"
+  },
+  {
+    "msgid": "mode a",
+    "ru": "режим a"
+  },
+  {
+    "msgid": "modulation X mapping",
+    "ru": "маппинг модуляции X"
+  },
+  {
+    "msgid": "modulation Y mapping",
+    "ru": "маппинг модуляции Y"
+  },
+  {
+    "msgid": "modules: %.1f%%",
+    "ru": "модули: %.1f%%"
+  },
+  {
+    "msgid": "modules: 100.0%+",
+    "ru": "модули: 100.0%+"
+  },
+  {
+    "msgid": "mon",
+    "ru": "mon"
+  },
+  {
+    "msgid": "monday",
+    "ru": "понедельник"
+  },
+  {
+    "msgid": "monitor",
+    "ru": "монитор"
+  },
+  {
+    "msgid": "mono",
+    "ru": "mono"
+  }
+]

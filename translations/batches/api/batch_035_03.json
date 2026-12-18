@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Save validation file...",
+    "ru": "Сохранить файл валидации..."
+  },
+  {
+    "msgid": "Save wav type",
+    "ru": "Сохранить тип wav"
+  },
+  {
+    "msgid": "Save wave files",
+    "ru": "Сохранить wave-файлы"
+  },
+  {
+    "msgid": "Save...",
+    "ru": "Сохранить..."
+  },
+  {
+    "msgid": "Saved to %s",
+    "ru": "Сохранено в %s"
+  },
+  {
+    "msgid": "Saved.",
+    "ru": "Сохранено."
+  },
+  {
+    "msgid": "Saving FX track %d of %d",
+    "ru": "Сохранение FX-дорожки %d из %d"
+  },
+  {
+    "msgid": "Saving channels...",
+    "ru": "Сохранение каналов..."
+  },
+  {
+    "msgid": "Saving header...",
+    "ru": "Сохранение заголовка..."
+  },
+  {
+    "msgid": "Saving image...",
+    "ru": "Сохранение изображения..."
+  },
+  {
+    "msgid": "Saving project, hold ESC to abort",
+    "ru": "Сохранение проекта, удерживайте ESC для отмены"
+  },
+  {
+    "msgid": "Saving tracks...",
+    "ru": "Сохранение дорожек..."
+  },
+  {
+    "msgid": "Saving...",
+    "ru": "Сохранение..."
+  },
+  {
+    "msgid": "Saving: %s",
+    "ru": "Сохранение: %s"
+  },
+  {
+    "msgid": "Saw",
+    "ru": "Saw"
+  },
+  {
+    "msgid": "Sawtooth",
+    "ru": "Sawtooth"
+  },
+  {
+    "msgid": "Sawtooth / synthesizer",
+    "ru": "Sawtooth / синтезатор"
+  },
+  {
+    "msgid": "Saxophone",
+    "ru": "Саксофон"
+  },
+  {
+    "msgid": "Scale &levels...",
+    "ru": "Масштабировать &уровни..."
+  },
+  {
+    "msgid": "Scale editor dimensions",
+    "ru": "Масштабировать размеры редактора"
+  },
+  {
+    "msgid": "Scale levels...",
+    "ru": "Масштабировать уровни..."
+  },
+  {
+    "msgid": "Scale step range",
+    "ru": "Масштабировать диапазон шага"
+  }
+]

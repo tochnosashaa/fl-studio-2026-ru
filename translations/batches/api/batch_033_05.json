@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Reset on transport",
+    "ru": "Сброс при остановке"
+  },
+  {
+    "msgid": "Reset pattern",
+    "ru": "Сбросить паттерн"
+  },
+  {
+    "msgid": "Reset phases",
+    "ru": "Сбросить фазы"
+  },
+  {
+    "msgid": "Reset plugin when FL Studio resets",
+    "ru": "Сбросить плагин при сбросе FL Studio"
+  },
+  {
+    "msgid": "Reset plugins on transport",
+    "ru": "Сбросить плагины при остановке"
+  },
+  {
+    "msgid": "Reset project data folder",
+    "ru": "Сбросить папку данных проекта"
+  },
+  {
+    "msgid": "Reset selected track(s) routing",
+    "ru": "Сбросить маршрутизацию выбранной(ых) дорожки(к)"
+  },
+  {
+    "msgid": "Reset stretch factor",
+    "ru": "Сбросить коэффициент растяжения"
+  },
+  {
+    "msgid": "Reset the associated mixer track",
+    "ru": "Сбросить связанную дорожку микшера"
+  },
+  {
+    "msgid": "Reset to 0",
+    "ru": "Сбросить на 0"
+  },
+  {
+    "msgid": "Reset to defaults",
+    "ru": "Сбросить до настроек по умолчанию"
+  },
+  {
+    "msgid": "Reset waveform settings",
+    "ru": "Сбросить настройки формы волны"
+  },
+  {
+    "msgid": "Reset working time",
+    "ru": "Сбросить рабочее время"
+  },
+  {
+    "msgid": "Resize %s",
+    "ru": "Изменить размер %s"
+  },
+  {
+    "msgid": "Resize all tracks",
+    "ru": "Изменить размер всех дорожек"
+  },
+  {
+    "msgid": "Resize event left",
+    "ru": "Изменить размер события слева"
+  },
+  {
+    "msgid": "Resize event right",
+    "ru": "Изменить размер события справа"
+  },
+  {
+    "msgid": "Resize now",
+    "ru": "Изменить размер сейчас"
+  },
+  {
+    "msgid": "Resize track",
+    "ru": "Изменить размер дорожки"
+  },
+  {
+    "msgid": "Resize tracks?|Also resize all playlist tracks to their %s size?",
+    "ru": "Изменить размер дорожек?|Также изменить размер всех дорожек плейлиста до их размера %s?"
+  },
+  {
+    "msgid": "Resolution (right-click for custom)",
+    "ru": "Разрешение (ПКМ для выбора своего)"
+  },
+  {
+    "msgid": "Resolution is not set to a valid value",
+    "ru": "Разрешение не установлено на корректное значение"
+  }
+]

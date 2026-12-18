@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "An update for %s has been downloaded",
+    "ru": "Обновление для %s загружено"
+  },
+  {
+    "msgid": "Analysing sample, please wait...",
+    "ru": "Анализ сэмпла, пожалуйста, подождите..."
+  },
+  {
+    "msgid": "Analysis",
+    "ru": "Анализ"
+  },
+  {
+    "msgid": "Analysis context",
+    "ru": "Контекст анализа"
+  },
+  {
+    "msgid": "Analyze audio file...",
+    "ru": "Анализ аудиофайла..."
+  },
+  {
+    "msgid": "Analyze input file",
+    "ru": "Анализ входного файла"
+  },
+  {
+    "msgid": "Analyze single-cycle waveform...",
+    "ru": "Анализ одноцикловой формы волны..."
+  },
+  {
+    "msgid": "Analyze the notes found in the Piano roll",
+    "ru": "Анализ нот, найденных в Piano roll"
+  },
+  {
+    "msgid": "Analyze timbre in audio clipboard",
+    "ru": "Анализ тембра в аудио-буфере обмена"
+  },
+  {
+    "msgid": "Analyze timbre...",
+    "ru": "Анализ тембра..."
+  },
+  {
+    "msgid": "Analyzing...",
+    "ru": "Анализ..."
+  },
+  {
+    "msgid": "Animate",
+    "ru": "Анимировать"
+  },
+  {
+    "msgid": "Animations",
+    "ru": "Анимации"
+  },
+  {
+    "msgid": "Antaris.ttf",
+    "ru": "Antaris.ttf"
+  },
+  {
+    "msgid": "Antialias",
+    "ru": "Antialias"
+  },
+  {
+    "msgid": "Any",
+    "ru": "Любой"
+  },
+  {
+    "msgid": "AppVersion",
+    "ru": "AppVersion"
+  },
+  {
+    "msgid": "Append",
+    "ru": "Добавить"
+  },
+  {
+    "msgid": "Append %s",
+    "ru": "Добавить %s"
+  },
+  {
+    "msgid": "Append %s to %s",
+    "ru": "Добавить %s к %s"
+  },
+  {
+    "msgid": "Apple Music",
+    "ru": "Apple Music"
+  },
+  {
+    "msgid": "Apply bandwidth changes after soloing (in adaptive mode) ",
+    "ru": "Применять изменения полосы пропускания после соло (в адаптивном режиме) "
+  }
+]

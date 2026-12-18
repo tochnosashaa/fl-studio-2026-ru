@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Decay per voice",
+    "ru": "Decay на голос"
+  },
+  {
+    "msgid": "Decay slope",
+    "ru": "Наклон Decay"
+  },
+  {
+    "msgid": "Decay speed",
+    "ru": "Скорость Decay"
+  },
+  {
+    "msgid": "Decimate",
+    "ru": "Децимация"
+  },
+  {
+    "msgid": "Decimate points...",
+    "ru": "Децимация точек..."
+  },
+  {
+    "msgid": "Decimating envelope points...",
+    "ru": "Децимация точек огибающей..."
+  },
+  {
+    "msgid": "Decimation",
+    "ru": "Децимация"
+  },
+  {
+    "msgid": "Decimator",
+    "ru": "Decimator"
+  },
+  {
+    "msgid": "Decimator Mix",
+    "ru": "Mix Decimator"
+  },
+  {
+    "msgid": "Decimator Stp",
+    "ru": "Decimator Stp"
+  },
+  {
+    "msgid": "Deck A",
+    "ru": "Deck A"
+  },
+  {
+    "msgid": "Deck A - reversed",
+    "ru": "Deck A - реверс"
+  },
+  {
+    "msgid": "Deck B",
+    "ru": "Deck B"
+  },
+  {
+    "msgid": "Deck B - reversed",
+    "ru": "Deck B - реверс"
+  },
+  {
+    "msgid": "Declick in",
+    "ru": "Declick in"
+  },
+  {
+    "msgid": "Declick in all regions",
+    "ru": "Declick in во всех регионах"
+  },
+  {
+    "msgid": "Declick out",
+    "ru": "Declick out"
+  },
+  {
+    "msgid": "Declick out all regions",
+    "ru": "Declick out во всех регионах"
+  },
+  {
+    "msgid": "Declicker",
+    "ru": "Declicker"
+  },
+  {
+    "msgid": "Declicking mode",
+    "ru": "Режим декликинга"
+  },
+  {
+    "msgid": "Declipper",
+    "ru": "Declipper"
+  },
+  {
+    "msgid": "Declipper|Failed to load declipper.",
+    "ru": "Declipper|Не удалось загрузить declipper."
+  }
+]

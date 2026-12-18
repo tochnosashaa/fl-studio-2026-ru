@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "for",
+    "ru": "для"
+  },
+  {
+    "msgid": "freq",
+    "ru": "частот"
+  },
+  {
+    "msgid": "frequency",
+    "ru": "частота"
+  },
+  {
+    "msgid": "fri",
+    "ru": "пт"
+  },
+  {
+    "msgid": "friday",
+    "ru": "пятница"
+  },
+  {
+    "msgid": "from vol",
+    "ru": "от громкости"
+  },
+  {
+    "msgid": "full",
+    "ru": "полный"
+  },
+  {
+    "msgid": "fx",
+    "ru": "fx"
+  },
+  {
+    "msgid": "gap",
+    "ru": "пробел"
+  },
+  {
+    "msgid": "gate noise",
+    "ru": "гейт шума"
+  },
+  {
+    "msgid": "general data operations module",
+    "ru": "модуль общих операций с данными"
+  },
+  {
+    "msgid": "generate chord progression",
+    "ru": "сгенерировать последовательность аккордов"
+  },
+  {
+    "msgid": "generate noise",
+    "ru": "сгенерировать шум"
+  },
+  {
+    "msgid": "generate steps",
+    "ru": "сгенерировать шаги"
+  },
+  {
+    "msgid": "get HWBeatLEDState",
+    "ru": "get HWBeatLEDState"
+  },
+  {
+    "msgid": "global",
+    "ru": "глобальный"
+  },
+  {
+    "msgid": "glue",
+    "ru": "склеить"
+  },
+  {
+    "msgid": "grain",
+    "ru": "grain"
+  },
+  {
+    "msgid": "grid-slice",
+    "ru": "нарезка по сетке"
+  },
+  {
+    "msgid": "grit",
+    "ru": "grit"
+  },
+  {
+    "msgid": "group",
+    "ru": "группировать"
+  },
+  {
+    "msgid": "group mixer tracks",
+    "ru": "сгруппировать дорожки микшера"
+  }
+]

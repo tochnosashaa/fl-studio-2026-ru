@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "The preset name is already used.",
+    "ru": "Это имя пресета уже используется."
+  },
+  {
+    "msgid": "The program does not expire on the correct date.",
+    "ru": "Срок действия программы истекает не в ту дату."
+  },
+  {
+    "msgid": "The program failed to create the folder for the new script. Please make sure the user data folder is set correctly.",
+    "ru": "Программе не удалось создать папку для нового скрипта. Пожалуйста, убедитесь, что папка пользовательских данных настроена правильно."
+  },
+  {
+    "msgid": "The program is still scanning for plugins. Are you sure you want to close it now?",
+    "ru": "Программа всё ещё сканирует плагины. Вы уверены, что хотите закрыть её сейчас?"
+  },
+  {
+    "msgid": "The program will expire while it should not.",
+    "ru": "Срок действия программы истечёт преждевременно."
+  },
+  {
+    "msgid": "The program will not expire while it should.",
+    "ru": "Срок действия программы не истечёт вовремя."
+  },
+  {
+    "msgid": "The program will now open the Sounds tab in the browser. There you can create a |free FL Cloud account|. ",
+    "ru": "Сейчас программа откроет вкладку Sounds в Браузере. Там вы сможете создать |бесплатную учётную запись FL Cloud|. "
+  },
+  {
+    "msgid": "The project could not be renamed. Make sure it's not in use by another program.",
+    "ru": "Не удалось переименовать проект. Убедитесь, что он не используется другой программой."
+  },
+  {
+    "msgid": "The project could not be saved in the new project folder",
+    "ru": "Не удалось сохранить проект в новую папку проекта"
+  },
+  {
+    "msgid": "The project data folder has been changed. What do you want to do with the current project?",
+    "ru": "Папка данных проекта была изменена. Что вы хотите сделать с текущим проектом?"
+  },
+  {
+    "msgid": "The project folder does not exist",
+    "ru": "Папка проекта не существует"
+  },
+  {
+    "msgid": "The project may still work, but might be unstable. We suggest you revert to a backup of your project.",
+    "ru": "Проект может продолжать работать, но может быть нестабильным. Мы рекомендуем вернуться к резервной копии вашего проекта."
+  },
+  {
+    "msgid": "The references file couldn't be opened. Please reinstall the program.",
+    "ru": "Не удалось открыть файл ссылок. Пожалуйста, переустановите программу."
+  },
+  {
+    "msgid": "The resulting MIDI file will probably be empty.",
+    "ru": "Результирующий MIDI файл, скорее всего, будет пустым."
+  },
+  {
+    "msgid": "The selected tracks can't be cloned. There aren't enough empty playlist tracks available.",
+    "ru": "Выбранные дорожки нельзя клонировать. Недостаточно свободных дорожек в Плейлисте."
+  },
+  {
+    "msgid": "The selection contains at least one clip that doesn't have control points at both the start and end of its region. Perform lossy merge ?",
+    "ru": "Выделение содержит как минимум один клип, у которого нет точек управления ни в начале, ни в конце области. Выполнить слияние с потерей данных?"
+  },
+  {
+    "msgid": "The selection contains at least one clip that has its min or max value automated.",
+    "ru": "Выделение содержит как минимум один клип, у которого автоматизированы минимальное или максимальное значение."
+  },
+  {
+    "msgid": "The selection contains at least one clip that is in LFO mode. Perform lossy merge ?",
+    "ru": "Выделение содержит как минимум один клип в режиме LFO. Выполнить слияние с потерей данных?"
+  },
+  {
+    "msgid": "The selection contains different clip types, can't merge.",
+    "ru": "Выделение содержит разные типы клипов, слияние невозможно."
+  },
+  {
+    "msgid": "The selection contains overlapping clips. Perform lossy merge ?",
+    "ru": "Выделение содержит перекрывающиеся клипы. Выполнить слияние с потерей данных?"
+  },
+  {
+    "msgid": "The selection may only contain automation clips.",
+    "ru": "Выделение может содержать только клипы автоматизации."
+  },
+  {
+    "msgid": "The selection must have at least two points and be continuous for the decimate tool to work.",
+    "ru": "Для работы инструмента децимации выделение должно иметь как минимум две точки и быть непрерывным."
+  }
+]

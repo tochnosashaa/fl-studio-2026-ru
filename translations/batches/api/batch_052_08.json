@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Deleting files may cause problems with Undo.",
+    "ru": "|Удаление файлов может вызвать проблемы с Undo."
+  },
+  {
+    "msgid": "|Denoiser amount",
+    "ru": "|Количество Denoiser"
+  },
+  {
+    "msgid": "|Denoiser threshold",
+    "ru": "|Порог Denoiser"
+  },
+  {
+    "msgid": "|Denoising / thinning after resynthesis / waveform import",
+    "ru": "|Denoising / уменьшение плотности после ресинтеза / импорта формы волны"
+  },
+  {
+    "msgid": "|Deselect MIDI channels to filter out",
+    "ru": "|Снимите выделение с MIDI каналов для фильтрации"
+  },
+  {
+    "msgid": "|Detach all newly added plugins by default",
+    "ru": "|По умолчанию отсоединять все новые плагины"
+  },
+  {
+    "msgid": "|Detach all plugins by default",
+    "ru": "|По умолчанию отсоединять все плагины"
+  },
+  {
+    "msgid": "|Detect by scanning audio content (for songs)",
+    "ru": "|Определять путем сканирования аудиосодержимого (для песен)"
+  },
+  {
+    "msgid": "|DirectMusic output device",
+    "ru": "|Устройство вывода DirectMusic"
+  },
+  {
+    "msgid": "|Disable for preset default",
+    "ru": "|Отключить для пресета по умолчанию"
+  },
+  {
+    "msgid": "|Disable to send sustain to plugins",
+    "ru": "|Отключить отправку sustain на плагины"
+  },
+  {
+    "msgid": "|Disable/Enable looped playback",
+    "ru": "|Отключить/включить циклическое воспроизведение"
+  },
+  {
+    "msgid": "|Disables channel's polyphony limit",
+    "ru": "|Отключает лимит полифонии канала"
+  },
+  {
+    "msgid": "|Disables channels polyphony limit",
+    "ru": "|Отключает лимит полифонии каналов"
+  },
+  {
+    "msgid": "|Disconnect from SoundCloud",
+    "ru": "|Отключиться от SoundCloud"
+  },
+  {
+    "msgid": "|Disconnect from YouTube",
+    "ru": "|Отключиться от YouTube"
+  },
+  {
+    "msgid": "|Disconnect fron Youtube",
+    "ru": "|Отключиться от YouTube"
+  },
+  {
+    "msgid": "|Display",
+    "ru": "|Отображение"
+  },
+  {
+    "msgid": "|Display color",
+    "ru": "|Цвет отображения"
+  },
+  {
+    "msgid": "|Display scale",
+    "ru": "|Масштаб отображения"
+  },
+  {
+    "msgid": "|Display single / dual deck",
+    "ru": "|Отображать одну / две деки"
+  },
+  {
+    "msgid": "|Display splash screen at startup",
+    "ru": "|Показывать сплэш-скрин при запуске"
+  }
+]

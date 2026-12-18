@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Enable levels randomizer",
+    "ru": "|Включить рандомизатор уровней"
+  },
+  {
+    "msgid": "|Enable loop crossfading",
+    "ru": "|Включить кроссфейд петель"
+  },
+  {
+    "msgid": "|Enable monophonic painting in piano roll",
+    "ru": "|Включить монофоническое рисование в Piano Roll"
+  },
+  {
+    "msgid": "|Enable or disable this algorithm as a reference for mastering",
+    "ru": "|Включить или выключить этот алгоритм как референс для мастеринга"
+  },
+  {
+    "msgid": "|Enable or disable using a file as a reference for mastering",
+    "ru": "|Включить или выключить использование файла как референса для мастеринга"
+  },
+  {
+    "msgid": "|Enable output; Warning, generates continous DC signals !",
+    "ru": "|Включить выход; Внимание, генерирует непрерывный сигнал DC !"
+  },
+  {
+    "msgid": "|Enable part A",
+    "ru": "|Включить часть A"
+  },
+  {
+    "msgid": "|Enable part B",
+    "ru": "|Включить часть B"
+  },
+  {
+    "msgid": "|Enable pattern randomizer",
+    "ru": "|Включить рандомизатор паттернов"
+  },
+  {
+    "msgid": "|Enable plugin processing",
+    "ru": "|Включить обработку плагина"
+  },
+  {
+    "msgid": "|Enable randomness",
+    "ru": "|Включить случайность"
+  },
+  {
+    "msgid": "|Enable reverb",
+    "ru": "|Включить реверберацию"
+  },
+  {
+    "msgid": "|Enable sample looping",
+    "ru": "|Включить зацикливание сэмпла"
+  },
+  {
+    "msgid": "|Enable start",
+    "ru": "|Включить начало"
+  },
+  {
+    "msgid": "|Enable the automatic crossfades option when starting a new project",
+    "ru": "|Включить опцию автоматических кроссфейдов при создании нового проекта"
+  },
+  {
+    "msgid": "|Enable unit",
+    "ru": "|Включить модуль"
+  },
+  {
+    "msgid": "|Enable waveshaper",
+    "ru": "|Включить waveshaper"
+  },
+  {
+    "msgid": "|Enabled",
+    "ru": "|Включено"
+  },
+  {
+    "msgid": "|End strength",
+    "ru": "|Сила в конце"
+  },
+  {
+    "msgid": "|End tension",
+    "ru": "|Натяжение в конце"
+  },
+  {
+    "msgid": "|End time (click to go to, right click to set)",
+    "ru": "|Время окончания (лкм для перехода, пкм для установки)"
+  },
+  {
+    "msgid": "|Ending speed",
+    "ru": "|Скорость завершения"
+  }
+]

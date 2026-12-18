@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "AMP:RingMod",
+    "ru": "AMP:RingMod"
+  },
+  {
+    "msgid": "AMP:Talkbox",
+    "ru": "AMP:Talkbox"
+  },
+  {
+    "msgid": "AMP:Tremolo",
+    "ru": "AMP:Tremolo"
+  },
+  {
+    "msgid": "AMP:WahWah",
+    "ru": "AMP:WahWah"
+  },
+  {
+    "msgid": "AMP:WahWah LFO",
+    "ru": "AMP:WahWah LFO"
+  },
+  {
+    "msgid": "AMPLIFIER",
+    "ru": "УСИЛИТЕЛЬ"
+  },
+  {
+    "msgid": "AMPLITUDE",
+    "ru": "АМПЛИТУДА"
+  },
+  {
+    "msgid": "ANALYSE",
+    "ru": "АНАЛИЗИРОВАТЬ"
+  },
+  {
+    "msgid": "ANALYSIS",
+    "ru": "АНАЛИЗ"
+  },
+  {
+    "msgid": "ANIMATE",
+    "ru": "АНИМИРОВАТЬ"
+  },
+  {
+    "msgid": "API reference",
+    "ru": "Справочник API"
+  },
+  {
+    "msgid": "APPEND",
+    "ru": "ДОБАВИТЬ"
+  },
+  {
+    "msgid": "ARPEGGIATOR",
+    "ru": "АРПЕДЖИАТОР"
+  },
+  {
+    "msgid": "ARTICULATOR",
+    "ru": "АРТИКУЛЯТОР"
+  },
+  {
+    "msgid": "ASIO devices",
+    "ru": "ASIO устройства"
+  },
+  {
+    "msgid": "ASIO properties",
+    "ru": "Свойства ASIO"
+  },
+  {
+    "msgid": "ASYMMETRY",
+    "ru": "АСИММЕТРИЯ"
+  },
+  {
+    "msgid": "ATTACK",
+    "ru": "ATTACK"
+  },
+  {
+    "msgid": "AUDIO SRC",
+    "ru": "ИСТОЧНИК АУДИО"
+  },
+  {
+    "msgid": "AUTHOR:",
+    "ru": "АВТОР:"
+  },
+  {
+    "msgid": "AUTO-DUMP",
+    "ru": "АВТО-ДАМП"
+  },
+  {
+    "msgid": "Abort",
+    "ru": "Прервать"
+  }
+]

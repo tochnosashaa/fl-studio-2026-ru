@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "LFO2 Rate",
+    "ru": "LFO2 Rate"
+  },
+  {
+    "msgid": "LIBRARY",
+    "ru": "БИБЛИОТЕКА"
+  },
+  {
+    "msgid": "LIMITER",
+    "ru": "LIMITER"
+  },
+  {
+    "msgid": "LINEAR PHASE",
+    "ru": "ЛИНЕЙНАЯ ФАЗА"
+  },
+  {
+    "msgid": "LINKING",
+    "ru": "СВЯЗЫВАНИЕ"
+  },
+  {
+    "msgid": "LINN CONGA",
+    "ru": "LINN CONGA"
+  },
+  {
+    "msgid": "LOADING...",
+    "ru": "ЗАГРУЗКА..."
+  },
+  {
+    "msgid": "LOOKAHEAD",
+    "ru": "LOOKAHEAD"
+  },
+  {
+    "msgid": "LOUDNESS",
+    "ru": "ГРОМКОСТЬ"
+  },
+  {
+    "msgid": "LOW * LOW ENV",
+    "ru": "LOW * LOW ENV"
+  },
+  {
+    "msgid": "LOWCUT",
+    "ru": "LOWCUT"
+  },
+  {
+    "msgid": "LOWPASS",
+    "ru": "LOWPASS"
+  },
+  {
+    "msgid": "LP Random",
+    "ru": "LP Random"
+  },
+  {
+    "msgid": "LPx2",
+    "ru": "LPx2"
+  },
+  {
+    "msgid": "LUFS display",
+    "ru": "Индикатор LUFS"
+  },
+  {
+    "msgid": "Label",
+    "ru": "Метка"
+  },
+  {
+    "msgid": "Label1",
+    "ru": "Label1"
+  },
+  {
+    "msgid": "Labels",
+    "ru": "Метки"
+  },
+  {
+    "msgid": "Lane + input note",
+    "ru": "Дорожка + входная нота"
+  },
+  {
+    "msgid": "Language change",
+    "ru": "Смена языка"
+  },
+  {
+    "msgid": "Language changed",
+    "ru": "Язык изменён"
+  },
+  {
+    "msgid": "Language support update",
+    "ru": "Обновление поддержки языка"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Ignore own selection",
+    "ru": "Игнорировать собственный выбор"
+  },
+  {
+    "msgid": "Ignore silent takes",
+    "ru": "Игнорировать тихие дубли"
+  },
+  {
+    "msgid": "Ignore space bar key",
+    "ru": "Игнорировать клавишу пробел"
+  },
+  {
+    "msgid": "Ignore tempo changes",
+    "ru": "Игнорировать изменения темпа"
+  },
+  {
+    "msgid": "Image",
+    "ru": "Изображение"
+  },
+  {
+    "msgid": "Image content",
+    "ru": "Содержимое изображения"
+  },
+  {
+    "msgid": "Image fine speed",
+    "ru": "Точная скорость изображения"
+  },
+  {
+    "msgid": "Image formant mutation",
+    "ru": "Мутация форманты изображения"
+  },
+  {
+    "msgid": "Image formant shift",
+    "ru": "Сдвиг форманты изображения"
+  },
+  {
+    "msgid": "Image freq local mask",
+    "ru": "Локальная маска частот изображения"
+  },
+  {
+    "msgid": "Image freq pixel scale",
+    "ru": "Масштаб пикселей частоты изображения"
+  },
+  {
+    "msgid": "Image saved",
+    "ru": "Изображение сохранено"
+  },
+  {
+    "msgid": "Image selected column",
+    "ru": "Выбранная колонка изображения"
+  },
+  {
+    "msgid": "Image time offset",
+    "ru": "Временное смещение изображения"
+  },
+  {
+    "msgid": "Image-Line Shop",
+    "ru": "Image-Line Shop"
+  },
+  {
+    "msgid": "ImageSource param target not valid: ",
+    "ru": "Целевой параметр ImageSource недействителен: "
+  },
+  {
+    "msgid": "Images",
+    "ru": "Изображения"
+  },
+  {
+    "msgid": "Import DW program|FPC does not support monolithic mode with FLAC compression. Aborting...",
+    "ru": "Импорт программы DW|FPC не поддерживает монолитный режим с компрессией FLAC. Прерывание..."
+  },
+  {
+    "msgid": "Import DW program|Import cancelled.",
+    "ru": "Импорт программы DW|Импорт отменён."
+  },
+  {
+    "msgid": "Import DW program|This program contains samples which need to be",
+    "ru": "Импорт программы DW|Эта программа содержит сэмплы, которые необходимо"
+  },
+  {
+    "msgid": "Import DW program|This program is too new to be imported. Aborting...",
+    "ru": "Импорт программы DW|Эта программа DirectWave слишком нова для импорта. Прерывание..."
+  },
+  {
+    "msgid": "Import DirectWave program...",
+    "ru": "Импорт программы DirectWave..."
+  }
+]

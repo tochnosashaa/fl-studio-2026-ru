@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Release all",
+    "ru": "Освободить всё"
+  },
+  {
+    "msgid": "Release map item",
+    "ru": "Освободить элемент карты"
+  },
+  {
+    "msgid": "Release slope",
+    "ru": "Наклон Release"
+  },
+  {
+    "msgid": "Release velocity",
+    "ru": "Скорость Release"
+  },
+  {
+    "msgid": "Release velocity mapping",
+    "ru": "Маппинг Release velocity"
+  },
+  {
+    "msgid": "Reload all",
+    "ru": "Перезагрузить всё"
+  },
+  {
+    "msgid": "Reload all images (clear memory cache)",
+    "ru": "Перезагрузить все изображения (очистить кэш памяти)"
+  },
+  {
+    "msgid": "Reload effect",
+    "ru": "Перезагрузить эффект"
+  },
+  {
+    "msgid": "Reload plugin",
+    "ru": "Перезагрузить плагин"
+  },
+  {
+    "msgid": "Reload script",
+    "ru": "Перезагрузить скрипт"
+  },
+  {
+    "msgid": "Relocate events",
+    "ru": "Переместить события"
+  },
+  {
+    "msgid": "Remap zone(s) as drumkit",
+    "ru": "Переназначить зону(ы) как drumkit"
+  },
+  {
+    "msgid": "Remaster",
+    "ru": "Ремастеринг"
+  },
+  {
+    "msgid": "Remastering required|",
+    "ru": "Требуется ремастеринг|"
+  },
+  {
+    "msgid": "Remember seek time",
+    "ru": "Запоминать время поиска"
+  },
+  {
+    "msgid": "Remember tab size",
+    "ru": "Запоминать размер вкладки"
+  },
+  {
+    "msgid": "Remember tab sizes",
+    "ru": "Запоминать размеры вкладок"
+  },
+  {
+    "msgid": "Rememember size for this tab",
+    "ru": "Запомнить размер для этой вкладки"
+  },
+  {
+    "msgid": "Remote control",
+    "ru": "Дистанционное управление"
+  },
+  {
+    "msgid": "Remote control settings",
+    "ru": "Настройки дистанционного управления"
+  },
+  {
+    "msgid": "Remote find event value",
+    "ru": "Удаленный поиск значения события"
+  },
+  {
+    "msgid": "Remove",
+    "ru": "Удалить"
+  }
+]

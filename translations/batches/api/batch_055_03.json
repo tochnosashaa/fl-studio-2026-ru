@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Loop recording",
+    "ru": "|Циклическая запись"
+  },
+  {
+    "msgid": "|Loop start time",
+    "ru": "|Время начала цикла"
+  },
+  {
+    "msgid": "|Loop type",
+    "ru": "|Тип цикла"
+  },
+  {
+    "msgid": "|Looping mode",
+    "ru": "|Режим цикла"
+  },
+  {
+    "msgid": "|Low",
+    "ru": "|Низкие"
+  },
+  {
+    "msgid": "|Low band",
+    "ru": "|Низкая полоса"
+  },
+  {
+    "msgid": "|Low band state",
+    "ru": "|Состояние низкой полосы"
+  },
+  {
+    "msgid": "|Low color saturation",
+    "ru": "|Низкая насыщенность цвета"
+  },
+  {
+    "msgid": "|Low compression",
+    "ru": "|Низкая компрессия"
+  },
+  {
+    "msgid": "|Low frequency exciter",
+    "ru": "|Эксайтер низких частот"
+  },
+  {
+    "msgid": "|Low mapping note",
+    "ru": "|Низкая нота маппинга"
+  },
+  {
+    "msgid": "|Low note",
+    "ru": "|Низкая нота"
+  },
+  {
+    "msgid": "|Low/Mid Slope",
+    "ru": "|Низкие/Средние наклон"
+  },
+  {
+    "msgid": "|Lowest note to render",
+    "ru": "|Самая низкая нота для рендеринга"
+  },
+  {
+    "msgid": "|MIDI / audio output sync beat",
+    "ru": "|MIDI / аудио выход синхронизация такта"
+  },
+  {
+    "msgid": "|MIDI channel",
+    "ru": "|MIDI канал"
+  },
+  {
+    "msgid": "|MIDI channel number",
+    "ru": "|Номер MIDI канала"
+  },
+  {
+    "msgid": "|MIDI channel override number",
+    "ru": "|Номер переопределения MIDI канала"
+  },
+  {
+    "msgid": "|MIDI channel used for omni generator preview",
+    "ru": "|MIDI канал для превью omni Генератора"
+  },
+  {
+    "msgid": "|MIDI channel used for playlist live mode",
+    "ru": "|MIDI канал для live режима Плейлиста"
+  },
+  {
+    "msgid": "|MIDI channel used for song marker jump",
+    "ru": "|MIDI канал для перехода по маркерам песни"
+  },
+  {
+    "msgid": "|MIDI channel used to mute generators",
+    "ru": "|MIDI канал для отключения звука Генераторов"
+  }
+]

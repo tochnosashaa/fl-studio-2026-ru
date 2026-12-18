@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Preset name - AuthorInfo line 1Info line 2",
+    "ru": "Название пресета - Инфо об авторе строка 1Инфо строка 2"
+  },
+  {
+    "msgid": "Preset number",
+    "ru": "Номер пресета"
+  },
+  {
+    "msgid": "Preset |%s| from Pack |%s| is not installed on this computer",
+    "ru": "Пресет |%s| из пака |%s| не установлен на этом компьютере"
+  },
+  {
+    "msgid": "Press Ctrl+I to switch off.^^hWaiting for input...",
+    "ru": "Нажмите Ctrl+I, чтобы выключить.^^hОжидание ввода..."
+  },
+  {
+    "msgid": "Press again to switch",
+    "ru": "Нажмите снова, чтобы переключить"
+  },
+  {
+    "msgid": "Pressed",
+    "ru": "Нажато"
+  },
+  {
+    "msgid": "Pressed color",
+    "ru": "Цвет нажатия"
+  },
+  {
+    "msgid": "Pressed size",
+    "ru": "Размер нажатия"
+  },
+  {
+    "msgid": "Prevents the comparison temporary save state from being overwritten",
+    "ru": "Предотвращает перезапись временного состояния сохранения для сравнения"
+  },
+  {
+    "msgid": "Preview &from this chord",
+    "ru": "Предпрослушивание &с этого аккорда"
+  },
+  {
+    "msgid": "Preview browser menu item",
+    "ru": "Пункт меню предпрослушивания в браузере"
+  },
+  {
+    "msgid": "Preview resolution. Adjust if you get low frame rate.",
+    "ru": "Разрешение предпрослушивания. Настройте, если частота кадров слишком низкая."
+  },
+  {
+    "msgid": "Preview up to current step",
+    "ru": "Предпрослушивание до текущего шага"
+  },
+  {
+    "msgid": "Previewing %s",
+    "ru": "Предпрослушивание %s"
+  },
+  {
+    "msgid": "Previous",
+    "ru": "Предыдущий"
+  },
+  {
+    "msgid": "Previous memory program ",
+    "ru": "Предыдущая программа памяти "
+  },
+  {
+    "msgid": "Priority",
+    "ru": "Приоритет"
+  },
+  {
+    "msgid": "Prism",
+    "ru": "Prism"
+  },
+  {
+    "msgid": "Prism amount",
+    "ru": "Количество Prism"
+  },
+  {
+    "msgid": "Pristine",
+    "ru": "Pristine"
+  },
+  {
+    "msgid": "Privacy",
+    "ru": "Конфиденциальность"
+  },
+  {
+    "msgid": "Pro default",
+    "ru": "Стандарт Pro"
+  }
+]

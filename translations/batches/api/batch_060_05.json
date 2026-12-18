@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Velocity mod 2 source",
+    "ru": "|Источник Velocity mod 2"
+  },
+  {
+    "msgid": "|Velocity mod 3 source",
+    "ru": "|Источник Velocity mod 3"
+  },
+  {
+    "msgid": "|Velocity mod 4 source",
+    "ru": "|Источник Velocity mod 4"
+  },
+  {
+    "msgid": "|Velocity offset",
+    "ru": "|Смещение Velocity"
+  },
+  {
+    "msgid": "|Velocity options",
+    "ru": "|Опции Velocity"
+  },
+  {
+    "msgid": "|Velocity strength",
+    "ru": "|Сила Velocity"
+  },
+  {
+    "msgid": "|Velocity tension",
+    "ru": "|Натяжение Velocity"
+  },
+  {
+    "msgid": "|Verify that it is working.|",
+    "ru": "|Проверить работоспособность.|"
+  },
+  {
+    "msgid": "|Video position (use left/right keys for previous/next frame)",
+    "ru": "|Позиция видео (используйте клавиши влево/вправо для перехода к предыдущему/следующему кадру)"
+  },
+  {
+    "msgid": "|View",
+    "ru": "|Вид"
+  },
+  {
+    "msgid": "|View band tokens",
+    "ru": "|Показать токены полос"
+  },
+  {
+    "msgid": "|View extra volume / stereo properties",
+    "ru": "|Показать доп. свойства громкости / стерео"
+  },
+  {
+    "msgid": "|View keyboard",
+    "ru": "|Показать клавиатуру"
+  },
+  {
+    "msgid": "|View main bands",
+    "ru": "|Показать основные полосы"
+  },
+  {
+    "msgid": "|View main equalization curve",
+    "ru": "|Показать основную кривую эквализации"
+  },
+  {
+    "msgid": "|View mode",
+    "ru": "|Режим просмотра"
+  },
+  {
+    "msgid": "|View noise threshold mark",
+    "ru": "|Показать маркер порога шума"
+  },
+  {
+    "msgid": "|View sends bands",
+    "ru": "|Показать полосы посылов"
+  },
+  {
+    "msgid": "|View sends equalization curve",
+    "ru": "|Показать кривую эквализации посылов"
+  },
+  {
+    "msgid": "|Visual feedback",
+    "ru": "|Визуальная обратная связь"
+  },
+  {
+    "msgid": "|Visual feedback scale",
+    "ru": "|Масштаб визуальной обратной связи"
+  },
+  {
+    "msgid": "|Visual gain",
+    "ru": "|Визуальное усиление"
+  }
+]

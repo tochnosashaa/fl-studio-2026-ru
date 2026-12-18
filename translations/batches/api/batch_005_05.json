@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "12dB low pass SVF",
+    "ru": "12dB low pass SVF"
+  },
+  {
+    "msgid": "150 to 300",
+    "ru": "от 150 до 300"
+  },
+  {
+    "msgid": "16 bars",
+    "ru": "16 тактов"
+  },
+  {
+    "msgid": "16 beats",
+    "ru": "16 долей"
+  },
+  {
+    "msgid": "16 point sinc interpolation ",
+    "ru": "16-точечная sinc интерполяция "
+  },
+  {
+    "msgid": "16 steps",
+    "ru": "16 шагов"
+  },
+  {
+    "msgid": "16-Bit",
+    "ru": "16-Bit"
+  },
+  {
+    "msgid": "16-point sinc",
+    "ru": "16-точечная sinc"
+  },
+  {
+    "msgid": "16Bit int",
+    "ru": "16Bit int"
+  },
+  {
+    "msgid": "16Bit integer format",
+    "ru": "16-битный целочисленный формат"
+  },
+  {
+    "msgid": "192000Hz",
+    "ru": "192000Hz"
+  },
+  {
+    "msgid": "1st key",
+    "ru": "1-я клавиша"
+  },
+  {
+    "msgid": "2 Bars",
+    "ru": "2 такта"
+  },
+  {
+    "msgid": "2 Beats",
+    "ru": "2 доли"
+  },
+  {
+    "msgid": "2 bar",
+    "ru": "2 такта"
+  },
+  {
+    "msgid": "2 beats",
+    "ru": "2 доли"
+  },
+  {
+    "msgid": "2 note on/off",
+    "ru": "2 note on/off"
+  },
+  {
+    "msgid": "2 note on/thru",
+    "ru": "2 note on/thru"
+  },
+  {
+    "msgid": "2 notes",
+    "ru": "2 ноты"
+  },
+  {
+    "msgid": "2 semitones limit",
+    "ru": "лимит 2 полутона"
+  },
+  {
+    "msgid": "2 steps",
+    "ru": "2 шага"
+  },
+  {
+    "msgid": "2-point linear",
+    "ru": "2-точечная линейная"
+  }
+]

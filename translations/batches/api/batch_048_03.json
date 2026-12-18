@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "load channel sample",
+    "ru": "загрузить сэмпл канала"
+  },
+  {
+    "msgid": "load channel sample(s)",
+    "ru": "загрузить сэмпл(ы) канала"
+  },
+  {
+    "msgid": "load effect plugin",
+    "ru": "загрузить плагин эффекта"
+  },
+  {
+    "msgid": "load mixer state",
+    "ru": "загрузить состояние Mixer"
+  },
+  {
+    "msgid": "load mixer state file",
+    "ru": "загрузить файл состояния Mixer"
+  },
+  {
+    "msgid": "load mixer state on multiple tracks",
+    "ru": "загрузить состояние Mixer на несколько дорожек"
+  },
+  {
+    "msgid": "load project version",
+    "ru": "загрузить версию проекта"
+  },
+  {
+    "msgid": "load sample on mixer track",
+    "ru": "загрузить сэмпл на дорожку Mixer"
+  },
+  {
+    "msgid": "lock/unlock to content",
+    "ru": "заблокировать/разблокировать содержимое"
+  },
+  {
+    "msgid": "log",
+    "ru": "лог"
+  },
+  {
+    "msgid": "loop",
+    "ru": "петля"
+  },
+  {
+    "msgid": "loop length",
+    "ru": "длина петли"
+  },
+  {
+    "msgid": "looping",
+    "ru": "зацикливание"
+  },
+  {
+    "msgid": "lossless",
+    "ru": "без потерь"
+  },
+  {
+    "msgid": "lossy normalize",
+    "ru": "нормализация с потерями"
+  },
+  {
+    "msgid": "low",
+    "ru": "низкий"
+  },
+  {
+    "msgid": "low band",
+    "ru": "низкая полоса"
+  },
+  {
+    "msgid": "low pass",
+    "ru": "низкочастотный срез"
+  },
+  {
+    "msgid": "magic lasso",
+    "ru": "магическая лассо"
+  },
+  {
+    "msgid": "main band",
+    "ru": "основная полоса"
+  },
+  {
+    "msgid": "main effect",
+    "ru": "основной эффект"
+  },
+  {
+    "msgid": "make all loop",
+    "ru": "сделать все петлями"
+  }
+]

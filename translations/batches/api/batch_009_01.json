@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Before",
+    "ru": "До"
+  },
+  {
+    "msgid": "Bell",
+    "ru": "Bell"
+  },
+  {
+    "msgid": "Below fundamental",
+    "ru": "Ниже основного тона"
+  },
+  {
+    "msgid": "Bend ST",
+    "ru": "Bend ST"
+  },
+  {
+    "msgid": "Bend VT",
+    "ru": "Bend VT"
+  },
+  {
+    "msgid": "Best mode",
+    "ru": "Лучший режим"
+  },
+  {
+    "msgid": "Bevel",
+    "ru": "Фаска"
+  },
+  {
+    "msgid": "Bevel bottom",
+    "ru": "Нижняя фаска"
+  },
+  {
+    "msgid": "Bevel top",
+    "ru": "Верхняя фаска"
+  },
+  {
+    "msgid": "Bevelled",
+    "ru": "С фаской"
+  },
+  {
+    "msgid": "BevelledArtua",
+    "ru": "BevelledArtua"
+  },
+  {
+    "msgid": "BevelledGlossy",
+    "ru": "BevelledGlossy"
+  },
+  {
+    "msgid": "BevelledLine",
+    "ru": "BevelledLine"
+  },
+  {
+    "msgid": "Bezier",
+    "ru": "Bezier"
+  },
+  {
+    "msgid": "Bin level",
+    "ru": "Уровень бина"
+  },
+  {
+    "msgid": "Bin width",
+    "ru": "Ширина бина"
+  },
+  {
+    "msgid": "Bin window shape",
+    "ru": "Форма окна бина"
+  },
+  {
+    "msgid": "Bipolar",
+    "ru": "Биполярный"
+  },
+  {
+    "msgid": "Bipolar LFO tension",
+    "ru": "Натяжение биполярного LFO"
+  },
+  {
+    "msgid": "Bipolar product",
+    "ru": "Биполярное произведение"
+  },
+  {
+    "msgid": "Bipolar sum",
+    "ru": "Биполярная сумма"
+  },
+  {
+    "msgid": "Bit size",
+    "ru": "Размер бита"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "msgid": "Export video|There is more than one Visualizer plugin in the project and only one at a time can be exported.",
+    "ru": "Экспортировать видео|В проекте находится более одного плагина Visualizer, и экспортировать можно только один за раз."
+  },
+  {
+    "msgid": "Exported.",
+    "ru": "Экспортировано."
+  },
+  {
+    "msgid": "Expr",
+    "ru": "Expr"
+  },
+  {
+    "msgid": "Express",
+    "ru": "Express"
+  }
+]

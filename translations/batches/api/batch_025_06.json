@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Master channel",
+    "ru": "Канал Master"
+  },
+  {
+    "msgid": "Master pitch (Hz)",
+    "ru": "Master pitch (Hz)"
+  },
+  {
+    "msgid": "Master sync offset (milliseconds)",
+    "ru": "Смещение синхронизации Master (мс)"
+  },
+  {
+    "msgid": "Master to output file using %s reference",
+    "ru": "Мастеринг в выходной файл с использованием референса %s"
+  },
+  {
+    "msgid": "Master to output file using reference A",
+    "ru": "Мастеринг в выходной файл с использованием референса A"
+  },
+  {
+    "msgid": "Master to output file using reference B",
+    "ru": "Мастеринг в выходной файл с использованием референса B"
+  },
+  {
+    "msgid": "Master...",
+    "ru": "Master..."
+  },
+  {
+    "msgid": "Mastering",
+    "ru": "Мастеринг"
+  },
+  {
+    "msgid": "Mastering is an FL Cloud powered tool.",
+    "ru": "Мастеринг — это инструмент на базе FL Cloud."
+  },
+  {
+    "msgid": "Mastering...",
+    "ru": "Мастеринг..."
+  },
+  {
+    "msgid": "Mastering|This feature needs to be downloaded before it can be used.",
+    "ru": "Мастеринг|Эту функцию необходимо скачать перед использованием."
+  },
+  {
+    "msgid": "Match spectrum...",
+    "ru": "Сопоставить спектр..."
+  },
+  {
+    "msgid": "Matched",
+    "ru": "Совпало"
+  },
+  {
+    "msgid": "Max",
+    "ru": "Max"
+  },
+  {
+    "msgid": "Max Velocity",
+    "ru": "Max Velocity"
+  },
+  {
+    "msgid": "Max length",
+    "ru": "Макс. длина"
+  },
+  {
+    "msgid": "Max per chord",
+    "ru": "Max на аккорд"
+  },
+  {
+    "msgid": "Max release (s)",
+    "ru": "Max release (с)"
+  },
+  {
+    "msgid": "Max res",
+    "ru": "Max res"
+  },
+  {
+    "msgid": "Maximize to all monitors",
+    "ru": "Развернуть на всех мониторах"
+  },
+  {
+    "msgid": "Maximum",
+    "ru": "Максимум"
+  },
+  {
+    "msgid": "Maximum amount of backups that are auto-saved",
+    "ru": "Максимальное количество автосохраняемых резервных копий"
+  }
+]

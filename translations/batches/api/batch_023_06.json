@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Left offset, out 2",
+    "ru": "Левый офсет, вых. 2"
+  },
+  {
+    "msgid": "Left offset, out 3",
+    "ru": "Левый офсет, вых. 3"
+  },
+  {
+    "msgid": "Left offset, out 4",
+    "ru": "Левый офсет, вых. 4"
+  },
+  {
+    "msgid": "Left offset: %s Volt(s)",
+    "ru": "Левый офсет: %s В"
+  },
+  {
+    "msgid": "Left scale, main out",
+    "ru": "Левая шкала, осн. вых."
+  },
+  {
+    "msgid": "Left scale, out 2",
+    "ru": "Левая шкала, вых. 2"
+  },
+  {
+    "msgid": "Left scale, out 3",
+    "ru": "Левая шкала, вых. 3"
+  },
+  {
+    "msgid": "Left scale, out 4",
+    "ru": "Левая шкала, вых. 4"
+  },
+  {
+    "msgid": "Left scale: %s",
+    "ru": "Левая шкала: %s"
+  },
+  {
+    "msgid": "Left voltage",
+    "ru": "Левое напряжение"
+  },
+  {
+    "msgid": "Left+right",
+    "ru": "Л&евый+правый"
+  },
+  {
+    "msgid": "Leg low pass",
+    "ru": "Leg ФНЧ"
+  },
+  {
+    "msgid": "Legacy scaling",
+    "ru": "Устаревшее масштабирование"
+  },
+  {
+    "msgid": "Length (beats)",
+    "ru": "Длительность (доли)"
+  },
+  {
+    "msgid": "Length (s)",
+    "ru": "Длительность (с)"
+  },
+  {
+    "msgid": "Length (beats)",
+    "ru": "Длительность (доли)"
+  },
+  {
+    "msgid": "Length: %d bars",
+    "ru": "Длительность: %d тактов"
+  },
+  {
+    "msgid": "Length: 1 bar",
+    "ru": "Длительность: 1 такт"
+  },
+  {
+    "msgid": "Lengths per loop",
+    "ru": "Длительность на петлю"
+  },
+  {
+    "msgid": "Leq(A)",
+    "ru": "Leq(A)"
+  },
+  {
+    "msgid": "Less bass",
+    "ru": "Меньше баса"
+  },
+  {
+    "msgid": "Less mid",
+    "ru": "Меньше середины"
+  }
+]

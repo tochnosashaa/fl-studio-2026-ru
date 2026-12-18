@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "e3 &generic",
+    "ru": "e3 &общий"
+  },
+  {
+    "msgid": "e3 &mono",
+    "ru": "e3 &моно"
+  },
+  {
+    "msgid": "e3 generic",
+    "ru": "e3 общий"
+  },
+  {
+    "msgid": "e3 mono",
+    "ru": "e3 моно"
+  },
+  {
+    "msgid": "edit clip fade",
+    "ru": "редактировать затухание клипа"
+  },
+  {
+    "msgid": "edit properties",
+    "ru": "редактировать свойства"
+  },
+  {
+    "msgid": "edit remote control settings",
+    "ru": "редактировать настройки дистанционного управления"
+  },
+  {
+    "msgid": "edit time signature change",
+    "ru": "редактировать изменение размера"
+  },
+  {
+    "msgid": "edison",
+    "ru": "edison"
+  },
+  {
+    "msgid": "effect",
+    "ru": "Эффект"
+  },
+  {
+    "msgid": "effects",
+    "ru": "Эффекты"
+  },
+  {
+    "msgid": "effects only",
+    "ru": "только эффекты"
+  },
+  {
+    "msgid": "elastique version 2, default mode",
+    "ru": "elastique версия 2, режим по умолчанию"
+  },
+  {
+    "msgid": "elastique version 2, monophonic mode",
+    "ru": "elastique версия 2, монофонический режим"
+  },
+  {
+    "msgid": "elastique version 2, speech mode",
+    "ru": "elastique версия 2, режим речи"
+  },
+  {
+    "msgid": "elastique version 2, transient mode",
+    "ru": "elastique версия 2, режим транзиентов"
+  },
+  {
+    "msgid": "elastique version 3, default mode",
+    "ru": "elastique версия 3, режим по умолчанию"
+  },
+  {
+    "msgid": "elastique version 3, monophonic mode",
+    "ru": "elastique версия 3, монофонический режим"
+  },
+  {
+    "msgid": "empty WAV file",
+    "ru": "пустой WAV-файл"
+  },
+  {
+    "msgid": "enable/disable effect plugins",
+    "ru": "включить/выключить плагины эффектов"
+  },
+  {
+    "msgid": "enabled",
+    "ru": "включено"
+  },
+  {
+    "msgid": "env",
+    "ru": "env"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Color track headers only",
+    "ru": "|&Только цвет заголовков дорожек"
+  },
+  {
+    "msgid": "|Command key modifier",
+    "ru": "|&Модификатор клавиши Command"
+  },
+  {
+    "msgid": "|Comments / description",
+    "ru": "|&Комментарии / описание"
+  },
+  {
+    "msgid": "|Compensation",
+    "ru": "|&Компенсация"
+  },
+  {
+    "msgid": "|Compression indicator",
+    "ru": "|&Индикатор компрессии"
+  },
+  {
+    "msgid": "|Compression mapping options",
+    "ru": "|&Параметры распределения компрессии"
+  },
+  {
+    "msgid": "|Compression type",
+    "ru": "|&Тип компрессии"
+  },
+  {
+    "msgid": "|Computation precision",
+    "ru": "|&Точность вычислений"
+  },
+  {
+    "msgid": "|Continue to the plugin",
+    "ru": "|&Перейти к плагину"
+  },
+  {
+    "msgid": "|Contour applied to carrier added noise",
+    "ru": "|&Контур применяется к шуму, добавленному к несущей"
+  },
+  {
+    "msgid": "|Contour applied to modulator pass-through",
+    "ru": "|&Контур применяется к сквозному сигналу модулятора"
+  },
+  {
+    "msgid": "|Contour from carrier",
+    "ru": "|&Контур от несущей"
+  },
+  {
+    "msgid": "|Contour from sibilant consonants",
+    "ru": "|&Контур от свистящих согласных"
+  },
+  {
+    "msgid": "|Control X-Y using one fingertip",
+    "ru": "|&Управление X-Y одним кончиком пальца"
+  },
+  {
+    "msgid": "|Control type",
+    "ru": "|&Тип управления"
+  },
+  {
+    "msgid": "|Convert the channel to Patcher with the current plugin loaded",
+    "ru": "|&Преобразовать канал в Patcher с текущим загруженным плагином"
+  },
+  {
+    "msgid": "|Copy .dwp/samples to content library folder",
+    "ru": "|&Копировать .dwp/сэмплы в папку библиотеки контента"
+  },
+  {
+    "msgid": "|Copy bitmap to clipboard",
+    "ru": "|&Копировать растр в буфер обмена"
+  },
+  {
+    "msgid": "|Copy deck A to MIDI clipboard after editing",
+    "ru": "|&Копировать Deck A в MIDI буфер обмена после редактирования"
+  },
+  {
+    "msgid": "|Copy first color to last",
+    "ru": "|&Копировать первый цвет в последний"
+  },
+  {
+    "msgid": "|Copy last color to first",
+    "ru": "|&Копировать последний цвет в первый"
+  },
+  {
+    "msgid": "|Copy performance pattern",
+    "ru": "|&Копировать паттерн исполнения"
+  }
+]

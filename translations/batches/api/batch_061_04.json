@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|^^Green = unhandled^MIDI input activity",
+    "ru": "|^^Зелёный = необработанная^активность MIDI входа"
+  },
+  {
+    "msgid": "|^^H^Slave playback to host",
+    "ru": "|^^H^Ведомое воспроизведение для хоста"
+  },
+  {
+    "msgid": "|^^Hold for a few seconds^Analyze input",
+    "ru": "|^^Удерживайте несколько секунд^Анализ входа"
+  },
+  {
+    "msgid": "|^^I^Impulse response editor / equalizer",
+    "ru": "|^^I^Редактор импульсного отклика / эквалайзер"
+  },
+  {
+    "msgid": "|^^I^Interpolate",
+    "ru": "|^^I^Интерполяция"
+  },
+  {
+    "msgid": "|^^I^Mute input",
+    "ru": "|^^I^Выключить вход"
+  },
+  {
+    "msgid": "|^^L^Loop",
+    "ru": "|^^L^Петля"
+  },
+  {
+    "msgid": "|^^Left / pitch bend^Nudge tempo to align time",
+    "ru": "|^^Влево / pitch bend^Сдвиг темпа для выравнивания времени"
+  },
+  {
+    "msgid": "|^^Left / right^Current page",
+    "ru": "|^^Влево / вправо^Текущая страница"
+  },
+  {
+    "msgid": "|^^Low shelf / peaking / high shelf^EQ band 1 type",
+    "ru": "^^Low shelf / peaking / high shelf^Тип полосы EQ 1"
+  },
+  {
+    "msgid": "|^^Low shelf / peaking / high shelf^EQ band 2 type",
+    "ru": "^^Low shelf / peaking / high shelf^Тип полосы EQ 2"
+  },
+  {
+    "msgid": "|^^Low shelf / peaking / high shelf^EQ band 3 type",
+    "ru": "^^Low shelf / peaking / high shelf^Тип полосы EQ 3"
+  },
+  {
+    "msgid": "|^^M^Focus",
+    "ru": "|^^M^Фокус"
+  },
+  {
+    "msgid": "|^^Mix^%s %s",
+    "ru": "|^^Mix^%s %s"
+  },
+  {
+    "msgid": "|^^Mix^%s to %s",
+    "ru": "|^^Mix^%s в %s"
+  },
+  {
+    "msgid": "|^^Modulation 1 envelope display^",
+    "ru": "|^^Отображение огибающей модуляции 1^"
+  },
+  {
+    "msgid": "|^^Modulation 2 envelope display^",
+    "ru": "|^^Отображение огибающей модуляции 2^"
+  },
+  {
+    "msgid": "|^^N^Paint in drum sequencer mode",
+    "ru": "|^^N^Рисование в режиме секвенсора ударных"
+  },
+  {
+    "msgid": "|^^O^Portamento",
+    "ru": "|^^O^Portamento"
+  },
+  {
+    "msgid": "|^^P ^Draw",
+    "ru": "|^^P ^Рисовать"
+  },
+  {
+    "msgid": "|^^Press any key to restore^Fullscreen",
+    "ru": "|^^Нажмите любую клавишу, чтобы вернуть^Полноэкранный режим"
+  },
+  {
+    "msgid": "|^^Press to convert^Bit depth",
+    "ru": "|^^Нажмите для конвертации^Разрядность"
+  }
+]

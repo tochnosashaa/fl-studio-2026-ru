@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Edit in audio editor",
+    "ru": "Редактировать в аудиоредакторе"
+  },
+  {
+    "msgid": "Edit in new window",
+    "ru": "Редактировать в новом окне"
+  },
+  {
+    "msgid": "Edit in pitch corrector",
+    "ru": "Редактировать в корректоре высоты тона"
+  },
+  {
+    "msgid": "Edit in time warper",
+    "ru": "Редактировать в темпо-варпере"
+  },
+  {
+    "msgid": "Edit last script",
+    "ru": "Редактировать последний скрипт"
+  },
+  {
+    "msgid": "Edit last script: %s",
+    "ru": "Редактировать последний скрипт: %s"
+  },
+  {
+    "msgid": "Edit link must not be nil.",
+    "ru": "Ссылка для редактирования не может быть пустой."
+  },
+  {
+    "msgid": "Edit name",
+    "ru": "Изменить имя"
+  },
+  {
+    "msgid": "Edit palette...",
+    "ru": "Редактировать палитру..."
+  },
+  {
+    "msgid": "Edit panning envelope",
+    "ru": "Редактировать огибающую панорамирования"
+  },
+  {
+    "msgid": "Edit patterns in",
+    "ru": "Редактировать паттерны в"
+  },
+  {
+    "msgid": "Edit patterns in &channel rack",
+    "ru": "Редактировать паттерны в &Рэке каналов"
+  },
+  {
+    "msgid": "Edit patterns in &piano roll",
+    "ru": "Редактировать паттерны в &Пиано-ролле"
+  },
+  {
+    "msgid": "Edit patterns in the event editor when there are events and no piano roll notes",
+    "ru": "Редактировать паттерны в редакторе событий, если есть события, но нет нот в Пиано-ролле"
+  },
+  {
+    "msgid": "Edit patterns in the piano roll when there are notes, otherwise use the channel rack",
+    "ru": "Редактировать паттерны в Пиано-ролле, если есть ноты, иначе использовать Рэк каналов"
+  },
+  {
+    "msgid": "Edit properties...",
+    "ru": "Редактировать свойства..."
+  },
+  {
+    "msgid": "Edit sample...",
+    "ru": "Редактировать сэмпл..."
+  },
+  {
+    "msgid": "Edit script",
+    "ru": "Редактировать скрипт"
+  },
+  {
+    "msgid": "Edit script...",
+    "ru": "Редактировать скрипт..."
+  },
+  {
+    "msgid": "Edit slot name...",
+    "ru": "Редактировать имя слота..."
+  },
+  {
+    "msgid": "Edit stereo separation envelope",
+    "ru": "Редактировать огибающую стереоразделения"
+  },
+  {
+    "msgid": "Edit strings...",
+    "ru": "Редактировать строки..."
+  }
+]

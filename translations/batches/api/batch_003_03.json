@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "&Solid",
+    "ru": "&Твердый"
+  },
+  {
+    "msgid": "&Sort",
+    "ru": "&Сортировать"
+  },
+  {
+    "msgid": "&Speaker",
+    "ru": "&Динамик"
+  },
+  {
+    "msgid": "&Split by channel",
+    "ru": "&Разделить по каналам"
+  },
+  {
+    "msgid": "&Split slice",
+    "ru": "&Разделить слайс"
+  },
+  {
+    "msgid": "&Stamp",
+    "ru": "&Штамп"
+  },
+  {
+    "msgid": "&Stop playback",
+    "ru": "&Остановить воспроизведение"
+  },
+  {
+    "msgid": "&Stop sound",
+    "ru": "&Остановить звук"
+  },
+  {
+    "msgid": "&Stretch",
+    "ru": "&Растяжка"
+  },
+  {
+    "msgid": "&Tempo tapper",
+    "ru": "&Темпо-таппер"
+  },
+  {
+    "msgid": "&Theme settings",
+    "ru": "&Настройки темы"
+  },
+  {
+    "msgid": "&Time display",
+    "ru": "&Отображение времени"
+  },
+  {
+    "msgid": "&Time segments",
+    "ru": "&Временные сегменты"
+  },
+  {
+    "msgid": "&Time selection",
+    "ru": "&Выбор времени"
+  },
+  {
+    "msgid": "&Time-warp sample",
+    "ru": "&Time-warp сэмпла"
+  },
+  {
+    "msgid": "&Track mode",
+    "ru": "&Режим дорожки"
+  },
+  {
+    "msgid": "&Track routing",
+    "ru": "&Маршрутизация дорожки"
+  },
+  {
+    "msgid": "&Transpose",
+    "ru": "&Транспонировать"
+  },
+  {
+    "msgid": "&Trigger Finger pads",
+    "ru": "&Пэды Trigger Finger"
+  },
+  {
+    "msgid": "&Type",
+    "ru": "&Тип"
+  },
+  {
+    "msgid": "&Unassign from Audio track(s)",
+    "ru": "&Отменить назначение на аудио дорожку(и)"
+  },
+  {
+    "msgid": "&Unassign from instrument track",
+    "ru": "&Отменить назначение на инструментальную дорожку"
+  }
+]

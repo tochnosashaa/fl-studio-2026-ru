@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Keep patterns/channels in the same group when using clone/make unique/merge",
+    "ru": "|Сохранять паттерны/каналы в той же группе при использовании клонирования/создания уникального/слияния"
+  },
+  {
+    "msgid": "|Keep plugin editor in bridge process",
+    "ru": "|Держать редактор плагина в процессе bridge"
+  },
+  {
+    "msgid": "|Keep the Plugin Manager window on top of other applications",
+    "ru": "|Держать окно Plugin Manager поверх других приложений"
+  },
+  {
+    "msgid": "|Keep window on top",
+    "ru": "|Держать окно поверх всех"
+  },
+  {
+    "msgid": "|Key limiter",
+    "ru": "|Лимитер диапазона клавиш"
+  },
+  {
+    "msgid": "|Key mapping from starting pitch",
+    "ru": "|Привязка клавиш от начального тона"
+  },
+  {
+    "msgid": "|Key range for current articulator",
+    "ru": "|Диапазон клавиш для текущего артикулятора"
+  },
+  {
+    "msgid": "|Key to trigger selected slice",
+    "ru": "|Клавиша для активации выбранного слайса"
+  },
+  {
+    "msgid": "|Key-held  (back to previous slot on key release)",
+    "ru": "|Удержание клавиши (возврат к предыдущему слоту при отпускании)"
+  },
+  {
+    "msgid": "|LFO On/Off",
+    "ru": "|LFO Вкл/Выкл"
+  },
+  {
+    "msgid": "|LFO shape",
+    "ru": "|Форма LFO"
+  },
+  {
+    "msgid": "|Language",
+    "ru": "|Язык"
+  },
+  {
+    "msgid": "|Latency",
+    "ru": "|Задержка"
+  },
+  {
+    "msgid": "|Latency in samples",
+    "ru": "|Задержка в сэмплах"
+  },
+  {
+    "msgid": "|Latest compilation error",
+    "ru": "|Последняя ошибка компиляции"
+  },
+  {
+    "msgid": "|Launch this tool at startup",
+    "ru": "|Запускать этот инструмент при старте"
+  },
+  {
+    "msgid": "|Layer channel",
+    "ru": "|Канал слоя"
+  },
+  {
+    "msgid": "|Layer menu",
+    "ru": "|Меню слоя"
+  },
+  {
+    "msgid": "|Layer pan",
+    "ru": "|Панорама слоя"
+  },
+  {
+    "msgid": "|Layer regions of same deck only",
+    "ru": "|Слои только для регионов одной деки"
+  },
+  {
+    "msgid": "|Layer tune",
+    "ru": "|Строй слоя"
+  },
+  {
+    "msgid": "|Layer volume",
+    "ru": "|Громкость слоя"
+  }
+]

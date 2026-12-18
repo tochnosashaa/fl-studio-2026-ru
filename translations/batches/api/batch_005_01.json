@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "-Video",
+    "ru": "-Видео"
+  },
+  {
+    "msgid": "-View",
+    "ru": "-Вид"
+  },
+  {
+    "msgid": "-Visual",
+    "ru": "-Визуальный"
+  },
+  {
+    "msgid": "-Visualization",
+    "ru": "-Визуализация"
+  },
+  {
+    "msgid": "-Waveform",
+    "ru": "-Волна"
+  },
+  {
+    "msgid": "-Waveform display",
+    "ru": "-Отображение волны"
+  },
+  {
+    "msgid": "-Window",
+    "ru": "-Окно"
+  },
+  {
+    "msgid": "-Windows",
+    "ru": "-Windows"
+  },
+  {
+    "msgid": "-Zip",
+    "ru": "-Zip"
+  },
+  {
+    "msgid": "-elastique",
+    "ru": "-elastique"
+  },
+  {
+    "msgid": "-legacy elastique",
+    "ru": "-legacy elastique"
+  },
+  {
+    "msgid": "-oo LUFS",
+    "ru": "-oo LUFS"
+  },
+  {
+    "msgid": ".flp",
+    "ru": ".flp"
+  },
+  {
+    "msgid": ".speech",
+    "ru": ".speech"
+  },
+  {
+    "msgid": "0 File(s) selected",
+    "ru": "Выбрано файлов: 0"
+  },
+  {
+    "msgid": "0 dB/oct",
+    "ru": "0 dB/oct"
+  },
+  {
+    "msgid": "0 to 10 V",
+    "ru": "от 0 до 10 V"
+  },
+  {
+    "msgid": "0 underruns",
+    "ru": "0 недогрузок"
+  },
+  {
+    "msgid": "0.2 dB compressor safety",
+    "ru": "0.2 dB защита компрессора"
+  },
+  {
+    "msgid": "0.2 dB limiter safety",
+    "ru": "0.2 dB защита лимитера"
+  },
+  {
+    "msgid": "1 V/Oct",
+    "ru": "1 V/Oct"
+  },
+  {
+    "msgid": "1 beat",
+    "ru": "1 доля"
+  }
+]

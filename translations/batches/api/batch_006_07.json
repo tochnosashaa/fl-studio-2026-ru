@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Add points at regions",
+    "ru": "Добавить точки в регионах"
+  },
+  {
+    "msgid": "Add points at selection",
+    "ru": "Добавить точки в выделении"
+  },
+  {
+    "msgid": "Add preset",
+    "ru": "Добавить пресет"
+  },
+  {
+    "msgid": "Add region...",
+    "ru": "Добавить регион..."
+  },
+  {
+    "msgid": "Add sample(s)...",
+    "ru": "Добавить сэмпл(ы)..."
+  },
+  {
+    "msgid": "Add step freeze",
+    "ru": "Добавить заморозку шага"
+  },
+  {
+    "msgid": "Add swing",
+    "ru": "Добавить свинг"
+  },
+  {
+    "msgid": "Add tag",
+    "ru": "Добавить тег"
+  },
+  {
+    "msgid": "Add tail",
+    "ru": "Добавить хвост"
+  },
+  {
+    "msgid": "Add target links mode|Tweak the parameters you want to link to that automation. When you are done, click the + button again.",
+    "ru": "Режим добавления связей с целью|Настройте параметры, которые вы хотите привязать к этой автоматизации. Когда закончите, снова нажмите кнопку +."
+  },
+  {
+    "msgid": "Add time signature change...",
+    "ru": "Добавить изменение размера..."
+  },
+  {
+    "msgid": "Add to cart",
+    "ru": "Добавить в корзину"
+  },
+  {
+    "msgid": "Add to key",
+    "ru": "Добавить в тональность"
+  },
+  {
+    "msgid": "Add to plugin database (flag as favorite)",
+    "ru": "Добавить в базу данных плагинов (отметить как избранное)"
+  },
+  {
+    "msgid": "Add videos",
+    "ru": "Добавить видео"
+  },
+  {
+    "msgid": "Adding target links to automation",
+    "ru": "Добавление связей с целью к автоматизации"
+  },
+  {
+    "msgid": "Additive",
+    "ru": "Аддитивный"
+  },
+  {
+    "msgid": "Adjust %s: %2.0fms",
+    "ru": "Настроить %s: %2.0fms"
+  },
+  {
+    "msgid": "Adjust output latency of this track to the total latency (when it has its own output)",
+    "ru": "Подстроить выходную задержку этой дорожки под общую задержку (если у неё есть собственный выход)"
+  },
+  {
+    "msgid": "Adjust position of recorded audio",
+    "ru": "Настроить позицию записанного аудио"
+  },
+  {
+    "msgid": "Adjust scaling factor...",
+    "ru": "Настроить коэффициент масштабирования..."
+  },
+  {
+    "msgid": "Adjust start time",
+    "ru": "Настроить время начала"
+  }
+]

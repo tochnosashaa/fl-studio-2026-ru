@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Gb",
+    "ru": "Gb"
+  },
+  {
+    "msgid": "Gear",
+    "ru": "Оборудование"
+  },
+  {
+    "msgid": "GearBumpIn",
+    "ru": "GearBumpIn"
+  },
+  {
+    "msgid": "GearBumpOut",
+    "ru": "GearBumpOut"
+  },
+  {
+    "msgid": "GearChrome",
+    "ru": "GearChrome"
+  },
+  {
+    "msgid": "GearGlass",
+    "ru": "GearGlass"
+  },
+  {
+    "msgid": "GearGlow",
+    "ru": "GearGlow"
+  },
+  {
+    "msgid": "GearHole",
+    "ru": "GearHole"
+  },
+  {
+    "msgid": "GearOutline",
+    "ru": "GearOutline"
+  },
+  {
+    "msgid": "General",
+    "ru": "Общие"
+  },
+  {
+    "msgid": "Generate",
+    "ru": "Создать"
+  },
+  {
+    "msgid": "Generate chord &progression...",
+    "ru": "Создать &аккордовую последовательность..."
+  },
+  {
+    "msgid": "Generate mode: Analyze the notes found in the Piano roll",
+    "ru": "Режим генерации: Анализ нот в Piano roll"
+  },
+  {
+    "msgid": "Generate noise",
+    "ru": "Создать шум"
+  },
+  {
+    "msgid": "Generate progression from text ",
+    "ru": "Создать последовательность из текста "
+  },
+  {
+    "msgid": "Generate random cloud",
+    "ru": "Создать случайное облако"
+  },
+  {
+    "msgid": "Generate random preset",
+    "ru": "Создать случайный пресет"
+  },
+  {
+    "msgid": "Generate steps",
+    "ru": "Создать шаги"
+  },
+  {
+    "msgid": "Generate steps for all channels",
+    "ru": "Создать шаги для всех каналов"
+  },
+  {
+    "msgid": "Generate steps for selected channels",
+    "ru": "Создать шаги для выбранных каналов"
+  },
+  {
+    "msgid": "Generated new steps",
+    "ru": "Новые шаги созданы"
+  },
+  {
+    "msgid": "Generating image...",
+    "ru": "Генерация изображения..."
+  }
+]

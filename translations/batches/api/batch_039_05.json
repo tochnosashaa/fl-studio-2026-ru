@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Swap with",
+    "ru": "Поменять с"
+  },
+  {
+    "msgid": "Swept Tone",
+    "ru": "Свип-тон"
+  },
+  {
+    "msgid": "Swing mix",
+    "ru": "Свинг микс"
+  },
+  {
+    "msgid": "Switch",
+    "ru": "Переключить"
+  },
+  {
+    "msgid": "Switch all plugin editors to",
+    "ru": "Переключить все редакторы плагинов на"
+  },
+  {
+    "msgid": "Switch program channel",
+    "ru": "Переключить программный канал"
+  },
+  {
+    "msgid": "Switch selected audio clips to",
+    "ru": "Переключить выбранные аудиоклипы на"
+  },
+  {
+    "msgid": "Switch smart &disable for all plugins",
+    "ru": "Включить умное &отключение для всех плагинов"
+  },
+  {
+    "msgid": "Switched to song mode",
+    "ru": "Переключено в режим песни"
+  },
+  {
+    "msgid": "Sync",
+    "ru": "Синхронизация"
+  },
+  {
+    "msgid": "Sync changes",
+    "ru": "Синхронизировать изменения"
+  },
+  {
+    "msgid": "Sync pattern changes",
+    "ru": "Синхронизировать изменения паттерна"
+  },
+  {
+    "msgid": "Sync video with song position",
+    "ru": "Синхронизировать видео с позицией песни"
+  },
+  {
+    "msgid": "Synchronization type",
+    "ru": "Тип синхронизации"
+  },
+  {
+    "msgid": "Synth",
+    "ru": "Синт"
+  },
+  {
+    "msgid": "SynthEditorForm",
+    "ru": "SynthEditorForm"
+  },
+  {
+    "msgid": "SynthForm",
+    "ru": "SynthForm"
+  },
+  {
+    "msgid": "System Exclusive",
+    "ru": "System Exclusive"
+  },
+  {
+    "msgid": "System Exclusive End",
+    "ru": "System Exclusive End"
+  },
+  {
+    "msgid": "System Message",
+    "ru": "Системное сообщение"
+  },
+  {
+    "msgid": "System Reset",
+    "ru": "Системный сброс"
+  },
+  {
+    "msgid": "T&rim",
+    "ru": "Под&резать"
+  }
+]

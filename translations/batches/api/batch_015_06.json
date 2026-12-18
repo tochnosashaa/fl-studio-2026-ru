@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Elastique soloist, monophonic mode",
+    "ru": "Elastique soloist, монофонический режим"
+  },
+  {
+    "msgid": "Elastique soloist, speech mode ",
+    "ru": "Elastique soloist, режим речи "
+  },
+  {
+    "msgid": "Elastique version 2, default mode",
+    "ru": "Elastique version 2, режим по умолчанию"
+  },
+  {
+    "msgid": "Elastique version 2, monophonic mode",
+    "ru": "Elastique version 2, монофонический режим"
+  },
+  {
+    "msgid": "Elastique version 2, speech mode",
+    "ru": "Elastique version 2, режим речи"
+  },
+  {
+    "msgid": "Elastique version 2, transient mode",
+    "ru": "Elastique version 2, режим транзиентов"
+  },
+  {
+    "msgid": "Elastique version 3, default mode",
+    "ru": "Elastique version 3, режим по умолчанию"
+  },
+  {
+    "msgid": "Elastique version 3, monophonic mode",
+    "ru": "Elastique version 3, монофонический режим"
+  },
+  {
+    "msgid": "Elderly woman",
+    "ru": "Пожилая женщина"
+  },
+  {
+    "msgid": "Electric guitar",
+    "ru": "Электрогитара"
+  },
+  {
+    "msgid": "Email: %s",
+    "ru": "Email: %s"
+  },
+  {
+    "msgid": "Embed surface preset...",
+    "ru": "Встроить пресет Surface..."
+  },
+  {
+    "msgid": "Embedd surface preset",
+    "ru": "Встроить пресет Surface"
+  },
+  {
+    "msgid": "Empty",
+    "ru": "Пусто"
+  },
+  {
+    "msgid": "Empty project",
+    "ru": "Пустой проект"
+  },
+  {
+    "msgid": "Enable DMX output",
+    "ru": "Включить выход DMX"
+  },
+  {
+    "msgid": "Enable FL Studio Remote",
+    "ru": "Включить FL Studio Remote"
+  },
+  {
+    "msgid": "Enable Image-Line Remote",
+    "ru": "Включить Image-Line Remote"
+  },
+  {
+    "msgid": "Enable MIDI master sync",
+    "ru": "Включить MIDI master sync"
+  },
+  {
+    "msgid": "Enable MIDI output",
+    "ru": "Включить MIDI выход"
+  },
+  {
+    "msgid": "Enable MIDI remote control",
+    "ru": "Включить MIDI дистанционное управление"
+  },
+  {
+    "msgid": "Enable NDI output",
+    "ru": "Включить выход NDI"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "unbalanced curve",
+    "ru": "несбалансированная кривая"
+  },
+  {
+    "msgid": "undefined",
+    "ru": "не определено"
+  },
+  {
+    "msgid": "ungroup",
+    "ru": "разгруппировать"
+  },
+  {
+    "msgid": "ungroup from above track",
+    "ru": "разгруппировать из дорожки выше"
+  },
+  {
+    "msgid": "unison mapping",
+    "ru": "маппинг унисона"
+  },
+  {
+    "msgid": "unlink playlist track(s)",
+    "ru": "отвязать дорожку(и) Плейлиста"
+  },
+  {
+    "msgid": "unmute",
+    "ru": "включить звук"
+  },
+  {
+    "msgid": "unset channel Loop Starter status",
+    "ru": "сбросить статус Loop Starter канала"
+  },
+  {
+    "msgid": "untitled",
+    "ru": "без названия"
+  },
+  {
+    "msgid": "up",
+    "ru": "вверх"
+  },
+  {
+    "msgid": "up-down (bounce)",
+    "ru": "вверх-вниз (bounce)"
+  },
+  {
+    "msgid": "up-down (sticky)",
+    "ru": "вверх-вниз (sticky)"
+  },
+  {
+    "msgid": "use existing channel as instrument track",
+    "ru": "использовать существующий канал как инструментальную дорожку"
+  },
+  {
+    "msgid": "use existing channel(s) as instrument track(s)",
+    "ru": "использовать существующие канал(ы) как инструментальные дорожки"
+  },
+  {
+    "msgid": "var",
+    "ru": "var"
+  },
+  {
+    "msgid": "vel",
+    "ru": "vel"
+  },
+  {
+    "msgid": "velocities",
+    "ru": "Velocity"
+  },
+  {
+    "msgid": "velocity",
+    "ru": "velocity"
+  },
+  {
+    "msgid": "velocity mapping",
+    "ru": "маппинг Velocity"
+  },
+  {
+    "msgid": "version",
+    "ru": "версия"
+  },
+  {
+    "msgid": "version %s",
+    "ru": "версия %s"
+  },
+  {
+    "msgid": "version 1.0",
+    "ru": "версия 1.0"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Confirm|The selected channels are about to be deleted",
+    "ru": "Подтвердить|Выбранные каналы будут удалены"
+  },
+  {
+    "msgid": "Confirm|The selected filter group is about to be deleted (no undo).",
+    "ru": "Подтвердить|Выбранная группа фильтров будет удалена (отмена невозможна)."
+  },
+  {
+    "msgid": "Confirm|The selected pad is about to be cleared (no undo).",
+    "ru": "Подтвердить|Выбранный пэд будет очищен (отмена невозможна)."
+  },
+  {
+    "msgid": "Confirm|The selected pattern is about to be deleted",
+    "ru": "Подтвердить|Выбранный паттерн будет удален"
+  },
+  {
+    "msgid": "Confirm|The selected patterns are about to be deleted",
+    "ru": "Подтвердить|Выбранные паттерны будут удалены"
+  },
+  {
+    "msgid": "Confirm|The selected plugin is about to be deleted.",
+    "ru": "Подтвердить|Выбранный плагин будет удален."
+  },
+  {
+    "msgid": "Confirm|This clip is not used anywhere else in %s, do you want to make it unique anyway?",
+    "ru": "Подтвердить|Этот клип больше нигде не используется в %s, вы всё равно хотите сделать его уникальным?"
+  },
+  {
+    "msgid": "Confirm|Your mixer configuration is about to be modified (no undo).",
+    "ru": "Подтвердить|Конфигурация вашего Mixer будет изменена (отмена невозможна)."
+  },
+  {
+    "msgid": "Confirm|Your mixer configuration is about to be modified.",
+    "ru": "Подтвердить|Конфигурация вашего Mixer будет изменена."
+  },
+  {
+    "msgid": "Confirm||%s|",
+    "ru": "Подтвердить||%s|"
+  },
+  {
+    "msgid": "Connect to FL Cloud",
+    "ru": "Подключиться к FL Cloud"
+  },
+  {
+    "msgid": "Connect to SoundCloud",
+    "ru": "Подключиться к SoundCloud"
+  },
+  {
+    "msgid": "Connect to YouTube",
+    "ru": "Подключиться к YouTube"
+  },
+  {
+    "msgid": "Connect with SoundCloud",
+    "ru": "Подключиться к SoundCloud"
+  },
+  {
+    "msgid": "Connect with YouTube",
+    "ru": "Подключиться к YouTube"
+  },
+  {
+    "msgid": "Connected",
+    "ru": "Подключено"
+  },
+  {
+    "msgid": "Connecting to news server...",
+    "ru": "Подключение к серверу новостей..."
+  },
+  {
+    "msgid": "Connections",
+    "ru": "Соединения"
+  },
+  {
+    "msgid": "Consolidate",
+    "ru": "Консолидация"
+  },
+  {
+    "msgid": "Consolidate?|An instrument track can't be converted to an audio track. Would you like to consolidate it instead?",
+    "ru": "Консолидировать?|Инструментальную дорожку нельзя преобразовать в аудиодорожку. Хотите вместо этого консолидировать её?"
+  },
+  {
+    "msgid": "Constant",
+    "ru": "Константа"
+  },
+  {
+    "msgid": "Contact support",
+    "ru": "Связаться с поддержкой"
+  }
+]

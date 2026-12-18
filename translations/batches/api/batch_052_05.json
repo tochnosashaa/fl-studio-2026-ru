@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Copy to image clipboard",
+    "ru": "|Копировать в буфер обмена изображений"
+  },
+  {
+    "msgid": "|Copy used samples into the project folder",
+    "ru": "|Копировать использованные сэмплы в папку проекта"
+  },
+  {
+    "msgid": "|Covers local sample length instead of 100ms",
+    "ru": "|Использует локальную длину сэмпла вместо 100 мс"
+  },
+  {
+    "msgid": "|Create a free FL Cloud user account",
+    "ru": "|Создать бесплатную учётную запись FL Cloud"
+  },
+  {
+    "msgid": "|Create a free trial account on the website",
+    "ru": "|Создать бесплатную пробную учётную запись на сайте"
+  },
+  {
+    "msgid": "|Create a new layer",
+    "ru": "|Создать новый слой"
+  },
+  {
+    "msgid": "|Create the new project",
+    "ru": "|Создать новый проект"
+  },
+  {
+    "msgid": "|Creates the progression",
+    "ru": "|Создает прогрессию"
+  },
+  {
+    "msgid": "|Crossfade",
+    "ru": "|Кроссфейд"
+  },
+  {
+    "msgid": "|Crossfade between children",
+    "ru": "|Кроссфейд между дочерними элементами"
+  },
+  {
+    "msgid": "|Crossfade length",
+    "ru": "|Длина кроссфейда"
+  },
+  {
+    "msgid": "|Crossfade loop",
+    "ru": "|Кроссфейд петли"
+  },
+  {
+    "msgid": "|Crossfade snapping",
+    "ru": "|Привязка кроссфейда"
+  },
+  {
+    "msgid": "|Crossfade tension",
+    "ru": "|Натяжение кроссфейда"
+  },
+  {
+    "msgid": "|Ctrl key modifier",
+    "ru": "|Модификатор клавиши Ctrl"
+  },
+  {
+    "msgid": "|Current articulator",
+    "ru": "|Текущий артикулятор"
+  },
+  {
+    "msgid": "|Current assignment",
+    "ru": "|Текущее назначение"
+  },
+  {
+    "msgid": "|Current axis",
+    "ru": "|Текущая ось"
+  },
+  {
+    "msgid": "|Current color (click to make safe)",
+    "ru": "|Текущий цвет (нажмите, чтобы сохранить)"
+  },
+  {
+    "msgid": "|Current force feedback device",
+    "ru": "|Текущее устройство обратной связи"
+  },
+  {
+    "msgid": "|Current key",
+    "ru": "|Текущая клавиша"
+  },
+  {
+    "msgid": "|Current key & range",
+    "ru": "|Текущая клавиша & диапазон"
+  }
+]

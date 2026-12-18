@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Retrigger",
+    "ru": "Повторный запуск"
+  },
+  {
+    "msgid": "Retry",
+    "ru": "Повторить"
+  },
+  {
+    "msgid": "Returns if the program is playing or stopped",
+    "ru": "Возвращает, играет ли программа или остановлена"
+  },
+  {
+    "msgid": "Reverb Send",
+    "ru": "Посыл Reverb"
+  },
+  {
+    "msgid": "Reverse all",
+    "ru": "Инвертировать всё"
+  },
+  {
+    "msgid": "Reverse clip",
+    "ru": "Инвертировать клип"
+  },
+  {
+    "msgid": "Reverse selected audio clips",
+    "ru": "Инвертировать выбранные аудиоклипы"
+  },
+  {
+    "msgid": "Reverse selected clips",
+    "ru": "Инвертировать выбранные клипы"
+  },
+  {
+    "msgid": "Reverse slices",
+    "ru": "Инвертировать слайсы"
+  },
+  {
+    "msgid": "Revert to",
+    "ru": "Вернуться к"
+  },
+  {
+    "msgid": "Revert to last backup",
+    "ru": "Вернуться к последней резервной копии"
+  },
+  {
+    "msgid": "Rewind song",
+    "ru": "Перемотать песню"
+  },
+  {
+    "msgid": "Rework the existing progression",
+    "ru": "Переработать существующую прогрессию"
+  },
+  {
+    "msgid": "Rhythm",
+    "ru": "Ритм"
+  },
+  {
+    "msgid": "Ribbon",
+    "ru": "Ribbon"
+  },
+  {
+    "msgid": "Riff machine...",
+    "ru": "Riff machine..."
+  },
+  {
+    "msgid": "Right channel",
+    "ru": "Правый канал"
+  },
+  {
+    "msgid": "Right keyboard key",
+    "ru": "Правая клавиша клавиатуры"
+  },
+  {
+    "msgid": "Right offset, main out",
+    "ru": "Правый офсет, main out"
+  },
+  {
+    "msgid": "Right offset, out 2",
+    "ru": "Правый офсет, out 2"
+  },
+  {
+    "msgid": "Right offset, out 3",
+    "ru": "Правый офсет, out 3"
+  },
+  {
+    "msgid": "Right offset, out 4",
+    "ru": "Правый офсет, out 4"
+  }
+]

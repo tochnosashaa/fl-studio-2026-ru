@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Video export settings",
+    "ru": "Настройки экспорта видео"
+  },
+  {
+    "msgid": "Video export|The Visualizer plugin was added to your project. Do you want to keep it?",
+    "ru": "Экспорт видео|В ваш проект был добавлен плагин Visualizer. Вы хотите оставить его?"
+  },
+  {
+    "msgid": "Video file...",
+    "ru": "Видеофайл..."
+  },
+  {
+    "msgid": "Video preloading",
+    "ru": "Предварительная загрузка видео"
+  },
+  {
+    "msgid": "Video wizard",
+    "ru": "Мастер видео"
+  },
+  {
+    "msgid": "View FPS",
+    "ru": "Показать FPS"
+  },
+  {
+    "msgid": "View Piano Roll",
+    "ru": "Открыть Piano Roll"
+  },
+  {
+    "msgid": "View Playlist",
+    "ru": "Показать Плейлист"
+  },
+  {
+    "msgid": "View SoundCloud preview",
+    "ru": "Показать превью SoundCloud"
+  },
+  {
+    "msgid": "View YouTube preview",
+    "ru": "Показать превью YouTube"
+  },
+  {
+    "msgid": "View browser",
+    "ru": "Показать Браузер"
+  },
+  {
+    "msgid": "View browser / plugin picker",
+    "ru": "Показать Браузер / выбор плагина"
+  },
+  {
+    "msgid": "View channel rack",
+    "ru": "Показать Рэк каналов"
+  },
+  {
+    "msgid": "View layout",
+    "ru": "Показать макет"
+  },
+  {
+    "msgid": "View mixer",
+    "ru": "Показать Микшер"
+  },
+  {
+    "msgid": "View plugin picker",
+    "ru": "Показать выбор плагина"
+  },
+  {
+    "msgid": "View presets in folders (if any)",
+    "ru": "Показать пресеты в папках (если есть)"
+  },
+  {
+    "msgid": "View project info",
+    "ru": "Показать информацию о проекте"
+  },
+  {
+    "msgid": "View project picker",
+    "ru": "Показать выбор проекта"
+  },
+  {
+    "msgid": "View scratching clock",
+    "ru": "Показать скретч-часы"
+  },
+  {
+    "msgid": "View settings",
+    "ru": "Показать настройки"
+  },
+  {
+    "msgid": "View tempo tapper",
+    "ru": "Показать темпо-таппер"
+  }
+]

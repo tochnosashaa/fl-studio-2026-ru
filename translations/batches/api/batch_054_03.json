@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Glowing border",
+    "ru": "|Светящаяся граница"
+  },
+  {
+    "msgid": "|Glue contiguous notes",
+    "ru": "|Склеить соседние ноты"
+  },
+  {
+    "msgid": "|Go to Razer Chroma website",
+    "ru": "|Перейти на сайт Razer Chroma"
+  },
+  {
+    "msgid": "|Go to Razer website",
+    "ru": "|Перейти на сайт Razer"
+  },
+  {
+    "msgid": "|Go to the audio distribution website",
+    "ru": "|Перейти на сайт дистрибуции аудио"
+  },
+  {
+    "msgid": "|Go to www.image-line.com",
+    "ru": "|Перейти на www.image-line.com"
+  },
+  {
+    "msgid": "|Grab keyboard focus when you click on the editor",
+    "ru": "|Захватывать фокус клавиатуры при клике на редактор"
+  },
+  {
+    "msgid": "|Grain division",
+    "ru": "|Деление гранулы"
+  },
+  {
+    "msgid": "|Grain shape",
+    "ru": "|Форма гранулы"
+  },
+  {
+    "msgid": "|Group arpeggiated notes",
+    "ru": "|Группировать арпеджированные ноты"
+  },
+  {
+    "msgid": "|Group chopped bits",
+    "ru": "|Группировать нарезанные части"
+  },
+  {
+    "msgid": "|Group the playlist tracks for the separated stems",
+    "ru": "|Группировать дорожки Плейлиста для разделенных стемов"
+  },
+  {
+    "msgid": "|Half",
+    "ru": "|Половина"
+  },
+  {
+    "msgid": "|Harmonic comb",
+    "ru": "|Гармонический гребенчатый фильтр"
+  },
+  {
+    "msgid": "|Harmonic level to prism amount",
+    "ru": "|Гармонический уровень к количеству призмы"
+  },
+  {
+    "msgid": "|Hide the (detached) browser window while dragging an item",
+    "ru": "|Скрывать (отсоединенное) окно Браузера при перетаскивании элемента"
+  },
+  {
+    "msgid": "|High",
+    "ru": "|Высокий"
+  },
+  {
+    "msgid": "|High band",
+    "ru": "|Высокая полоса"
+  },
+  {
+    "msgid": "|High band state",
+    "ru": "|Состояние высокой полосы"
+  },
+  {
+    "msgid": "|High color saturation",
+    "ru": "|Высокая насыщенность цвета"
+  },
+  {
+    "msgid": "|High compression",
+    "ru": "|Высокая компрессия"
+  },
+  {
+    "msgid": "|High frequency exciter",
+    "ru": "|Высокочастотный эксайтер"
+  }
+]

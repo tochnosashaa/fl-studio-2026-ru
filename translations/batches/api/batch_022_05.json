@@ -1,0 +1,111 @@
+[
+  {
+    "msgid": "Is metronome enabled",
+    "ru": "Включён ли метроном"
+  },
+  {
+    "msgid": "Is precount enabled",
+    "de": "Is precount enabled",
+    "ru": "Включён ли прекаунтер"
+  },
+  {
+    "msgid": "Is start on input enabled",
+    "de": "Is start on input enabled",
+    "ru": "Включён ли запуск по входу"
+  },
+  {
+    "msgid": "Is time time display set to minutes",
+    "de": "Ist Zeit Zeit-Display in Minuten eingestellt",
+    "ru": "Установлено ли отображение времени в минутах"
+  },
+  {
+    "msgid": "It can be downloaded from our website.",
+    "de": "Es kann von unserer Website heruntergeladen werden.",
+    "ru": "Его можно скачать с нашего сайта."
+  },
+  {
+    "msgid": "It is strongly advised to close the application and restart it, without trying to save your project.",
+    "de": "Es wird dringend empfohlen, die Anwendung ohne vorherige Sicherung Ihres Projekts zu beenden und neu zu starten.",
+    "ru": "Настоятельно рекомендуется закрыть приложение и перезапустить его, не пытаясь сохранить проект."
+  },
+  {
+    "msgid": "It isn't possible to clone more than %d playlist tracks at once. Please select fewer tracks and try again.",
+    "de": "Es ist nicht möglich, mehr als %d Playlist-Tracks auf einmal zu klonen. Bitte weniger Titel auswählen und erneut versuch",
+    "ru": "Невозможно клонировать более %d дорожек плейлиста одновременно. Пожалуйста, выберите меньше дорожек и попробуйте снова."
+  },
+  {
+    "msgid": "It may be corrupted, or some plugin caused an error while opening.",
+    "de": "Eventuell beschädigt oder einige Plugins haben beim Öffnen einen Fehler verursacht.",
+    "ru": "Файл может быть повреждён или какой-то плагин вызвал ошибку при открытии."
+  },
+  {
+    "msgid": "It will be |locked| the next time this project is opened. You can unlock it by buying the plugin and opening the project.",
+    "de": "Beim nächsten Öffnen des Projektes wird es |gesperrt| sein. Wenn das Plugin gekauft wurde, wird das Plugin beim Öffnen d",
+    "ru": "При следующем открытии этого проекта он будет |заблокирован|. Вы сможете разблокировать его, купив плагин и открыв проект."
+  },
+  {
+    "msgid": "It will now be |locked| in this project. You can unlock it by buying the plugin.",
+    "de": "Es wird nun in diesem Projekt |gesperrt|. Das Plugin kann gekauft und dadurch freischaltet werden.",
+    "ru": "Теперь он будет |заблокирован| в этом проекте. Вы можете разблокировать его, купив плагин."
+  },
+  {
+    "msgid": "It's recommended only if you plan to process the file further in another application or rely on any properties of uncompressed video.",
+    "de": "Diese Option wird nur empfohlen, wenn die Datei in einer anderen Software weiterverarbeitet werden soll und Eigenschafte",
+    "ru": "Это рекомендуется только в том случае, если вы планируете обрабатывать файл далее в другом приложении или полагаетесь на свойства несжатого видео."
+  },
+  {
+    "msgid": "Item with submenu",
+    "de": "Eintrag mit Untermenü",
+    "ru": "Пункт с подменю"
+  },
+  {
+    "msgid": "Item0",
+    "de": "Item0",
+    "ru": "Item0"
+  },
+  {
+    "msgid": "Item1",
+    "de": "Item1",
+    "ru": "Item1"
+  },
+  {
+    "msgid": "Its settings",
+    "de": "Seine Einstellung",
+    "ru": "Его настройки"
+  },
+  {
+    "msgid": "Its settings are not loaded.",
+    "de": "Einstellungen wurden nicht geladen.",
+    "ru": "Его настройки не загружены."
+  },
+  {
+    "msgid": "JITTER",
+    "de": "JITTER",
+    "ru": "JITTER"
+  },
+  {
+    "msgid": "Jack plug",
+    "de": "Klinkenstecker",
+    "ru": "Штекер Jack"
+  },
+  {
+    "msgid": "Jap in sen",
+    "de": "Japanisch in sen",
+    "ru": "Jap in sen"
+  },
+  {
+    "msgid": "Jet Set Willy",
+    "de": "Jet Set Willy",
+    "ru": "Jet Set Willy"
+  },
+  {
+    "msgid": "Jog marker jump",
+    "de": "Jog Marker Springen",
+    "ru": "Переход к маркеру Jog"
+  },
+  {
+    "msgid": "Jog marker selection",
+    "de": "Jog-Marker-Auswahl",
+    "ru": "Выбор маркера Jog"
+  }
+]

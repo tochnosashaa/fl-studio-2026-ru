@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Cloning can only be done on |preloaded video| files.",
+    "ru": "Клонирование возможно только для |предзагруженных видео| файлов."
+  },
+  {
+    "msgid": "Close active popup menu",
+    "ru": "Закрыть активное всплывающее меню"
+  },
+  {
+    "msgid": "Close all menu",
+    "ru": "Закрыть все меню"
+  },
+  {
+    "msgid": "Close all panels",
+    "ru": "Закрыть все панели"
+  },
+  {
+    "msgid": "Close all plugin windows",
+    "ru": "Закрыть все окна плагинов"
+  },
+  {
+    "msgid": "Close all unfocused windows",
+    "ru": "Закрыть все неактивные окна"
+  },
+  {
+    "msgid": "Close all windows",
+    "ru": "Закрыть все окна"
+  },
+  {
+    "msgid": "Close graph editor",
+    "ru": "Закрыть редактор графиков"
+  },
+  {
+    "msgid": "Close this tab",
+    "ru": "Закрыть эту вкладку"
+  },
+  {
+    "msgid": "Cog",
+    "ru": "Шестерня"
+  },
+  {
+    "msgid": "Collapse all layers",
+    "ru": "Свернуть все слои"
+  },
+  {
+    "msgid": "Collapse layer",
+    "ru": "Свернуть слой"
+  },
+  {
+    "msgid": "Collapse structure",
+    "ru": "Свернуть структуру"
+  },
+  {
+    "msgid": "Collect project data files",
+    "ru": "Собрать файлы данных проекта"
+  },
+  {
+    "msgid": "Collect usage statistics",
+    "ru": "Собирать статистику использования"
+  },
+  {
+    "msgid": "Color %s",
+    "ru": "Цвет %s"
+  },
+  {
+    "msgid": "Color Map",
+    "ru": "Цветовая карта"
+  },
+  {
+    "msgid": "Color Mapper",
+    "ru": "Цветовой маппер"
+  },
+  {
+    "msgid": "Color map",
+    "ru": "Цветовая карта"
+  },
+  {
+    "msgid": "Color per voice (trigger only)",
+    "ru": "Цвет для каждого голоса (только триггер)"
+  },
+  {
+    "msgid": "Color picker",
+    "ru": "Выбор цвета"
+  },
+  {
+    "msgid": "Color selector",
+    "ru": "Селектор цвета"
+  }
+]

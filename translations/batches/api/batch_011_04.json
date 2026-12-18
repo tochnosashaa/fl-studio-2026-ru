@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Comp",
+    "ru": "Comp"
+  },
+  {
+    "msgid": "Compact",
+    "ru": "Компактный"
+  },
+  {
+    "msgid": "Compact 2",
+    "ru": "Compact 2"
+  },
+  {
+    "msgid": "Compact alt",
+    "ru": "Compact alt"
+  },
+  {
+    "msgid": "Compact plugin list",
+    "ru": "Список компактных плагинов"
+  },
+  {
+    "msgid": "Compatibility",
+    "ru": "Совместимость"
+  },
+  {
+    "msgid": "Compatible velocity",
+    "ru": "Совместимая сила нажатия"
+  },
+  {
+    "msgid": "Compensate for latency only when playing back without recording",
+    "ru": "Компенсировать задержку только при воспроизведении без записи"
+  },
+  {
+    "msgid": "Compensate for latency when recording audio from an external device",
+    "ru": "Компенсировать задержку при записи аудио с внешнего устройства"
+  },
+  {
+    "msgid": "Compensate for master latency",
+    "ru": "Компенсировать задержку Master"
+  },
+  {
+    "msgid": "Compensation stretching",
+    "ru": "Растяжение компенсации"
+  },
+  {
+    "msgid": "Compile",
+    "ru": "Компилировать"
+  },
+  {
+    "msgid": "Compile and run the script",
+    "ru": "Скомпилировать и запустить скрипт"
+  },
+  {
+    "msgid": "Compiled ok",
+    "ru": "Скомпилировано OK"
+  },
+  {
+    "msgid": "Complete",
+    "ru": "Полный"
+  },
+  {
+    "msgid": "Complex",
+    "ru": "Сложный"
+  },
+  {
+    "msgid": "Compress",
+    "ru": "Сжать"
+  },
+  {
+    "msgid": "Computer says no",
+    "ru": "Компьютер говорит нет"
+  },
+  {
+    "msgid": "Computing envelope...",
+    "ru": "Вычисление огибающей..."
+  },
+  {
+    "msgid": "Computing impulse...",
+    "ru": "Вычисление импульса..."
+  },
+  {
+    "msgid": "Condom",
+    "ru": "Condom"
+  },
+  {
+    "msgid": "Configure extra folders",
+    "ru": "Настроить дополнительные папки"
+  }
+]

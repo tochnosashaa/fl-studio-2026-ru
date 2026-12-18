@@ -1,0 +1,18 @@
+[
+  {
+    "msgid": "Upload...",
+    "ru": "Загрузить..."
+  },
+  {
+    "msgid": "Uploading",
+    "ru": "Загрузка"
+  },
+  {
+    "msgid": "Usage data helps us improve FL Studio and does not contain personal information.",
+    "ru": "Данные об использовании помогают нам улучшать FL Studio и не содержат личной информации."
+  },
+  {
+    "msgid": "Use %s translation",
+    "ru": "Использовать перевод %s"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "SMPTE 29.97 fps (drop)",
+    "ru": "SMPTE 29.97 fps (drop)"
+  },
+  {
+    "msgid": "SMPTE 30 fps",
+    "ru": "SMPTE 30 fps"
+  },
+  {
+    "msgid": "SMPTE 48 fps",
+    "ru": "SMPTE 48 fps"
+  },
+  {
+    "msgid": "SMPTE 50 fps",
+    "ru": "SMPTE 50 fps"
+  },
+  {
+    "msgid": "SMPTE 59.94 (non-drop)",
+    "ru": "SMPTE 59.94 (non-drop)"
+  },
+  {
+    "msgid": "SMPTE 59.94 fps (drop)",
+    "ru": "SMPTE 59.94 fps (drop)"
+  },
+  {
+    "msgid": "SMPTE 60 fps",
+    "ru": "SMPTE 60 fps"
+  },
+  {
+    "msgid": "SMPTE 72 fps",
+    "ru": "SMPTE 72 fps"
+  },
+  {
+    "msgid": "SOFT CLIP OUTPUT",
+    "ru": "МЯГКИЙ CLIP ВЫХОД"
+  },
+  {
+    "msgid": "SOFTEN",
+    "ru": "СМЯГЧЕНИЕ"
+  },
+  {
+    "msgid": "SOUNDFONT",
+    "ru": "SOUNDFONT"
+  },
+  {
+    "msgid": "SOUNDFONT PLAYER",
+    "ru": "SOUNDFONT PLAYER"
+  },
+  {
+    "msgid": "SOURCE",
+    "ru": "ИСТОЧНИК"
+  },
+  {
+    "msgid": "SPECTRAL",
+    "ru": "СПЕКТРАЛЬНЫЙ"
+  },
+  {
+    "msgid": "SPLIT BALANCE",
+    "ru": "РАЗДЕЛЕНИЕ БАЛАНСА"
+  },
+  {
+    "msgid": "SPLIT FREQ.",
+    "ru": "РАЗДЕЛЕНИЕ ЧАСТОТ"
+  },
+  {
+    "msgid": "SPREAD",
+    "ru": "РАСПРЕДЕЛЕНИЕ"
+  },
+  {
+    "msgid": "SPREAD EVEN",
+    "ru": "РАВНОМЕРНОЕ РАСПРЕДЕЛЕНИЕ"
+  },
+  {
+    "msgid": "SPREAD OCT",
+    "ru": "РАСПРЕДЕЛЕНИЕ ПО OKT"
+  },
+  {
+    "msgid": "SQUARE",
+    "ru": "КВАДРАТ"
+  },
+  {
+    "msgid": "SQUARE+SQUARE",
+    "ru": "КВАДРАТ+КВАДРАТ"
+  },
+  {
+    "msgid": "SQUARIZE",
+    "ru": "SQUARIZE"
+  }
+]

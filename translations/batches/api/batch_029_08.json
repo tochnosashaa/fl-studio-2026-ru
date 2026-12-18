@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Path",
+    "ru": "Путь"
+  },
+  {
+    "msgid": "Pattern %d",
+    "ru": "Паттерн %d"
+  },
+  {
+    "msgid": "Pattern %d color",
+    "ru": "Цвет паттерна %d"
+  },
+  {
+    "msgid": "Pattern %d name",
+    "ru": "Имя паттерна %d"
+  },
+  {
+    "msgid": "Pattern 1",
+    "ru": "Паттерн 1"
+  },
+  {
+    "msgid": "Pattern 10",
+    "ru": "Паттерн 10"
+  },
+  {
+    "msgid": "Pattern 11",
+    "ru": "Паттерн 11"
+  },
+  {
+    "msgid": "Pattern 12",
+    "ru": "Паттерн 12"
+  },
+  {
+    "msgid": "Pattern 13",
+    "ru": "Паттерн 13"
+  },
+  {
+    "msgid": "Pattern 14",
+    "ru": "Паттерн 14"
+  },
+  {
+    "msgid": "Pattern 15",
+    "ru": "Паттерн 15"
+  },
+  {
+    "msgid": "Pattern 16",
+    "ru": "Паттерн 16"
+  },
+  {
+    "msgid": "Pattern 2",
+    "ru": "Паттерн 2"
+  },
+  {
+    "msgid": "Pattern 3",
+    "ru": "Паттерн 3"
+  },
+  {
+    "msgid": "Pattern 4",
+    "ru": "Паттерн 4"
+  },
+  {
+    "msgid": "Pattern 5",
+    "ru": "Паттерн 5"
+  },
+  {
+    "msgid": "Pattern 6",
+    "ru": "Паттерн 6"
+  },
+  {
+    "msgid": "Pattern 7",
+    "ru": "Паттерн 7"
+  },
+  {
+    "msgid": "Pattern 8",
+    "ru": "Паттерн 8"
+  },
+  {
+    "msgid": "Pattern 9",
+    "ru": "Паттерн 9"
+  },
+  {
+    "msgid": "Pattern clip",
+    "ru": "Клип паттерна"
+  },
+  {
+    "msgid": "Pattern clip sources",
+    "ru": "Источники клипа паттерна"
+  }
+]

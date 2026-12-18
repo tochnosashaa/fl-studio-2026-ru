@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|RingMod Osc1xOsc2",
+    "ru": "|RingMod OSC 1 x OSC 2"
+  },
+  {
+    "msgid": "|Root note offset",
+    "ru": "|Смещение основной ноты"
+  },
+  {
+    "msgid": "|Root note target",
+    "ru": "|Целевая основная нота"
+  },
+  {
+    "msgid": "|Rounded corners size",
+    "ru": "|Размер скругления углов"
+  },
+  {
+    "msgid": "|Route new channels to consecutive mixer tracks",
+    "ru": "|Направлять новые каналы на последовательные дорожки Mixer"
+  },
+  {
+    "msgid": "|Run generative model on all existing chords",
+    "ru": "|Применить генеративную модель ко всем существующим аккордам"
+  },
+  {
+    "msgid": "|Run the selected tests",
+    "ru": "|Запустить выбранные тесты"
+  },
+  {
+    "msgid": "|SVF Kb",
+    "ru": "|SVF Kb"
+  },
+  {
+    "msgid": "|SVF On/Off",
+    "ru": "|SVF Вкл/Выкл"
+  },
+  {
+    "msgid": "|SVF Track Amp",
+    "ru": "|SVF Track Amp"
+  },
+  {
+    "msgid": "|Same random input for all mappings",
+    "ru": "|Один и тот же случайный вход для всех назначений"
+  },
+  {
+    "msgid": "|Sample",
+    "ru": "|Сэмпл"
+  },
+  {
+    "msgid": "|Sample Path",
+    "ru": "|Путь к сэмплу"
+  },
+  {
+    "msgid": "|Sample channels",
+    "ru": "|Каналы сэмпла"
+  },
+  {
+    "msgid": "|Sample depth",
+    "ru": "|Глубина сэмпла"
+  },
+  {
+    "msgid": "|Sample end offset",
+    "ru": "|Смещение конца сэмпла"
+  },
+  {
+    "msgid": "|Sample multiple takes",
+    "ru": "|Сэмплировать несколько дублей"
+  },
+  {
+    "msgid": "|Sample name",
+    "ru": "|Имя сэмпла"
+  },
+  {
+    "msgid": "|Sample quantization (level quality)",
+    "ru": "|Квантизация сэмпла (качество уровня)"
+  },
+  {
+    "msgid": "|Sample settings",
+    "ru": "|Настройки сэмпла"
+  },
+  {
+    "msgid": "|Sample start",
+    "ru": "|Начало сэмпла"
+  },
+  {
+    "msgid": "|Sample start articulator amount",
+    "ru": "|Сила артикулятора начала сэмпла"
+  }
+]

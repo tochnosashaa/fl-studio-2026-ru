@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Main pad 13",
+    "ru": "|Основная пад 13"
+  },
+  {
+    "msgid": "|Main pad 14",
+    "ru": "|Основная пад 14"
+  },
+  {
+    "msgid": "|Main pad 15",
+    "ru": "|Основная пад 15"
+  },
+  {
+    "msgid": "|Main pad 16",
+    "ru": "|Основная пад 16"
+  },
+  {
+    "msgid": "|Make editor thumbnail for the project browser",
+    "ru": "|Создать миниатюру редактора для Браузера проектов"
+  },
+  {
+    "msgid": "|Make this tool the default audio editor",
+    "ru": "|Сделать этот инструмент аудиоредактором по умолчанию"
+  },
+  {
+    "msgid": "|Manage \"don't ask this in future\" messages",
+    "ru": "|Управление сообщениями \"больше не спрашивать\""
+  },
+  {
+    "msgid": "|Map all regions accross keyboard (parallelly)",
+    "ru": "|Назначить все регионы на клавиатуру (параллельно)"
+  },
+  {
+    "msgid": "|Map all regions accross keyboard (serially)",
+    "ru": "|Назначить все регионы на клавиатуру (последовательно)"
+  },
+  {
+    "msgid": "|Map deck A to white & deck B to black notes",
+    "ru": "|Назначить deck A на белые & deck B на черные ноты"
+  },
+  {
+    "msgid": "|Mapping output = probability",
+    "ru": "|Назначение выхода = вероятность"
+  },
+  {
+    "msgid": "|Mapping target",
+    "ru": "|Цель назначения"
+  },
+  {
+    "msgid": "|Mark special notes (or detected scale)",
+    "ru": "|Отметить специальные ноты (или обнаруженную гамму)"
+  },
+  {
+    "msgid": "|Master",
+    "ru": "|Master"
+  },
+  {
+    "msgid": "|Master LFO 1 rate switch",
+    "ru": "|^b^aПереключатель скорости Master LFO 1"
+  },
+  {
+    "msgid": "|Master LFO 2 rate switch",
+    "ru": "|^b^aПереключатель скорости Master LFO 2"
+  },
+  {
+    "msgid": "|Max bitmap height",
+    "ru": "|Макс. высота bitmap"
+  },
+  {
+    "msgid": "|Max resolution",
+    "ru": "|Макс. разрешение"
+  },
+  {
+    "msgid": "|Maximize / restore",
+    "ru": "|Развернуть / восстановить"
+  },
+  {
+    "msgid": "|Maximize/Minimize zone editor",
+    "ru": "|Развернуть/Свернуть редактор зон"
+  },
+  {
+    "msgid": "|Maximizes the volume of samples",
+    "ru": "|Максимизирует громкость сэмплов"
+  },
+  {
+    "msgid": "|Maximum number of simultaneous notes",
+    "ru": "|Максимальное количество одновременных нот"
+  }
+]

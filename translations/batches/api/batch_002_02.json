@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "&Edit pattern",
+    "ru": "&Редактировать паттерн"
+  },
+  {
+    "msgid": "&Editable ghosts",
+    "ru": "&Редактируемые призрачные ноты"
+  },
+  {
+    "msgid": "&Effects in use",
+    "ru": "&Используемые эффекты"
+  },
+  {
+    "msgid": "&Enable DVS",
+    "ru": "&Включить DVS"
+  },
+  {
+    "msgid": "&Enable audio",
+    "ru": "&Включить аудио"
+  },
+  {
+    "msgid": "&Enable groups",
+    "ru": "&Включить группы"
+  },
+  {
+    "msgid": "&Enable recording markers",
+    "ru": "&Включить маркеры записи"
+  },
+  {
+    "msgid": "&Enhanced frequency",
+    "ru": "&Улучшенная частота"
+  },
+  {
+    "msgid": "&Expand all",
+    "ru": "&Развернуть всё"
+  },
+  {
+    "msgid": "&Export as MIDI file...",
+    "ru": "&Экспортировать как MIDI файл..."
+  },
+  {
+    "msgid": "&Export as score sheet...",
+    "ru": "&Экспортировать как нотный лист..."
+  },
+  {
+    "msgid": "&FLAC file...",
+    "ru": "&FLAC файл..."
+  },
+  {
+    "msgid": "&Factory version",
+    "ru": "&Заводская версия"
+  },
+  {
+    "msgid": "&File settings",
+    "ru": "&Настройки файла"
+  },
+  {
+    "msgid": "&Fit to tempo",
+    "ru": "&Подстроить под темп"
+  },
+  {
+    "msgid": "&Fix legacy precomputed length",
+    "ru": "&Исправить устаревшую предварительно вычисленную длину"
+  },
+  {
+    "msgid": "&Flip separator",
+    "ru": "&Отразить разделитель"
+  },
+  {
+    "msgid": "&Flip vertically",
+    "ru": "&Отразить вертикально"
+  },
+  {
+    "msgid": "&Flip with spare state",
+    "ru": "&Отразить с сохранением состояния"
+  },
+  {
+    "msgid": "&From selection start",
+    "ru": "&С начала выделения"
+  },
+  {
+    "msgid": "&From song start",
+    "ru": "&С начала песни"
+  },
+  {
+    "msgid": "&From song start...",
+    "ru": "&С начала песни..."
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Get closing state",
+    "ru": "Получить состояние закрытия"
+  },
+  {
+    "msgid": "Get current pattern number",
+    "ru": "Получить номер текущего паттерна"
+  },
+  {
+    "msgid": "Get current step param",
+    "ru": "Получить параметр текущего шага"
+  },
+  {
+    "msgid": "Get current tempo",
+    "ru": "Получить текущий темп"
+  },
+  {
+    "msgid": "Get device name",
+    "ru": "Получить название устройства"
+  },
+  {
+    "msgid": "Get dispatch midi message receiver count",
+    "ru": "Получить количество получателей MIDI-сообщений рассылки"
+  },
+  {
+    "msgid": "Get display zone number",
+    "ru": "Получить номер зоны отображения"
+  },
+  {
+    "msgid": "Get event ID name",
+    "ru": "Получить имя ID события"
+  },
+  {
+    "msgid": "Get event ID value string",
+    "ru": "Получить строковое значение ID события"
+  },
+  {
+    "msgid": "Get event value from midi",
+    "ru": "Получить значение события из MIDI"
+  },
+  {
+    "msgid": "Get focused form caption",
+    "ru": "Получить заголовок сфокусированной формы"
+  },
+  {
+    "msgid": "Get focused node caption",
+    "ru": "Получить заголовок сфокусированного узла"
+  },
+  {
+    "msgid": "Get focused node file type",
+    "ru": "Получить тип файла сфокусированного узла"
+  },
+  {
+    "msgid": "Get focused plugin name",
+    "ru": "Получить название сфокусированного плагина"
+  },
+  {
+    "msgid": "Get form focus state",
+    "ru": "Получить состояние фокуса формы"
+  },
+  {
+    "msgid": "Get form visible state",
+    "ru": "Получить состояние видимости формы"
+  },
+  {
+    "msgid": "Get grid bit with loop",
+    "ru": "Получить бит сетки с циклом"
+  },
+  {
+    "msgid": "Get hint value",
+    "ru": "Получить значение подсказки"
+  },
+  {
+    "msgid": "Get idle elapsed ",
+    "ru": "Получить прошедшее время простоя "
+  },
+  {
+    "msgid": "Get launchmap item aftertouch",
+    "ru": "Получить aftertouch элемента launchmap"
+  },
+  {
+    "msgid": "Get launchmap item color",
+    "ru": "Получить цвет элемента launchmap"
+  },
+  {
+    "msgid": "Get launchmap item destination channel",
+    "ru": "Получить целевой канал элемента launchmap"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "change Loop Starter genre",
+    "ru": "изменить жанр Loop Starter"
+  },
+  {
+    "msgid": "change enabled",
+    "ru": "изменить включено"
+  },
+  {
+    "msgid": "change format",
+    "ru": "изменить формат"
+  },
+  {
+    "msgid": "change frozen LFO",
+    "ru": "изменить замороженный LFO"
+  },
+  {
+    "msgid": "change marker",
+    "ru": "изменить маркер"
+  },
+  {
+    "msgid": "change point ADSR function",
+    "ru": "изменить функцию ADSR точки"
+  },
+  {
+    "msgid": "change point arp function",
+    "ru": "изменить функцию арп точки"
+  },
+  {
+    "msgid": "change point curve",
+    "ru": "изменить кривую точки"
+  },
+  {
+    "msgid": "change sync",
+    "ru": "изменить синхронизацию"
+  },
+  {
+    "msgid": "change to steps channel",
+    "ru": "переключиться на канал шагов"
+  },
+  {
+    "msgid": "channel",
+    "ru": "канал"
+  },
+  {
+    "msgid": "channel envelope/LFO settings",
+    "ru": "настройки огибающей/LFO канала"
+  },
+  {
+    "msgid": "channel routing",
+    "ru": "маршрутизация канала"
+  },
+  {
+    "msgid": "channels module",
+    "ru": "модуль каналов"
+  },
+  {
+    "msgid": "chopping",
+    "ru": "нарезка"
+  },
+  {
+    "msgid": "claw machine",
+    "ru": "claw machine"
+  },
+  {
+    "msgid": "clean up (denoise)",
+    "ru": "очистка (шумоподавление)"
+  },
+  {
+    "msgid": "clear",
+    "ru": "очистить"
+  },
+  {
+    "msgid": "clip",
+    "ru": "клип"
+  },
+  {
+    "msgid": "clip chopping",
+    "ru": "нарезка клипа"
+  },
+  {
+    "msgid": "clip properties edit",
+    "ru": "редактировать свойства клипа"
+  },
+  {
+    "msgid": "clip region selection",
+    "ru": "выбор области клипа"
+  }
+]

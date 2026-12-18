@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Filter 1 resonance amount",
+    "ru": "Величина резонанса Filter 1"
+  },
+  {
+    "msgid": "Filter 1 resonance mask",
+    "ru": "Маска резонанса Filter 1"
+  },
+  {
+    "msgid": "Filter 1 resonance offset",
+    "ru": "Смещение резонанса Filter 1"
+  },
+  {
+    "msgid": "Filter 1 resonance width",
+    "ru": "Ширина резонанса Filter 1"
+  },
+  {
+    "msgid": "Filter 1 width",
+    "ru": "Ширина Filter 1"
+  },
+  {
+    "msgid": "Filter 2",
+    "ru": "Filter 2"
+  },
+  {
+    "msgid": "Filter 2 envelope amount",
+    "ru": "Величина огибающей Filter 2"
+  },
+  {
+    "msgid": "Filter 2 frequency",
+    "ru": "Частота Filter 2"
+  },
+  {
+    "msgid": "Filter 2 mask",
+    "ru": "Маска Filter 2"
+  },
+  {
+    "msgid": "Filter 2 resonance amount",
+    "ru": "Величина резонанса Filter 2"
+  },
+  {
+    "msgid": "Filter 2 resonance mask",
+    "ru": "Маска резонанса Filter 2"
+  },
+  {
+    "msgid": "Filter 2 resonance offset",
+    "ru": "Смещение резонанса Filter 2"
+  },
+  {
+    "msgid": "Filter 2 resonance width",
+    "ru": "Ширина резонанса Filter 2"
+  },
+  {
+    "msgid": "Filter 2 width",
+    "ru": "Ширина Filter 2"
+  },
+  {
+    "msgid": "Filter 3",
+    "ru": "Filter 3"
+  },
+  {
+    "msgid": "Filter Cutoff",
+    "ru": "Срез Filter"
+  },
+  {
+    "msgid": "Filter Env",
+    "ru": "Огибающая Filter"
+  },
+  {
+    "msgid": "Filter Resonance",
+    "ru": "Резонанс Filter"
+  },
+  {
+    "msgid": "Filter cutoff",
+    "ru": "Срез Filter"
+  },
+  {
+    "msgid": "Filter envelope",
+    "ru": "Огибающая Filter"
+  },
+  {
+    "msgid": "Filter frequency",
+    "ru": "Частота Filter"
+  },
+  {
+    "msgid": "Filter frequency knob",
+    "ru": "Ручка частоты Filter"
+  }
+]

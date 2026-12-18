@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Note off value",
+    "ru": "Значение Note off"
+  },
+  {
+    "msgid": "Note on velocity mapping",
+    "ru": "Маппинг Velocity для Note on"
+  },
+  {
+    "msgid": "Note parameter",
+    "ru": "Параметр ноты"
+  },
+  {
+    "msgid": "Note parameter (%s)",
+    "ru": "Параметр ноты (%s)"
+  },
+  {
+    "msgid": "Note pitch",
+    "ru": "Высота ноты"
+  },
+  {
+    "msgid": "Note preview",
+    "ru": "Предпрослушка ноты"
+  },
+  {
+    "msgid": "Note properties",
+    "ru": "Свойства ноты"
+  },
+  {
+    "msgid": "Note properties - ",
+    "ru": "Свойства ноты - "
+  },
+  {
+    "msgid": "Note release",
+    "ru": "Release ноты"
+  },
+  {
+    "msgid": "Note resonance",
+    "ru": "Резонанс ноты"
+  },
+  {
+    "msgid": "Note start time",
+    "ru": "Время начала ноты"
+  },
+  {
+    "msgid": "Note that it is always a good idea to save your project before exporting.",
+    "ru": "Обратите внимание, что перед экспортом всегда полезно сохранить проект."
+  },
+  {
+    "msgid": "Note velocity",
+    "ru": "Velocity ноты"
+  },
+  {
+    "msgid": "Note: See the help file for more info on recording.",
+    "ru": "Примечание: Дополнительную информацию о записи см. в файле справки."
+  },
+  {
+    "msgid": "Notes",
+    "ru": "Ноты"
+  },
+  {
+    "msgid": "Notes and automation",
+    "ru": "Ноты и автоматизация"
+  },
+  {
+    "msgid": "Note|Thanks for trying %s.",
+    "ru": "Примечание|Спасибо за использование %s."
+  },
+  {
+    "msgid": "Note|This project was saved while %s was in |trial|.",
+    "ru": "Примечание|Этот проект был сохранён, когда %s находился в |пробном| режиме."
+  },
+  {
+    "msgid": "Nothing",
+    "ru": "Ничего"
+  },
+  {
+    "msgid": "Nothing rendered|Nothing was rendered because there are no unmuted clips in any of the selected tracks.",
+    "ru": "Ничего не отрендерено|Ничего не было отрендерено, так как на выбранных дорожках нет несметных клипов."
+  },
+  {
+    "msgid": "Nothing selected|There is no unmuted playlist selection to consolidate.",
+    "ru": "Ничего не выбрано|В Плейлисте нет несметного выделения для консолидации."
+  },
+  {
+    "msgid": "Nothing to burn|The selected channel doesn't contain any notes to burn.",
+    "ru": "Нечего рендерить|Выбранный канал не содержит нот для рендеринга."
+  }
+]

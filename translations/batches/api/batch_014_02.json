@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Discard lengths",
+    "ru": "Сбросить длительность"
+  },
+  {
+    "msgid": "Disconnect",
+    "ru": "Отключить"
+  },
+  {
+    "msgid": "Discover more in FL Cloud (%d)",
+    "ru": "Узнайте больше в FL Cloud (%d)"
+  },
+  {
+    "msgid": "Disk operations",
+    "ru": "Дисковые операции"
+  },
+  {
+    "msgid": "Disk space: %s",
+    "ru": "Место на диске: %s"
+  },
+  {
+    "msgid": "Dispatch midi message",
+    "ru": "Отправить MIDI сообщение"
+  },
+  {
+    "msgid": "Display Range",
+    "ru": "Диапазон отображения"
+  },
+  {
+    "msgid": "Display all channels",
+    "ru": "Показать все каналы"
+  },
+  {
+    "msgid": "Display normals on meshes",
+    "ru": "Показывать нормали на сетках"
+  },
+  {
+    "msgid": "Display preset name in preset selector",
+    "ru": "Отображать имя пресета в селекторе пресетов"
+  },
+  {
+    "msgid": "Display selection rectangle in channel rack",
+    "ru": "Показывать прямоугольник выделения в Рэк каналов"
+  },
+  {
+    "msgid": "Display settings",
+    "ru": "Настройки дисплея"
+  },
+  {
+    "msgid": "Display (requires a restart to take effect)",
+    "ru": "Дисплей (требуется перезапуск для применения)"
+  },
+  {
+    "msgid": "DistinctArrow",
+    "ru": "DistinctArrow"
+  },
+  {
+    "msgid": "Distribution",
+    "ru": "Распределение"
+  },
+  {
+    "msgid": "Distribution...",
+    "ru": "Распределение..."
+  },
+  {
+    "msgid": "DlsRend",
+    "ru": "DlsRend"
+  },
+  {
+    "msgid": "Do not choose any cloud (internet) or temporary (removable drive or network) location.",
+    "ru": "Не выбирайте облачное (интернет) или временное (съемный диск или сеть) местоположение."
+  },
+  {
+    "msgid": "Do not show this in the future",
+    "ru": "Больше не показывать"
+  },
+  {
+    "msgid": "Do nothing",
+    "ru": "Ничего не делать"
+  },
+  {
+    "msgid": "Do you want to change the project aspect to match the export resolution?",
+    "ru": "Изменить соотношение сторон проекта под разрешение экспорта?"
+  },
+  {
+    "msgid": "Do you want to close %s now?",
+    "ru": "Вы хотите закрыть %s сейчас?"
+  }
+]

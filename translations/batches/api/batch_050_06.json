@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "time signature",
+    "ru": "размер"
+  },
+  {
+    "msgid": "time stretch / pitch shift",
+    "ru": "time stretch / pitch shift"
+  },
+  {
+    "msgid": "time travel",
+    "ru": "перемещение во времени"
+  },
+  {
+    "msgid": "times from",
+    "ru": "раз в"
+  },
+  {
+    "msgid": "tns",
+    "ru": "tns"
+  },
+  {
+    "msgid": "to",
+    "ru": "в"
+  },
+  {
+    "msgid": "to effects",
+    "ru": "к эффектам"
+  },
+  {
+    "msgid": "to note color group",
+    "ru": "к группе цветов нот"
+  },
+  {
+    "msgid": "to output",
+    "ru": "на выход"
+  },
+  {
+    "msgid": "to voice output",
+    "ru": "на выход голоса"
+  },
+  {
+    "msgid": "total: %.1f%%",
+    "ru": "всего: %.1f%%"
+  },
+  {
+    "msgid": "total: %d samples",
+    "ru": "всего: %d сэмплов"
+  },
+  {
+    "msgid": "track",
+    "ru": "дорожка"
+  },
+  {
+    "msgid": "track settings",
+    "ru": "настройки дорожки"
+  },
+  {
+    "msgid": "transients + phasiness",
+    "ru": "transients + phasiness"
+  },
+  {
+    "msgid": "transients only",
+    "ru": "только transients"
+  },
+  {
+    "msgid": "translate score",
+    "ru": "транспонировать партитуру"
+  },
+  {
+    "msgid": "transport module",
+    "ru": "модуль транспорта"
+  },
+  {
+    "msgid": "transpose",
+    "ru": "транспонировать"
+  },
+  {
+    "msgid": "transpose pattern(s)",
+    "ru": "транспонировать паттерн(ы)"
+  },
+  {
+    "msgid": "transpose selected channel(s)",
+    "ru": "транспонировать выбранный(ые) канал(ы)"
+  },
+  {
+    "msgid": "trem",
+    "ru": "trem"
+  }
+]

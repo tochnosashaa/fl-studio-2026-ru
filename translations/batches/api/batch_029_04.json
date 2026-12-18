@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "PRESETS",
+    "ru": "ПРЕСЕТЫ"
+  },
+  {
+    "msgid": "PREVIEW",
+    "ru": "ПРЕДПРОСМОТР"
+  },
+  {
+    "msgid": "PROBABILISTIC",
+    "ru": "ПРОБАБИЛИСТИЧЕСКИЙ"
+  },
+  {
+    "msgid": "PROGRAM",
+    "ru": "ПРОГРАММА"
+  },
+  {
+    "msgid": "PROGRAM:",
+    "ru": "ПРОГРАММА:"
+  },
+  {
+    "msgid": "PUNCHER",
+    "ru": "PUNCHER"
+  },
+  {
+    "msgid": "P_Caption",
+    "ru": "P_Caption"
+  },
+  {
+    "msgid": "Pack",
+    "ru": "Пак"
+  },
+  {
+    "msgid": "Pack updates are available for download! Click here to download them all.",
+    "ru": "Доступны обновления для пака! Нажмите здесь, чтобы скачать их все."
+  },
+  {
+    "msgid": "Package",
+    "ru": "Пакет"
+  },
+  {
+    "msgid": "Pad",
+    "ru": "Пэд"
+  },
+  {
+    "msgid": "Pad %d",
+    "ru": "Пэд %d"
+  },
+  {
+    "msgid": "Pad %d (%s - %s)",
+    "ru": "Пэд %d (%s - %s)"
+  },
+  {
+    "msgid": "Pad %d mute",
+    "ru": "Выключить пэд %d"
+  },
+  {
+    "msgid": "Pad %d name",
+    "ru": "Имя пэда %d"
+  },
+  {
+    "msgid": "Pad %d pan",
+    "ru": "Панорама пэда %d"
+  },
+  {
+    "msgid": "Pad %d pan attack",
+    "ru": "Атака панорамы пэда %d"
+  },
+  {
+    "msgid": "Pad %d pan decay",
+    "ru": "Спад панорамы пэда %d"
+  },
+  {
+    "msgid": "Pad %d pan release",
+    "ru": "Затухание панорамы пэда %d"
+  },
+  {
+    "msgid": "Pad %d pan sustain",
+    "ru": "Удержание панорамы пэда %d"
+  },
+  {
+    "msgid": "Pad %d solo",
+    "ru": "Соло пэда %d"
+  },
+  {
+    "msgid": "Pad %d tune",
+    "ru": "Строй пэда %d"
+  }
+]

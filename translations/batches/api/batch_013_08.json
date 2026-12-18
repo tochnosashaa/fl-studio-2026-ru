@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Detach all new plugins",
+    "ru": "Отсоединить все новые плагины"
+  },
+  {
+    "msgid": "Detach all plugins",
+    "ru": "Отсоединить все плагины"
+  },
+  {
+    "msgid": "Detached",
+    "ru": "Отсоединено"
+  },
+  {
+    "msgid": "DetachedWindow",
+    "ru": "Отсоединенное окно"
+  },
+  {
+    "msgid": "Details about current project",
+    "ru": "Подробности о текущем проекте"
+  },
+  {
+    "msgid": "Detect beats",
+    "ru": "Определить доли"
+  },
+  {
+    "msgid": "Detect from chord",
+    "ru": "Определить по аккорду"
+  },
+  {
+    "msgid": "Detect pitch regions",
+    "ru": "Определить области высоты тона"
+  },
+  {
+    "msgid": "Detected chord",
+    "ru": "Обнаруженный аккорд"
+  },
+  {
+    "msgid": "Detected chord: -",
+    "ru": "Обнаруженный аккорд: -"
+  },
+  {
+    "msgid": "Detected tempo: %s BPM",
+    "ru": "Определенный темп: %s BPM"
+  },
+  {
+    "msgid": "Detecting beats...",
+    "ru": "Определение долей..."
+  },
+  {
+    "msgid": "Detecting middle note...",
+    "ru": "Определение средней ноты..."
+  },
+  {
+    "msgid": "Detecting pitch regions...",
+    "ru": "Определение областей высоты тона..."
+  },
+  {
+    "msgid": "Detecting score...",
+    "ru": "Определение партитуры..."
+  },
+  {
+    "msgid": "Detecting tempo...",
+    "ru": "Определение темпа..."
+  },
+  {
+    "msgid": "Detecting...",
+    "ru": "Определение..."
+  },
+  {
+    "msgid": "Detection for songs with constant tempo",
+    "ru": "Определение для песен с постоянным темпом"
+  },
+  {
+    "msgid": "Detection for songs with variable tempo",
+    "ru": "Определение для песен с переменным темпом"
+  },
+  {
+    "msgid": "Detune",
+    "ru": "Расстройка"
+  },
+  {
+    "msgid": "Detuned",
+    "ru": "Расстроено"
+  },
+  {
+    "msgid": "Deverb",
+    "ru": "Убрать реверберацию"
+  }
+]

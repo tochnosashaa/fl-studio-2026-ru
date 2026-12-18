@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Crunchy",
+    "ru": "Хрустящий"
+  },
+  {
+    "msgid": "Crusher",
+    "ru": "Crusher"
+  },
+  {
+    "msgid": "Ctf",
+    "ru": "Ctf"
+  },
+  {
+    "msgid": "Ctrl",
+    "ru": "Ctrl"
+  },
+  {
+    "msgid": "Ctrl Number",
+    "ru": "Ctrl номер"
+  },
+  {
+    "msgid": "Ctrl Type",
+    "ru": "Ctrl тип"
+  },
+  {
+    "msgid": "Ctrl key modifier",
+    "ru": "Клавиша-модификатор Ctrl"
+  },
+  {
+    "msgid": "Ctrl+F8",
+    "ru": "Ctrl+F8"
+  },
+  {
+    "msgid": "Cu&t",
+    "ru": "Вы&резать"
+  },
+  {
+    "msgid": "Cu&t itself",
+    "ru": "Вы&резать само"
+  },
+  {
+    "msgid": "Cube",
+    "ru": "Cube"
+  },
+  {
+    "msgid": "Cuberdon",
+    "ru": "Cuberdon"
+  },
+  {
+    "msgid": "Cubic",
+    "ru": "Cubic"
+  },
+  {
+    "msgid": "Current",
+    "ru": "Текущий"
+  },
+  {
+    "msgid": "Current Arrangement",
+    "ru": "Текущая аранжировка"
+  },
+  {
+    "msgid": "Current clip source",
+    "ru": "Текущий источник клипа"
+  },
+  {
+    "msgid": "Current engine location",
+    "ru": "Текущее положение движка"
+  },
+  {
+    "msgid": "Current instance",
+    "ru": "Текущий экземпляр"
+  },
+  {
+    "msgid": "Current language",
+    "ru": "Текущий язык"
+  },
+  {
+    "msgid": "Current pattern",
+    "ru": "Текущий паттерн"
+  },
+  {
+    "msgid": "Current playlist arrangement: %s",
+    "ru": "Текущая аранжировка плейлиста: %s"
+  },
+  {
+    "msgid": "Current preset number",
+    "ru": "Текущий номер пресета"
+  }
+]

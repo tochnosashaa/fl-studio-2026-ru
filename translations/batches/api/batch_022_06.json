@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Joint stereo",
+    "ru": "Joint stereo"
+  },
+  {
+    "msgid": "Joystick / remote control",
+    "ru": "Джойстик / пульт управления"
+  },
+  {
+    "msgid": "Jump to arrangement marker",
+    "ru": "Перейти к маркеру аранжировки"
+  },
+  {
+    "msgid": "Jump to pattern",
+    "ru": "Перейти к паттерну"
+  },
+  {
+    "msgid": "Jumped to",
+    "ru": "Перешли на"
+  },
+  {
+    "msgid": "Jumped to %s",
+    "ru": "Перешли на %s"
+  },
+  {
+    "msgid": "Just chop chords",
+    "ru": "Только нарезать аккорды"
+  },
+  {
+    "msgid": "K-Trk",
+    "ru": "K-Trk"
+  },
+  {
+    "msgid": "KBD TRACK",
+    "ru": "KBD TRACK"
+  },
+  {
+    "msgid": "KBDTRK",
+    "ru": "KBDTRK"
+  },
+  {
+    "msgid": "KEEP PITCH",
+    "ru": "СОХРАНЯТЬ ТОНАЛЬНОСТЬ"
+  },
+  {
+    "msgid": "KEPLER",
+    "ru": "KEPLER"
+  },
+  {
+    "msgid": "KEPLER EXO",
+    "ru": "KEPLER EXO"
+  },
+  {
+    "msgid": "KEYBOARD",
+    "ru": "КЛАВИАТУРА"
+  },
+  {
+    "msgid": "KEYPAD",
+    "ru": "КЛАВИАТУРА"
+  },
+  {
+    "msgid": "KEYTRK",
+    "ru": "KEYTRK"
+  },
+  {
+    "msgid": "KTrk",
+    "ru": "KTrk"
+  },
+  {
+    "msgid": "Kb",
+    "ru": "Kb"
+  },
+  {
+    "msgid": "Keep",
+    "ru": "Сохранить"
+  },
+  {
+    "msgid": "Keep at velocity",
+    "ru": "Сохранить силу нажатия"
+  },
+  {
+    "msgid": "Keep automations",
+    "ru": "Сохранить автоматизацию"
+  },
+  {
+    "msgid": "Keep every 3",
+    "ru": "Сохранять каждый 3-й"
+  }
+]

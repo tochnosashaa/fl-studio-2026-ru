@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Post-FX",
+    "ru": "|Post-FX"
+  },
+  {
+    "msgid": "|Pre / post delay",
+    "ru": "|Pre / post delay"
+  },
+  {
+    "msgid": "|Pre-FX",
+    "ru": "|Pre-FX"
+  },
+  {
+    "msgid": "|Pre-delay time",
+    "ru": "|Время pre-delay"
+  },
+  {
+    "msgid": "|Pre-filter",
+    "ru": "|Pre-filter"
+  },
+  {
+    "msgid": "|Pre-slice chords",
+    "ru": "|Предварительно нарезать аккорды"
+  },
+  {
+    "msgid": "|Preserve note ending",
+    "ru": "|Сохранять окончание ноты"
+  },
+  {
+    "msgid": "|Preset colors",
+    "ru": "|Цвета пресетов"
+  },
+  {
+    "msgid": "|Presets",
+    "ru": "|Пресеты"
+  },
+  {
+    "msgid": "|Press keys to map",
+    "ru": "|Нажимайте клавиши для назначения"
+  },
+  {
+    "msgid": "|Prevent loading into current part",
+    "ru": "|Не загружать в текущий паттерн"
+  },
+  {
+    "msgid": "|Prevent the plugin from stealing keyboard input (use only when necessary)",
+    "ru": "|Запретить плагину перехватывать ввод клавиатуры (используйте только при необходимости)"
+  },
+  {
+    "msgid": "|Preview",
+    "ru": "|Предпросмотр"
+  },
+  {
+    "msgid": "|Preview keyboard",
+    "ru": "|Предпросмотр клавиатуры"
+  },
+  {
+    "msgid": "|Preview progression",
+    "ru": "|Предпросмотр прогрессии"
+  },
+  {
+    "msgid": "|Preview the selected render",
+    "ru": "|Предпросмотр выбранного рендера"
+  },
+  {
+    "msgid": "|Preview volume",
+    "ru": "|Громкость предпросмотра"
+  },
+  {
+    "msgid": "|Previous MIDI drum loop",
+    "ru": "|Предыдущий MIDI drum loop"
+  },
+  {
+    "msgid": "|Previous noise sample",
+    "ru": "|Предыдущий noise сэмпл"
+  },
+  {
+    "msgid": "|Previous pad",
+    "ru": "|Предыдущий pad"
+  },
+  {
+    "msgid": "|Previous patch bank",
+    "ru": "|Предыдущий банк патчей"
+  },
+  {
+    "msgid": "|Previous sequence",
+    "ru": "|Предыдущая последовательность"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "automation",
+    "ru": "автоматизация"
+  },
+  {
+    "msgid": "automation ",
+    "ru": "автоматизация "
+  },
+  {
+    "msgid": "automation %s",
+    "ru": "автоматизация %s"
+  },
+  {
+    "msgid": "automation add point",
+    "ru": "автоматизация добавить точку"
+  },
+  {
+    "msgid": "automation change point curve",
+    "ru": "автоматизация изменить кривую точки"
+  },
+  {
+    "msgid": "automation clip",
+    "ru": "клип автоматизации"
+  },
+  {
+    "msgid": "automation clips",
+    "ru": "клипы автоматизации"
+  },
+  {
+    "msgid": "automation default tension",
+    "ru": "автоматизация стандартное натяжение"
+  },
+  {
+    "msgid": "automation delete point",
+    "ru": "автоматизация удалить точку"
+  },
+  {
+    "msgid": "automation loading",
+    "ru": "загрузка автоматизации"
+  },
+  {
+    "msgid": "automation move point",
+    "ru": "автоматизация переместить точку"
+  },
+  {
+    "msgid": "automation move tension",
+    "ru": "автоматизация переместить натяжение"
+  },
+  {
+    "msgid": "automation paste point value",
+    "ru": "автоматизация вставить значение точки"
+  },
+  {
+    "msgid": "automation set point value",
+    "ru": "автоматизация установить значение точки"
+  },
+  {
+    "msgid": "automation step editing",
+    "ru": "пошаговое редактирование автоматизации"
+  },
+  {
+    "msgid": "automation toggle LFO",
+    "ru": "переключить LFO автоматизации"
+  },
+  {
+    "msgid": "balanced curve",
+    "ru": "сбалансированная кривая"
+  },
+  {
+    "msgid": "band",
+    "ru": "полоса"
+  },
+  {
+    "msgid": "band pass",
+    "ru": "полосовой фильтр"
+  },
+  {
+    "msgid": "band stop",
+    "ru": "режекторный фильтр"
+  },
+  {
+    "msgid": "bands",
+    "ru": "полосы"
+  },
+  {
+    "msgid": "bar",
+    "ru": "такт"
+  }
+]

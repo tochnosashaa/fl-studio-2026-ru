@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Show GM note names",
+    "ru": "Показывать названия нот GM"
+  },
+  {
+    "msgid": "Show MIDI import window when necessary",
+    "ru": "Показывать окно импорта MIDI при необходимости"
+  },
+  {
+    "msgid": "Show Python output",
+    "ru": "Показывать вывод Python"
+  },
+  {
+    "msgid": "Show VSTi panel",
+    "ru": "Показывать панель VSTi"
+  },
+  {
+    "msgid": "Show a mute button on the piano roll preview",
+    "ru": "Показывать кнопку Mute в превью Piano Roll"
+  },
+  {
+    "msgid": "Show a mute button when the mouse hovers over the piano roll preview area",
+    "ru": "Показывать кнопку Mute, когда мышь находится над областью превью Piano Roll"
+  },
+  {
+    "msgid": "Show a preview of the sample instead of steps and notes",
+    "ru": "Показывать превью сэмпла вместо шагов и нот"
+  },
+  {
+    "msgid": "Show all",
+    "ru": "Показать всё"
+  },
+  {
+    "msgid": "Show all hidden tabs",
+    "ru": "Показать все скрытые вкладки"
+  },
+  {
+    "msgid": "Show all installed plugins",
+    "ru": "Показать все установленные плагины"
+  },
+  {
+    "msgid": "Show all unlock options again",
+    "ru": "Снова показать все варианты разблокировки"
+  },
+  {
+    "msgid": "Show available",
+    "ru": "Показать доступные"
+  },
+  {
+    "msgid": "Show average instead of peaks",
+    "ru": "Показывать среднее значение вместо пиков"
+  },
+  {
+    "msgid": "Show background pattern in preview",
+    "ru": "Показывать фоновый паттерн в превью"
+  },
+  {
+    "msgid": "Show buttons",
+    "ru": "Показывать кнопки"
+  },
+  {
+    "msgid": "Show channel settings",
+    "ru": "Показывать настройки канала"
+  },
+  {
+    "msgid": "Show children",
+    "ru": "Показать дочерние элементы"
+  },
+  {
+    "msgid": "Show chord alternatives",
+    "ru": "Показать альтернативы аккордов"
+  },
+  {
+    "msgid": "Show clip properties",
+    "ru": "Показать свойства клипа"
+  },
+  {
+    "msgid": "Show complete piano roll preview",
+    "ru": "Показать полное превью Piano Roll"
+  },
+  {
+    "msgid": "Show controls on audio tracks",
+    "ru": "Показывать элементы управления на аудиодорожках"
+  },
+  {
+    "msgid": "Show cs form",
+    "ru": "Показать форму cs"
+  }
+]

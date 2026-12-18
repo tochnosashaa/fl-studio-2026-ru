@@ -1,0 +1,18 @@
+[
+  {
+    "msgid": "Link velocity to attack time",
+    "ru": "Связать Velocity со временем атаки"
+  },
+  {
+    "msgid": "Link velocity to gain",
+    "ru": "Связать Velocity с усилением"
+  },
+  {
+    "msgid": "Link velocity to volume",
+    "ru": "Связать Velocity с громкостью"
+  },
+  {
+    "msgid": "Link with Surface",
+    "ru": "Связать с Surface"
+  }
+]

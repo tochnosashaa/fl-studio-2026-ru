@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Corner aspect",
+    "ru": "Аспект угла"
+  },
+  {
+    "msgid": "Corner size",
+    "ru": "Размер угла"
+  },
+  {
+    "msgid": "Corners",
+    "ru": "Углы"
+  },
+  {
+    "msgid": "Could NOT convert the preset!",
+    "ru": "Не удалось сконвертировать пресет!"
+  },
+  {
+    "msgid": "Could not connect to the server",
+    "ru": "Не удалось подключиться к серверу"
+  },
+  {
+    "msgid": "Could not create path: %s",
+    "ru": "Не удалось создать путь: %s"
+  },
+  {
+    "msgid": "Could not enable the CoreAudio device.",
+    "ru": "Не удалось включить устройство CoreAudio."
+  },
+  {
+    "msgid": "Could not find effect name: %s",
+    "ru": "Не удалось найти название эффекта: %s"
+  },
+  {
+    "msgid": "Could not load effect: \"%s\"",
+    "ru": "Не удалось загрузить эффект: \"%s\""
+  },
+  {
+    "msgid": "Could not open MIDI device",
+    "ru": "Не удалось открыть MIDI-устройство"
+  },
+  {
+    "msgid": "Could not open video.",
+    "ru": "Не удалось открыть видео."
+  },
+  {
+    "msgid": "Could not open: %s",
+    "ru": "Не удалось открыть: %s"
+  },
+  {
+    "msgid": "Could not save|%s could not save to the requested file. Make sure it's not read-only and is not already opened in the playlist.",
+    "ru": "Не удалось сохранить|%s не удалось сохранить в запрашиваемый файл. Убедитесь, что он не только для чтения и не открыт в плейлисте."
+  },
+  {
+    "msgid": "Could not start video export. Please try a different set of export settings and try again.",
+    "ru": "Не удалось начать экспорт видео. Пожалуйста, попробуйте другие настройки экспорта и повторите попытку."
+  },
+  {
+    "msgid": "Couldn't access preset file.",
+    "ru": "Не удалось получить доступ к файлу пресета."
+  },
+  {
+    "msgid": "Couldn't access the preset file.",
+    "ru": "Не удалось получить доступ к файлу пресета."
+  },
+  {
+    "msgid": "Couldn't add a channel for rendering",
+    "ru": "Не удалось добавить канал для рендеринга"
+  },
+  {
+    "msgid": "Couldn't connect to server!",
+    "ru": "Не удалось подключиться к серверу!"
+  },
+  {
+    "msgid": "Couldn't convert to automation clip",
+    "ru": "Не удалось конвертировать в клип автоматизации"
+  },
+  {
+    "msgid": "Couldn't create the DirectSound main object.",
+    "ru": "Не удалось создать основной объект DirectSound."
+  },
+  {
+    "msgid": "Couldn't create the primary DirectSound buffer.",
+    "ru": "Не удалось создать первичный буфер DirectSound."
+  },
+  {
+    "msgid": "Couldn't create the streaming ASIO buffer.",
+    "ru": "Не удалось создать буфер потокового ASIO."
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Band width",
+    "ru": "Ширина полосы"
+  },
+  {
+    "msgid": "BandVisualPanel",
+    "ru": "BandVisualPanel"
+  },
+  {
+    "msgid": "Bandlimited sawtooth",
+    "ru": "Ограниченная по полосе пила"
+  },
+  {
+    "msgid": "Bandlimited square",
+    "ru": "Ограниченная по полосе меандр"
+  },
+  {
+    "msgid": "Bandlimited triangle",
+    "ru": "Ограниченная по полосе треугольник"
+  },
+  {
+    "msgid": "Bandpass",
+    "ru": "Полосовой"
+  },
+  {
+    "msgid": "Bands - Distribution",
+    "ru": "Полосы - Распределение"
+  },
+  {
+    "msgid": "Bands monitor input",
+    "ru": "Мониторинг входных полос"
+  },
+  {
+    "msgid": "Banjo",
+    "ru": "Banjo"
+  },
+  {
+    "msgid": "Bank",
+    "ru": "Банк"
+  },
+  {
+    "msgid": "Bank %d",
+    "ru": "Банк %d"
+  },
+  {
+    "msgid": "Bank A",
+    "ru": "Банк A"
+  },
+  {
+    "msgid": "Bank [A]",
+    "ru": "Банк [A]"
+  },
+  {
+    "msgid": "Bank:",
+    "ru": "Банк:"
+  },
+  {
+    "msgid": "BankLSB ",
+    "ru": "BankLSB "
+  },
+  {
+    "msgid": "Bar : Beat : Tick",
+    "ru": "Такт : Доля : Тик"
+  },
+  {
+    "msgid": "Bar : Beat/Step : Tick",
+    "ru": "Такт : Доля/Степ : Тик"
+  },
+  {
+    "msgid": "Bar override",
+    "ru": "Переопределение такта"
+  },
+  {
+    "msgid": "Barlow-Medium",
+    "ru": "Barlow-Medium"
+  },
+  {
+    "msgid": "Barlow-Medium.ttf",
+    "ru": "Barlow-Medium.ttf"
+  },
+  {
+    "msgid": "Base Level",
+    "ru": "Базовый уровень"
+  },
+  {
+    "msgid": "Base key",
+    "ru": "Основная тональность"
+  }
+]

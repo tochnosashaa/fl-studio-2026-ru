@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "rename %s",
+    "ru": "переименовать %s"
+  },
+  {
+    "msgid": "rename playlist arrangement",
+    "ru": "переименовать аранжировку Playlist"
+  },
+  {
+    "msgid": "rename regions",
+    "ru": "переименовать регионы"
+  },
+  {
+    "msgid": "rename/color pattern(s)",
+    "ru": "переименовать/раскрасить паттерн(ы)"
+  },
+  {
+    "msgid": "replace audio clip sample",
+    "ru": "заменить сэмпл аудиоклипа"
+  },
+  {
+    "msgid": "replace channel",
+    "ru": "заменить канал"
+  },
+  {
+    "msgid": "replace effect plugin",
+    "ru": "заменить плагин эффекта"
+  },
+  {
+    "msgid": "replace instrument track",
+    "ru": "заменить инструментальную дорожку"
+  },
+  {
+    "msgid": "replace pattern instances",
+    "ru": "заменить экземпляры паттернов"
+  },
+  {
+    "msgid": "res",
+    "ru": "res"
+  },
+  {
+    "msgid": "resampling",
+    "ru": "ресемплинг"
+  },
+  {
+    "msgid": "reserved",
+    "ru": "зарезервировано"
+  },
+  {
+    "msgid": "reset",
+    "ru": "сбросить"
+  },
+  {
+    "msgid": "reset %s",
+    "ru": "сбросить %s"
+  },
+  {
+    "msgid": "reset clip stretch factor",
+    "ru": "сбросить фактор растяжения клипа"
+  },
+  {
+    "msgid": "reset mapping",
+    "ru": "сбросить назначение"
+  },
+  {
+    "msgid": "reset mixer track latency",
+    "ru": "сбросить задержку дорожки Mixer"
+  },
+  {
+    "msgid": "reset mixer track(s)",
+    "ru": "сбросить дорожку(и) Mixer"
+  },
+  {
+    "msgid": "reset playlist track(s)",
+    "ru": "сбросить дорожку(и) Playlist"
+  },
+  {
+    "msgid": "resize",
+    "ru": "изменить размер"
+  },
+  {
+    "msgid": "restore playlist clips stretch factors",
+    "ru": "восстановить факторы растяжения клипов Playlist"
+  },
+  {
+    "msgid": "reverb",
+    "ru": "Реверберация"
+  }
+]

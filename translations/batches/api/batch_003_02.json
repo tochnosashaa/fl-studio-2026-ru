@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "&Save sample as...",
+    "ru": "&Сохранить сэмпл как..."
+  },
+  {
+    "msgid": "&Save score as...",
+    "ru": "&Сохранить партитуру как..."
+  },
+  {
+    "msgid": "&Save state file...",
+    "ru": "&Сохранить файл состояния... (&S)"
+  },
+  {
+    "msgid": "&Scale highlighting",
+    "ru": "&Подсветка гаммы"
+  },
+  {
+    "msgid": "&Select audio input",
+    "ru": "&Выбрать аудиовход"
+  },
+  {
+    "msgid": "&Select channel",
+    "ru": "&Выбрать канал"
+  },
+  {
+    "msgid": "&Select source %s",
+    "ru": "&Выбрать источник %s"
+  },
+  {
+    "msgid": "&Select unused channels",
+    "ru": "&Выбрать неиспользуемые каналы"
+  },
+  {
+    "msgid": "&Send to selected channel or focused plugin",
+    "ru": "&Отправить на выбранный канал или сфокусированный плагин"
+  },
+  {
+    "msgid": "&Send to selected mixer track",
+    "ru": "&Отправить на выбранную дорожку микшера"
+  },
+  {
+    "msgid": "&Set",
+    "ru": "&Установить"
+  },
+  {
+    "msgid": "&Set for all tracks",
+    "ru": "&Установить для всех дорожек"
+  },
+  {
+    "msgid": "&Set time signature...",
+    "ru": "&Установить размер..."
+  },
+  {
+    "msgid": "&Set...",
+    "ru": "&Установить..."
+  },
+  {
+    "msgid": "&Shadow",
+    "ru": "&Тень"
+  },
+  {
+    "msgid": "&Sharp auto-slicing",
+    "ru": "&Чёткое авто-нарезка"
+  },
+  {
+    "msgid": "&Show alternatives...",
+    "ru": "&Показать альтернативы..."
+  },
+  {
+    "msgid": "&Show automation only",
+    "ru": "&Показать только автоматизацию"
+  },
+  {
+    "msgid": "&Show mixer track selectors",
+    "ru": "&Показать селекторы дорожек микшера"
+  },
+  {
+    "msgid": "&Show time markers",
+    "ru": "&Показать маркеры времени"
+  },
+  {
+    "msgid": "&Size",
+    "ru": "&Размер"
+  },
+  {
+    "msgid": "&Snare",
+    "ru": "&Snare"
+  }
+]

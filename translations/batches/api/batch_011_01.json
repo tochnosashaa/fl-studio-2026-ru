@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Click-and-hold && special gesture functions",
+    "ru": "Нажатие и удерживание && специальные функции жестов"
+  },
+  {
+    "msgid": "Click-free (smooth) editing",
+    "ru": "Редактирование без кликов (плавное)"
+  },
+  {
+    "msgid": "Clip pitch (semitones)",
+    "ru": "Тональность клипа (полутона)"
+  },
+  {
+    "msgid": "Clip properties",
+    "ru": "Свойства клипа"
+  },
+  {
+    "msgid": "Clip properties - ",
+    "ru": "Свойства клипа - "
+  },
+  {
+    "msgid": "Clip tempo is %d BPM",
+    "ru": "Темп клипа %d BPM"
+  },
+  {
+    "msgid": "Clip volume",
+    "ru": "Громкость клипа"
+  },
+  {
+    "msgid": "Clipboard",
+    "ru": "Буфер обмена"
+  },
+  {
+    "msgid": "Clipboard operation failed.",
+    "ru": "Ошибка операции с буфером обмена."
+  },
+  {
+    "msgid": "Clock",
+    "ru": "Clock"
+  },
+  {
+    "msgid": "Clock is too fast !",
+    "ru": "Clock работает слишком быстро!"
+  },
+  {
+    "msgid": "Clock resolution",
+    "ru": "Разрешение Clock"
+  },
+  {
+    "msgid": "Clock source",
+    "ru": "Источник Clock"
+  },
+  {
+    "msgid": "Clone",
+    "ru": "Клонировать"
+  },
+  {
+    "msgid": "Clone &with links",
+    "ru": "Клонировать &с привязками"
+  },
+  {
+    "msgid": "Clone as region",
+    "ru": "Клонировать как регион"
+  },
+  {
+    "msgid": "Clone for further editing",
+    "ru": "Клонировать для дальнейшего редактирования"
+  },
+  {
+    "msgid": "Clone layer",
+    "ru": "Клонировать слой"
+  },
+  {
+    "msgid": "Clone playlist tracks warning",
+    "ru": "Предупреждение при клонировании дорожек Плейлиста"
+  },
+  {
+    "msgid": "Clone selected playlist track(s)",
+    "ru": "Клонировать выбранные дорожки Плейлиста"
+  },
+  {
+    "msgid": "Clone this tab",
+    "ru": "Клонировать эту вкладку"
+  },
+  {
+    "msgid": "Cloning",
+    "ru": "Клонирование"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Their settings",
+    "ru": "Их настройки"
+  },
+  {
+    "msgid": "Theme has changed|The current theme has changed.\nWould you like to keep it or discard the changes?",
+    "ru": "Тема изменилась|Текущая тема изменилась.\nЖелаете сохранить её или отменить изменения?"
+  },
+  {
+    "msgid": "Theme selector",
+    "ru": "Выбор темы"
+  },
+  {
+    "msgid": "Theme update",
+    "ru": "Обновление темы"
+  },
+  {
+    "msgid": "There are chances that your project hasn't been saved correctly.",
+    "ru": "Есть вероятность, что ваш проект был сохранён некорректно."
+  },
+  {
+    "msgid": "There are currently no points in the clipboard to paste.",
+    "ru": "В буфере обмена сейчас нет данных для вставки."
+  },
+  {
+    "msgid": "There are invalid playlist clips in this project. These will be deleted if you continue.",
+    "ru": "В этом проекте есть недействительные клипы плейлиста. При продолжении они будут удалены."
+  },
+  {
+    "msgid": "There are no events to convert.",
+    "ru": "Нет событий для конвертации."
+  },
+  {
+    "msgid": "There are no selected channels to adjust. Select one or more channels in the Channel rack first.",
+    "ru": "Нет выбранных каналов для настройки. Сначала выберите один или несколько каналов в Channel Rack."
+  },
+  {
+    "msgid": "There are not enough empty mixer tracks available to clone all selected audio tracks.",
+    "ru": "Недостаточно свободных дорожек микшера для клонирования всех выбранных аудиодорожек."
+  },
+  {
+    "msgid": "There are not enough empty mixer tracks available to clone all selected instrument tracks.",
+    "ru": "Недостаточно свободных дорожек микшера для клонирования всех выбранных дорожек инструментов."
+  },
+  {
+    "msgid": "There are unsaved changes.",
+    "ru": "Есть несохранённые изменения."
+  },
+  {
+    "msgid": "There aren't enough empty playlist tracks available.",
+    "ru": "Недостаточно свободных дорожек плейлиста."
+  },
+  {
+    "msgid": "There is no help available for this effect",
+    "ru": "Для этого эффекта нет справки"
+  },
+  {
+    "msgid": "There is no program associated with .zgeproj-files.",
+    "ru": "Нет программы, связанной с файлами .zgeproj."
+  },
+  {
+    "msgid": "There is nothing to rename.",
+    "ru": "Нечего переименовывать."
+  },
+  {
+    "msgid": "There was a problem copying the script. Please make sure the user data folder is set correctly.",
+    "ru": "Произошла ошибка при копировании скрипта. Пожалуйста, убедитесь, что папка пользовательских данных настроена правильно."
+  },
+  {
+    "msgid": "There was a problem opening the plugin |%s| for an unknown reason. Please make sure it was installed correctly.",
+    "ru": "Произошла ошибка при открытии плагина |%s| по неизвестной причине. Пожалуйста, убедитесь, что он был установлен правильно."
+  },
+  {
+    "msgid": "There was a problem saving to the file \"%s\". Maker sure it's not used by another program and try again.",
+    "ru": "Произошла ошибка при сохранении файла \"%s\". Убедитесь, что он не используется другой программой, и попробуйте снова."
+  },
+  {
+    "msgid": "There was an error during scan:",
+    "ru": "Произошла ошибка во время сканирования:"
+  },
+  {
+    "msgid": "There was an error loading the file: \"%s\".",
+    "ru": "Произошла ошибка при загрузке файла: \"%s\"."
+  },
+  {
+    "msgid": "There was an unknown problem opening the file \"%s\" for writing. The file was not saved.",
+    "ru": "Произошла неизвестная ошибка при открытии файла \"%s\" для записи. Файл не был сохранён."
+  }
+]

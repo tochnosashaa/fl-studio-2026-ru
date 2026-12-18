@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Apply changes",
+    "ru": "Применить изменения"
+  },
+  {
+    "msgid": "Apply changes and close the window",
+    "ru": "Применить изменения и закрыть окно"
+  },
+  {
+    "msgid": "Apply selected pattern to all",
+    "ru": "Применить выбранный Паттерн ко всем"
+  },
+  {
+    "msgid": "Apply tempo",
+    "ru": "Применить темп"
+  },
+  {
+    "msgid": "Apply track level and mute when recording",
+    "ru": "Применить уровень дорожки и приглушение при записи"
+  },
+  {
+    "msgid": "Arabic",
+    "ru": "Арабский"
+  },
+  {
+    "msgid": "Arc",
+    "ru": "Arc"
+  },
+  {
+    "msgid": "Are you sure you want the |Uncompressed| option?",
+    "ru": "Вы уверены, что хотите использовать опцию |Без сжатия|?"
+  },
+  {
+    "msgid": "Are you sure you want to clone %d playlist tracks at once? Cloning multiple tracks may take a long time.",
+    "ru": "Вы уверены, что хотите клонировать %d дорожек Плейлиста сразу? Клонирование нескольких дорожек может занять много времени."
+  },
+  {
+    "msgid": "Are you sure you want to continue?",
+    "ru": "Вы уверены, что хотите продолжить?"
+  },
+  {
+    "msgid": "Are you sure you want to delete this preset?%s%s",
+    "ru": "Вы уверены, что хотите удалить этот Пресет?%s%s"
+  },
+  {
+    "msgid": "Are you sure you want to do this?",
+    "ru": "Вы уверены, что хотите выполнить это действие?"
+  },
+  {
+    "msgid": "Are you sure you want to enable this feature?",
+    "ru": "Вы уверены, что хотите включить эту функцию?"
+  },
+  {
+    "msgid": "Are you sure you want to load %d plugins at once?",
+    "ru": "Вы уверены, что хотите загрузить %d плагина сразу?"
+  },
+  {
+    "msgid": "Are you sure you want to rename this project and its data folder?",
+    "ru": "Вы уверены, что хотите переименовать этот проект и его папку с данными?"
+  },
+  {
+    "msgid": "Are you sure you want to rename this project?",
+    "ru": "Вы уверены, что хотите переименовать этот проект?"
+  },
+  {
+    "msgid": "Are you sure you want to reset the history of all progressions ?",
+    "ru": "Вы уверены, что хотите сбросить историю всех прогрессий?"
+  },
+  {
+    "msgid": "Arial.ttf",
+    "ru": "Arial.ttf"
+  },
+  {
+    "msgid": "Ariel",
+    "ru": "Ariel"
+  },
+  {
+    "msgid": "Arm recording feature not available",
+    "ru": "Функция подготовки к записи недоступна"
+  },
+  {
+    "msgid": "Arm selected track(s)",
+    "ru": "Подготовить выбранную(ые) дорожку(и) к записи"
+  },
+  {
+    "msgid": "Around fundamental",
+    "ru": "Вокруг основной частоты"
+  }
+]

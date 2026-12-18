@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Latch",
+    "ru": "Latch"
+  },
+  {
+    "msgid": "LatchBtn",
+    "ru": "LatchBtn"
+  },
+  {
+    "msgid": "Latency (ms)",
+    "ru": "Задержка (ms)"
+  },
+  {
+    "msgid": "Latency (samples)",
+    "ru": "Задержка (сэмплов)"
+  },
+  {
+    "msgid": "Latency: input: %dsmp, output: %dsmp, output + plugins: %dsmp (%dms)",
+    "ru": "Задержка: вход: %dsmp, выход: %dsmp, выход + плагины: %dsmp (%dms)"
+  },
+  {
+    "msgid": "Launch at startup",
+    "ru": "Запускать при старте"
+  },
+  {
+    "msgid": "Launch audio editor",
+    "ru": "Запустить аудиоредактор"
+  },
+  {
+    "msgid": "Launch with file",
+    "ru": "Запустить с файлом"
+  },
+  {
+    "msgid": "Launch with path",
+    "ru": "Запустить с путем"
+  },
+  {
+    "msgid": "Launchpad XY - X",
+    "ru": "Launchpad XY - X"
+  },
+  {
+    "msgid": "Launchpad XY - Y",
+    "ru": "Launchpad XY - Y"
+  },
+  {
+    "msgid": "Layer",
+    "ru": "Слой"
+  },
+  {
+    "msgid": "Layer %s - %s",
+    "ru": "Слой %s - %s"
+  },
+  {
+    "msgid": "Layer %s - Effect select",
+    "ru": "Слой %s - Выбор Эффекта"
+  },
+  {
+    "msgid": "Layer %s - Enabled",
+    "ru": "Слой %s - Включен"
+  },
+  {
+    "msgid": "Layer arrange",
+    "ru": "Расположение слоев"
+  },
+  {
+    "msgid": "Layer both decks",
+    "ru": "Наложить слои на обе деки"
+  },
+  {
+    "msgid": "Layer homonymous regions",
+    "ru": "Наложить одноименные области"
+  },
+  {
+    "msgid": "Layer homophonic regions",
+    "ru": "Наложить гомофонные области"
+  },
+  {
+    "msgid": "Layer is used multiple times: %s",
+    "ru": "Слой используется несколько раз: %s"
+  },
+  {
+    "msgid": "Layer name",
+    "ru": "Имя слоя"
+  },
+  {
+    "msgid": "Layer selections in both decks",
+    "ru": "Выбор слоев в обеих деках"
+  }
+]

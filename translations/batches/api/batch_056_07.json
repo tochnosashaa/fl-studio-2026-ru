@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Osc2 Warm",
+    "ru": "|Osc2 Warm"
+  },
+  {
+    "msgid": "|Osc2 shape",
+    "ru": "|Osc2 shape"
+  },
+  {
+    "msgid": "|Osc3 +1 Octave",
+    "ru": "|Osc3 +1 октава"
+  },
+  {
+    "msgid": "|Osc3 +2 Octaves",
+    "ru": "|Osc3 +2 октавы"
+  },
+  {
+    "msgid": "|Osc3 Coarse",
+    "ru": "|Osc3 Coarse"
+  },
+  {
+    "msgid": "|Osc3 Fine",
+    "ru": "|Osc3 Fine"
+  },
+  {
+    "msgid": "|Osc3 On/Off",
+    "ru": "|Osc3 On/Off"
+  },
+  {
+    "msgid": "|Osc3 Pulse Width",
+    "ru": "|Osc3 Pulse Width"
+  },
+  {
+    "msgid": "|Osc3 Warm",
+    "ru": "|Osc3 Warm"
+  },
+  {
+    "msgid": "|Osc3 shape",
+    "ru": "|Osc3 shape"
+  },
+  {
+    "msgid": "|Oscillator 3 = amplitude modulation",
+    "ru": "|Oscillator 3 = амплитудная модуляция"
+  },
+  {
+    "msgid": "|Oscilloscope",
+    "ru": "|Oscilloscope"
+  },
+  {
+    "msgid": "|Oscilloscope properties",
+    "ru": "|Свойства Oscilloscope"
+  },
+  {
+    "msgid": "|Output Mode",
+    "ru": "|Режим вывода"
+  },
+  {
+    "msgid": "|Output monitor panel",
+    "ru": "|Панель мониторинга вывода"
+  },
+  {
+    "msgid": "|Output noise only",
+    "ru": "|Вывод только шума"
+  },
+  {
+    "msgid": "|Output port number",
+    "ru": "|Номер порта вывода"
+  },
+  {
+    "msgid": "|Output selection",
+    "ru": "|Выбор вывода"
+  },
+  {
+    "msgid": "|Output track offset",
+    "ru": "|Смещение дорожки вывода"
+  },
+  {
+    "msgid": "|Override volume",
+    "ru": "|Переопределить громкость"
+  },
+  {
+    "msgid": "|Oversample when required",
+    "ru": "|Oversample при необходимости"
+  },
+  {
+    "msgid": "|Oversampling factor",
+    "ru": "|Коэффициент Oversampling"
+  }
+]

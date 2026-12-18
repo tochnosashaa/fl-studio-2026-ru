@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Select all notes of the current color",
+    "ru": "|Выбрать все ноты текущего цвета"
+  },
+  {
+    "msgid": "|Select arpeggiator pattern...",
+    "ru": "|Выбрать паттерн арпеджиатора..."
+  },
+  {
+    "msgid": "|Select associated item when clicking in the playlist/channel rack",
+    "ru": "|Выбирать связанный объект при клике в Плейлисте/Рэке каналов"
+  },
+  {
+    "msgid": "|Select automation clips in the playlist",
+    "ru": "|Выбирать клипы автоматизации в Плейлисте"
+  },
+  {
+    "msgid": "|Select channels and playlist tracks routed to current mixer track",
+    "ru": "|Выбирать каналы и дорожки Плейлиста, направленные на текущую дорожку Микшера"
+  },
+  {
+    "msgid": "|Select channels routed to current mixer track",
+    "ru": "|Выбирать каналы, направленные на текущую дорожку Микшера"
+  },
+  {
+    "msgid": "|Select chopping pattern...",
+    "ru": "|Выбрать паттерн нарезки..."
+  },
+  {
+    "msgid": "|Select color from current display",
+    "ru": "|Выбрать цвет из текущего отображения"
+  },
+  {
+    "msgid": "|Select default project template",
+    "ru": "|Выбрать шаблон проекта по умолчанию"
+  },
+  {
+    "msgid": "|Select edition to test",
+    "ru": "|Выбрать версию для тестирования"
+  },
+  {
+    "msgid": "|Select external input",
+    "ru": "|Выбрать внешний вход"
+  },
+  {
+    "msgid": "|Select groove template...",
+    "ru": "|Выбрать шаблон грува..."
+  },
+  {
+    "msgid": "|Select intonation style for the voice",
+    "ru": "|Выбрать стиль интонации для голоса"
+  },
+  {
+    "msgid": "|Select melodic patch for channel %d",
+    "ru": "|Выбрать мелодический патч для канала %d"
+  },
+  {
+    "msgid": "|Select odd (swung) notes",
+    "ru": "|Выбрать нечётные (свинг) ноты"
+  },
+  {
+    "msgid": "|Select panels on this page",
+    "ru": "|Выбрать панели на этой странице"
+  },
+  {
+    "msgid": "|Select percussive patch for channel %d",
+    "ru": "|Выбрать перкуссионный патч для канала %d"
+  },
+  {
+    "msgid": "|Select random notes",
+    "ru": "|Выбрать случайные ноты"
+  },
+  {
+    "msgid": "|Select range",
+    "ru": "|Выбрать диапазон"
+  },
+  {
+    "msgid": "|Select range & offset",
+    "ru": "|Выбрать диапазон & смещение"
+  },
+  {
+    "msgid": "|Select source channel (hold shift to reset start and end position)",
+    "ru": "|Выбрать исходный канал (удерживайте Shift, чтобы сбросить начальную и конечную позиции)"
+  },
+  {
+    "msgid": "|Select the amount of noise mixed in the voice generated",
+    "ru": "|Выбрать количество шума, подмешиваемого в генерируемый голос"
+  }
+]

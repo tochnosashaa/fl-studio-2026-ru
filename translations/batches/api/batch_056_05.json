@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Open detached plugins on the same screen as the FL Studio window",
+    "ru": "|Открыть открепленные плагины на том же экране, что и окно FL Studio"
+  },
+  {
+    "msgid": "|Open document...",
+    "ru": "|Открыть документ..."
+  },
+  {
+    "msgid": "|Open effect...",
+    "ru": "|Открыть эффект..."
+  },
+  {
+    "msgid": "|Open file browser after file is rendered",
+    "ru": "|Открыть Браузер после рендеринга файла"
+  },
+  {
+    "msgid": "|Open folder in Finder|Open folder in Windows Explorer",
+    "ru": "|Открыть папку в Finder|Открыть папку в Windows Explorer"
+  },
+  {
+    "msgid": "|Open key-transpose menu",
+    "ru": "|Открыть меню транспонирования тональности"
+  },
+  {
+    "msgid": "|Open knowledge base article about data collection",
+    "ru": "|Открыть статью базы знаний о сборе данных"
+  },
+  {
+    "msgid": "|Open parent channel settings",
+    "ru": "|Открыть настройки родительского канала"
+  },
+  {
+    "msgid": "|Open playback speed menu",
+    "ru": "|Открыть меню скорости воспроизведения"
+  },
+  {
+    "msgid": "|Open sliced beat groove...",
+    "ru": "|Открыть нарезанный грув бита..."
+  },
+  {
+    "msgid": "|Open the FL Cloud Plugins application",
+    "ru": "|Открыть приложение FL Cloud Plugins"
+  },
+  {
+    "msgid": "|Open the FL Cloud Sounds tab",
+    "ru": "|Открыть вкладку FL Cloud Sounds"
+  },
+  {
+    "msgid": "|Open the FL Cloud section of the account page on the website",
+    "ru": "|Открыть раздел FL Cloud на странице аккаунта на сайте"
+  },
+  {
+    "msgid": "|Open the MIDI controller support forum in a web browser",
+    "ru": "|Открыть форум поддержки MIDI контроллеров в веб-браузере"
+  },
+  {
+    "msgid": "|Open the exported patch in DirectWave when done",
+    "ru": "|Открыть экспортированный патч в DirectWave по завершении"
+  },
+  {
+    "msgid": "|Open the in-app shop to buy the program",
+    "ru": "|Открыть внутриигровой магазин, чтобы купить программу"
+  },
+  {
+    "msgid": "|Open the in-app shop to purchase FL Studio or plugins",
+    "ru": "|Открыть внутриигровой магазин, чтобы купить FL Studio или плагины"
+  },
+  {
+    "msgid": "|Open the mastering window",
+    "ru": "|Открыть окно мастеринга"
+  },
+  {
+    "msgid": "|Open the online knowledgebase to learn how to unlock the program",
+    "ru": "|Открыть онлайн-базу знаний, чтобы узнать, как разблокировать программу"
+  },
+  {
+    "msgid": "|Open the script's folder in a file browser",
+    "ru": "|Открыть папку скрипта в Браузере файлов"
+  },
+  {
+    "msgid": "|Open the unlock window for other ways to unlock the program",
+    "ru": "|Открыть окно разблокировки для других способов разблокировки программы"
+  },
+  {
+    "msgid": "|Operator 1 pitch articulator = global",
+    "ru": "|Articulator высоты тона Operator 1 = global"
+  }
+]

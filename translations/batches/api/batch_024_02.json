@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Load note layout...",
+    "ru": "Загрузить раскладку нот..."
+  },
+  {
+    "msgid": "Load pattern",
+    "ru": "Загрузить паттерн"
+  },
+  {
+    "msgid": "Load plugin tags",
+    "ru": "Загрузить теги плагина"
+  },
+  {
+    "msgid": "Load preset...",
+    "ru": "Загрузить пресет..."
+  },
+  {
+    "msgid": "Load previous library program",
+    "ru": "Загрузить предыдущую библиотечную программу"
+  },
+  {
+    "msgid": "Load regions",
+    "ru": "Загрузить области"
+  },
+  {
+    "msgid": "Load sample...",
+    "ru": "Загрузить сэмпл..."
+  },
+  {
+    "msgid": "Load sample|There was a problem loading this sample.",
+    "ru": "Загрузить сэмпл|Произошла ошибка при загрузке этого сэмпла."
+  },
+  {
+    "msgid": "Load sample|There was not enough memory available to load this sample.",
+    "ru": "Загрузить сэмпл|Недостаточно памяти для загрузки этого сэмпла."
+  },
+  {
+    "msgid": "Load sample|This is not a valid sample.",
+    "ru": "Загрузить сэмпл|Это невалидный сэмпл."
+  },
+  {
+    "msgid": "Load slice markers",
+    "ru": "Загрузить маркеры слайсов"
+  },
+  {
+    "msgid": "Load...",
+    "ru": "Загрузить..."
+  },
+  {
+    "msgid": "Loading",
+    "ru": "Загрузка"
+  },
+  {
+    "msgid": "Loading ...",
+    "ru": "Загрузка..."
+  },
+  {
+    "msgid": "Loading aborted. Project cleared.",
+    "ru": "Загрузка прервана. Проект очищен."
+  },
+  {
+    "msgid": "Loading dialog...",
+    "ru": "Диалог загрузки..."
+  },
+  {
+    "msgid": "Loading layer: %d",
+    "ru": "Загрузка слоя: %d"
+  },
+  {
+    "msgid": "Loading plugin list...",
+    "ru": "Загрузка списка плагинов..."
+  },
+  {
+    "msgid": "Loading plugin state...",
+    "ru": "Загрузка состояния плагина..."
+  },
+  {
+    "msgid": "Loading plugin:",
+    "ru": "Загрузка плагина:"
+  },
+  {
+    "msgid": "Loading project, hold ESC to abort",
+    "ru": "Загрузка проекта, удерживайте ESC для отмены"
+  },
+  {
+    "msgid": "Loading: %s",
+    "ru": "Загрузка: %s"
+  }
+]

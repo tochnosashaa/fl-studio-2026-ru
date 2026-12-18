@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Server version 1",
+    "ru": "Версия сервера 1"
+  },
+  {
+    "msgid": "Server version 2",
+    "ru": "Версия сервера 2"
+  },
+  {
+    "msgid": "Set",
+    "ru": "Установить"
+  },
+  {
+    "msgid": "Set %s",
+    "ru": "Установить %s"
+  },
+  {
+    "msgid": "Set %s to %dms",
+    "ru": "Установить %s на %d мс"
+  },
+  {
+    "msgid": "Set &time signature...",
+    "ru": "Установить &размер..."
+  },
+  {
+    "msgid": "Set FL Studio hint",
+    "ru": "Установить подсказку FL Studio"
+  },
+  {
+    "msgid": "Set LS Loop mixer track name and color",
+    "ru": "Установить имя и цвет дорожки микшера для LS Loop"
+  },
+  {
+    "msgid": "Set LS Steps mixer track name and color",
+    "ru": "Установить имя и цвет дорожки микшера для LS Steps"
+  },
+  {
+    "msgid": "Set all cut groups to...",
+    "ru": "Установить все группы отсечки на..."
+  },
+  {
+    "msgid": "Set all levels to value",
+    "ru": "Установить все уровни на значение"
+  },
+  {
+    "msgid": "Set all to fixed",
+    "ru": "Установить всё на фиксированное"
+  },
+  {
+    "msgid": "Set all to off",
+    "ru": "Установить всё на выкл."
+  },
+  {
+    "msgid": "Set as time division",
+    "ru": "Установить как временную деление"
+  },
+  {
+    "msgid": "Set as time signature",
+    "ru": "Установить как музыкальный размер"
+  },
+  {
+    "msgid": "Set background color...",
+    "ru": "Установить цвет фона..."
+  },
+  {
+    "msgid": "Set bass on/off",
+    "ru": "Вкл./выкл. бас"
+  },
+  {
+    "msgid": "Set bitmap time",
+    "ru": "Установить время битмапа"
+  },
+  {
+    "msgid": "Set browser auto hide state",
+    "ru": "Установить состояние автоскрытия браузера"
+  },
+  {
+    "msgid": "Set channel color",
+    "ru": "Установить цвет канала"
+  },
+  {
+    "msgid": "Set channel grid bit",
+    "ru": "Установить бит сетки канала"
+  },
+  {
+    "msgid": "Set channel loop",
+    "ru": "Установить петлю канала"
+  }
+]

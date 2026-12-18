@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "ArtNet universe number",
+    "ru": "Номер вселенной ArtNet"
+  },
+  {
+    "msgid": "Articulate...",
+    "ru": "Артикуляция..."
+  },
+  {
+    "msgid": "Articulator tools",
+    "ru": "Инструменты артикуляции"
+  },
+  {
+    "msgid": "As &audio clips",
+    "ru": "Как &аудиоклипы"
+  },
+  {
+    "msgid": "As &instrument tracks",
+    "ru": "Как &инструментальные дорожки"
+  },
+  {
+    "msgid": "As a registered customer we can serve you better",
+    "ru": "Как зарегистрированный пользователь, мы сможем обслуживать вас лучше"
+  },
+  {
+    "msgid": "As audio &tracks",
+    "ru": "Как аудио&дорожки"
+  },
+  {
+    "msgid": "As played",
+    "ru": "Как исполнено"
+  },
+  {
+    "msgid": "As played down",
+    "ru": "Как исполнено вниз"
+  },
+  {
+    "msgid": "Ask Gopher a question...",
+    "ru": "Задать вопрос Gopher..."
+  },
+  {
+    "msgid": "Ask for data folder",
+    "ru": "Запросить папку с данными"
+  },
+  {
+    "msgid": "Aspect ratio",
+    "ru": "Соотношение сторон"
+  },
+  {
+    "msgid": "Aspect ratio (right-click for custom)",
+    "ru": "Соотношение сторон (ПКМ для настроек)"
+  },
+  {
+    "msgid": "Assign Note",
+    "ru": "Назначить ноту"
+  },
+  {
+    "msgid": "Assign all to",
+    "ru": "Назначить всё на"
+  },
+  {
+    "msgid": "Assign both decks to black && white notes",
+    "ru": "Назначить оба деки на черные && белые ноты"
+  },
+  {
+    "msgid": "Assign both decks to whole keyboard",
+    "ru": "Назначить оба деки на всю клавиатуру"
+  },
+  {
+    "msgid": "Assign current region to this key",
+    "ru": "Назначить текущую область на эту клавишу "
+  },
+  {
+    "msgid": "Assign deck A regions to articulator 1",
+    "ru": "Назначить области деки A артикулятору 1"
+  },
+  {
+    "msgid": "Assign deck B regions to articulator 2",
+    "ru": "Назначить области деки B артикулятору 2"
+  },
+  {
+    "msgid": "Assign note",
+    "ru": "Назначить ноту"
+  },
+  {
+    "msgid": "Assign one layer per key (starts at root note)",
+    "ru": "Назначить по одному слою на клавишу (начиная с основной ноты)"
+  }
+]

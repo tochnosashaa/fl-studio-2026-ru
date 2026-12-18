@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Get Rec pps",
+    "ru": "Get Rec pps"
+  },
+  {
+    "msgid": "Get Some Memory Nancy Boy!!",
+    "ru": "Добавь немного памяти, Нэнси Бой!!"
+  },
+  {
+    "msgid": "Get all future updates free, register your box",
+    "ru": "Регистрируйте свой продукт, чтобы получать все будущие обновления бесплатно"
+  },
+  {
+    "msgid": "Get block set status",
+    "ru": "Get block set status"
+  },
+  {
+    "msgid": "Get block status simple",
+    "ru": "Get block status simple"
+  },
+  {
+    "msgid": "Get browser auto hide state",
+    "ru": "Get browser auto hide state"
+  },
+  {
+    "msgid": "Get changed flag ",
+    "ru": "Get changed flag "
+  },
+  {
+    "msgid": "Get channel color",
+    "ru": "Get channel color"
+  },
+  {
+    "msgid": "Get channel grid bit",
+    "ru": "Get channel grid bit"
+  },
+  {
+    "msgid": "Get channel index",
+    "ru": "Get channel index"
+  },
+  {
+    "msgid": "Get channel loop style",
+    "ru": "Get channel loop style"
+  },
+  {
+    "msgid": "Get channel midi in port",
+    "ru": "Get channel midi in port"
+  },
+  {
+    "msgid": "Get channel mute state",
+    "ru": "Get channel mute state"
+  },
+  {
+    "msgid": "Get channel name",
+    "ru": "Get channel name"
+  },
+  {
+    "msgid": "Get channel number",
+    "ru": "Get channel number"
+  },
+  {
+    "msgid": "Get channel pan",
+    "ru": "Get channel pan"
+  },
+  {
+    "msgid": "Get channel rec event id",
+    "ru": "Get channel rec event id"
+  },
+  {
+    "msgid": "Get channel selected state",
+    "ru": "Get channel selected state"
+  },
+  {
+    "msgid": "Get channel solo state",
+    "ru": "Get channel solo state"
+  },
+  {
+    "msgid": "Get channel target FX track",
+    "ru": "Get channel target FX track"
+  },
+  {
+    "msgid": "Get channel volume",
+    "ru": "Get channel volume"
+  },
+  {
+    "msgid": "Get channels count",
+    "ru": "Get channels count"
+  }
+]

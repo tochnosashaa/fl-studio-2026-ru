@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Warning|This feature is only available in |Producer Edition| or above",
+    "ru": "Внимание|Эта функция доступна только в |Producer Edition| или выше"
+  },
+  {
+    "msgid": "Warning|This feature is only available in |Producer Edition|.",
+    "ru": "Внимание|Эта функция доступна только в |Producer Edition|."
+  },
+  {
+    "msgid": "Warning|This is a quick way to add a plugin to the database, however doing it from the plugin's own window instead allows you to:",
+    "ru": "Внимание|Это быстрый способ добавить плагин в базу данных, однако использование собственного окна плагина позволяет вам:"
+  },
+  {
+    "msgid": "Warning|This pack couldn't be opened! Do you want to download it again?",
+    "ru": "Внимание|Не удалось открыть этот пак! Хотите скачать его снова?"
+  },
+  {
+    "msgid": "Warning|This plugin can be dropped only into insert tracks.",
+    "ru": "Внимание|Этот плагин можно перетаскивать только на инсерт-дорожки."
+  },
+  {
+    "msgid": "Warning|This project contains invalid data and may cause the program to crash.",
+    "ru": "Внимание|Этот проект содержит некорректные данные и может привести к сбою программы."
+  },
+  {
+    "msgid": "Warning|This will clear all logged notes!",
+    "ru": "Внимание|Это удалит все записанные ноты!"
+  },
+  {
+    "msgid": "Warning|This will reset manual latency values on all mixer tracks",
+    "ru": "Внимание|Это сбросит вручную установленные значения задержки на всех дорожках микшера"
+  },
+  {
+    "msgid": "Warning|This will reset the selected mixer track(s) and remove all plugins",
+    "ru": "Внимание|Это сбросит выбранную(ые) дорожку(и) микшера и удалит все плагины"
+  },
+  {
+    "msgid": "Warning|WaveformCacheProcessor crashed: ",
+    "ru": "Внимание|WaveformCacheProcessor аварийно завершил работу: "
+  },
+  {
+    "msgid": "Warning|While some plugins require processing buffers to always be the same size, most should not need it. Please only activate this setting if it's necessary for the plugin to work correctly.\n\nUsing fixed size buffers will increase plugin latency.\n\nAre you sure you want to enable this feature?",
+    "ru": "Внимание|Хотя некоторым плагинам требуется постоянный размер буферов обработки, большинству это не нужно. Пожалуйста, активируйте эту настройку только в том случае, если это необходимо для корректной работы плагина.\n\nИспользование буферов фиксированного размера увеличит задержку плагина.\n\nВы уверены, что хотите включить эту функцию?"
+  },
+  {
+    "msgid": "Warning|You are about to save a file in the application's backup & autosave folder.",
+    "ru": "Внимание|Вы собираетесь сохранить файл в папку резервных копий & автосохранения приложения."
+  },
+  {
+    "msgid": "Warning|You have a pending order! Do you want to review status of this order?",
+    "ru": "Внимание|У вас есть ожидающий заказ! Вы хотите проверить статус этого заказа?"
+  },
+  {
+    "msgid": "Warning|You will lose any changes you have made to the plugin's settings. Do you want to continue?",
+    "ru": "Внимание|Вы потеряете все изменения, внесенные в настройки плагина. Продолжить?"
+  },
+  {
+    "msgid": "Warning|Your personal FL Studio settings will be reset. Is that what you want?",
+    "ru": "Внимание|Ваши личные настройки FL Studio будут сброшены. Вы этого хотите?"
+  },
+  {
+    "msgid": "Warning|Your project appears to have no channel that can output MIDI messages.",
+    "ru": "Внимание|В вашем проекте, по-видимому, нет канала, который может выводить MIDI-сообщения."
+  },
+  {
+    "msgid": "Warning||| is a forbidden  name.Please choose another  name.",
+    "ru": "Внимание||| — запрещенное имя. Пожалуйста, выберите другое имя."
+  },
+  {
+    "msgid": "Warp",
+    "ru": "Warp"
+  },
+  {
+    "msgid": "Warping...",
+    "ru": "Warping..."
+  },
+  {
+    "msgid": "Wasp DXi Editor",
+    "ru": "Wasp DXi Editor"
+  },
+  {
+    "msgid": "WavPack export",
+    "ru": "Экспорт WavPack"
+  },
+  {
+    "msgid": "Wave",
+    "ru": "Wave"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Singing mode",
+    "ru": "Режим пения"
+  },
+  {
+    "msgid": "Single",
+    "ru": "Одиночный"
+  },
+  {
+    "msgid": "Single channel (Mono)",
+    "ru": "Одиночный канал (Mono)"
+  },
+  {
+    "msgid": "Single curve 2",
+    "ru": "Одиночная кривая 2"
+  },
+  {
+    "msgid": "Single curve 3",
+    "ru": "Одиночная кривая 3"
+  },
+  {
+    "msgid": "Single cycle",
+    "ru": "Одиночный цикл"
+  },
+  {
+    "msgid": "Single pattern",
+    "ru": "Одиночный паттерн"
+  },
+  {
+    "msgid": "Six",
+    "ru": "Шесть"
+  },
+  {
+    "msgid": "Size aspect",
+    "ru": "Аспект размера"
+  },
+  {
+    "msgid": "Size to fit",
+    "ru": "Подгнать по размеру"
+  },
+  {
+    "msgid": "Skew_H",
+    "ru": "Skew_H"
+  },
+  {
+    "msgid": "Skew_V",
+    "ru": "Skew_V"
+  },
+  {
+    "msgid": "Skip",
+    "ru": "Пропустить"
+  },
+  {
+    "msgid": "Skip all",
+    "ru": "Пропустить все"
+  },
+  {
+    "msgid": "Skipped",
+    "ru": "Пропущено"
+  },
+  {
+    "msgid": "Skipped files:",
+    "ru": "Пропущенные файлы:"
+  },
+  {
+    "msgid": "Slave playback to host",
+    "ru": "Синхронизация воспроизведения с хостом (Slave)"
+  },
+  {
+    "msgid": "Slave tempo",
+    "ru": "Slave-темп"
+  },
+  {
+    "msgid": "Slave to host playback",
+    "ru": "Slave-воспроизведение на хост"
+  },
+  {
+    "msgid": "Slice #%d",
+    "ru": "Срез #%d"
+  },
+  {
+    "msgid": "Slice #%d name",
+    "ru": "Имя среза #%d"
+  },
+  {
+    "msgid": "Slice && insert space",
+    "ru": "&Срез && вставить пробел"
+  }
+]

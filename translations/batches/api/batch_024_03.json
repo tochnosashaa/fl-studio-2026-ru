@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Local EQ",
+    "ru": "Local EQ"
+  },
+  {
+    "msgid": "Locate",
+    "ru": "Найти"
+  },
+  {
+    "msgid": "Locate data",
+    "ru": "Найти данные"
+  },
+  {
+    "msgid": "Locate download",
+    "ru": "Найти загрузку"
+  },
+  {
+    "msgid": "Locate file",
+    "ru": "Найти файл"
+  },
+  {
+    "msgid": "Locate missing file...",
+    "ru": "Найти отсутствующий файл..."
+  },
+  {
+    "msgid": "Locate sample",
+    "ru": "Найти сэмпл"
+  },
+  {
+    "msgid": "Locate this pack",
+    "ru": "Найти этот пак"
+  },
+  {
+    "msgid": "Locating: %s",
+    "ru": "Поиск: %s"
+  },
+  {
+    "msgid": "Location",
+    "ru": "Расположение"
+  },
+  {
+    "msgid": "Lock",
+    "ru": "Заблокировать"
+  },
+  {
+    "msgid": "Lock active/mute state",
+    "ru": "Блокировать состояние active/mute"
+  },
+  {
+    "msgid": "Lock all zones",
+    "ru": "Заблокировать все зоны"
+  },
+  {
+    "msgid": "Lock audio data",
+    "ru": "Блокировать аудиоданные"
+  },
+  {
+    "msgid": "Lock controls when browsing presets. Only show locks when this option is selected",
+    "ru": "Блокировать элементы управления при просмотре пресетов. Показывать блоки только при выборе этой опции"
+  },
+  {
+    "msgid": "Lock current chord (prevent from regenerating)",
+    "ru": "Заблокировать текущий аккорд (предотвратить регенерацию)"
+  },
+  {
+    "msgid": "Lock display zone",
+    "ru": "Заблокировать зону отображения"
+  },
+  {
+    "msgid": "Lock harmonics",
+    "ru": "Заблокировать гармоники"
+  },
+  {
+    "msgid": "Lock part",
+    "ru": "Заблокировать часть"
+  },
+  {
+    "msgid": "Lock to content",
+    "ru": "Привязать к содержимому"
+  },
+  {
+    "msgid": "Lock to safe colours",
+    "ru": "Привязать к безопасным цветам"
+  },
+  {
+    "msgid": "LockBtn",
+    "ru": "LockBtn"
+  }
+]

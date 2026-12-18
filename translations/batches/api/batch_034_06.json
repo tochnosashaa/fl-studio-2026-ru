@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "SQUEEZE",
+    "ru": "SQUEEZE"
+  },
+  {
+    "msgid": "SQUSMTH",
+    "ru": "SQUSMTH"
+  },
+  {
+    "msgid": "START OFFSET",
+    "ru": "СМЕЩЕНИЕ СТАРТА"
+  },
+  {
+    "msgid": "START PHASE",
+    "ru": "ФАЗА СТАРТА"
+  },
+  {
+    "msgid": "STATIC",
+    "ru": "СТАТИЧНЫЙ"
+  },
+  {
+    "msgid": "STATUS",
+    "ru": "СТАТУС"
+  },
+  {
+    "msgid": "STEADY",
+    "ru": "СТАБИЛЬНЫЙ"
+  },
+  {
+    "msgid": "STEP TYPE",
+    "ru": "ТИП ШАГА"
+  },
+  {
+    "msgid": "STEREO",
+    "ru": "STEREO"
+  },
+  {
+    "msgid": "STEREO DELAY",
+    "ru": "STEREO DELAY"
+  },
+  {
+    "msgid": "STEREO ENHANCER",
+    "ru": "STEREO ENHANCER"
+  },
+  {
+    "msgid": "STEREO SEP",
+    "ru": "STEREO SEP"
+  },
+  {
+    "msgid": "STEREO SEP IN",
+    "ru": "STEREO SEP IN"
+  },
+  {
+    "msgid": "STEREO SEP OUT",
+    "ru": "STEREO SEP OUT"
+  },
+  {
+    "msgid": "STEREO SPREAD",
+    "ru": "STEREO SPREAD"
+  },
+  {
+    "msgid": "STRENGTH",
+    "ru": "СИЛА"
+  },
+  {
+    "msgid": "STRETCH",
+    "ru": "STRETCH"
+  },
+  {
+    "msgid": "STRING 1",
+    "ru": "СТРУНА 1"
+  },
+  {
+    "msgid": "STRING 2",
+    "ru": "СТРУНА 2"
+  },
+  {
+    "msgid": "SUB PHASE",
+    "ru": "ФАЗА SUB"
+  },
+  {
+    "msgid": "SUBSCRIBED",
+    "ru": "ПОДПИСАН"
+  },
+  {
+    "msgid": "SUPERSAW",
+    "ru": "SUPERSAW"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Load sample",
+    "ru": "|Загрузить сэмпл"
+  },
+  {
+    "msgid": "|Load sample regions and REX / ZGR beat markers",
+    "ru": "|Загрузить регионы сэмпла и beat-маркеры REX / ZGR"
+  },
+  {
+    "msgid": "|Load sprite sheet...",
+    "ru": "|Загрузить спрайтшит..."
+  },
+  {
+    "msgid": "|Load video file...",
+    "ru": "|Загрузить видеофайл..."
+  },
+  {
+    "msgid": "|Locate file in Finder|Locate file in Windows Explorer",
+    "ru": "|Найти файл в Finder|Найти файл в Windows Explorer"
+  },
+  {
+    "msgid": "|Locate sample in browser",
+    "ru": "|Найти сэмпл в браузере"
+  },
+  {
+    "msgid": "|Locate target link parameter",
+    "ru": "|Найти параметр целевой связи"
+  },
+  {
+    "msgid": "|Lock layers",
+    "ru": "|Заблокировать слои"
+  },
+  {
+    "msgid": "|Lock settings when changing presets",
+    "ru": "|Блокировать настройки при смене пресетов"
+  },
+  {
+    "msgid": "|Lock this category from being changed with Throw Dice",
+    "ru": "|Заблокировать эту категорию от изменений через Throw Dice"
+  },
+  {
+    "msgid": "|Lock to safe colors",
+    "ru": "|Зафиксировать безопасные цвета"
+  },
+  {
+    "msgid": "|Log in to SoundCloud",
+    "ru": "|Войти в SoundCloud"
+  },
+  {
+    "msgid": "|Log in to YouTube",
+    "ru": "|Войти в YouTube"
+  },
+  {
+    "msgid": "|Look and feel",
+    "ru": "|Внешний вид"
+  },
+  {
+    "msgid": "|Lookahead",
+    "ru": "|Lookahead"
+  },
+  {
+    "msgid": "|Loop at next bar",
+    "ru": "|Петля на следующем такте"
+  },
+  {
+    "msgid": "|Loop at next beat",
+    "ru": "|Петля на следующей доле"
+  },
+  {
+    "msgid": "|Loop at next step",
+    "ru": "|Петля на следующем шаге"
+  },
+  {
+    "msgid": "|Loop depth",
+    "ru": "|Глубина петли"
+  },
+  {
+    "msgid": "|Loop forward / backward",
+    "ru": "|Петля вперед / назад"
+  },
+  {
+    "msgid": "|Loop options",
+    "ru": "|Опции петли"
+  },
+  {
+    "msgid": "|Loop record",
+    "ru": "|Запись в петле"
+  }
+]

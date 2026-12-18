@@ -1,0 +1,18 @@
+[
+  {
+    "msgid": "Filter 1 & 2 mix",
+    "ru": "Микс Filter 1 & 2"
+  },
+  {
+    "msgid": "Filter 1 envelope amount",
+    "ru": "Влияние огибающей Filter 1"
+  },
+  {
+    "msgid": "Filter 1 frequency",
+    "ru": "Частота Filter 1"
+  },
+  {
+    "msgid": "Filter 1 mask",
+    "ru": "Маска Filter 1"
+  }
+]

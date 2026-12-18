@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Route to this track only",
+    "ru": "Маршрут только на эту дорожку"
+  },
+  {
+    "msgid": "Routing cables",
+    "ru": "Кабели маршрутизации"
+  },
+  {
+    "msgid": "Rubber",
+    "ru": "Rubber"
+  },
+  {
+    "msgid": "Ruler",
+    "ru": "Линейка"
+  },
+  {
+    "msgid": "Ruler Big Steps",
+    "ru": "Линейка: большие шаги"
+  },
+  {
+    "msgid": "Ruler Small Steps",
+    "ru": "Линейка: малые шаги"
+  },
+  {
+    "msgid": "RulerIn",
+    "ru": "RulerIn"
+  },
+  {
+    "msgid": "RulerInArtua",
+    "ru": "RulerInArtua"
+  },
+  {
+    "msgid": "RulerOut",
+    "ru": "RulerOut"
+  },
+  {
+    "msgid": "Run",
+    "ru": "Запустить"
+  },
+  {
+    "msgid": "Run last script again",
+    "ru": "Запустить последний скрипт снова"
+  },
+  {
+    "msgid": "Run script",
+    "ru": "Запустить скрипт"
+  },
+  {
+    "msgid": "S&how ghost notes",
+    "ru": "&Показывать ghost notes"
+  },
+  {
+    "msgid": "S&mooth up...",
+    "ru": "&Сгладить..."
+  },
+  {
+    "msgid": "S&nap",
+    "ru": "&Привязка"
+  },
+  {
+    "msgid": "S&tore in spare state",
+    "ru": "&Сохранить в запасное состояние"
+  },
+  {
+    "msgid": "S&witch all audio clips to",
+    "ru": "&Переключить все аудио клипы на"
+  },
+  {
+    "msgid": "SAME DECK",
+    "ru": "SAME DECK"
+  },
+  {
+    "msgid": "SAMPLE",
+    "ru": "СЭМПЛ"
+  },
+  {
+    "msgid": "SAMPLER",
+    "ru": "СЭМПЛЕР"
+  },
+  {
+    "msgid": "SAMPLERATE",
+    "ru": "SAMPLERATE"
+  },
+  {
+    "msgid": "SAMPLERATE:",
+    "ru": "SAMPLERATE:"
+  }
+]

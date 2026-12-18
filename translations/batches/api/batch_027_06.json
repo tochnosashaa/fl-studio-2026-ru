@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Notch",
+    "ru": "Notch"
+  },
+  {
+    "msgid": "Note %s",
+    "ru": "Нота %s"
+  },
+  {
+    "msgid": "Note %s: %s / velocity %d: ",
+    "ru": "Нота %s: %s / сила нажатия %d: "
+  },
+  {
+    "msgid": "Note &length in note properties",
+    "ru": "&Длина ноты в свойствах ноты"
+  },
+  {
+    "msgid": "Note Key",
+    "ru": "Тональность ноты"
+  },
+  {
+    "msgid": "Note Off",
+    "ru": "Note Off"
+  },
+  {
+    "msgid": "Note On ",
+    "ru": "Note On "
+  },
+  {
+    "msgid": "Note Range",
+    "ru": "Диапазон нот"
+  },
+  {
+    "msgid": "Note Velocity",
+    "ru": "Сила нажатия ноты"
+  },
+  {
+    "msgid": "Note color group %d",
+    "ru": "Группа цвета нот %d"
+  },
+  {
+    "msgid": "Note colors",
+    "ru": "Цвета нот"
+  },
+  {
+    "msgid": "Note cutoff frequency",
+    "ru": "Срез частоты ноты"
+  },
+  {
+    "msgid": "Note end time",
+    "ru": "Время окончания ноты"
+  },
+  {
+    "msgid": "Note filter cutoff frequency",
+    "ru": "Срез частоты фильтра ноты"
+  },
+  {
+    "msgid": "Note filter resonance (Q)",
+    "ru": "Резонанс фильтра ноты (Q)"
+  },
+  {
+    "msgid": "Note input",
+    "ru": "Вход ноты"
+  },
+  {
+    "msgid": "Note linking",
+    "ru": "Связывание нот"
+  },
+  {
+    "msgid": "Note markers",
+    "ru": "Маркеры нот"
+  },
+  {
+    "msgid": "Note modulation X",
+    "ru": "Модуляция ноты X"
+  },
+  {
+    "msgid": "Note modulation Y",
+    "ru": "Модуляция ноты Y"
+  },
+  {
+    "msgid": "Note names",
+    "ru": "Имена нот"
+  },
+  {
+    "msgid": "Note off",
+    "ru": "Note off"
+  }
+]

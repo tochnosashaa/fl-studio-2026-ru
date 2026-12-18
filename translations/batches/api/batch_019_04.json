@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Generating thumbnails...: %s",
+    "ru": "Генерация миниатюр...: %s"
+  },
+  {
+    "msgid": "Generator \"disabled\" (for rendering effects) was not found",
+    "ru": "Генератор \"disabled\" (для рендеринга эффектов) не найден"
+  },
+  {
+    "msgid": "Generator muting MIDI channel",
+    "ru": "Генератор заглушает MIDI канал"
+  },
+  {
+    "msgid": "Generators",
+    "ru": "Генераторы"
+  },
+  {
+    "msgid": "Generic",
+    "ru": "Generic"
+  },
+  {
+    "msgid": "Generic (bleeding)",
+    "ru": "Generic (bleeding)"
+  },
+  {
+    "msgid": "Generic jog (can be used to select stuff)",
+    "ru": "Generic jog (можно использовать для выбора объектов)"
+  },
+  {
+    "msgid": "Genre",
+    "ru": "Жанр"
+  },
+  {
+    "msgid": "Genre: ",
+    "ru": "Жанр: "
+  },
+  {
+    "msgid": "Genres",
+    "ru": "Жанры"
+  },
+  {
+    "msgid": "Gentle 4",
+    "ru": "Gentle 4"
+  },
+  {
+    "msgid": "Gentle 6",
+    "ru": "Gentle 6"
+  },
+  {
+    "msgid": "Gentle 8",
+    "ru": "Gentle 8"
+  },
+  {
+    "msgid": "Germanic",
+    "ru": "Germanic"
+  },
+  {
+    "msgid": "Get Count",
+    "ru": "Получить количество"
+  },
+  {
+    "msgid": "Get FL Cloud extras, the latest news and exclusive offers.",
+    "ru": "Получайте бонусы FL Cloud, последние новости и эксклюзивные предложения."
+  },
+  {
+    "msgid": "Get FL Studio hint",
+    "ru": "Получить подсказку FL Studio"
+  },
+  {
+    "msgid": "Get FL Studio title",
+    "ru": "Получить заголовок FL Studio"
+  },
+  {
+    "msgid": "Get FL Studio version as string",
+    "ru": "Получить версию FL Studio в виде строки"
+  },
+  {
+    "msgid": "Get Midi scripting version",
+    "ru": "Получить версию MIDI скриптинга"
+  },
+  {
+    "msgid": "Get Patches",
+    "ru": "Получить патчи"
+  },
+  {
+    "msgid": "Get Rec ppq",
+    "ru": "Get Rec ppq"
+  }
+]

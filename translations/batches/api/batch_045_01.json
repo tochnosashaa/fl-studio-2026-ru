@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Y rotation",
+    "ru": "Вращение по Y"
+  },
+  {
+    "msgid": "Y-Filter",
+    "ru": "Y-Filter"
+  },
+  {
+    "msgid": "Yamaha DX7 presets",
+    "ru": "Пресеты Yamaha DX7"
+  },
+  {
+    "msgid": "Yaw",
+    "ru": "Рыскание"
+  },
+  {
+    "msgid": "Yellow",
+    "ru": "Жёлтый"
+  },
+  {
+    "msgid": "Yellow/White/Red",
+    "ru": "Жёлтый/Белый/Красный"
+  },
+  {
+    "msgid": "You can also click |Continue| to start in %s mode or |Quit| to exit the program.",
+    "ru": "Вы также можете нажать |Продолжить|, чтобы начать в режиме %s, или |Выход|, чтобы выйти из программы."
+  },
+  {
+    "msgid": "You can also click |Continue| to start in trial mode or |Quit| to exit the program.",
+    "ru": "Вы также можете нажать |Продолжить|, чтобы начать в пробном режиме, или |Выход|, чтобы выйти из программы."
+  },
+  {
+    "msgid": "You can buy %s right now, start below...",
+    "ru": "Вы можете купить %s прямо сейчас, начните ниже..."
+  },
+  {
+    "msgid": "You can change this decision at any time on the General tab of the settings window.",
+    "ru": "Вы можете изменить это решение в любое время на вкладке General в окне настроек."
+  },
+  {
+    "msgid": "You can change this decision in General settings under 'Send usage data' at any time.",
+    "ru": "Вы можете изменить это решение в любое время в настройках General в разделе 'Send usage data'."
+  },
+  {
+    "msgid": "You can only master one reference at a time in Free mode.",
+    "ru": "В бесплатном режиме вы можете выполнять мастеринг только одного референса за раз."
+  },
+  {
+    "msgid": "You can remove Audio Clip Channels or upgrade if you want to modify the number of specific Audio Clip Channels used in it.",
+    "ru": "Вы можете удалить каналы Audio Clip или выполнить обновление, если хотите изменить количество используемых каналов Audio Clip."
+  },
+  {
+    "msgid": "You can save this project but you must buy %s to open the project again",
+    "ru": "Вы можете сохранить этот проект, но вы должны купить %s, чтобы открыть его снова"
+  },
+  {
+    "msgid": "You can save this project but you must connect your Fire controller to open the project again",
+    "ru": "Вы можете сохранить этот проект, но вы должны подключить ваш Fire controller, чтобы открыть его снова"
+  },
+  {
+    "msgid": "You can't upload a %s without a title",
+    "ru": "Вы не можете загрузить %s без названия"
+  },
+  {
+    "msgid": "You created or recorded %d sample file(s) that are no longer used if the project isn't saved.",
+    "ru": "Вы создали или записали %d файл(ов) сэмплов, которые больше не будут использоваться, если проект не будет сохранён."
+  },
+  {
+    "msgid": "You created, downloaded or recorded %d sample file(s) that are no longer used if the project isn't saved.",
+    "ru": "Вы создали, загрузили или записали %d файл(ов) сэмплов, которые больше не будут использоваться, если проект не будет сохранён."
+  },
+  {
+    "msgid": "You didn't select any references for mastering. If you continue, the rendered file will not be mastered.",
+    "ru": "Вы не выбрали референсы для мастеринга. Если вы продолжите, отрендеренный файл не будет обработан мастерингом."
+  },
+  {
+    "msgid": "You have changed the display language from |%s| to |%s|.",
+    "ru": "Вы изменили язык интерфейса с |%s| на |%s|."
+  },
+  {
+    "msgid": "You have not verified your e-mail address yet.",
+    "ru": "Вы ещё не подтвердили свой адрес электронной почты."
+  },
+  {
+    "msgid": "You have opened a plugin that contains other plugins. Please select a specific plugin from the list.",
+    "ru": "Вы открыли плагин, который содержит другие плагины. Пожалуйста, выберите конкретный плагин из списка."
+  }
+]

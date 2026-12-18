@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "-Ghost channels",
+    "ru": "-Призрачные каналы"
+  },
+  {
+    "msgid": "-Glass",
+    "ru": "-Glass"
+  },
+  {
+    "msgid": "-Go to panel",
+    "ru": "-Перейти к панели"
+  },
+  {
+    "msgid": "-Grid",
+    "ru": "-Сетка"
+  },
+  {
+    "msgid": "-Group",
+    "ru": "-Группа"
+  },
+  {
+    "msgid": "-Heatmap",
+    "ru": "-Тепловая карта"
+  },
+  {
+    "msgid": "-Helpers",
+    "ru": "-Помощники"
+  },
+  {
+    "msgid": "-High quality / slowest",
+    "ru": "-Высокое качество / медленнее всего"
+  },
+  {
+    "msgid": "-Histogram",
+    "ru": "-Гистограмма"
+  },
+  {
+    "msgid": "-I want to record audio...",
+    "ru": "-Я хочу записать аудио..."
+  },
+  {
+    "msgid": "-Image",
+    "ru": "-Изображение"
+  },
+  {
+    "msgid": "-Import",
+    "ru": "-Импорт"
+  },
+  {
+    "msgid": "-Incremental (relative)",
+    "ru": "-Инкрементальный (относительный)"
+  },
+  {
+    "msgid": "-Info",
+    "ru": "-Инфо"
+  },
+  {
+    "msgid": "-Input",
+    "ru": "-Вход"
+  },
+  {
+    "msgid": "-Instr",
+    "ru": "-Instr"
+  },
+  {
+    "msgid": "-Instrument track",
+    "ru": "-Инструментальная дорожка"
+  },
+  {
+    "msgid": "-Internet links",
+    "ru": "-Интернет-ссылки"
+  },
+  {
+    "msgid": "-Joysticks",
+    "ru": "-Джойстики"
+  },
+  {
+    "msgid": "-Keys",
+    "ru": "-Клавиши"
+  },
+  {
+    "msgid": "-Last loaded samples",
+    "ru": "-Последние загруженные сэмплы"
+  },
+  {
+    "msgid": "-Last tweaked parameters",
+    "ru": "-Последние измененные параметры"
+  }
+]

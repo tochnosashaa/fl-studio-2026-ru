@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "%s added at %s",
+    "ru": "%s добавлен в %s"
+  },
+  {
+    "msgid": "%s at %s",
+    "ru": "%s в %s"
+  },
+  {
+    "msgid": "%s can't write to this folder",
+    "ru": "%s не может записывать в эту папку"
+  },
+  {
+    "msgid": "%s delete %s",
+    "ru": "%s удалить %s"
+  },
+  {
+    "msgid": "%s deleted",
+    "ru": "%s удален"
+  },
+  {
+    "msgid": "%s edit",
+    "ru": "%s редактировать"
+  },
+  {
+    "msgid": "%s end",
+    "ru": "%s конец"
+  },
+  {
+    "msgid": "%s for %s",
+    "ru": "%s для %s"
+  },
+  {
+    "msgid": "%s has been downloaded",
+    "ru": "%s был скачан"
+  },
+  {
+    "msgid": "%s kit loaded",
+    "ru": "комплект %s загружен"
+  },
+  {
+    "msgid": "%s left",
+    "ru": "%s слева"
+  },
+  {
+    "msgid": "%s master",
+    "ru": "%s мастер"
+  },
+  {
+    "msgid": "%s ms / %d samples",
+    "ru": "%s мс / %d сэмплов"
+  },
+  {
+    "msgid": "%s needs to be unlocked. Please re-enter your account login details in the unlock window.",
+    "ru": "%s требуется разблокировка. Пожалуйста, повторно введите данные вашей учетной записи в окне разблокировки."
+  },
+  {
+    "msgid": "%s only runs in FL Studio 4.1.2 or newer",
+    "ru": "%s работает только в FL Studio 4.1.2 или новее"
+  },
+  {
+    "msgid": "%s right",
+    "ru": "%s справа"
+  },
+  {
+    "msgid": "%s saved.",
+    "ru": "%s сохранено."
+  },
+  {
+    "msgid": "%s set to %d",
+    "ru": "%s установлено на %d"
+  },
+  {
+    "msgid": "%s start",
+    "ru": "%s начало"
+  },
+  {
+    "msgid": "%s to %s",
+    "ru": "%s до %s"
+  },
+  {
+    "msgid": "%s used in this project %s limited |demo| %s.",
+    "ru": "%s используется в этом проекте: %s ограниченная |demo| %s."
+  },
+  {
+    "msgid": "%s will be |deleted| the next time this project is opened, unless you register (buy) %s.",
+    "ru": "%s будет |удален| при следующем открытии этого проекта, если вы не зарегистрируете (не купите) %s."
+  }
+]

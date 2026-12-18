@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Status: off",
+    "ru": "Статус: выкл."
+  },
+  {
+    "msgid": "Status: ready",
+    "ru": "Статус: готов"
+  },
+  {
+    "msgid": "Status: running [Beat ",
+    "ru": "Статус: запуск [Бит "
+  },
+  {
+    "msgid": "Stay",
+    "ru": "Оставаться"
+  },
+  {
+    "msgid": "Steady",
+    "ru": "Стабильно"
+  },
+  {
+    "msgid": "Steep 4",
+    "ru": "Steep 4"
+  },
+  {
+    "msgid": "Steep 6",
+    "ru": "Steep 6"
+  },
+  {
+    "msgid": "Steep 8",
+    "ru": "Steep 8"
+  },
+  {
+    "msgid": "Stem separation",
+    "ru": "Разделение дорожек"
+  },
+  {
+    "msgid": "Stem separation|There was a problem with stem separation. The error message is:",
+    "ru": "Разделение дорожек|Произошла ошибка при разделении дорожек. Сообщение об ошибке:"
+  },
+  {
+    "msgid": "Step ",
+    "ru": "Шаг "
+  },
+  {
+    "msgid": "Step 1.",
+    "ru": "Шаг 1."
+  },
+  {
+    "msgid": "Step Seq Advanced Fill",
+    "ru": "Расширенное заполнение Step Seq"
+  },
+  {
+    "msgid": "Step count",
+    "ru": "Количество шагов"
+  },
+  {
+    "msgid": "Step editing mode",
+    "ru": "Режим редактирования шагов"
+  },
+  {
+    "msgid": "Step properties",
+    "ru": "Свойства шага"
+  },
+  {
+    "msgid": "Step sequence",
+    "ru": "Шаговая последовательность"
+  },
+  {
+    "msgid": "Step sequencer mode zoom",
+    "ru": "Масштаб режима Step sequencer"
+  },
+  {
+    "msgid": "Steppy",
+    "ru": "Steppy"
+  },
+  {
+    "msgid": "Steppy (cents to semitones)",
+    "ru": "Steppy (центы в полутона)"
+  },
+  {
+    "msgid": "Steps per beat",
+    "ru": "Шагов на бит"
+  },
+  {
+    "msgid": "Stereo channel pairs",
+    "ru": "Пары стереоканалов"
+  }
+]

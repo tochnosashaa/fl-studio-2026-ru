@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Create pad harmonics",
+    "ru": "Создать гармоники пэда"
+  },
+  {
+    "msgid": "Create program from samples...",
+    "ru": "Создать программу из сэмплов..."
+  },
+  {
+    "msgid": "Create refresh thread",
+    "ru": "Создать поток обновления"
+  },
+  {
+    "msgid": "Create se&quence...",
+    "ru": "Создать &seqуенцию..."
+  },
+  {
+    "msgid": "Create sequence",
+    "ru": "Создать секвенцию"
+  },
+  {
+    "msgid": "Create sequence...",
+    "ru": "Создать секвенцию..."
+  },
+  {
+    "msgid": "Create submix...",
+    "ru": "Создать сабмикс..."
+  },
+  {
+    "msgid": "Created by: %s",
+    "ru": "Создано: %s"
+  },
+  {
+    "msgid": "Crisp male",
+    "ru": "Чёткий мужской"
+  },
+  {
+    "msgid": "Crisp, clear male",
+    "ru": "Чёткий, чистый мужской"
+  },
+  {
+    "msgid": "Crop top",
+    "ru": "Обрезать верх"
+  },
+  {
+    "msgid": "Cross&fade with",
+    "ru": "Кросс&фейд с"
+  },
+  {
+    "msgid": "Crossfade (bleeding)",
+    "ru": "Кроссфейд (просачивание)"
+  },
+  {
+    "msgid": "Crossfade 10%",
+    "ru": "Кроссфейд 10%"
+  },
+  {
+    "msgid": "Crossfade 25%",
+    "ru": "Кроссфейд 25%"
+  },
+  {
+    "msgid": "Crossfade 50%",
+    "ru": "Кроссфейд 50%"
+  },
+  {
+    "msgid": "Crossfade amount",
+    "ru": "Величина кроссфейда"
+  },
+  {
+    "msgid": "Crossfade selected",
+    "ru": "Выбранный кроссфейд"
+  },
+  {
+    "msgid": "Crude band pass",
+    "ru": "Грубый полосовой фильтр"
+  },
+  {
+    "msgid": "Crude band stop",
+    "ru": "Грубый режекторный фильтр"
+  },
+  {
+    "msgid": "Crude high pass",
+    "ru": "Грубый ФВЧ"
+  },
+  {
+    "msgid": "Crude low pass",
+    "ru": "Грубый ФНЧ"
+  }
+]

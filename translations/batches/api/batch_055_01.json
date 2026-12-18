@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Limit to 1 voice per key",
+    "ru": "|Ограничить до 1 голоса на клавишу"
+  },
+  {
+    "msgid": "|Linear / logarithmic acceleration",
+    "ru": "|Линейное / логарифмическое ускорение"
+  },
+  {
+    "msgid": "|Linear Phase",
+    "ru": "|Линейная фаза"
+  },
+  {
+    "msgid": "|Linear Phase Quality",
+    "ru": "|Качество линейной фазы"
+  },
+  {
+    "msgid": "|Linear phase",
+    "ru": "|Линейная фаза"
+  },
+  {
+    "msgid": "|Lines separating mixer tracks",
+    "ru": "|Линии, разделяющие дорожки микшера"
+  },
+  {
+    "msgid": "|Link Velocity to gain in DW",
+    "ru": "|Связать Velocity с уровнем громкости в DW"
+  },
+  {
+    "msgid": "|Link attack & release controls",
+    "ru": "|Связать управление attack & release"
+  },
+  {
+    "msgid": "|Link cutoff & resonance wheels",
+    "ru": "|Связать колеса cutoff & resonance"
+  },
+  {
+    "msgid": "|Link selected channels to current mixer track",
+    "ru": "|Связать выбранные каналы с текущей дорожкой микшера"
+  },
+  {
+    "msgid": "|Link selected channels to following mixer tracks",
+    "ru": "|Связать выбранные каналы со следующими дорожками микшера"
+  },
+  {
+    "msgid": "|Link to filter ADSR",
+    "ru": "|Связать с ADSR фильтра"
+  },
+  {
+    "msgid": "|Link volume slot",
+    "ru": "|Связать слот громкости"
+  },
+  {
+    "msgid": "|Linked mixer track",
+    "ru": "|Связанная дорожка микшера"
+  },
+  {
+    "msgid": "|Linked mode ",
+    "ru": "|Связанный режим "
+  },
+  {
+    "msgid": "|Listen to modulator / carrier / wet",
+    "ru": "|Слушать modulator / carrier / wet"
+  },
+  {
+    "msgid": "|Load ACID™ and Apple Loops beat markers",
+    "ru": "|Загрузить beat-маркеры ACID™ и Apple Loops"
+  },
+  {
+    "msgid": "|Load a bitmap...",
+    "ru": "|Загрузить bitmap..."
+  },
+  {
+    "msgid": "|Load a new preset",
+    "ru": "|Загрузить новый пресет"
+  },
+  {
+    "msgid": "|Load a preset or bank from file",
+    "ru": "|Загрузить пресет или банк из файла"
+  },
+  {
+    "msgid": "|Load groove pattern",
+    "ru": "|Загрузить groove-паттерн"
+  },
+  {
+    "msgid": "|Load plugin in separate process (bridged)",
+    "ru": "|Загрузить плагин в отдельном процессе (bridged)"
+  }
+]

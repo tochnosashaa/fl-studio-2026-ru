@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "FORMANT CORRECTION",
+    "ru": "КОРРЕКЦИЯ ФОРМАНТ"
+  },
+  {
+    "msgid": "FORMAT",
+    "ru": "ФОРМАТ"
+  },
+  {
+    "msgid": "FPS is not set to a valid value",
+    "ru": "FPS не установлен на корректное значение"
+  },
+  {
+    "msgid": "FREE ENVELOPE",
+    "ru": "СВОБОДНАЯ ОГИБАЮЩАЯ"
+  },
+  {
+    "msgid": "FREE FOR CUSTOMERS",
+    "ru": "БЕСПЛАТНО ДЛЯ КЛИЕНТОВ"
+  },
+  {
+    "msgid": "FREEZE",
+    "ru": "FREEZE"
+  },
+  {
+    "msgid": "FREQ OFFSET",
+    "ru": "FREQ OFFSET"
+  },
+  {
+    "msgid": "FREQ SLIDE",
+    "ru": "FREQ SLIDE"
+  },
+  {
+    "msgid": "FREQ. RANGE",
+    "ru": "ДИАПАЗОН ЧАСТОТ"
+  },
+  {
+    "msgid": "FREQ. SHIFTER",
+    "ru": "FREQ. SHIFTER"
+  },
+  {
+    "msgid": "FREQ. SHIFTER HQ",
+    "ru": "FREQ. SHIFTER HQ"
+  },
+  {
+    "msgid": "FREQUENCY",
+    "ru": "ЧАСТОТА"
+  },
+  {
+    "msgid": "FRUITY",
+    "ru": "FRUITY"
+  },
+  {
+    "msgid": "FRUITY DELAY",
+    "ru": "FRUITY DELAY"
+  },
+  {
+    "msgid": "FX / dry mix",
+    "ru": "FX / сухой микс"
+  },
+  {
+    "msgid": "FX CHORUS",
+    "ru": "FX CHORUS"
+  },
+  {
+    "msgid": "FX DRIVE A",
+    "ru": "FX DRIVE A"
+  },
+  {
+    "msgid": "FX DRIVE B",
+    "ru": "FX DRIVE B"
+  },
+  {
+    "msgid": "FX REVERB",
+    "ru": "FX REVERB"
+  },
+  {
+    "msgid": "Factor coarse",
+    "ru": "Грубый коэффициент"
+  },
+  {
+    "msgid": "Factory Presets",
+    "ru": "Заводские пресеты"
+  },
+  {
+    "msgid": "Fade",
+    "ru": "Затухание"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Stereo delay",
+    "ru": "Стерео задержка"
+  },
+  {
+    "msgid": "Stereo left",
+    "ru": "Стерео лево"
+  },
+  {
+    "msgid": "Stereo presence",
+    "ru": "Стерео присутствие"
+  },
+  {
+    "msgid": "Stereo right",
+    "ru": "Стерео право"
+  },
+  {
+    "msgid": "Stereo sep",
+    "ru": "Стерео разделение"
+  },
+  {
+    "msgid": "Stereo signals",
+    "ru": "Стерео сигналы"
+  },
+  {
+    "msgid": "Stereo-to-stereo",
+    "ru": "Стерео-в-стерео"
+  },
+  {
+    "msgid": "Stereoized",
+    "ru": "Стерео化"
+  },
+  {
+    "msgid": "Stereoscopic",
+    "ru": "Стереоскопический"
+  },
+  {
+    "msgid": "Stereoscopic (3D) modes. Use these options and then export to make 3D-videos.",
+    "ru": "Стереоскопические (3D) режимы. Используйте эти параметры, а затем выполните экспорт для создания 3D-видео."
+  },
+  {
+    "msgid": "Still",
+    "ru": "Неподвижный"
+  },
+  {
+    "msgid": "Stock note lengths",
+    "ru": "Стандартная длина нот"
+  },
+  {
+    "msgid": "Stop after the time specified in the \"Max length\" field",
+    "ru": "Остановить по истечении времени, указанного в поле \"Макс. длина\""
+  },
+  {
+    "msgid": "Stop on",
+    "ru": "Остановить на"
+  },
+  {
+    "msgid": "Stop playback",
+    "ru": "Остановить воспроизведение"
+  },
+  {
+    "msgid": "Stop recording",
+    "ru": "Остановить запись"
+  },
+  {
+    "msgid": "Stop when there's no more sound",
+    "ru": "Остановить, когда звук закончится"
+  },
+  {
+    "msgid": "Store data in the specified folder",
+    "ru": "Сохранять данные в указанную папку"
+  },
+  {
+    "msgid": "Store data relative to the project file",
+    "ru": "Сохранять данные относительно файла проекта"
+  },
+  {
+    "msgid": "Stream data corrupt. A node's anchor chunk is missing.",
+    "ru": "Поток данных поврежден. Отсутствует фрагмент якоря узла."
+  },
+  {
+    "msgid": "Stream data corrupt. Unexpected data after node's end position.",
+    "ru": "Поток данных поврежден. Неожиданные данные после конечной позиции узла."
+  },
+  {
+    "msgid": "Strength",
+    "ru": "Сила"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "'SPREAD 5th",
+    "ru": "'РАСШИРЕННАЯ квинта"
+  },
+  {
+    "msgid": "(%s, %s bit)",
+    "ru": "(%s, %s бит)"
+  },
+  {
+    "msgid": "(Audio track, linked to mixer track %d)",
+    "ru": "(Аудиодорожка, привязанная к дорожке микшера %d)"
+  },
+  {
+    "msgid": "(DrumKit)",
+    "ru": "(DrumKit)"
+  },
+  {
+    "msgid": "(Frac(Input*7.875+0.001)-0.001)*1.142857142857143",
+    "ru": "(Frac(Input*7.875+0.001)-0.001)*1.142857142857143"
+  },
+  {
+    "msgid": "(Instrument track)",
+    "ru": "(Инструментальная дорожка)"
+  },
+  {
+    "msgid": "(It may be available when using a different audio output device)",
+    "ru": "(Это может быть доступно при использовании другого устройства аудиовыхода)"
+  },
+  {
+    "msgid": "(Mp4 format is recommended)",
+    "ru": "(Рекомендуется формат Mp4)"
+  },
+  {
+    "msgid": "(Non-matching aspects results in videos with black borders)",
+    "ru": "(Несоответствие аспектов приведет к видео с черными рамками)"
+  },
+  {
+    "msgid": "(Selecting \"NO\" will save with new names)",
+    "ru": "(Выбор \"НЕТ\" сохранит с новыми именами)"
+  },
+  {
+    "msgid": "(Trial)",
+    "ru": "(Пробная версия)"
+  },
+  {
+    "msgid": "(always)",
+    "ru": "(всегда)"
+  },
+  {
+    "msgid": "(bridged)",
+    "ru": "(через мост)"
+  },
+  {
+    "msgid": "(click to hide this message)",
+    "ru": "(нажмите, чтобы скрыть это сообщение)"
+  },
+  {
+    "msgid": "(consolidated)",
+    "ru": "(консолидировано)"
+  },
+  {
+    "msgid": "(default 1:1 mapping)",
+    "ru": "(стандартное сопоставление 1:1)"
+  },
+  {
+    "msgid": "(default)",
+    "ru": "(по умолчанию)"
+  },
+  {
+    "msgid": "(empty)",
+    "ru": "(пусто)"
+  },
+  {
+    "msgid": "(factory)",
+    "ru": "(заводской)"
+  },
+  {
+    "msgid": "(failed to download)",
+    "ru": "(не удалось загрузить)"
+  },
+  {
+    "msgid": "(if you get memory errors, try using FL 64-bit version to render instead)",
+    "ru": "(если возникают ошибки памяти, попробуйте использовать 64-битную версию FL для рендеринга)"
+  },
+  {
+    "msgid": "(inactive - not processed)",
+    "ru": "(неактивно — не обрабатывается)"
+  }
+]

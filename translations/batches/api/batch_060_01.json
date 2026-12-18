@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Toggle Envelope Visibility",
+    "ru": "|Переключить видимость Огибающей"
+  },
+  {
+    "msgid": "|Toggle Scratcher size",
+    "ru": "|Переключить размер Scratcher"
+  },
+  {
+    "msgid": "|Toggle between absolute (standard letter names) and relative (scale-relative Roman numeral names).",
+    "ru": "|Переключить между абсолютными (стандартные буквенные названия) и относительными (римские цифры относительно гаммы) названиями."
+  },
+  {
+    "msgid": "|Toggle display mode",
+    "ru": "|Переключить режим отображения"
+  },
+  {
+    "msgid": "|Toggle keyboard",
+    "ru": "|Переключить клавиатуру"
+  },
+  {
+    "msgid": "|Toggle modulation control view mode",
+    "ru": "|Переключить режим просмотра управления модуляцией"
+  },
+  {
+    "msgid": "|Toggle peaks display",
+    "ru": "|Переключить отображение пиков"
+  },
+  {
+    "msgid": "|Toggle spectrum display",
+    "ru": "|Переключить отображение спектра"
+  },
+  {
+    "msgid": "|Toggle view",
+    "ru": "|Переключить вид"
+  },
+  {
+    "msgid": "|Toggle view: single bank, two banks, pad settings",
+    "ru": "|Переключить вид: одна группа, две группы, настройки пэдов"
+  },
+  {
+    "msgid": "|Tone",
+    "ru": "|Тон"
+  },
+  {
+    "msgid": "|Toolbar presets",
+    "ru": "|Пресеты панели инструментов"
+  },
+  {
+    "msgid": "|Toolbars GUI scaling factor",
+    "ru": "|Коэффициент масштабирования интерфейса панелей инструментов"
+  },
+  {
+    "msgid": "|Tools",
+    "ru": "|Инструменты"
+  },
+  {
+    "msgid": "|Track filter frequency motion",
+    "ru": "|Движение частоты фильтра дорожки"
+  },
+  {
+    "msgid": "|Track latency compensation",
+    "ru": "|Компенсация задержки дорожки"
+  },
+  {
+    "msgid": "|Transient declicking time",
+    "ru": "|Время декликкинга транзиентов"
+  },
+  {
+    "msgid": "|Transient detection factor",
+    "ru": "|Коэффициент обнаружения транзиентов"
+  },
+  {
+    "msgid": "|Transient process",
+    "ru": "|Процесс транзиентов"
+  },
+  {
+    "msgid": "|Transients source",
+    "ru": "|Источник транзиентов"
+  },
+  {
+    "msgid": "|Transition",
+    "ru": "|Переход"
+  },
+  {
+    "msgid": "|Transport",
+    "ru": "|Транспорт"
+  }
+]

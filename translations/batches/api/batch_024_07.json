@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "MASTER FILTER",
+    "ru": "МАСТЕР-ФИЛЬТР"
+  },
+  {
+    "msgid": "MASTER FREQ",
+    "ru": "МАСТЕР-ЧАСТОТА"
+  },
+  {
+    "msgid": "MASTER PITCH MODULATION",
+    "ru": "МАСТЕР-МОДУЛЯЦИЯ ВЫСОТЫ ТОНА"
+  },
+  {
+    "msgid": "MASTER VOL",
+    "ru": "МАСТЕР-ГРОМКОСТЬ"
+  },
+  {
+    "msgid": "MATERIAL",
+    "ru": "МАТЕРИАЛ"
+  },
+  {
+    "msgid": "MATRIX   ",
+    "ru": "МАТРИЦА   "
+  },
+  {
+    "msgid": "MAX DEPTH",
+    "ru": "МАКС. ГЛУБИНА"
+  },
+  {
+    "msgid": "MAXIMUS",
+    "ru": "MAXIMUS"
+  },
+  {
+    "msgid": "MB Compressor",
+    "ru": "MB Компрессор"
+  },
+  {
+    "msgid": "MEMBRANE",
+    "ru": "МЕМБРАНА"
+  },
+  {
+    "msgid": "MIDDLE",
+    "ru": "СРЕДНИЕ"
+  },
+  {
+    "msgid": "MIDI CC centered around 63",
+    "ru": "MIDI CC с центром на 63"
+  },
+  {
+    "msgid": "MIDI CC centered around 64",
+    "ru": "MIDI CC с центром на 64"
+  },
+  {
+    "msgid": "MIDI MODULATION MATRIX",
+    "ru": "МАТРИЦА MIDI-МОДУЛЯЦИИ"
+  },
+  {
+    "msgid": "MIDI Note",
+    "ru": "MIDI нота"
+  },
+  {
+    "msgid": "MIDI Out",
+    "ru": "MIDI Out"
+  },
+  {
+    "msgid": "MIDI Out with Fruity LSD",
+    "ru": "MIDI Out с Fruity LSD"
+  },
+  {
+    "msgid": "MIDI Port %d",
+    "ru": "MIDI-порт %d"
+  },
+  {
+    "msgid": "MIDI channel",
+    "ru": "MIDI-канал"
+  },
+  {
+    "msgid": "MIDI channel through",
+    "ru": "MIDI-канал через"
+  },
+  {
+    "msgid": "MIDI clock",
+    "ru": "MIDI clock"
+  },
+  {
+    "msgid": "MIDI controller",
+    "ru": "MIDI-контроллер"
+  }
+]

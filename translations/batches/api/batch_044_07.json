@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "White",
+    "ru": "Белый"
+  },
+  {
+    "msgid": "White color",
+    "ru": "Белый цвет"
+  },
+  {
+    "msgid": "White notes only",
+    "ru": "Только белые ноты"
+  },
+  {
+    "msgid": "Whole &keyboard",
+    "ru": "Вся &клавиатура"
+  },
+  {
+    "msgid": "Whole tone",
+    "ru": "Целый тон"
+  },
+  {
+    "msgid": "Wide",
+    "ru": "Широкий"
+  },
+  {
+    "msgid": "Wide 2",
+    "ru": "Широкий 2"
+  },
+  {
+    "msgid": "Wide 3",
+    "ru": "Широкий 3"
+  },
+  {
+    "msgid": "Wide Hz",
+    "ru": "Широкий Hz"
+  },
+  {
+    "msgid": "Wide Hz scale (unipolar)",
+    "ru": "Широкая шкала Hz (униполярная)"
+  },
+  {
+    "msgid": "Wide alt",
+    "ru": "Широкий альт"
+  },
+  {
+    "msgid": "Wide bump",
+    "ru": "Широкий горб"
+  },
+  {
+    "msgid": "Widen",
+    "ru": "Расширить"
+  },
+  {
+    "msgid": "Widen stereo",
+    "ru": "Расширить стерео"
+  },
+  {
+    "msgid": "Widener",
+    "ru": "Расширитель"
+  },
+  {
+    "msgid": "Window",
+    "ru": "Окно"
+  },
+  {
+    "msgid": "Window mode",
+    "ru": "Оконный режим"
+  },
+  {
+    "msgid": "With \"TextTrueType\" the text can contain simple html-like tags:p - paragraph (with optional attribute align=\"left/center/right\", uppercase=\"yes\")i - italicsb - boldfont - font with one or more of attributes: color=\"#rrggbb\" (or #aarrggbb), face=\"<ttfname>\", size=\"<size>\" (1 very small 100 very big), position - position text with one or more attributes x=\"<percentage>\", y=\"<percentage>\" (1 to 100, coord in percentage relative top left corner)hr - horizontal line, height=\"<percentage\", width=\"<percentage>\"The font ttf name could be any font in Image-Line\\Shared\\Artwork\\Fonts, or system font.The text can contain special macros that will be converted to their values in Project settings:[title],[author],[comment],[url]The [textline] macro will display the current line from Text tab (use for lyrics):[textline]Example:<p><font color=\"#FF0000\">Song title:[title]</font></p><p><font face=\"Italianno-Regular\" color=\"#00FF00\">Test</font></p><p><font face=\"Oswald-Light\" color=\"#0080FF\">Test</font></p><p><font size=\"4\">Test</font></p><position x=\"2\" y=\"50\"><hr width=\"95\" height=\"1\"/></position>",
+    "ru": "С помощью \"TextTrueType\" текст может содержать простые HTML-подобные теги:p - абзац (с необязательным атрибутом align=\"left/center/right\", uppercase=\"yes\")i - курсивb - жирныйfont - шрифт с одним или несколькими атрибутами: color=\"#rrggbb\" (или #aarrggbb), face=\"<ttfname>\", size=\"<size>\" (от 1 — очень маленький, до 100 — очень большой), position - позиционирование текста с одним или несколькими атрибутами x=\"<percentage>\", y=\"<percentage>\" (от 1 до 100, координаты в процентах относительно верхнего левого угла)hr - горизонтальная линия, height=\"<percentage\", width=\"<percentage>\" Имя шрифта ttf может быть любым шрифтом в Image-Line\\Shared\\Artwork\\Fonts или системным шрифтом. Текст может содержать специальные макросы, которые будут преобразованы в их значения в настройках проекта: [title],[author],[comment],[url]. Макрос [textline] отображает текущую строку из вкладки Text (используется для текстов песен): [textline] Пример: <p><font color=\"#FF0000\">Song title:[title]</font></p><p><font face=\"Italianno-Regular\" color=\"#00FF00\">Test</font></p><p><font face=\"Oswald-Light\" color=\"#0080FF\">Test</font></p><p><font size=\"4\">Test</font></p><position x=\"2\" y=\"50\"><hr width=\"95\" height=\"1\"/></position>"
+  },
+  {
+    "msgid": "With audio",
+    "ru": "С аудио"
+  },
+  {
+    "msgid": "With colors",
+    "ru": "С цветами"
+  },
+  {
+    "msgid": "With project",
+    "ru": "С проектом"
+  },
+  {
+    "msgid": "Wizard",
+    "ru": "Мастер"
+  }
+]

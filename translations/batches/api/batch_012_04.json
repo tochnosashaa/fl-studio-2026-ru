@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Create DW presets",
+    "ru": "Создать пресеты DirectWave"
+  },
+  {
+    "msgid": "Create DirectWave instrument...",
+    "ru": "Создать инструмент DirectWave..."
+  },
+  {
+    "msgid": "Create a copy and edit that instead?",
+    "ru": "Создать копию и редактировать её?"
+  },
+  {
+    "msgid": "Create a free FL Cloud account to master this track.",
+    "ru": "Создайте бесплатную учётную запись FL Cloud, чтобы выполнить мастеринг этой дорожки."
+  },
+  {
+    "msgid": "Create a free FL Cloud user account",
+    "ru": "Создать бесплатную учётную запись FL Cloud"
+  },
+  {
+    "msgid": "Create a new folder where your project will be stored...",
+    "ru": "Создать новую папку для хранения вашего проекта..."
+  },
+  {
+    "msgid": "Create a new project folder",
+    "ru": "Создать новую папку проекта"
+  },
+  {
+    "msgid": "Create a new tab with the same content, name, icon and color",
+    "ru": "Создать новую вкладку с тем же содержимым, именем, иконкой и цветом"
+  },
+  {
+    "msgid": "Create account",
+    "ru": "Создать учётную запись"
+  },
+  {
+    "msgid": "Create an account",
+    "ru": "Создать учётную запись"
+  },
+  {
+    "msgid": "Create automation clips at the playback position",
+    "ru": "Создать клипы автоматизации в позиции воспроизведения"
+  },
+  {
+    "msgid": "Create bouncing loop time envelope",
+    "ru": "Создать огибающую времени для bouncing loop"
+  },
+  {
+    "msgid": "Create crossfade",
+    "ru": "Создать кроссфейд"
+  },
+  {
+    "msgid": "Create crossfades between selected clips",
+    "ru": "Создать кроссфейды между выбранными клипами"
+  },
+  {
+    "msgid": "Create free FL Cloud account",
+    "ru": "Создать бесплатную учётную запись FL Cloud"
+  },
+  {
+    "msgid": "Create group...",
+    "ru": "Создать группу..."
+  },
+  {
+    "msgid": "Create layer with selected channels",
+    "ru": "Создать слой с выбранными каналами"
+  },
+  {
+    "msgid": "Create new clips with manual fades",
+    "ru": "Создать новые клипы с ручными фейдами"
+  },
+  {
+    "msgid": "Create new project folder",
+    "ru": "Создать новую папку проекта"
+  },
+  {
+    "msgid": "Create one channel per track",
+    "ru": "Создать по одному каналу на дорожку"
+  },
+  {
+    "msgid": "Create overlay map",
+    "ru": "Создать карту наложения"
+  },
+  {
+    "msgid": "Create pad &harmonics...",
+    "ru": "Создать pad &гармоники..."
+  }
+]

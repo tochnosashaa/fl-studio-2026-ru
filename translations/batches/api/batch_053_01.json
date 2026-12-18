@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Distortion type",
+    "ru": "|Тип дисторшна"
+  },
+  {
+    "msgid": "|Dithered 16Bit output",
+    "ru": "|16-битный выход с дизерингом"
+  },
+  {
+    "msgid": "|Don't delete before importing",
+    "ru": "|Не удалять перед импортом"
+  },
+  {
+    "msgid": "|Don't embed audio data when possible",
+    "ru": "|Не встраивать аудиоданные, если это возможно"
+  },
+  {
+    "msgid": "|Don't limit range",
+    "ru": "|Не ограничивать диапазон"
+  },
+  {
+    "msgid": "|Don't minimize window along with application",
+    "ru": "|Не сворачивать окно вместе с приложением"
+  },
+  {
+    "msgid": "|Don't show this in the future",
+    "ru": "|Больше не показывать"
+  },
+  {
+    "msgid": "|Don't show this window when starting a new project",
+    "ru": "|Не показывать это окно при создании нового проекта"
+  },
+  {
+    "msgid": "|Don't treat note on messages with zero velocity as note off",
+    "ru": "|Не интерпретировать Note On с нулевой силой нажатия как Note Off"
+  },
+  {
+    "msgid": "|Don't truncate below -85dB",
+    "ru": "|Не обрезать ниже -85dB"
+  },
+  {
+    "msgid": "|Don't wrap pattern for each note",
+    "ru": "|Не перезапускать паттерн для каждой ноты"
+  },
+  {
+    "msgid": "|Down one octave",
+    "ru": "|На октаву ниже"
+  },
+  {
+    "msgid": "|Download all available packs ",
+    "ru": "|Скачать все доступные паки "
+  },
+  {
+    "msgid": "|Download new and updated MIDI scripts",
+    "ru": "|Скачать новые и обновленные MIDI-скрипты"
+  },
+  {
+    "msgid": "|Download new and updated languages",
+    "ru": "|Скачать новые и обновленные языки"
+  },
+  {
+    "msgid": "|Download pack",
+    "ru": "|Скачать пак"
+  },
+  {
+    "msgid": "|Download timecode cd wav",
+    "ru": "|Скачать timecode cd wav"
+  },
+  {
+    "msgid": "|Draft mode",
+    "ru": "|Черновой режим"
+  },
+  {
+    "msgid": "|Drag selection",
+    "ru": "|Перетащить выделение"
+  },
+  {
+    "msgid": "|Drag this to resize the window",
+    "ru": "|Перетащите, чтобы изменить размер окна"
+  },
+  {
+    "msgid": "|Draw",
+    "ru": "|Рисовать"
+  },
+  {
+    "msgid": "|Draw smooth event curves",
+    "ru": "|Рисовать плавные кривые событий"
+  }
+]

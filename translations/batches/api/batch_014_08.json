@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Drag to move (can't be removed)",
+    "ru": "Перетащите для перемещения (нельзя удалить)"
+  },
+  {
+    "msgid": "Drag to move...",
+    "ru": "Перетащите для перемещения..."
+  },
+  {
+    "msgid": "Drag to rearrange",
+    "ru": "Перетащите для изменения порядка"
+  },
+  {
+    "msgid": "Dragged sample",
+    "ru": "Перетаскиваемый сэмпл"
+  },
+  {
+    "msgid": "Dragging %s",
+    "ru": "Перетаскивание %s"
+  },
+  {
+    "msgid": "Dragging layer %s",
+    "ru": "Перетаскивание слоя %s"
+  },
+  {
+    "msgid": "Drive",
+    "ru": "Drive"
+  },
+  {
+    "msgid": "Drop audio on track headers",
+    "ru": "Перетащите аудио на заголовки дорожек"
+  },
+  {
+    "msgid": "Drop on PL track",
+    "ru": "Перетащить на дорожку PL"
+  },
+  {
+    "msgid": "Drop replace drum",
+    "ru": "Перетащить для замены барабана"
+  },
+  {
+    "msgid": "Drop_H",
+    "ru": "Drop_H"
+  },
+  {
+    "msgid": "Drop_In_H",
+    "ru": "Drop_In_H"
+  },
+  {
+    "msgid": "Drop_V",
+    "ru": "Drop_V"
+  },
+  {
+    "msgid": "Dropped sample(s)|Do you want to create audio clip(s) or audio track(s)?",
+    "ru": "Сброшенные сэмплы|Вы хотите создать аудиоклип(ы) или аудиодорожку(и)?"
+  },
+  {
+    "msgid": "Dropped sample(s)|Do you want to create audio clip(s), audio track(s) or instrument track(s)?",
+    "ru": "Сброшенные сэмплы|Вы хотите создать аудиоклип(ы), аудиодорожку(и) или дорожку инструмента?"
+  },
+  {
+    "msgid": "Dropping on track header locks to content",
+    "ru": "Перетаскивание на заголовок дорожки привязывает к содержимому"
+  },
+  {
+    "msgid": "Drum",
+    "ru": "Drum"
+  },
+  {
+    "msgid": "Drum and bass",
+    "ru": "Drum and bass"
+  },
+  {
+    "msgid": "Drum and bass (half-beat)",
+    "ru": "Drum and bass (half-beat)"
+  },
+  {
+    "msgid": "Drum and bass (var)",
+    "ru": "Drum and bass (var)"
+  },
+  {
+    "msgid": "Drum machine",
+    "ru": "Drum machine"
+  },
+  {
+    "msgid": "Drum pads",
+    "ru": "Drum pads"
+  }
+]

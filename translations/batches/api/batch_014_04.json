@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Don't compensate latency when sending this track's output to other tracks",
+    "ru": "Не компенсировать задержку при отправке выхода этой дорожки на другие дорожки"
+  },
+  {
+    "msgid": "Don't copy",
+    "ru": "Не копировать"
+  },
+  {
+    "msgid": "Don't distract me",
+    "ru": "Не отвлекать меня"
+  },
+  {
+    "msgid": "Don't limit windows to screen",
+    "ru": "Не ограничивать окна экраном"
+  },
+  {
+    "msgid": "Don't loop",
+    "ru": "Не зацикливать"
+  },
+  {
+    "msgid": "Don't move or copy",
+    "ru": "Не перемещать и не копировать"
+  },
+  {
+    "msgid": "Don't open the project",
+    "ru": "Не открывать проект"
+  },
+  {
+    "msgid": "Don't play",
+    "ru": "Не воспроизводить"
+  },
+  {
+    "msgid": "Don't remove selected",
+    "ru": "Не удалять выбранное"
+  },
+  {
+    "msgid": "Don't render the tail (rendering loops)",
+    "ru": "Не рендерить хвост (при рендеринге петель)"
+  },
+  {
+    "msgid": "Don't replace the channel's sample when all samples are replaced",
+    "ru": "Не заменять сэмпл канала при замене всех сэмплов"
+  },
+  {
+    "msgid": "Don't report",
+    "ru": "Не сообщать"
+  },
+  {
+    "msgid": "Don't restart now",
+    "ru": "Не перезапускать сейчас"
+  },
+  {
+    "msgid": "Don't save the project",
+    "ru": "Не сохранять проект"
+  },
+  {
+    "msgid": "Don't save to the folder",
+    "ru": "Не сохранять в папку"
+  },
+  {
+    "msgid": "Don't send data",
+    "ru": "Не отправлять данные"
+  },
+  {
+    "msgid": "Don't set the tempo",
+    "ru": "Не устанавливать темп"
+  },
+  {
+    "msgid": "Don't show",
+    "ru": "Не показывать"
+  },
+  {
+    "msgid": "Don't show MIDI import window",
+    "ru": "Больше не показывать окно импорта MIDI"
+  },
+  {
+    "msgid": "Don't show again",
+    "ru": "Больше не показывать"
+  },
+  {
+    "msgid": "Don't show this in the future",
+    "ru": "Больше не показывать это в будущем"
+  },
+  {
+    "msgid": "Don't show this warning anymore",
+    "ru": "Больше не показывать это предупреждение"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "msgid": "Copy current part to the Windows clipboard",
+    "ru": "Копировать текущую часть в буфер обмена Windows"
+  },
+  {
+    "msgid": "Copy error to clipboard",
+    "ru": "Копировать ошибку в буфер обмена"
+  },
+  {
+    "msgid": "Copy from pitch",
+    "ru": "Копировать из высоты тона"
+  },
+  {
+    "msgid": "Copy layer",
+    "ru": "Копировать слой"
+  }
+]

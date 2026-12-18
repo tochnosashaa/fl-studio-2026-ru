@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "CONSONANTS",
+    "ru": "СОГЛАСНЫЕ"
+  },
+  {
+    "msgid": "CREATE",
+    "ru": "СОЗДАТЬ"
+  },
+  {
+    "msgid": "CROSS CUTOFF",
+    "ru": "CROSS CUTOFF"
+  },
+  {
+    "msgid": "CROSS TYPE",
+    "ru": "CROSS TYPE"
+  },
+  {
+    "msgid": "CROSSFADE",
+    "ru": "CROSSFADE"
+  },
+  {
+    "msgid": "CROSSOVER",
+    "ru": "CROSSOVER"
+  },
+  {
+    "msgid": "CUT + CUT ENV",
+    "ru": "CUT + CUT ENV"
+  },
+  {
+    "msgid": "CUTOFF",
+    "ru": "CUTOFF"
+  },
+  {
+    "msgid": "CUTOFF FREQ",
+    "ru": "CUTOFF FREQ"
+  },
+  {
+    "msgid": "Calculate colors after a multiband frequency analysis",
+    "ru": "Вычислить цвета после многополосного частотного анализа"
+  },
+  {
+    "msgid": "Calculating ...",
+    "ru": "Вычисление ..."
+  },
+  {
+    "msgid": "Calculating resampling lookup tables...",
+    "ru": "Вычисление таблиц поиска ресэмплинга..."
+  },
+  {
+    "msgid": "Camera angle",
+    "ru": "Ракурс камеры"
+  },
+  {
+    "msgid": "Camera zoom",
+    "ru": "Зум камеры"
+  },
+  {
+    "msgid": "Can't add links now|You must disengage the multilink to controller mode before adding new target links to an automation clip.",
+    "ru": "Нельзя добавить связи сейчас|Вы должны отключить режим multilink to controller перед добавлением новых целевых связей в клип автоматизации."
+  },
+  {
+    "msgid": "Can't add links now|You must stop playback before adding new target links to an automation clip.",
+    "ru": "Нельзя добавить связи сейчас|Вы должны остановить воспроизведение перед добавлением новых целевых связей в клип автоматизации."
+  },
+  {
+    "msgid": "Can't animate parameter now",
+    "ru": "Нельзя анимировать параметр сейчас"
+  },
+  {
+    "msgid": "Can't consolidate|One of the selected pattern clips contain tempo events and cannot be consolidated.",
+    "ru": "Нельзя консолидировать|Один из выбранных паттерн-клипов содержит события темпа и не может быть консолидирован."
+  },
+  {
+    "msgid": "Can't create instrument track|No available mixer track was found.",
+    "ru": "Не удалось создать дорожку инструмента|Не найдено доступных дорожек микшера."
+  },
+  {
+    "msgid": "Can't create instrument/audio track|No available mixer track was found.",
+    "ru": "Не удалось создать дорожку инструмента/аудио|Не найдено доступных дорожек микшера."
+  },
+  {
+    "msgid": "Can't decimate",
+    "ru": "Не удалось выполнить децимацию"
+  },
+  {
+    "msgid": "Can't delete automation point|The automation LFO must have at least one point.",
+    "ru": "Нельзя удалить точку автоматизации|LFO автоматизации должен иметь как минимум одну точку."
+  }
+]

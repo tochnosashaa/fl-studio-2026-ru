@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Save as...",
+    "ru": "Сохранить как..."
+  },
+  {
+    "msgid": "Save as... / save new version",
+    "ru": "Сохранить как... / сохранить новую версию"
+  },
+  {
+    "msgid": "Save audio clipboard to browser",
+    "ru": "Сохранить аудио из буфера обмена в Браузер"
+  },
+  {
+    "msgid": "Save audio file",
+    "ru": "Сохранить аудиофайл"
+  },
+  {
+    "msgid": "Save clipboard sample",
+    "ru": "Сохранить сэмпл из буфера обмена"
+  },
+  {
+    "msgid": "Save embedded surface preset...",
+    "ru": "Сохранить встроенный пресет Surface..."
+  },
+  {
+    "msgid": "Save entire kit as pad presets...",
+    "ru": "Сохранить весь комплект как пресеты пэдов..."
+  },
+  {
+    "msgid": "Save for FL Studio Mobile...",
+    "ru": "Сохранить для FL Studio Mobile..."
+  },
+  {
+    "msgid": "Save groove pattern...",
+    "ru": "Сохранить паттерн грува..."
+  },
+  {
+    "msgid": "Save image file",
+    "ru": "Сохранить файл изображения"
+  },
+  {
+    "msgid": "Save in history",
+    "ru": "Сохранить в истории"
+  },
+  {
+    "msgid": "Save in presets",
+    "ru": "Сохранить в пресеты"
+  },
+  {
+    "msgid": "Save kit as presets",
+    "ru": "Сохранить комплект как пресеты"
+  },
+  {
+    "msgid": "Save layer to file",
+    "ru": "Сохранить слой в файл"
+  },
+  {
+    "msgid": "Save loop markers",
+    "ru": "Сохранить маркеры цикла"
+  },
+  {
+    "msgid": "Save modified sample",
+    "ru": "Сохранить изменённый сэмпл"
+  },
+  {
+    "msgid": "Save new version",
+    "ru": "Сохранить новую версию"
+  },
+  {
+    "msgid": "Save note layout...",
+    "ru": "Сохранить раскладку нот..."
+  },
+  {
+    "msgid": "Save note markers",
+    "ru": "Сохранить маркеры нот"
+  },
+  {
+    "msgid": "Save original sample...",
+    "ru": "Сохранить оригинальный сэмпл..."
+  },
+  {
+    "msgid": "Save pattern",
+    "ru": "Сохранить паттерн"
+  },
+  {
+    "msgid": "Save playlist markers",
+    "ru": "Сохранить маркеры плейлиста"
+  }
+]

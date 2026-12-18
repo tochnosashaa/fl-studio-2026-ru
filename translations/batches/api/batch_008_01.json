@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Audio input",
+    "ru": "Аудиовход"
+  },
+  {
+    "msgid": "Audio input needed|Please select an audio input first.",
+    "ru": "Требуется аудиовход|Пожалуйста, сначала выберите аудиовход."
+  },
+  {
+    "msgid": "Audio input source",
+    "ru": "Источник аудиовхода"
+  },
+  {
+    "msgid": "Audio input source: ",
+    "ru": "Источник аудиовхода: "
+  },
+  {
+    "msgid": "Audio input: ",
+    "ru": "Аудиовход: "
+  },
+  {
+    "msgid": "Audio output",
+    "ru": "Аудиовыход"
+  },
+  {
+    "msgid": "Audio output: ",
+    "ru": "Аудиовыход: "
+  },
+  {
+    "msgid": "Audio playlist track: %s|Do you also want to remove all audio clips and linked automations, as well as sub tracks, and reset the linked mixer track?",
+    "ru": "Аудиодорожка Плейлиста: %s|Вы также хотите удалить все аудиоклипы и связанные клипы автоматизации, а также вспомогательные дорожки и сбросить связанную дорожку Микшера?"
+  },
+  {
+    "msgid": "Audio playlist tracks|Do you also want to remove all audio clips and linked automations, as well as sub tracks, and reset the linked mixer tracks?",
+    "ru": "Аудиодорожки Плейлиста|Вы также хотите удалить все аудиоклипы и связанные клипы автоматизации, а также вспомогательные дорожки и сбросить связанные дорожки Микшера?"
+  },
+  {
+    "msgid": "Audio playlist track|Do you also want to remove all audio clips and linked automations, as well as sub tracks, and reset the linked mixer track?",
+    "ru": "Аудиодорожка Плейлиста|Вы также хотите удалить все аудиоклипы и связанные клипы автоматизации, а также вспомогательные дорожки и сбросить связанную дорожку Микшера?"
+  },
+  {
+    "msgid": "Audio recording",
+    "ru": "Запись аудио"
+  },
+  {
+    "msgid": "Audio recording feature not available",
+    "ru": "Функция записи аудио недоступна"
+  },
+  {
+    "msgid": "Audio recording not available|Audio recording requires audio inputs, thus will only work through |ASIO| drivers.",
+    "ru": "Запись аудио недоступна|Для записи аудио требуются аудиовходы, поэтому она будет работать только через драйверы |ASIO|."
+  },
+  {
+    "msgid": "Audio source",
+    "ru": "Источник аудио"
+  },
+  {
+    "msgid": "Audio track options",
+    "ru": "Опции аудиодорожки"
+  },
+  {
+    "msgid": "Audio, into the Edison audio editor/recorder",
+    "ru": "Аудио в аудиоредактор/рекордер Edison"
+  },
+  {
+    "msgid": "Audio, into the playlist as an audio clip",
+    "ru": "Аудио в Плейлист в виде аудиоклипа"
+  },
+  {
+    "msgid": "Audition",
+    "ru": "Прослушивание"
+  },
+  {
+    "msgid": "Audition and select",
+    "ru": "Прослушивание и выбор"
+  },
+  {
+    "msgid": "Authentication failed",
+    "ru": "Ошибка аутентификации"
+  },
+  {
+    "msgid": "Author",
+    "ru": "Автор"
+  },
+  {
+    "msgid": "Author: ",
+    "ru": "Автор: "
+  }
+]

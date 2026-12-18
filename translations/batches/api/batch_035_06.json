@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Select &muted",
+    "ru": "Выбрать &заглушенные"
+  },
+  {
+    "msgid": "Select &next time",
+    "ru": "Выбрать &следующее время"
+  },
+  {
+    "msgid": "Select &odd",
+    "ru": "Выбрать &нечетные"
+  },
+  {
+    "msgid": "Select &previous time",
+    "ru": "Выбрать &предыдущее время"
+  },
+  {
+    "msgid": "Select &time around selection",
+    "ru": "Выбрать &время вокруг выделения"
+  },
+  {
+    "msgid": "Select &unused",
+    "ru": "Выбрать &неиспользуемые"
+  },
+  {
+    "msgid": "Select Directory",
+    "ru": "Выбрать директорию"
+  },
+  {
+    "msgid": "Select SoundFont editing tool...",
+    "ru": "Выбрать инструмент редактирования SoundFont..."
+  },
+  {
+    "msgid": "Select a directory",
+    "ru": "Выбрать директорию"
+  },
+  {
+    "msgid": "Select a directory to browse for samples...",
+    "ru": "Выбрать директорию для поиска сэмплов..."
+  },
+  {
+    "msgid": "Select a folder",
+    "ru": "Выбрать папку"
+  },
+  {
+    "msgid": "Select a folder to consolidate to",
+    "ru": "Выбрать папку для консолидации"
+  },
+  {
+    "msgid": "Select a image or video",
+    "ru": "Выбрать изображение или видео"
+  },
+  {
+    "msgid": "Select a layer to load",
+    "ru": "Выбрать слой для загрузки"
+  },
+  {
+    "msgid": "Select a plugin from FL's plugin list to load it.",
+    "ru": "Выберите плагин из списка плагинов FL для его загрузки."
+  },
+  {
+    "msgid": "Select a theme preset",
+    "ru": "Выбрать пресет темы"
+  },
+  {
+    "msgid": "Select a wav-file",
+    "ru": "Выбрать wav-файл"
+  },
+  {
+    "msgid": "Select after current selection",
+    "ru": "Выбрать после текущего выделения"
+  },
+  {
+    "msgid": "Select all (slices)",
+    "ru": "Выбрать всё (&слайсы)"
+  },
+  {
+    "msgid": "Select all (time and slices)",
+    "ru": "Выбрать всё (&время и слайсы)"
+  },
+  {
+    "msgid": "Select all (time)",
+    "ru": "Выбрать всё (&время)"
+  },
+  {
+    "msgid": "Select all channels",
+    "ru": "Выбрать все каналы"
+  }
+]

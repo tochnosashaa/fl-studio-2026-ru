@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "There was an unknown problem saving to the file \"%s\". Please try again.",
+    "ru": "Произошла неизвестная ошибка при сохранении файла \"%s\". Пожалуйста, попробуйте еще раз."
+  },
+  {
+    "msgid": "There were no updates for %s.",
+    "ru": "Обновлений для %s не найдено."
+  },
+  {
+    "msgid": "There's an issue with your FL Cloud Plugins subscription",
+    "ru": "Возникла проблема с вашей подпиской FL Cloud Plugins"
+  },
+  {
+    "msgid": "These files are used in the project. Rendering may fail because of this.",
+    "ru": "Эти файлы используются в проекте. Из-за этого рендеринг может завершиться ошибкой."
+  },
+  {
+    "msgid": "These plugins are:",
+    "ru": "Эти плагины:"
+  },
+  {
+    "msgid": "These settings requires restart to take effect",
+    "ru": "Для применения этих настроек требуется перезапуск"
+  },
+  {
+    "msgid": "These settings were saved with a newer version.",
+    "ru": "Эти настройки были сохранены в более новой версии."
+  },
+  {
+    "msgid": "They will be |locked| the next time this project is opened. You can unlock plugins by buying them and opening the project.",
+    "ru": "Они будут |заблокированы| при следующем открытии этого проекта. Вы можете разблокировать плагины, купив их и открыв проект."
+  },
+  {
+    "msgid": "Thick",
+    "ru": "Толстый"
+  },
+  {
+    "msgid": "Thick lines",
+    "ru": "Толстые линии"
+  },
+  {
+    "msgid": "Thickness",
+    "ru": "Толщина"
+  },
+  {
+    "msgid": "Thin line representation of frequencies",
+    "ru": "Отображение частот тонкими линиями"
+  },
+  {
+    "msgid": "This beta version will expire on |%s| and will not start after that date!",
+    "ru": "Срок действия этой бета-версии истекает |%s|, и после этой даты она не запустится!"
+  },
+  {
+    "msgid": "This can lead to instability issues in FL Studio and is not recommended.",
+    "ru": "Это может привести к нестабильной работе FL Studio и не рекомендуется."
+  },
+  {
+    "msgid": "This can not be undone.",
+    "ru": "Это действие нельзя отменить."
+  },
+  {
+    "msgid": "This could happen if the |User data folder| is not set correctly",
+    "ru": "Это может произойти, если |папка пользовательских данных| настроена неправильно"
+  },
+  {
+    "msgid": "This demo version stops after %d seconds.",
+    "ru": "Эта демо-версия остановится через %d секунд."
+  },
+  {
+    "msgid": "This edition includes %s.",
+    "ru": "Это издание включает %s."
+  },
+  {
+    "msgid": "This ensures you don't have to log in again. Please restart the program to apply the license.",
+    "ru": "Это гарантирует, что вам не придется входить снова. Пожалуйста, перезапустите программу, чтобы применить лицензию."
+  },
+  {
+    "msgid": "This feature is available in the |Producer Edition| package or the full |DirectWave| plugin.",
+    "ru": "Эта функция доступна в пакете |Producer Edition| или в полном плагине |DirectWave|."
+  },
+  {
+    "msgid": "This feature is available in |Fruity Edition| package or above.",
+    "ru": "Эта функция доступна в пакете |Fruity Edition| или выше."
+  },
+  {
+    "msgid": "This feature is available in |Producer Edition| package or above.",
+    "ru": "Эта функция доступна в пакете |Producer Edition| или выше."
+  }
+]

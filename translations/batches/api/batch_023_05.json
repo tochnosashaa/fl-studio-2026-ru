@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Layering",
+    "ru": "Наслоение"
+  },
+  {
+    "msgid": "Layers arrangement editor",
+    "ru": "Редактор расположения слоев"
+  },
+  {
+    "msgid": "Lead",
+    "ru": "Лид"
+  },
+  {
+    "msgid": "Leaky low pass",
+    "ru": "Протекающий low pass"
+  },
+  {
+    "msgid": "Leap Motion",
+    "ru": "Leap Motion"
+  },
+  {
+    "msgid": "Learn",
+    "ru": "Обучить"
+  },
+  {
+    "msgid": "Learn about the editions",
+    "ru": "Узнать об изданиях"
+  },
+  {
+    "msgid": "Learn from MIDI input",
+    "ru": "Обучать с MIDI ввода"
+  },
+  {
+    "msgid": "Learn how to fix this...",
+    "ru": "Узнать, как это исправить..."
+  },
+  {
+    "msgid": "Learn more about different editions",
+    "ru": "Узнать больше о различных изданиях"
+  },
+  {
+    "msgid": "Leave duration",
+    "ru": "Оставить длительность"
+  },
+  {
+    "msgid": "Leave duration unchanged",
+    "ru": "Оставить длительность без изменений"
+  },
+  {
+    "msgid": "Leave end time",
+    "ru": "Оставить время окончания"
+  },
+  {
+    "msgid": "Leave ending time unchanged",
+    "ru": "Оставить время окончания без изменений"
+  },
+  {
+    "msgid": "Leave note duration",
+    "ru": "Оставить длительность ноты"
+  },
+  {
+    "msgid": "Leave the rendered tail (rendering songs)",
+    "ru": "Оставить отрендеренный хвост (рендеринг песен)"
+  },
+  {
+    "msgid": "Leave unedited audio data on disk",
+    "ru": "Оставить неотредактированные аудиоданные на диске"
+  },
+  {
+    "msgid": "Left / Right",
+    "ru": "Лево / Право"
+  },
+  {
+    "msgid": "Left channel",
+    "ru": "Левый канал"
+  },
+  {
+    "msgid": "Left hand",
+    "ru": "Левая рука"
+  },
+  {
+    "msgid": "Left keyboard key",
+    "ru": "Левая клавиша клавиатуры"
+  },
+  {
+    "msgid": "Left offset, main out",
+    "ru": "Левый офсет, main out"
+  }
+]

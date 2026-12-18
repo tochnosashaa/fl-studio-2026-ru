@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Also include audio when preloading video",
+    "ru": "Также загружать аудио при предзагрузке видео"
+  },
+  {
+    "msgid": "Also reverse regions/loops points",
+    "ru": "Также реверсировать точки регионов/петель"
+  },
+  {
+    "msgid": "Also use multisample for internal buffers (uses more memory, less GPU compatible)",
+    "ru": "Также использовать мультисэмплы для внутренних буферов (требует больше памяти, хуже совместимо с GPU)"
+  },
+  {
+    "msgid": "Alt",
+    "ru": "Alt"
+  },
+  {
+    "msgid": "Alt flanger",
+    "ru": "Alt flanger"
+  },
+  {
+    "msgid": "Alt key modifier",
+    "ru": "Модификатор Alt"
+  },
+  {
+    "msgid": "Alt solo selected track(s)",
+    "ru": "Alt соло для выбранных дорожек"
+  },
+  {
+    "msgid": "Alt+F8",
+    "ru": "Alt+F8"
+  },
+  {
+    "msgid": "AltGauge",
+    "ru": "AltGauge"
+  },
+  {
+    "msgid": "AltGlossy",
+    "ru": "AltGlossy"
+  },
+  {
+    "msgid": "AltSkew_H",
+    "ru": "AltSkew_H"
+  },
+  {
+    "msgid": "AltSkew_V",
+    "ru": "AltSkew_V"
+  },
+  {
+    "msgid": "Alternate",
+    "ru": "Чередование"
+  },
+  {
+    "msgid": "Alternate direction",
+    "ru": "Чередование направления"
+  },
+  {
+    "msgid": "Alternate fill gaps",
+    "ru": "Чередование заполнения пустот"
+  },
+  {
+    "msgid": "Alternate flipping",
+    "ru": "Чередование отражения"
+  },
+  {
+    "msgid": "Alternate generic jog (can be used to relocate stuff)",
+    "ru": "Альтернативный джог (можно использовать для перемещения объектов)"
+  },
+  {
+    "msgid": "Alternate meter scale",
+    "ru": "Альтернативная шкала индикатора"
+  },
+  {
+    "msgid": "Alternate undo mode",
+    "ru": "Альтернативный режим отмены"
+  },
+  {
+    "msgid": "Alternative mixer highlighting",
+    "ru": "Альтернативная подсветка в Микшере"
+  },
+  {
+    "msgid": "Alternatively, there may not be enough memory available.",
+    "ru": "Возможно, также недостаточно доступной памяти."
+  },
+  {
+    "msgid": "Always",
+    "ru": "Всегда"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "&Override global link...",
+    "ru": "&Переопределить глобальную связь..."
+  },
+  {
+    "msgid": "&Override global links...",
+    "ru": "&Переопределить глобальные связи..."
+  },
+  {
+    "msgid": "&Oversample",
+    "ru": "&Oversample"
+  },
+  {
+    "msgid": "&Paste",
+    "ru": "&Вставить"
+  },
+  {
+    "msgid": "&Paste (insert)",
+    "ru": "&Вставить (инсерт)"
+  },
+  {
+    "msgid": "&Paste audio from clipboard",
+    "ru": "&Вставить аудио из буфера обмена"
+  },
+  {
+    "msgid": "&Paste from MIDI clipboard...",
+    "ru": "&Вставить из MIDI буфера обмена..."
+  },
+  {
+    "msgid": "&Paste insert",
+    "ru": "&Вставить инсерт"
+  },
+  {
+    "msgid": "&Paste mix",
+    "ru": "&Вставить микс"
+  },
+  {
+    "msgid": "&Paste mix (envelope)",
+    "ru": "&Вставить микс (огибающая)"
+  },
+  {
+    "msgid": "&Paste mix (spectral)...",
+    "ru": "&Вставить микс (спектральный)..."
+  },
+  {
+    "msgid": "&Paste replace",
+    "ru": "&Вставить с заменой"
+  },
+  {
+    "msgid": "&Paste replace (drum)...",
+    "ru": "&Вставить с заменой (барабан)..."
+  },
+  {
+    "msgid": "&Paste state",
+    "ru": "&Вставить состояние"
+  },
+  {
+    "msgid": "&Paste stretch...",
+    "ru": "&Вставить с растяжением..."
+  },
+  {
+    "msgid": "&Paste value",
+    "ru": "&Вставить значение"
+  },
+  {
+    "msgid": "&Pattern to playlist",
+    "ru": "&Паттерн в плейлист"
+  },
+  {
+    "msgid": "&Perc",
+    "ru": "&Perc"
+  },
+  {
+    "msgid": "&Performance",
+    "ru": "&Performance"
+  },
+  {
+    "msgid": "&Performance settings",
+    "ru": "&Настройки Performance"
+  },
+  {
+    "msgid": "&Picker panel",
+    "ru": "&Панель выбора"
+  },
+  {
+    "msgid": "&Ping...",
+    "ru": "&Ping..."
+  }
+]

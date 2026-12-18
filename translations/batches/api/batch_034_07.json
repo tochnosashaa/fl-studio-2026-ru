@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "SUSTAIN",
+    "ru": "SUSTAIN"
+  },
+  {
+    "msgid": "SVF LPx2",
+    "ru": "SVF LPx2"
+  },
+  {
+    "msgid": "SWEEP DOWN",
+    "ru": "SWEEP DOWN"
+  },
+  {
+    "msgid": "SWEEP FREQ.",
+    "ru": "SWEEP FREQ."
+  },
+  {
+    "msgid": "SYMMETRY",
+    "ru": "СИММЕТРИЯ"
+  },
+  {
+    "msgid": "SYNC FREQ",
+    "ru": "SYNC FREQ"
+  },
+  {
+    "msgid": "SYNCED",
+    "ru": "СИНХРОНИЗИРОВАНО"
+  },
+  {
+    "msgid": "Sa&mple",
+    "ru": "С&эмпл"
+  },
+  {
+    "msgid": "Sad",
+    "ru": "Грустный"
+  },
+  {
+    "msgid": "Safe overloads",
+    "ru": "Безопасные перегрузки"
+  },
+  {
+    "msgid": "Same",
+    "ru": "Такой же"
+  },
+  {
+    "msgid": "Same corners",
+    "ru": "Те же углы"
+  },
+  {
+    "msgid": "Sample Pos",
+    "ru": "Поз. сэмпла"
+  },
+  {
+    "msgid": "Sample Start",
+    "ru": "Старт сэмпла"
+  },
+  {
+    "msgid": "Sample history",
+    "ru": "История сэмпла"
+  },
+  {
+    "msgid": "Sample next voice",
+    "ru": "Сэмпл следующего голоса"
+  },
+  {
+    "msgid": "Sample rate (Hz)",
+    "ru": "Частота дискретизации (Hz)"
+  },
+  {
+    "msgid": "Sample rates above 48000Hz use more CPU.",
+    "ru": "Частоты дискретизации выше 48000 Hz потребляют больше CPU."
+  },
+  {
+    "msgid": "Sample start covers whole length",
+    "ru": "Старт сэмпла охватывает всю длину"
+  },
+  {
+    "msgid": "Sampler",
+    "ru": "Sampler"
+  },
+  {
+    "msgid": "Samplerate",
+    "ru": "Частота дискретизации"
+  },
+  {
+    "msgid": "Samplerate (Hz)",
+    "ru": "Частота дискретизации (Hz)"
+  }
+]

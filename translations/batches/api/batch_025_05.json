@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Map audio regions to keys",
+    "ru": "Назначить аудиорегионы на клавиши"
+  },
+  {
+    "msgid": "Map note color to MIDI channel",
+    "ru": "Назначить цвет ноты на MIDI канал"
+  },
+  {
+    "msgid": "Map notes for entire bank",
+    "ru": "Назначить ноты для всего банка"
+  },
+  {
+    "msgid": "Map time offset to last hit key",
+    "ru": "Назначить временное смещение на последнюю нажатую клавишу"
+  },
+  {
+    "msgid": "Mapping",
+    "ru": "Назначение"
+  },
+  {
+    "msgid": "Mapping formula",
+    "ru": "Формула назначения"
+  },
+  {
+    "msgid": "Mapping formula conflict|The selected clips don't all use the same mapping formula, so the merged clip's formula will be reset.",
+    "ru": "Конфликт формулы назначения|Выбранные клипы используют разные формулы назначения, поэтому формула объединённого клипа будет сброшена."
+  },
+  {
+    "msgid": "Mapping of remote controllers",
+    "ru": "Назначение удалённых контроллеров"
+  },
+  {
+    "msgid": "Mappings",
+    "ru": "Назначения"
+  },
+  {
+    "msgid": "March && stay",
+    "ru": "&&Идти &amp;&amp; оставаться"
+  },
+  {
+    "msgid": "March && stop",
+    "ru": "&&Идти &amp;&amp; стоп"
+  },
+  {
+    "msgid": "March && wrap",
+    "ru": "&&Идти &amp;&amp; зацикливать"
+  },
+  {
+    "msgid": "Marching",
+    "ru": "Движение"
+  },
+  {
+    "msgid": "Marker %d",
+    "ru": "Маркер %d"
+  },
+  {
+    "msgid": "Marker %s",
+    "ru": "Маркер %s"
+  },
+  {
+    "msgid": "Marker base name",
+    "ru": "Базовое имя маркера"
+  },
+  {
+    "msgid": "Marker loop",
+    "ru": "Маркер цикла"
+  },
+  {
+    "msgid": "Marker name",
+    "ru": "Имя маркера"
+  },
+  {
+    "msgid": "Marker pause",
+    "ru": "Маркер паузы"
+  },
+  {
+    "msgid": "Marker skip",
+    "ru": "Маркер пропуска"
+  },
+  {
+    "msgid": "Martian",
+    "ru": "Martian"
+  },
+  {
+    "msgid": "Master Vol",
+    "ru": "Master Vol"
+  }
+]

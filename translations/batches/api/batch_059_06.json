@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Stereo display separation",
+    "ru": "|Разделение стереопанорамы"
+  },
+  {
+    "msgid": "|Stereo processing",
+    "ru": "|Стереообработка"
+  },
+  {
+    "msgid": "|Stereo separation",
+    "ru": "|Стереоразделение"
+  },
+  {
+    "msgid": "|Stereo widener",
+    "ru": "|Стереорасширитель"
+  },
+  {
+    "msgid": "|Store in spare state",
+    "ru": "|Сохранить в запасное состояние"
+  },
+  {
+    "msgid": "|Stream sample from hard disk when possible",
+    "ru": "|Стримить сэмпл с жесткого диска, если возможно"
+  },
+  {
+    "msgid": "|Stretching (resampling) ratio",
+    "ru": "|Коэффициент растяжения (ресемплинг)"
+  },
+  {
+    "msgid": "|Stretching method",
+    "ru": "|Метод растяжения"
+  },
+  {
+    "msgid": "|Style",
+    "ru": "|Стиль"
+  },
+  {
+    "msgid": "|Sub-harmonic configuration",
+    "ru": "|Субгармоническая конфигурация"
+  },
+  {
+    "msgid": "|Surface presets",
+    "ru": "|Пресеты Surface"
+  },
+  {
+    "msgid": "|Sustain level",
+    "ru": "|Уровень Sustain"
+  },
+  {
+    "msgid": "|Swap gradient colors",
+    "ru": "|Поменять цвета градиента"
+  },
+  {
+    "msgid": "|Swap left & right channels",
+    "ru": "|Поменять левый & правый каналы"
+  },
+  {
+    "msgid": "|Swing",
+    "ru": "|Свинг"
+  },
+  {
+    "msgid": "|Switch frequency / ring modulation levels",
+    "ru": "|Переключить уровни частоты / ring modulation"
+  },
+  {
+    "msgid": "|Sync playback to project BPM",
+    "ru": "|Синхронизировать воспроизведение с BPM проекта"
+  },
+  {
+    "msgid": "|Synchronization mode",
+    "ru": "|Режим синхронизации"
+  },
+  {
+    "msgid": "|Synchronize changes with song",
+    "ru": "|Синхронизировать изменения с песней"
+  },
+  {
+    "msgid": "|System / miscellaneous",
+    "ru": "|Система / прочее"
+  },
+  {
+    "msgid": "|System buttons",
+    "ru": "|Системные кнопки"
+  },
+  {
+    "msgid": "|TS404 settings",
+    "ru": "|TS404 settings"
+  }
+]

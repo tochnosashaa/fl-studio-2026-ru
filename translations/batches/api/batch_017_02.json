@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "FAVOURITES",
+    "ru": "ИЗБРАННОЕ"
+  },
+  {
+    "msgid": "FB FILTER",
+    "ru": "FB FILTER"
+  },
+  {
+    "msgid": "FDBACK",
+    "ru": "FDBACK"
+  },
+  {
+    "msgid": "FEEDBACK",
+    "ru": "FEEDBACK"
+  },
+  {
+    "msgid": "FEEDBACK DISTORTION",
+    "ru": "FEEDBACK DISTORTION"
+  },
+  {
+    "msgid": "FEEDBCK",
+    "ru": "FEEDBCK"
+  },
+  {
+    "msgid": "FILESIZE:",
+    "ru": "РАЗМЕР ФАЙЛА:"
+  },
+  {
+    "msgid": "FILTER",
+    "ru": "FILTER"
+  },
+  {
+    "msgid": "FILTER 1",
+    "ru": "FILTER 1"
+  },
+  {
+    "msgid": "FILTER 2",
+    "ru": "FILTER 2"
+  },
+  {
+    "msgid": "FILTER 3",
+    "ru": "FILTER 3"
+  },
+  {
+    "msgid": "FILTER CUT",
+    "ru": "FILTER CUT"
+  },
+  {
+    "msgid": "FILTER ENVELOPE",
+    "ru": "Огибающая FILTER"
+  },
+  {
+    "msgid": "FILTER FM",
+    "ru": "FILTER FM"
+  },
+  {
+    "msgid": "FILTER [1..6]",
+    "ru": "FILTER [1..6]"
+  },
+  {
+    "msgid": "FILTERING SECTION",
+    "ru": "СЕКЦИЯ FILTER"
+  },
+  {
+    "msgid": "FL Cloud Download Placeholder",
+    "ru": "Заполнитель FL Cloud Download"
+  },
+  {
+    "msgid": "FL STUDIO",
+    "ru": "FL STUDIO"
+  },
+  {
+    "msgid": "FL Studio All Plugins Edition",
+    "ru": "FL Studio All Plugins Edition"
+  },
+  {
+    "msgid": "FL Studio DXi Editor",
+    "ru": "FL Studio DXi Editor"
+  },
+  {
+    "msgid": "FL Studio Fruity Edition",
+    "ru": "FL Studio Fruity Edition"
+  },
+  {
+    "msgid": "FL Studio News",
+    "ru": "FL Studio News"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": " / zone: %s to %s",
+    "ru": " / зона: с %s по %s"
+  },
+  {
+    "msgid": " Do you want to consolidate the valid tracks?",
+    "ru": "Вы хотите консолидировать подходящие дорожки?"
+  },
+  {
+    "msgid": " KEEP PITCH",
+    "ru": "СОХРАНЯТЬ ВЫСОТУ ТОНА"
+  },
+  {
+    "msgid": " ON",
+    "ru": "ВКЛ"
+  },
+  {
+    "msgid": " Please make sure it exists and try again.",
+    "ru": "Пожалуйста, убедитесь, что он существует, и попробуйте снова."
+  },
+  {
+    "msgid": " SPEED",
+    "ru": "СКОРОСТЬ"
+  },
+  {
+    "msgid": " Since 2000",
+    "ru": "С 2000"
+  },
+  {
+    "msgid": " VSTi installation",
+    "ru": "Установка VSTi"
+  },
+  {
+    "msgid": " in %s trial",
+    "ru": "в пробной версии %s"
+  },
+  {
+    "msgid": " is a forbidden project name.",
+    "ru": "является запрещенным именем проекта."
+  },
+  {
+    "msgid": " magnitude",
+    "ru": "амплитуда"
+  },
+  {
+    "msgid": " mixer tracks",
+    "ru": "дорожки микшера"
+  },
+  {
+    "msgid": " or |Controlled folder access| is turned on in Windows 10.",
+    "ru": "или включен |Контролируемый доступ к папкам| в Windows 10."
+  },
+  {
+    "msgid": " out:",
+    "ru": "выход:"
+  },
+  {
+    "msgid": " phase",
+    "ru": "фаза"
+  },
+  {
+    "msgid": " sec",
+    "ru": " сек"
+  },
+  {
+    "msgid": " should be remastered.",
+    "ru": "следует ремастеризировать."
+  },
+  {
+    "msgid": " strength",
+    "ru": "сила"
+  },
+  {
+    "msgid": " trial",
+    "ru": "пробная версия"
+  },
+  {
+    "msgid": " x 0.1",
+    "ru": " x 0.1"
+  },
+  {
+    "msgid": " |Show external input levels even when monitoring is off",
+    "ru": " |Показывать уровни внешнего входа, даже если мониторинг выключен"
+  },
+  {
+    "msgid": "\"%s\" (effect) wasn't found",
+    "ru": "\"%s\" (эффект) не найден"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "&Lock all playlist tracks to content",
+    "ru": "&Заблокировать все дорожки плейлиста по контенту"
+  },
+  {
+    "msgid": "&Lock spare state",
+    "ru": "&Заблокировать резервное состояние"
+  },
+  {
+    "msgid": "&Lock to this size",
+    "ru": "&Заблокировать этот размер"
+  },
+  {
+    "msgid": "&M4A file...",
+    "ru": "&M4A файл..."
+  },
+  {
+    "msgid": "&MIDI file...",
+    "ru": "&MIDI файл..."
+  },
+  {
+    "msgid": "&MPC pads",
+    "ru": "&MPC пэды"
+  },
+  {
+    "msgid": "&Macros",
+    "ru": "&Макросы"
+  },
+  {
+    "msgid": "&Main notes",
+    "ru": "&Основные ноты"
+  },
+  {
+    "msgid": "&Make editor thumbnail",
+    "ru": "&Создать миниатюру редактора"
+  },
+  {
+    "msgid": "&Make unique",
+    "ru": "&Сделать уникальным"
+  },
+  {
+    "msgid": "&Manual",
+    "ru": "&Руководство"
+  },
+  {
+    "msgid": "&Markers",
+    "ru": "&Маркеры"
+  },
+  {
+    "msgid": "&Master mid mode",
+    "ru": "&Master mid режим"
+  },
+  {
+    "msgid": "&Medium auto-slicing",
+    "ru": "&Среднее авто-нарезка"
+  },
+  {
+    "msgid": "&Merge clips",
+    "ru": "&Объединить клипы"
+  },
+  {
+    "msgid": "&Merge with...",
+    "ru": "&Объединить с..."
+  },
+  {
+    "msgid": "&Minimap",
+    "ru": "&Мини-карта"
+  },
+  {
+    "msgid": "&Minimize",
+    "ru": "&Свернуть"
+  },
+  {
+    "msgid": "&Mute removed steps",
+    "ru": "&Замутировать удаленные шаги"
+  },
+  {
+    "msgid": "&New (%s)",
+    "ru": "&Новый (%s)"
+  },
+  {
+    "msgid": "&New pattern",
+    "ru": "&Новый паттерн"
+  },
+  {
+    "msgid": "&No",
+    "ru": "&Нет"
+  }
+]

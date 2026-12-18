@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Voices",
+    "ru": "Голоса"
+  },
+  {
+    "msgid": "Vol",
+    "ru": "Громк."
+  },
+  {
+    "msgid": "Vol [A]",
+    "ru": "Громк. [A]"
+  },
+  {
+    "msgid": "Voltage range",
+    "ru": "Диапазон напряжения"
+  },
+  {
+    "msgid": "Volume Env",
+    "ru": "Огибающая громкости"
+  },
+  {
+    "msgid": "Vox",
+    "ru": "Vox"
+  },
+  {
+    "msgid": "VstSynthEditorForm",
+    "ru": "VstSynthEditorForm"
+  },
+  {
+    "msgid": "Vu",
+    "ru": "Vu"
+  },
+  {
+    "msgid": "WARP POINT",
+    "ru": "ТОЧКА WARP"
+  },
+  {
+    "msgid": "WAV bit depth",
+    "ru": "Битность WAV"
+  },
+  {
+    "msgid": "WAV rendering",
+    "ru": "Рендеринг WAV"
+  },
+  {
+    "msgid": "WAVE SPACING",
+    "ru": "МЕЖВОЛНОВОЕ РАССТОЯНИЕ"
+  },
+  {
+    "msgid": "WAVEFORM",
+    "ru": "ВОЛНА"
+  },
+  {
+    "msgid": "WAVESHAPE",
+    "ru": "ФОРМА ВОЛНЫ"
+  },
+  {
+    "msgid": "WAVESHAPER",
+    "ru": "WAVESHAPER"
+  },
+  {
+    "msgid": "WINDOWING",
+    "ru": "ВИНДОУИНГ"
+  },
+  {
+    "msgid": "WS MIX ENV",
+    "ru": "WS MIX ENV"
+  },
+  {
+    "msgid": "Wait for input to start playing",
+    "ru": "Ждать входной сигнал для начала воспроизведения"
+  },
+  {
+    "msgid": "Waiting for a key ...",
+    "ru": "Ожидание клавиши ..."
+  },
+  {
+    "msgid": "Waiting for download",
+    "ru": "Ожидание загрузки"
+  },
+  {
+    "msgid": "Waiting for image-line.com",
+    "ru": "Ожидание image-line.com"
+  },
+  {
+    "msgid": "Wallpaper",
+    "ru": "Обои"
+  }
+]

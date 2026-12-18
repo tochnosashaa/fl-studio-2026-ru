@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "clip source pattern selection",
+    "ru": "выбор паттерна источника клипа"
+  },
+  {
+    "msgid": "clip(s)",
+    "ru": "клип(ы)"
+  },
+  {
+    "msgid": "clips",
+    "ru": "клипы"
+  },
+  {
+    "msgid": "clone",
+    "ru": "клонировать"
+  },
+  {
+    "msgid": "clone %s",
+    "ru": "клонировать %s"
+  },
+  {
+    "msgid": "clone channel(s)",
+    "ru": "клонировать канал(ы)"
+  },
+  {
+    "msgid": "clone pattern(s)",
+    "ru": "клонировать паттерн(ы)"
+  },
+  {
+    "msgid": "clone playlist arrangement",
+    "ru": "клонировать аранжировку Плейлиста"
+  },
+  {
+    "msgid": "clone playlist track(s)",
+    "ru": "клонировать дорожку(и) Плейлиста"
+  },
+  {
+    "msgid": "cloned channel",
+    "ru": "клонированный канал"
+  },
+  {
+    "msgid": "color pattern(s)",
+    "ru": "раскрасить паттерн(ы)"
+  },
+  {
+    "msgid": "compact",
+    "ru": "компактный"
+  },
+  {
+    "msgid": "compression off",
+    "ru": "сжатие выкл."
+  },
+  {
+    "msgid": "consolidate playlist selection",
+    "ru": "консолидировать выделение в Плейлисте"
+  },
+  {
+    "msgid": "consolidate playlist track",
+    "ru": "консолидировать дорожку Плейлиста"
+  },
+  {
+    "msgid": "consolidate selected tracks",
+    "ru": "консолидировать выделенные дорожки"
+  },
+  {
+    "msgid": "convert automation target to events",
+    "ru": "преобразовать цель автоматизации в события"
+  },
+  {
+    "msgid": "convert mono signal to mono format",
+    "ru": "преобразовать моно-сигнал в моно-формат"
+  },
+  {
+    "msgid": "copy",
+    "ru": "копировать"
+  },
+  {
+    "msgid": "count",
+    "ru": "количество"
+  },
+  {
+    "msgid": "cpu: %.1f%%",
+    "ru": "CPU: %.1f%%"
+  },
+  {
+    "msgid": "create audio track",
+    "ru": "создать аудиодорожку"
+  }
+]

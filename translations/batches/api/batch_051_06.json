@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Assign the first available port number and lock the channel to all midi channels for this device",
+    "ru": "|Назначить первый доступный номер порта и привязать канал ко всем MIDI-каналам этого устройства"
+  },
+  {
+    "msgid": "|Associate project files with this program",
+    "ru": "|Ассоциировать файлы проекта с этой программой"
+  },
+  {
+    "msgid": "|Attack click removal",
+    "ru": "|Удаление щелчков атаки"
+  },
+  {
+    "msgid": "|Attack slope",
+    "ru": "|Наклон атаки"
+  },
+  {
+    "msgid": "|Attack time",
+    "ru": "|Время атаки"
+  },
+  {
+    "msgid": "|Attenuate ringing ripples",
+    "ru": "|Ослабить звонкие колебания"
+  },
+  {
+    "msgid": "|Audio devices / mixer",
+    "ru": "|Аудиоустройства / микшер"
+  },
+  {
+    "msgid": "|Audition and select",
+    "ru": "|Прослушать и выбрать"
+  },
+  {
+    "msgid": "|Auto map selection, from 0 to 1, using all keys",
+    "ru": "|Автоматическое сопоставление выбора от 0 до 1, используя все клавиши"
+  },
+  {
+    "msgid": "|Auto map selection, from 0 to 1, using white keys",
+    "ru": "|Автоматическое сопоставление выбора от 0 до 1, используя белые клавиши"
+  },
+  {
+    "msgid": "|Auto map selection, from/to existing end values, using all keys",
+    "ru": "|Автоматическое сопоставление выбора от/до существующих конечных значений, используя все клавиши"
+  },
+  {
+    "msgid": "|Auto map selection, from/to existing end values, using white keys",
+    "ru": "|Автоматическое сопоставление выбора от/до существующих конечных значений, используя белые клавиши"
+  },
+  {
+    "msgid": "|Auto mapping for selected keyzone",
+    "ru": "|Автоматическое сопоставление для выбранной зоны клавиш"
+  },
+  {
+    "msgid": "|Auto release (when no key is pressed)",
+    "ru": "|Автоматический релиз (когда клавиша не нажата)"
+  },
+  {
+    "msgid": "|Auto scrolling",
+    "ru": "|Автопрокрутка"
+  },
+  {
+    "msgid": "|Auto select channels associated with clips",
+    "ru": "|Автоматически выбирать каналы, связанные с клипами"
+  },
+  {
+    "msgid": "|Auto zoom on content in piano roll",
+    "ru": "|Автоматический зум содержимого в Piano Roll"
+  },
+  {
+    "msgid": "|Auto-gain mode",
+    "ru": "|Режим автоусиления"
+  },
+  {
+    "msgid": "|Auto-remove other conflicting assignments",
+    "ru": "|Автоматически удалять другие конфликтующие назначения"
+  },
+  {
+    "msgid": "|Auto-select patch",
+    "ru": "|Автоматически выбрать пресет"
+  },
+  {
+    "msgid": "|Auto-slicing high threshold",
+    "ru": "|Верхний порог авто-слайсинга"
+  },
+  {
+    "msgid": "|Auto-slicing low threshold",
+    "ru": "|Нижний порог авто-слайсинга"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "New zone",
+    "ru": "Новая зона"
+  },
+  {
+    "msgid": "News",
+    "ru": "Новости"
+  },
+  {
+    "msgid": "Next",
+    "ru": "Следующий"
+  },
+  {
+    "msgid": "Next >",
+    "ru": "Далее >"
+  },
+  {
+    "msgid": "Next memory program ",
+    "ru": "Следующая программа памяти "
+  },
+  {
+    "msgid": "Next to last tweaked",
+    "ru": "Предпоследний измененный"
+  },
+  {
+    "msgid": "Next window",
+    "ru": "Следующее окно"
+  },
+  {
+    "msgid": "Next zoom area",
+    "ru": "Следующая область масштабирования"
+  },
+  {
+    "msgid": "Nine",
+    "ru": "Девять"
+  },
+  {
+    "msgid": "No Grid",
+    "ru": "Без сетки"
+  },
+  {
+    "msgid": "No Group",
+    "ru": "Без группы"
+  },
+  {
+    "msgid": "No NDI sources found",
+    "ru": "Источники NDI не найдены"
+  },
+  {
+    "msgid": "No SPOUT sources found",
+    "ru": "Источники SPOUT не найдены"
+  },
+  {
+    "msgid": "No audio was sent into the ZGameEditor Visualizer plugin during export.",
+    "ru": "Во время экспорта в плагин ZGameEditor Visualizer не было отправлено аудио."
+  },
+  {
+    "msgid": "No channels",
+    "ru": "Нет каналов"
+  },
+  {
+    "msgid": "No chord (flat)",
+    "ru": "Нет аккорда (бемоль)"
+  },
+  {
+    "msgid": "No data will be sent",
+    "ru": "Данные не будут отправлены"
+  },
+  {
+    "msgid": "No decay (sustain)",
+    "ru": "Нет затухания (sustain)"
+  },
+  {
+    "msgid": "No demo projects were found",
+    "ru": "Демо-проекты не найдены"
+  },
+  {
+    "msgid": "No effect",
+    "ru": "Нет эффекта"
+  },
+  {
+    "msgid": "No ghost notes to show for the current pattern",
+    "ru": "Для текущего паттерна нет фантомных нот"
+  },
+  {
+    "msgid": "No hold",
+    "ru": "Без удержания"
+  }
+]

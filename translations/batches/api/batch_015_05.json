@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Edit stutter pattern...",
+    "ru": "Редактировать паттерн заикания..."
+  },
+  {
+    "msgid": "Edit tags",
+    "ru": "Редактировать теги"
+  },
+  {
+    "msgid": "Edit the order of layers using cut and paste lines.\nDelete a line to delete the layer.\n*new* to add a new layer.\n*clone* to clone previous layer.\nname=newname to rename layer, e.g. \"A=background\".",
+    "ru": "Редактируйте порядок слоев, используя вырезание и вставку строк.\nУдалите строку, чтобы удалить слой.\n*new* для добавления нового слоя.\n*clone* для клонирования предыдущего слоя.\nname=newname для переименования слоя, например \"A=background\"."
+  },
+  {
+    "msgid": "Edit volume envelope",
+    "ru": "Редактировать огибающую громкости"
+  },
+  {
+    "msgid": "Edit waveform",
+    "ru": "Редактировать форму волны"
+  },
+  {
+    "msgid": "Edit whole &mapping",
+    "ru": "Редактировать всё &сопоставление"
+  },
+  {
+    "msgid": "Edition limitation|%s Edition allows a maximum of |%d Audio Clip Channels|.",
+    "ru": "Ограничение издания|Издание %s позволяет максимум |%d каналов Audio Clip|."
+  },
+  {
+    "msgid": "Edition limitation|Audio recording is only available in the |Producer Edition| package or above.",
+    "ru": "Ограничение издания|Запись аудио доступна только в пакете |Producer Edition| или выше."
+  },
+  {
+    "msgid": "Edition limitation|This project contains more than |%d Audio Clip Channels|.",
+    "ru": "Ограничение издания|Этот проект содержит более |%d каналов Audio Clip|."
+  },
+  {
+    "msgid": "Editor",
+    "ru": "Редактор"
+  },
+  {
+    "msgid": "Editor options",
+    "ru": "Опции редактора"
+  },
+  {
+    "msgid": "Effect into channel",
+    "ru": "Эффект в канал"
+  },
+  {
+    "msgid": "Effect slot %d",
+    "ru": "Слот эффекта %d"
+  },
+  {
+    "msgid": "Effect/Synth",
+    "ru": "Эффект/Синт"
+  },
+  {
+    "msgid": "Eggs",
+    "ru": "Eggs"
+  },
+  {
+    "msgid": "Eight",
+    "ru": "Eight"
+  },
+  {
+    "msgid": "Elastique / slicing combo mode",
+    "ru": "Elastique / комбинированный режим нарезки"
+  },
+  {
+    "msgid": "Elastique Pro with formant shifting",
+    "ru": "Elastique Pro с формантным сдвигом"
+  },
+  {
+    "msgid": "Elastique efficient, tonal mode",
+    "ru": "Elastique efficient, тональный режим"
+  },
+  {
+    "msgid": "Elastique efficient, transient mode",
+    "ru": "Elastique efficient, транзиентный режим"
+  },
+  {
+    "msgid": "Elastique pro, default mode",
+    "ru": "Elastique pro, стандартный режим"
+  },
+  {
+    "msgid": "Elastique pro, transient mode",
+    "ru": "Elastique pro, транзиентный режим"
+  }
+]

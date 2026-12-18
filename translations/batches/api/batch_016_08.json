@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Everything",
+    "ru": "Всё"
+  },
+  {
+    "msgid": "Exception on open",
+    "ru": "Исключение при открытии"
+  },
+  {
+    "msgid": "Exclusive random",
+    "ru": "Эксклюзивный рандом"
+  },
+  {
+    "msgid": "Exit",
+    "ru": "Выход"
+  },
+  {
+    "msgid": "Expand all layers",
+    "ru": "Развернуть все слои"
+  },
+  {
+    "msgid": "Expand folders",
+    "ru": "Развернуть папки"
+  },
+  {
+    "msgid": "Explore %d more search results in FL Cloud...",
+    "ru": "Найти еще %d результатов поиска в FL Cloud..."
+  },
+  {
+    "msgid": "Explore script folder",
+    "ru": "Открыть папку скрипта"
+  },
+  {
+    "msgid": "Export &display as...",
+    "ru": "Экспортировать &дисплей как..."
+  },
+  {
+    "msgid": "Export &regions",
+    "ru": "Экспортировать &регионы"
+  },
+  {
+    "msgid": "Export > &Wave file...",
+    "ru": "Экспорт > &Wave-файл..."
+  },
+  {
+    "msgid": "Export all playlist track groups",
+    "ru": "Экспортировать все группы дорожек плейлиста"
+  },
+  {
+    "msgid": "Export all playlist tracks",
+    "ru": "Экспортировать все дорожки плейлиста"
+  },
+  {
+    "msgid": "Export kit as SFZ file...",
+    "ru": "Экспортировать кит как SFZ-файл..."
+  },
+  {
+    "msgid": "Export project bones",
+    "ru": "Экспортировать bones проекта"
+  },
+  {
+    "msgid": "Export regions",
+    "ru": "Экспортировать регионы"
+  },
+  {
+    "msgid": "Export resolution is of a different aspect (%s) than the project aspect (%s)?",
+    "ru": "Разрешение экспорта имеет другое соотношение сторон (%s), чем соотношение сторон проекта (%s)?"
+  },
+  {
+    "msgid": "Export score as MIDI file...",
+    "ru": "Экспортировать партитуру как MIDI-файл..."
+  },
+  {
+    "msgid": "Export single-cycle waveform...",
+    "ru": "Экспортировать одноцикловую волну..."
+  },
+  {
+    "msgid": "Export to text file...",
+    "ru": "Экспортировать в текстовый файл..."
+  },
+  {
+    "msgid": "Export type",
+    "ru": "Тип экспорта"
+  },
+  {
+    "msgid": "Export video|The export wizard requires an empty effect slot on the master or the selected mixer track.",
+    "ru": "Экспорт видео|Мастер экспорта требует пустой слот эффекта на Master или на выбранной дорожке микшера."
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "GL state leak from layer: %s",
+    "ru": "Утечка состояния GL из слоя: %s"
+  },
+  {
+    "msgid": "GLIDE MODE",
+    "ru": "РЕЖИМ GLIDE"
+  },
+  {
+    "msgid": "GLOBAL",
+    "ru": "ГЛОБАЛЬНЫЙ"
+  },
+  {
+    "msgid": "GLOBAL PITCH",
+    "ru": "ГЛОБАЛЬНЫЙ PITCH"
+  },
+  {
+    "msgid": "GLOBAL SPEED",
+    "ru": "ГЛОБАЛЬНАЯ СКОРОСТЬ"
+  },
+  {
+    "msgid": "GOPHER",
+    "ru": "GOPHER"
+  },
+  {
+    "msgid": "GR. SPACING",
+    "ru": "ГР. ИНТЕРВАЛ"
+  },
+  {
+    "msgid": "GRAINS",
+    "ru": "GRAINS"
+  },
+  {
+    "msgid": "GRANULAR",
+    "ru": "ГРАНУЛЯРНЫЙ"
+  },
+  {
+    "msgid": "GRAPHIC EQ",
+    "ru": "GRAPHIC EQ"
+  },
+  {
+    "msgid": "GROOVE",
+    "ru": "GROOVE"
+  },
+  {
+    "msgid": "GUI scaling|The GUI scaling factor has been clipped for safety on this desktop.",
+    "ru": "Масштабирование GUI|Коэффициент масштабирования GUI был ограничен в целях безопасности на этом рабочем столе."
+  },
+  {
+    "msgid": "Gain normalization",
+    "ru": "Нормализация Gain"
+  },
+  {
+    "msgid": "Gain: %sdB  %s",
+    "ru": "Gain: %sdB  %s"
+  },
+  {
+    "msgid": "Gap",
+    "ru": "Пробел"
+  },
+  {
+    "msgid": "Gate",
+    "ru": "Gate"
+  },
+  {
+    "msgid": "Gate Length: %.1f%%",
+    "ru": "Длина Gate: %.1f%%"
+  },
+  {
+    "msgid": "Gate noise",
+    "ru": "Шум Gate"
+  },
+  {
+    "msgid": "Gate time",
+    "ru": "Время Gate"
+  },
+  {
+    "msgid": "Gate[%d]: %s",
+    "ru": "Gate[%d]: %s"
+  },
+  {
+    "msgid": "Gauge",
+    "ru": "Индикатор"
+  },
+  {
+    "msgid": "GaugeDarkCenter",
+    "ru": "GaugeDarkCenter"
+  }
+]

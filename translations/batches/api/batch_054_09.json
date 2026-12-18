@@ -1,0 +1,18 @@
+[
+  {
+    "msgid": "|Limit range to 2 semitones",
+    "ru": "|Ограничить диапазон 2 полутонами"
+  },
+  {
+    "msgid": "|Limit range to 3 semitones",
+    "ru": "|Ограничить диапазон 3 полутонами"
+  },
+  {
+    "msgid": "|Limit range to 4 semitones",
+    "ru": "|Ограничить диапазон 4 полутонами"
+  },
+  {
+    "msgid": "|Limit separation to fewer CPU cores",
+    "ru": "|Ограничить разделение меньшим количеством ядер CPU"
+  }
+]

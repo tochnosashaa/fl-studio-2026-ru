@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "About",
+    "ru": "О программе"
+  },
+  {
+    "msgid": "About Harmor",
+    "ru": "О Harmor"
+  },
+  {
+    "msgid": "AboutForm",
+    "ru": "AboutForm"
+  },
+  {
+    "msgid": "Above",
+    "ru": "Выше"
+  },
+  {
+    "msgid": "Above Nyquist",
+    "ru": "Выше Nyquist"
+  },
+  {
+    "msgid": "Abs Sine",
+    "ru": "Abs Sine"
+  },
+  {
+    "msgid": "Absolute",
+    "ru": "Абсолютный"
+  },
+  {
+    "msgid": "Absolute %s",
+    "ru": "Абсолютный %s"
+  },
+  {
+    "msgid": "Absolute / relative mode",
+    "ru": "Абсолютный / относительный режим"
+  },
+  {
+    "msgid": "Absolute controller",
+    "ru": "Абсолютный контроллер"
+  },
+  {
+    "msgid": "Absolute mode",
+    "ru": "Абсолютный режим"
+  },
+  {
+    "msgid": "Absolute pattern",
+    "ru": "Абсолютный паттерн"
+  },
+  {
+    "msgid": "Absolute speed based spline",
+    "ru": "Сплайн на основе абсолютной скорости"
+  },
+  {
+    "msgid": "Accelerometer",
+    "ru": "Акселерометр"
+  },
+  {
+    "msgid": "Accent",
+    "ru": "Акцент"
+  },
+  {
+    "msgid": "Accent[%d]: %s",
+    "ru": "Акцент[%d]: %s"
+  },
+  {
+    "msgid": "Accentuate beat",
+    "ru": "Акцентировать бит"
+  },
+  {
+    "msgid": "Accentuate beat-aligned slices",
+    "ru": "Акцентировать слайсы, выровненные по биту"
+  },
+  {
+    "msgid": "Accept dropped files",
+    "ru": "Принимать перетаскиваемые файлы"
+  },
+  {
+    "msgid": "Acid",
+    "ru": "Acid"
+  },
+  {
+    "msgid": "Acquire noise profile",
+    "ru": "Получить профиль шума"
+  },
+  {
+    "msgid": "Acquire noise threshold",
+    "ru": "Получить порог шума"
+  }
+]

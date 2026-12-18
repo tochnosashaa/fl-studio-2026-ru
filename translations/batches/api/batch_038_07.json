@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Spr4",
+    "ru": "Spr4"
+  },
+  {
+    "msgid": "Spr5",
+    "ru": "Spr5"
+  },
+  {
+    "msgid": "Spring",
+    "ru": "Spring"
+  },
+  {
+    "msgid": "Square",
+    "ru": "Square"
+  },
+  {
+    "msgid": "Square Cut",
+    "ru": "Square Cut"
+  },
+  {
+    "msgid": "Square Full",
+    "ru": "Square Full"
+  },
+  {
+    "msgid": "Square Light",
+    "ru": "Square Light"
+  },
+  {
+    "msgid": "Square Medium",
+    "ru": "Square Medium"
+  },
+  {
+    "msgid": "Square Rounded",
+    "ru": "Square Rounded"
+  },
+  {
+    "msgid": "Squaretooth",
+    "ru": "Squaretooth"
+  },
+  {
+    "msgid": "Squaretooth 2",
+    "ru": "Squaretooth 2"
+  },
+  {
+    "msgid": "Squishy",
+    "ru": "Squishy"
+  },
+  {
+    "msgid": "Staccato",
+    "ru": "Staccato"
+  },
+  {
+    "msgid": "Stack",
+    "ru": "Stack"
+  },
+  {
+    "msgid": "Stairs",
+    "ru": "Stairs"
+  },
+  {
+    "msgid": "Standard",
+    "ru": "Standard"
+  },
+  {
+    "msgid": "Standard MIDI clock and Song Position Pointer",
+    "ru": "Стандартный MIDI clock и Song Position Pointer"
+  },
+  {
+    "msgid": "Start %0:s%1:s",
+    "ru": "Запустить %0:s%1:s"
+  },
+  {
+    "msgid": "Start a new %0:s project%1:s",
+    "ru": "Создать новый %0:s проект%1:s"
+  },
+  {
+    "msgid": "Start a new project",
+    "ru": "Создать новый проект"
+  },
+  {
+    "msgid": "Start creating",
+    "ru": "Начать творить"
+  },
+  {
+    "msgid": "Start free trial",
+    "ru": "Начать бесплатную пробную версию"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Monotone",
+    "ru": "Монотонный"
+  },
+  {
+    "msgid": "Moombah",
+    "ru": "Moombah"
+  },
+  {
+    "msgid": "More",
+    "ru": "Больше"
+  },
+  {
+    "msgid": "More bass",
+    "ru": "Больше баса"
+  },
+  {
+    "msgid": "More colors...",
+    "ru": "Больше цветов..."
+  },
+  {
+    "msgid": "More cowbell",
+    "ru": "Больше ковбелла"
+  },
+  {
+    "msgid": "More information",
+    "ru": "Подробнее"
+  },
+  {
+    "msgid": "More information...",
+    "ru": "Подробнее..."
+  },
+  {
+    "msgid": "More information…",
+    "ru": "Подробнее…"
+  },
+  {
+    "msgid": "More mid",
+    "ru": "Больше середины"
+  },
+  {
+    "msgid": "More options",
+    "ru": "Больше вариантов"
+  },
+  {
+    "msgid": "More unlock options...",
+    "ru": "Больше вариантов разблокировки..."
+  },
+  {
+    "msgid": "More...",
+    "ru": "Больше..."
+  },
+  {
+    "msgid": "Morph duration with closest note's duration",
+    "ru": "Морфинг длительности под длительность ближайшей ноты"
+  },
+  {
+    "msgid": "Morph oscillators 1 to 5",
+    "ru": "Морфинг осцилляторов с 1 по 5"
+  },
+  {
+    "msgid": "Most recently used color %d",
+    "ru": "Последний использованный цвет %d"
+  },
+  {
+    "msgid": "Move",
+    "ru": "Переместить"
+  },
+  {
+    "msgid": "Move content left",
+    "ru": "Переместить содержимое влево"
+  },
+  {
+    "msgid": "Move content right",
+    "ru": "Переместить содержимое вправо"
+  },
+  {
+    "msgid": "Move down in undo history ",
+    "ru": "Переместиться вниз по истории отмены "
+  },
+  {
+    "msgid": "Move event",
+    "ru": "Переместить событие"
+  },
+  {
+    "msgid": "Move layer left",
+    "ru": "Переместить слой влево"
+  }
+]

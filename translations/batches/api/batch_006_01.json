@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "75 to 150",
+    "ru": "75–150"
+  },
+  {
+    "msgid": "8 bars",
+    "ru": "8 тактов"
+  },
+  {
+    "msgid": "8 beats",
+    "ru": "8 долей"
+  },
+  {
+    "msgid": "8 steps",
+    "ru": "8 шагов"
+  },
+  {
+    "msgid": "8-Bit",
+    "ru": "8-Bit"
+  },
+  {
+    "msgid": "8192 bands",
+    "ru": "8192 полосы"
+  },
+  {
+    "msgid": "< Back to intro page",
+    "ru": "< Назад на страницу вступления"
+  },
+  {
+    "msgid": "< Prev",
+    "ru": "< Назад"
+  },
+  {
+    "msgid": "<Reserved>",
+    "ru": "<Reserved>"
+  },
+  {
+    "msgid": "<Reserved> ",
+    "ru": "<Reserved> "
+  },
+  {
+    "msgid": "<none>",
+    "ru": "<нет>"
+  },
+  {
+    "msgid": "> 2GB state size",
+    "ru": "> размер состояния 2 ГБ"
+  },
+  {
+    "msgid": "> 4GB state size",
+    "ru": "> размер состояния 4 ГБ"
+  },
+  {
+    "msgid": "A Bandpass filter (Steep 8) is used to solo selected Band Tokens",
+    "ru": "Полосовой фильтр (Steep 8) используется для соло выбранных токенов полосы"
+  },
+  {
+    "msgid": "A box is easily lost, why not register today?",
+    "ru": "Коробку легко потерять, почему бы не зарегистрироваться сегодня?"
+  },
+  {
+    "msgid": "A controller's script has been updated",
+    "ru": "Скрипт контроллера был обновлен"
+  },
+  {
+    "msgid": "A factory preset with this name already exists",
+    "ru": "Заводской пресет с таким именем уже существует"
+  },
+  {
+    "msgid": "A file or folder with this name already exists.",
+    "ru": "Файл или папка с таким именем уже существует."
+  },
+  {
+    "msgid": "A layer with this name already exists. Please use unique names.",
+    "ru": "Слой с таким именем уже существует. Пожалуйста, используйте уникальные имена."
+  },
+  {
+    "msgid": "A little larger than a dwarf",
+    "ru": "Чуть больше гнома"
+  },
+  {
+    "msgid": "A new sampler channel was added to the channel rack.",
+    "ru": "В Рэк каналов был добавлен новый канал семплера."
+  },
+  {
+    "msgid": "A newer version of %s is available!",
+    "ru": "Доступна более новая версия %s!"
+  }
+]

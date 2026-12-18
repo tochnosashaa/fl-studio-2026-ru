@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "&Rename filter group",
+    "ru": "&Переименовать группу фильтров"
+  },
+  {
+    "msgid": "&Rename group",
+    "ru": "&Переименовать группу"
+  },
+  {
+    "msgid": "&Render armed tracks to wave file(s)...",
+    "ru": "&Рендеринг подготовленных дорожек в wave-файлы..."
+  },
+  {
+    "msgid": "&Resample",
+    "ru": "&Ресемплинг"
+  },
+  {
+    "msgid": "&Reset crossfade tension",
+    "ru": "&Сбросить натяжение кроссфейда"
+  },
+  {
+    "msgid": "&Reset custom timbre color",
+    "ru": "&Сбросить пользовательский цвет тембра"
+  },
+  {
+    "msgid": "&Reset empty playlist tracks",
+    "ru": "&Сбросить пустые дорожки Плейлиста"
+  },
+  {
+    "msgid": "&Reset history",
+    "ru": "&Сбросить историю"
+  },
+  {
+    "msgid": "&Reset manual latency on all tracks",
+    "ru": "&Сбросить ручную задержку на всех дорожках"
+  },
+  {
+    "msgid": "&Reset mapping",
+    "ru": "&Сбросить маппинг"
+  },
+  {
+    "msgid": "&Restart",
+    "ru": "&Перезапуск"
+  },
+  {
+    "msgid": "&Restore",
+    "ru": "&Восстановить"
+  },
+  {
+    "msgid": "&Restretch all",
+    "ru": "&Применить рестретч ко всем"
+  },
+  {
+    "msgid": "&Riff machine...",
+    "ru": "&Riff machine..."
+  },
+  {
+    "msgid": "&Right chord",
+    "ru": "&Правый аккорд"
+  },
+  {
+    "msgid": "&Rounded",
+    "ru": "&Закругленные"
+  },
+  {
+    "msgid": "&Route to free mixer track",
+    "ru": "&Направить на свободную дорожку Микшера"
+  },
+  {
+    "msgid": "&Save automation as...",
+    "ru": "&Сохранить автоматизацию как..."
+  },
+  {
+    "msgid": "&Save channel state as...",
+    "ru": "&Сохранить состояние канала как..."
+  },
+  {
+    "msgid": "&Save custom layout",
+    "ru": "&Сохранить пользовательский макет"
+  },
+  {
+    "msgid": "&Save layer state as...",
+    "ru": "&Сохранить состояние слоя как..."
+  },
+  {
+    "msgid": "&Save mixer track state as...",
+    "ru": "&Сохранить состояние дорожки Микшера как..."
+  }
+]

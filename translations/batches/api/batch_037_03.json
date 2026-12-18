@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Show either the username or the license plate in the hint panel",
+    "ru": "Показывать имя пользователя или номер лицензии в панели подсказок"
+  },
+  {
+    "msgid": "Show empty patterns",
+    "ru": "Показывать пустые паттерны"
+  },
+  {
+    "msgid": "Show every time",
+    "ru": "Показывать каждый раз"
+  },
+  {
+    "msgid": "Show fade previews",
+    "ru": "Показывать превью затухания"
+  },
+  {
+    "msgid": "Show file",
+    "ru": "Показать файл"
+  },
+  {
+    "msgid": "Show file extensions",
+    "ru": "Показывать расширения файлов"
+  },
+  {
+    "msgid": "Show file(s) when complete",
+    "ru": "Показать файл(ы) после завершения"
+  },
+  {
+    "msgid": "Show files",
+    "ru": "Показать файлы"
+  },
+  {
+    "msgid": "Show folder icons",
+    "ru": "Показывать иконки папок"
+  },
+  {
+    "msgid": "Show gain previews",
+    "ru": "Показывать превью усиления"
+  },
+  {
+    "msgid": "Show gain scale",
+    "ru": "Показывать шкалу усиления"
+  },
+  {
+    "msgid": "Show gain value",
+    "ru": "Показывать значение усиления"
+  },
+  {
+    "msgid": "Show ghost notes",
+    "ru": "Показывать ghost notes"
+  },
+  {
+    "msgid": "Show graph editor",
+    "ru": "Показать графический редактор"
+  },
+  {
+    "msgid": "Show help for this effect",
+    "ru": "Показать справку для этого эффекта"
+  },
+  {
+    "msgid": "Show help in a panel",
+    "ru": "Показать справку в панели"
+  },
+  {
+    "msgid": "Show help in a web browser",
+    "ru": "Показать справку в веб-браузере"
+  },
+  {
+    "msgid": "Show hidden",
+    "ru": "Показать скрытые"
+  },
+  {
+    "msgid": "Show icons and text on tabs",
+    "ru": "Показывать иконки и текст на вкладках"
+  },
+  {
+    "msgid": "Show images",
+    "ru": "Показывать изображения"
+  },
+  {
+    "msgid": "Show in %s browser",
+    "ru": "Показать в браузере %s"
+  },
+  {
+    "msgid": "Show in browser",
+    "ru": "Показать в браузере"
+  }
+]

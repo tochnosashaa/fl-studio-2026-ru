@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Time stretch",
+    "ru": "Тайм-стретч"
+  },
+  {
+    "msgid": "Time stretch / pitch shift...",
+    "ru": "Тайм-стретч / изменение высоты тона..."
+  },
+  {
+    "msgid": "Time stretcher / pitch shifter",
+    "ru": "Time stretcher / pitch shifter"
+  },
+  {
+    "msgid": "Time stretching",
+    "ru": "Тайм-стретч"
+  },
+  {
+    "msgid": "Time stretching|Restretch all channels now?",
+    "ru": "Тайм-стретч|Пересчитать растяжение для всех каналов сейчас?"
+  },
+  {
+    "msgid": "Time unlimited access, but project loading is disabled.",
+    "ru": "Безлимитный доступ по времени, но загрузка проектов отключена."
+  },
+  {
+    "msgid": "TimeSig",
+    "ru": "TimeSig"
+  },
+  {
+    "msgid": "Timebase (PPQ)",
+    "ru": "Временная база (PPQ)"
+  },
+  {
+    "msgid": "Timecode CD",
+    "ru": "Timecode CD"
+  },
+  {
+    "msgid": "Timing Clock",
+    "ru": "Тайминг-клок"
+  },
+  {
+    "msgid": "Tiny",
+    "ru": "Tiny"
+  },
+  {
+    "msgid": "Tiny2",
+    "ru": "Tiny2"
+  },
+  {
+    "msgid": "Tipsy",
+    "ru": "Tipsy"
+  },
+  {
+    "msgid": "TitleBar",
+    "ru": "TitleBar"
+  },
+  {
+    "msgid": "To",
+    "ru": "К"
+  },
+  {
+    "msgid": "To %s",
+    "ru": "К %s"
+  },
+  {
+    "msgid": "To be reset when the song starts",
+    "ru": "Сбросится при запуске песни"
+  },
+  {
+    "msgid": "To continue using |%s| please make sure you are |connected to the internet|.",
+    "ru": "Чтобы продолжить использование |%s|, убедитесь, что вы |подключены к интернету|."
+  },
+  {
+    "msgid": "To continue, please make sure you are connected to the internet.",
+    "ru": "Чтобы продолжить, убедитесь, что вы подключены к интернету."
+  },
+  {
+    "msgid": "To download new content and functionality, renew your license through Help > Unlock.",
+    "ru": "Чтобы загрузить новый контент и функции, обновите лицензию через Help > Unlock."
+  },
+  {
+    "msgid": "To make a |favorite| plugin in the Plugin database, Plugin picker & Plugin list menus, open the plugin and |Add to plugin database (flag as favorite)| from the plugin wrapper menu OR use the |More plugins| option for quick favoriting.",
+    "ru": "Чтобы сделать плагин |избранным| в базе данных плагинов, меню Plugin picker и Plugin list, откройте плагин и выберите |Add to plugin database (flag as favorite)| в меню обёртки плагина ИЛИ используйте опцию |More plugins| для быстрого добавления в избранное."
+  },
+  {
+    "msgid": "To upload a video, select File > Export > Video file from FL Studio's main menu.",
+    "ru": "Чтобы загрузить видео, выберите File > Export > Video file в главном меню FL Studio."
+  }
+]

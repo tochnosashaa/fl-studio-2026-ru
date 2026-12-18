@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Please enter a valid code.",
+    "ru": "Пожалуйста, введите корректный код."
+  },
+  {
+    "msgid": "Please enter the verification code that was e-mailed to you. If you didn't receive a code, click the |Send new code| button.",
+    "ru": "Пожалуйста, введите код подтверждения, отправленный вам по электронной почте. Если вы не получили код, нажмите кнопку |Отправить новый код|."
+  },
+  {
+    "msgid": "Please enter your e-mail address and password first.",
+    "ru": "Пожалуйста, сначала введите свой адрес электронной почты и пароль."
+  },
+  {
+    "msgid": "Please make sure it was installed and unlocked correctly.",
+    "ru": "Пожалуйста, убедитесь, что плагин был правильно установлен и разблокирован."
+  },
+  {
+    "msgid": "Please make sure it's installed and registered properly.",
+    "ru": "Пожалуйста, убедитесь, что он правильно установлен и зарегистрирован."
+  },
+  {
+    "msgid": "Please make sure your e-mail address and password are correct. Click the eye-icon to check your password.",
+    "ru": "Пожалуйста, убедитесь, что ваш адрес электронной почты и пароль верны. Нажмите на иконку глаза, чтобы проверить пароль."
+  },
+  {
+    "msgid": "Please purchase Lifetime free updates.",
+    "ru": "Пожалуйста, приобретите пожизненные бесплатные обновления."
+  },
+  {
+    "msgid": "Please register and join a friendly online community!",
+    "ru": "Пожалуйста, зарегистрируйтесь и присоединяйтесь к нашему дружелюбному онлайн-сообществу!"
+  },
+  {
+    "msgid": "Please register for better customer support",
+    "ru": "Пожалуйста, зарегистрируйтесь для получения более качественной поддержки клиентов"
+  },
+  {
+    "msgid": "Please report it to Technical Support.",
+    "ru": "Пожалуйста, сообщите об этом в службу технической поддержки."
+  },
+  {
+    "msgid": "Please restart %s for the registration to take effect.",
+    "ru": "Пожалуйста, перезапустите %s, чтобы регистрация вступила в силу."
+  },
+  {
+    "msgid": "Please restart (reload) the plugin to use the new scaling!",
+    "ru": "Пожалуйста, перезапустите (перезагрузите) плагин, чтобы использовать новый масштаб!"
+  },
+  {
+    "msgid": "Please restart FL Studio to apply the changes.",
+    "ru": "Пожалуйста, перезапустите FL Studio, чтобы применить изменения."
+  },
+  {
+    "msgid": "Please restart the program to apply the license",
+    "ru": "Пожалуйста, перезапустите программу, чтобы применить лицензию"
+  },
+  {
+    "msgid": "Please restart the program to apply the license.",
+    "ru": "Пожалуйста, перезапустите программу, чтобы применить лицензию."
+  },
+  {
+    "msgid": "Please select at least one reference for mastering.",
+    "ru": "Пожалуйста, выберите хотя бы один референс для мастеринга."
+  },
+  {
+    "msgid": "Please select at least two automation clips.",
+    "ru": "Пожалуйста, выберите как минимум два клипа автоматизации."
+  },
+  {
+    "msgid": "Please select different references for A and B.",
+    "ru": "Пожалуйста, выберите разные референсы для A и B."
+  },
+  {
+    "msgid": "Please select one of the mastered files to continue",
+    "ru": "Пожалуйста, выберите один из обработанных файлов, чтобы продолжить"
+  },
+  {
+    "msgid": "Please select the folder where you installed FL Studio.",
+    "ru": "Пожалуйста, выберите папку, в которую вы установили FL Studio."
+  },
+  {
+    "msgid": "Please stop recording before extracting stems.",
+    "ru": "Пожалуйста, остановите запись перед извлечением стемов."
+  },
+  {
+    "msgid": "Please take a look at the debug log (press F10 and go to the Debug tab) to see the exact error message and report it to Technical Support.",
+    "ru": "Пожалуйста, загляните в лог отладки (нажмите F10 и перейдите на вкладку Debug), чтобы увидеть точное сообщение об ошибке, и сообщите о ней в службу технической поддержки."
+  }
+]

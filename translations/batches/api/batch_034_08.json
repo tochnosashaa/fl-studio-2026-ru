@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Samples used in project",
+    "ru": "Сэмплы, использованные в проекте"
+  },
+  {
+    "msgid": "Sampling options",
+    "ru": "Параметры сэмплинга"
+  },
+  {
+    "msgid": "Sampling temperature",
+    "ru": "Температура сэмплинга"
+  },
+  {
+    "msgid": "Sat",
+    "ru": "Sat"
+  },
+  {
+    "msgid": "Saturate",
+    "ru": "Насытить"
+  },
+  {
+    "msgid": "Saturation",
+    "ru": "Насыщение"
+  },
+  {
+    "msgid": "Saturation curve",
+    "ru": "Кривая насыщения"
+  },
+  {
+    "msgid": "Saturation mix",
+    "ru": "Микс насыщения"
+  },
+  {
+    "msgid": "Save &as...",
+    "ru": "Сохранить &как..."
+  },
+  {
+    "msgid": "Save Drum patch",
+    "ru": "Сохранить пресет Drum"
+  },
+  {
+    "msgid": "Save DrumKit",
+    "ru": "Сохранить DrumKit"
+  },
+  {
+    "msgid": "Save MIDI clipboard to browser",
+    "ru": "Сохранить MIDI-буфер обмена в Браузер"
+  },
+  {
+    "msgid": "Save a license validation file that you need to download a license on the website",
+    "ru": "Сохранить файл валидации лицензии, который необходим для загрузки лицензии на сайте"
+  },
+  {
+    "msgid": "Save a preset in Cubase format (fxp)",
+    "ru": "Сохранить пресет в формате Cubase (fxp)"
+  },
+  {
+    "msgid": "Save all wave files...",
+    "ru": "Сохранить все wave-файлы..."
+  },
+  {
+    "msgid": "Save all...",
+    "ru": "Сохранить всё..."
+  },
+  {
+    "msgid": "Save analysis files",
+    "ru": "Сохранить файлы анализа"
+  },
+  {
+    "msgid": "Save and restart",
+    "ru": "Сохранить и перезапустить"
+  },
+  {
+    "msgid": "Save anyway",
+    "ru": "Всё равно сохранить"
+  },
+  {
+    "msgid": "Save as",
+    "ru": "Сохранить как"
+  },
+  {
+    "msgid": "Save as MIDI...",
+    "ru": "Сохранить как MIDI..."
+  },
+  {
+    "msgid": "Save as Variation",
+    "ru": "Сохранить как вариацию"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Random presence",
+    "ru": "Случайное присутствие"
+  },
+  {
+    "msgid": "Randomize all parameters",
+    "ru": "Рандомизировать все параметры"
+  },
+  {
+    "msgid": "Randomize bands",
+    "ru": "Рандомизировать полосы"
+  },
+  {
+    "msgid": "Randomize levels",
+    "ru": "Рандомизировать уровни"
+  },
+  {
+    "msgid": "Randomize matrix",
+    "ru": "Рандомизировать матрицу"
+  },
+  {
+    "msgid": "Randomize next preset with previous one",
+    "ru": "Рандомизировать следующий пресет относительно предыдущего"
+  },
+  {
+    "msgid": "Randomize phases",
+    "ru": "Рандомизировать фазы"
+  },
+  {
+    "msgid": "Randomize slices",
+    "ru": "Рандомизировать слайсы"
+  },
+  {
+    "msgid": "Randomize waveform settings",
+    "ru": "Рандомизировать настройки формы волны"
+  },
+  {
+    "msgid": "Randomize...",
+    "ru": "Рандомизировать..."
+  },
+  {
+    "msgid": "Rarely (every 15 minutes)",
+    "ru": "Редко (каждые 15 минут)"
+  },
+  {
+    "msgid": "ReWire device",
+    "ru": "ReWire устройство"
+  },
+  {
+    "msgid": "Read root note information stored in samples",
+    "ru": "Считывать информацию об основной ноте, хранящуюся в сэмплах"
+  },
+  {
+    "msgid": "Read sample root note",
+    "ru": "Считывать основную ноту сэмпла"
+  },
+  {
+    "msgid": "Read sample tempo information",
+    "ru": "Считывать информацию о темпе сэмпла"
+  },
+  {
+    "msgid": "Realign events",
+    "ru": "Переупорядочить события"
+  },
+  {
+    "msgid": "Rearrange tracks",
+    "ru": "Переставить дорожки"
+  },
+  {
+    "msgid": "Receive &notes from",
+    "ru": "Получать &ноты из"
+  },
+  {
+    "msgid": "Received %s",
+    "ru": "Получено %s"
+  },
+  {
+    "msgid": "Recent controls",
+    "ru": "Последние элементы управления"
+  },
+  {
+    "msgid": "Recent files",
+    "ru": "Последние файлы"
+  },
+  {
+    "msgid": "Recent projects",
+    "ru": "Последние проекты"
+  }
+]

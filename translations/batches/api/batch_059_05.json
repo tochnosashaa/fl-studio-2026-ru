@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Space between steps",
+    "ru": "|Промежуток между шагами"
+  },
+  {
+    "msgid": "|Spectrogram",
+    "ru": "|Спектрограмма"
+  },
+  {
+    "msgid": "|Spectrum",
+    "ru": "|Спектр"
+  },
+  {
+    "msgid": "|Spectrum properties",
+    "ru": "|Свойства спектра"
+  },
+  {
+    "msgid": "|Speed articulator amount",
+    "ru": "|Величина артикулятора скорости"
+  },
+  {
+    "msgid": "|Speed articulator group",
+    "ru": "|Группа артикулятора скорости"
+  },
+  {
+    "msgid": "|Stamp",
+    "ru": "|Штамп"
+  },
+  {
+    "msgid": "|Start FL Cloud subscription",
+    "ru": "|Оформить подписку FL Cloud"
+  },
+  {
+    "msgid": "|Start blank project or append to existing one?",
+    "ru": "|Создать новый проект или добавить в текущий?"
+  },
+  {
+    "msgid": "|Start strength",
+    "ru": "|Сила начала"
+  },
+  {
+    "msgid": "|Start tension",
+    "ru": "|Напряжение начала"
+  },
+  {
+    "msgid": "|Start the program in trial mode",
+    "ru": "|Запустить программу в пробном режиме"
+  },
+  {
+    "msgid": "|Start time (click to go to, right click to set)",
+    "ru": "|Время начала (ЛКМ — переход, ПКМ — установка)"
+  },
+  {
+    "msgid": "|Starting range",
+    "ru": "|Начальный диапазон"
+  },
+  {
+    "msgid": "|Starting speed",
+    "ru": "|Начальная скорость"
+  },
+  {
+    "msgid": "|Starting value",
+    "ru": "|Начальное значение"
+  },
+  {
+    "msgid": "|Starts filtering as you type",
+    "ru": "|Начинает фильтрацию при вводе"
+  },
+  {
+    "msgid": "|Step repeat length",
+    "ru": "|Длительность повтора шага"
+  },
+  {
+    "msgid": "|Step separation",
+    "ru": "|Разделение шагов"
+  },
+  {
+    "msgid": "|Step time options",
+    "ru": "|Параметры времени шага"
+  },
+  {
+    "msgid": "|Steps per beat",
+    "ru": "|Шагов на бит"
+  },
+  {
+    "msgid": "|Stereo delay",
+    "ru": "|Stereo delay"
+  }
+]

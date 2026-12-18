@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Arp",
+    "ru": "Arp"
+  },
+  {
+    "msgid": "Arp 1st Step Quantize",
+    "ru": "Квантизация 1-го шага Arp"
+  },
+  {
+    "msgid": "Arp mode",
+    "ru": "Режим Arp"
+  },
+  {
+    "msgid": "Arp priority",
+    "ru": "Приоритет Arp"
+  },
+  {
+    "msgid": "Arp. latch",
+    "ru": "Arp. latch"
+  },
+  {
+    "msgid": "Arpeggatior",
+    "ru": "Arpeggatior"
+  },
+  {
+    "msgid": "Arpeggiate...",
+    "ru": "Арпеджировать..."
+  },
+  {
+    "msgid": "Arpeggiato",
+    "ru": "Arpeggiato"
+  },
+  {
+    "msgid": "Arrange windows",
+    "ru": "Упорядочить окна"
+  },
+  {
+    "msgid": "Arrangement name",
+    "ru": "Имя аранжировки"
+  },
+  {
+    "msgid": "Arrangements",
+    "ru": "Аранжировки"
+  },
+  {
+    "msgid": "Arrangements: %d",
+    "ru": "Аранжировки: %d"
+  },
+  {
+    "msgid": "Arrow",
+    "ru": "Стрелка"
+  },
+  {
+    "msgid": "Arrow_In_H",
+    "ru": "Arrow_In_H"
+  },
+  {
+    "msgid": "Arrow_In_V",
+    "ru": "Arrow_In_V"
+  },
+  {
+    "msgid": "Arrow_Out_H",
+    "ru": "Arrow_Out_H"
+  },
+  {
+    "msgid": "Arrow_Out_V",
+    "ru": "Arrow_Out_V"
+  },
+  {
+    "msgid": "Art",
+    "ru": "Art"
+  },
+  {
+    "msgid": "Art group %d",
+    "ru": "Группа Art %d"
+  },
+  {
+    "msgid": "ArtNet",
+    "ru": "ArtNet"
+  },
+  {
+    "msgid": "ArtNet address",
+    "ru": "Адрес ArtNet"
+  },
+  {
+    "msgid": "ArtNet universe",
+    "ru": "Universe ArtNet"
+  }
+]

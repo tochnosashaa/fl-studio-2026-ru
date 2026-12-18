@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "sun",
+    "ru": "вс"
+  },
+  {
+    "msgid": "sunday",
+    "ru": "воскресенье"
+  },
+  {
+    "msgid": "swap channels",
+    "ru": "поменять каналы местами"
+  },
+  {
+    "msgid": "templates",
+    "ru": "шаблоны"
+  },
+  {
+    "msgid": "tempo",
+    "ru": "темп"
+  },
+  {
+    "msgid": "tempo %s(%dBPM)",
+    "ru": "темп %s(%dBPM)"
+  },
+  {
+    "msgid": "tempo tuning",
+    "ru": "подстройка темпа"
+  },
+  {
+    "msgid": "tension",
+    "ru": "натяжение"
+  },
+  {
+    "msgid": "test",
+    "ru": "тест"
+  },
+  {
+    "msgid": "the playlist",
+    "ru": "Плейлист"
+  },
+  {
+    "msgid": "the plugin database, as a favorite.",
+    "ru": "базу данных плагинов как избранное."
+  },
+  {
+    "msgid": "the program will expire correctly.",
+    "ru": "срок действия программы истечет корректно."
+  },
+  {
+    "msgid": "the program will not expire.",
+    "ru": "срок действия программы не истечет."
+  },
+  {
+    "msgid": "the venue",
+    "ru": "место проведения"
+  },
+  {
+    "msgid": "them",
+    "ru": "их"
+  },
+  {
+    "msgid": "these subcategories:",
+    "ru": "эти подкатегории:"
+  },
+  {
+    "msgid": "this subcategory:",
+    "ru": "эта подкатегория:"
+  },
+  {
+    "msgid": "threaded",
+    "ru": "многопоточный"
+  },
+  {
+    "msgid": "thu",
+    "ru": "чт"
+  },
+  {
+    "msgid": "thursday",
+    "ru": "четверг"
+  },
+  {
+    "msgid": "tick",
+    "ru": "тик"
+  },
+  {
+    "msgid": "time",
+    "ru": "время"
+  }
+]

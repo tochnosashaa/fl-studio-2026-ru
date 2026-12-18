@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Unison order %d",
+    "ru": "Порядок Unison %d"
+  },
+  {
+    "msgid": "Unison phase",
+    "ru": "Фаза Unison"
+  },
+  {
+    "msgid": "Unison pitch",
+    "ru": "Тон Unison"
+  },
+  {
+    "msgid": "Unison pitch thickness",
+    "ru": "Плотность тона Unison"
+  },
+  {
+    "msgid": "Unison scale (unipolar)",
+    "ru": "Scale Unison (unipolar)"
+  },
+  {
+    "msgid": "Unknown",
+    "ru": "Неизвестно"
+  },
+  {
+    "msgid": "Unknown file size",
+    "ru": "Неизвестный размер файла"
+  },
+  {
+    "msgid": "Unknown format",
+    "ru": "Неизвестный формат"
+  },
+  {
+    "msgid": "Unknown parameter #%d",
+    "ru": "Неизвестный параметр #%d"
+  },
+  {
+    "msgid": "Unknown type",
+    "ru": "Неизвестный тип"
+  },
+  {
+    "msgid": "Unlimited audio I/O",
+    "ru": "Неограниченный аудио Ввод/Вывод"
+  },
+  {
+    "msgid": "Unlink",
+    "ru": "Отвязать"
+  },
+  {
+    "msgid": "Unlink channel",
+    "ru": "Отвязать канал"
+  },
+  {
+    "msgid": "Unlink channel and mixer track",
+    "ru": "Отвязать канал и дорожку Mixer"
+  },
+  {
+    "msgid": "Unlink channel and mixer track?|The linked channel and mixer track will be freed from the link with this playlist track.",
+    "ru": "Отвязать канал и дорожку Mixer?|Связанный канал и дорожка Mixer будут отвязаны от этой дорожки Playlist."
+  },
+  {
+    "msgid": "Unlink channels",
+    "ru": "Отвязать каналы"
+  },
+  {
+    "msgid": "Unlink tracks",
+    "ru": "Отвязать дорожки"
+  },
+  {
+    "msgid": "Unlock",
+    "ru": "Разблокировать"
+  },
+  {
+    "msgid": "Unlock %s",
+    "ru": "Разблокировать %s"
+  },
+  {
+    "msgid": "Unlock %s...",
+    "ru": "Разблокировка %s..."
+  },
+  {
+    "msgid": "Unlock all zones",
+    "ru": "Разблокировать все зоны"
+  },
+  {
+    "msgid": "Unlock failed",
+    "ru": "Ошибка разблокировки"
+  }
+]

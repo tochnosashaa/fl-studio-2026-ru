@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Merge similar pattern clips",
+    "ru": "Объединить похожие клипы паттернов"
+  },
+  {
+    "msgid": "Meshes",
+    "ru": "Сетки"
+  },
+  {
+    "msgid": "Meter",
+    "ru": "Индикатор"
+  },
+  {
+    "msgid": "Meter background",
+    "ru": "Фон индикатора"
+  },
+  {
+    "msgid": "Meter gradient color +0dB",
+    "ru": "Цвет градиента индикатора +0dB"
+  },
+  {
+    "msgid": "Meter gradient color +6dB",
+    "ru": "Цвет градиента индикатора +6dB"
+  },
+  {
+    "msgid": "Meter gradient color -0dB",
+    "ru": "Цвет градиента индикатора -0dB"
+  },
+  {
+    "msgid": "Meter gradient color -6dB",
+    "ru": "Цвет градиента индикатора -6dB"
+  },
+  {
+    "msgid": "Meter gradient color -INFdB",
+    "ru": "Цвет градиента индикатора -INFdB"
+  },
+  {
+    "msgid": "Meters",
+    "ru": "Индикаторы"
+  },
+  {
+    "msgid": "Metronome track",
+    "ru": "Дорожка метронома"
+  },
+  {
+    "msgid": "Microphone",
+    "ru": "Микрофон"
+  },
+  {
+    "msgid": "Mid",
+    "ru": "Mid"
+  },
+  {
+    "msgid": "Mid band",
+    "ru": "Средняя полоса"
+  },
+  {
+    "msgid": "MidGlossy",
+    "ru": "MidGlossy"
+  },
+  {
+    "msgid": "Middle",
+    "ru": "Средний"
+  },
+  {
+    "msgid": "Middle note",
+    "ru": "Средняя нота"
+  },
+  {
+    "msgid": "Midi Loop",
+    "ru": "MIDI Loop"
+  },
+  {
+    "msgid": "Midi Note",
+    "ru": "MIDI нота"
+  },
+  {
+    "msgid": "Midi note",
+    "ru": "MIDI нота"
+  },
+  {
+    "msgid": "Milktoast",
+    "ru": "Milktoast"
+  },
+  {
+    "msgid": "Min",
+    "ru": "Min"
+  }
+]

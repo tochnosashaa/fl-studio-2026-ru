@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "User Presets",
+    "ru": "Пользовательские пресеты"
+  },
+  {
+    "msgid": "User data",
+    "ru": "Пользовательские данные"
+  },
+  {
+    "msgid": "User data folder",
+    "ru": "Папка пользовательских данных"
+  },
+  {
+    "msgid": "User data folder warning",
+    "ru": "Предупреждение о папке пользовательских данных"
+  },
+  {
+    "msgid": "User defined",
+    "ru": "Пользовательский"
+  },
+  {
+    "msgid": "User interface",
+    "ru": "Пользовательский интерфейс"
+  },
+  {
+    "msgid": "V (slider 2)",
+    "ru": "V (слайдер 2)"
+  },
+  {
+    "msgid": "V1 Legacy",
+    "ru": "V1 Legacy"
+  },
+  {
+    "msgid": "V2 Extended cutoff range",
+    "ru": "V2 Расширенный диапазон Cutoff"
+  },
+  {
+    "msgid": "V2 TB303 cutoff range",
+    "ru": "V2 Диапазон Cutoff TB303"
+  },
+  {
+    "msgid": "VARIATION",
+    "ru": "ВАРИАЦИЯ"
+  },
+  {
+    "msgid": "VCA SMOOTH",
+    "ru": "VCA SMOOTH"
+  },
+  {
+    "msgid": "VEL CURVE",
+    "ru": "VEL CURVE"
+  },
+  {
+    "msgid": "VELO TRACK",
+    "ru": "VELO TRACK"
+  },
+  {
+    "msgid": "VELOCITY",
+    "ru": "VELOCITY"
+  },
+  {
+    "msgid": "VELOCITY LAYERS:",
+    "ru": "СЛОИ VELOCITY:"
+  },
+  {
+    "msgid": "VELOCITY TO LEVEL",
+    "ru": "VELOCITY В УРОВЕНЬ"
+  },
+  {
+    "msgid": "VELTRK",
+    "ru": "VELTRK"
+  },
+  {
+    "msgid": "VERSATILE",
+    "ru": "УНИВЕРСАЛЬНЫЙ"
+  },
+  {
+    "msgid": "VIBRATO",
+    "ru": "VIBRATO"
+  },
+  {
+    "msgid": "VINTAGE CHORUS",
+    "ru": "VINTAGE CHORUS"
+  },
+  {
+    "msgid": "VINTAGE PHASER",
+    "ru": "VINTAGE PHASER"
+  }
+]

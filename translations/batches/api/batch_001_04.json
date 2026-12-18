@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "%d cents",
+    "ru": "%d центов"
+  },
+  {
+    "msgid": "%d channels",
+    "ru": "%d каналов"
+  },
+  {
+    "msgid": "%d days ago",
+    "ru": "%d дн. назад"
+  },
+  {
+    "msgid": "%d days remaining",
+    "ru": "%d дн. осталось"
+  },
+  {
+    "msgid": "%d events in track",
+    "ru": "%d событий на дорожке"
+  },
+  {
+    "msgid": "%d left",
+    "ru": "%d слева"
+  },
+  {
+    "msgid": "%d notes",
+    "ru": "%d нот"
+  },
+  {
+    "msgid": "%d parameter selected",
+    "ru": "%d параметр выбран"
+  },
+  {
+    "msgid": "%d parameters selected",
+    "ru": "%d параметров выбрано"
+  },
+  {
+    "msgid": "%d plugin(s) could not be opened",
+    "ru": "не удалось открыть %d плагин(ов)"
+  },
+  {
+    "msgid": "%d plugins found",
+    "ru": "найдено %d плагинов"
+  },
+  {
+    "msgid": "%d plugins^%s plugins in use",
+    "ru": "%d плагинов^%s плагинов в использовании"
+  },
+  {
+    "msgid": "%d right",
+    "ru": "%d справа"
+  },
+  {
+    "msgid": "%d sample(s) required by this project could not be located.",
+    "ru": "не удалось найти %d сэмпл(ов), необходимых для этого проекта."
+  },
+  {
+    "msgid": "%d semitones",
+    "ru": "%d полутонов"
+  },
+  {
+    "msgid": "%d threads for this computer",
+    "ru": "%d потоков для этого компьютера"
+  },
+  {
+    "msgid": "%d total events in %s",
+    "ru": "всего %d событий в %s"
+  },
+  {
+    "msgid": "%d underruns",
+    "ru": "%d недогрузок"
+  },
+  {
+    "msgid": "%d%% left",
+    "ru": "%d%% слева"
+  },
+  {
+    "msgid": "%d%% merged",
+    "ru": "%d%% объединено"
+  },
+  {
+    "msgid": "%d%% right",
+    "ru": "%d%% справа"
+  },
+  {
+    "msgid": "%d%% separated",
+    "ru": "%d%% разделено"
+  }
+]

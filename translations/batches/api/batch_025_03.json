@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Magic lasso",
+    "ru": "Магическая лассо"
+  },
+  {
+    "msgid": "Magnet",
+    "ru": "Магнит"
+  },
+  {
+    "msgid": "Magnifying glass",
+    "ru": "Лупа"
+  },
+  {
+    "msgid": "Main",
+    "ru": "Main"
+  },
+  {
+    "msgid": "Main GUI scaling",
+    "ru": "Масштабирование основного GUI"
+  },
+  {
+    "msgid": "Main Output",
+    "ru": "Основной выход"
+  },
+  {
+    "msgid": "Main automation",
+    "ru": "Основная автоматизация"
+  },
+  {
+    "msgid": "Main settings",
+    "ru": "Основные настройки"
+  },
+  {
+    "msgid": "MainForm",
+    "ru": "MainForm"
+  },
+  {
+    "msgid": "Major",
+    "ru": "Мажор"
+  },
+  {
+    "msgid": "Major bebop",
+    "ru": "Мажорный бибоп"
+  },
+  {
+    "msgid": "Major penta",
+    "ru": "Мажорная пентатоника"
+  },
+  {
+    "msgid": "Major scale random notes per syllable",
+    "ru": "Случайные ноты мажорной гаммы на слог"
+  },
+  {
+    "msgid": "Make &unique as sample",
+    "ru": "Сделать &уникальным как сэмпл"
+  },
+  {
+    "msgid": "Make a lightweight clone of a preloaded video",
+    "ru": "Создать облегченную копию предзагруженного видео"
+  },
+  {
+    "msgid": "Make all loop",
+    "ru": "Сделать всё цикличным"
+  },
+  {
+    "msgid": "Make all selected clips unique?|Are you sure you want to make all %d selected clips unique?",
+    "ru": "Сделать все выбранные клипы уникальными?|Вы уверены, что хотите сделать все %d выбранных клипа уникальными?"
+  },
+  {
+    "msgid": "Make bridged",
+    "ru": "Сделать с мостом"
+  },
+  {
+    "msgid": "Make clip unique when not used",
+    "ru": "Делать клип уникальным, если он не используется"
+  },
+  {
+    "msgid": "Make clip unique?|The clip \"%s\" is also used on another audio track.\n\nDo you want to make this instance unique and then route it to this audio track?",
+    "ru": "Сделать клип уникальным?|Клип \"%s\" также используется на другой аудиодорожке.\n\nВы хотите сделать этот экземпляр уникальным и направить его на эту аудиодорожку?"
+  },
+  {
+    "msgid": "Make it pretty",
+    "ru": "Сделать красиво"
+  },
+  {
+    "msgid": "Make selected clips unique",
+    "ru": "Сделать выбранные клипы уникальными"
+  }
+]

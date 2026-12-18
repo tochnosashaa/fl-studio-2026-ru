@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Move layer right",
+    "ru": "Переместить слой вправо"
+  },
+  {
+    "msgid": "Move left",
+    "ru": "Переместить влево"
+  },
+  {
+    "msgid": "Move markers to their nearest zero-crossing",
+    "ru": "Переместить маркеры к ближайшему пересечению нуля"
+  },
+  {
+    "msgid": "Move right",
+    "ru": "Переместить вправо"
+  },
+  {
+    "msgid": "Move selected &down",
+    "ru": "Переместить выбранное &вниз"
+  },
+  {
+    "msgid": "Move selected &up",
+    "ru": "Переместить выбранное &вверх"
+  },
+  {
+    "msgid": "Move slice points to their nearest zero-crossing",
+    "ru": "Переместить точки среза к ближайшему пересечению нуля"
+  },
+  {
+    "msgid": "Move slot left",
+    "ru": "Переместить слот влево"
+  },
+  {
+    "msgid": "Move slot right",
+    "ru": "Переместить слот вправо"
+  },
+  {
+    "msgid": "Move tab to the left",
+    "ru": "Переместить вкладку влево"
+  },
+  {
+    "msgid": "Move tab to the right",
+    "ru": "Переместить вкладку вправо"
+  },
+  {
+    "msgid": "Move up and down in undo history",
+    "ru": "Перемещение вверх и вниз по истории отмены"
+  },
+  {
+    "msgid": "Move up in undo history ",
+    "ru": "Перемещение вверх по истории отмены "
+  },
+  {
+    "msgid": "Movie score",
+    "ru": "Кинокомпозиция"
+  },
+  {
+    "msgid": "Multi mode",
+    "ru": "Мультирежим"
+  },
+  {
+    "msgid": "Multi-Band",
+    "ru": "Многополосный"
+  },
+  {
+    "msgid": "Multi-button mouse",
+    "ru": "Многокнопочная мышь"
+  },
+  {
+    "msgid": "Multi-touch monitor",
+    "ru": "Мультисенсорный монитор"
+  },
+  {
+    "msgid": "Multiband",
+    "ru": "Многополосный"
+  },
+  {
+    "msgid": "Multichannel",
+    "ru": "Многоканальный"
+  },
+  {
+    "msgid": "Multichannel waveform view",
+    "ru": "Многоканальный вид формы волны"
+  },
+  {
+    "msgid": "Multilink to controllers",
+    "ru": "Мультисвязь с контроллерами"
+  }
+]

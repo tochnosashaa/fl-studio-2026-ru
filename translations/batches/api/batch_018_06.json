@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Flat buttons",
+    "ru": "Плоские кнопки"
+  },
+  {
+    "msgid": "Flat hat",
+    "ru": "Плоский хай-хэт"
+  },
+  {
+    "msgid": "Flat pitch contour",
+    "ru": "Плоская контурная высота тона"
+  },
+  {
+    "msgid": "FlatDouble",
+    "ru": "FlatDouble"
+  },
+  {
+    "msgid": "FlatGauge",
+    "ru": "FlatGauge"
+  },
+  {
+    "msgid": "FlatSingle",
+    "ru": "FlatSingle"
+  },
+  {
+    "msgid": "Flats - ♭",
+    "ru": "Бемоли - ♭"
+  },
+  {
+    "msgid": "Flatten (groove)",
+    "ru": "Уплощение (грув)"
+  },
+  {
+    "msgid": "Flip",
+    "ru": "Инверсия"
+  },
+  {
+    "msgid": "Flip Y",
+    "ru": "Инверсия по Y"
+  },
+  {
+    "msgid": "Flip horizontally",
+    "ru": "Отразить по горизонтали"
+  },
+  {
+    "msgid": "Flip state",
+    "ru": "Инверсия состояния"
+  },
+  {
+    "msgid": "Flip values",
+    "ru": "Инверсия значений"
+  },
+  {
+    "msgid": "Flip vertically",
+    "ru": "Отразить по вертикали"
+  },
+  {
+    "msgid": "Flip...",
+    "ru": "Инверсия..."
+  },
+  {
+    "msgid": "Flush",
+    "ru": "Очистить"
+  },
+  {
+    "msgid": "Flush all",
+    "ru": "Очистить всё"
+  },
+  {
+    "msgid": "Flush on pause/stop",
+    "ru": "Очищать при паузе/стопе"
+  },
+  {
+    "msgid": "Flute",
+    "ru": "Флейта"
+  },
+  {
+    "msgid": "Fly",
+    "ru": "Fly"
+  },
+  {
+    "msgid": "Focus on click",
+    "ru": "Фокус по клику"
+  },
+  {
+    "msgid": "Focus selected channel on playback",
+    "ru": "Фокус на выбранном канале при воспроизведении"
+  }
+]

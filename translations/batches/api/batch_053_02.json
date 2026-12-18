@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Drawing mode",
+    "ru": "|Режим рисования"
+  },
+  {
+    "msgid": "|Driver & project sample rate",
+    "ru": "|Частота дискретизации драйвера & проекта"
+  },
+  {
+    "msgid": "|Drum flams creator",
+    "ru": "|Создание флэмов барабанов"
+  },
+  {
+    "msgid": "|Drum layering mode",
+    "ru": "|Режим наслоения барабанов"
+  },
+  {
+    "msgid": "|Dump beat to piano roll",
+    "ru": "|Перенести бит в Piano Roll"
+  },
+  {
+    "msgid": "|Dump beat to piano roll right after loading",
+    "ru": "|Перенести бит в Piano Roll сразу после загрузки"
+  },
+  {
+    "msgid": "|Dump deck A to piano roll after editing",
+    "ru": "|Перенести Deck A в Piano Roll после редактирования"
+  },
+  {
+    "msgid": "|Dump score to piano roll",
+    "ru": "|Перенести партитуру в Piano Roll"
+  },
+  {
+    "msgid": "|Duration quantizing mode",
+    "ru": "|Режим квантизации длительности"
+  },
+  {
+    "msgid": "|Edit",
+    "ru": "|Редактировать"
+  },
+  {
+    "msgid": "|Edit SoundFont...",
+    "ru": "|Редактировать SoundFont..."
+  },
+  {
+    "msgid": "|Edit controls",
+    "ru": "|Редактировать элементы управления"
+  },
+  {
+    "msgid": "|Edit mapping curve",
+    "ru": "|Редактировать кривую маппинга"
+  },
+  {
+    "msgid": "|Edit phases instead of magnitudes",
+    "ru": "|Редактировать фазы вместо амплитуд"
+  },
+  {
+    "msgid": "|Edit target link",
+    "ru": "|Редактировать целевую связь"
+  },
+  {
+    "msgid": "|Edit this script's code",
+    "ru": "|Редактировать код этого скрипта"
+  },
+  {
+    "msgid": "|Editing %s",
+    "ru": "|Редактирование %s"
+  },
+  {
+    "msgid": "|Editions",
+    "ru": "|Редакции"
+  },
+  {
+    "msgid": "|Editor target",
+    "ru": "|Цель редактора"
+  },
+  {
+    "msgid": "|Effect",
+    "ru": "|Эффект"
+  },
+  {
+    "msgid": "|Effect name",
+    "ru": "|Название эффекта"
+  },
+  {
+    "msgid": "|Effect slot name will be set to the preset name",
+    "ru": "|Имя слота эффекта будет установлено как имя пресета"
+  }
+]

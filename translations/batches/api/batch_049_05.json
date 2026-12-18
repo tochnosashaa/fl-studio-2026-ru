@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "ramp",
+    "ru": "ramp"
+  },
+  {
+    "msgid": "rand",
+    "ru": "rand"
+  },
+  {
+    "msgid": "random",
+    "ru": "random"
+  },
+  {
+    "msgid": "random mapping",
+    "ru": "random mapping"
+  },
+  {
+    "msgid": "randomize",
+    "ru": "рандомизация"
+  },
+  {
+    "msgid": "randomness",
+    "ru": "случайность"
+  },
+  {
+    "msgid": "realtime stretching",
+    "ru": "stretching в реальном времени"
+  },
+  {
+    "msgid": "recorded items",
+    "ru": "записанные элементы"
+  },
+  {
+    "msgid": "recorded items (loop %d)",
+    "ru": "записанные элементы (loop %d)"
+  },
+  {
+    "msgid": "recording",
+    "ru": "запись"
+  },
+  {
+    "msgid": "reflection",
+    "ru": "reflection"
+  },
+  {
+    "msgid": "reg",
+    "ru": "reg"
+  },
+  {
+    "msgid": "registered",
+    "ru": "зарегистрировано"
+  },
+  {
+    "msgid": "rel",
+    "ru": "rel"
+  },
+  {
+    "msgid": "relative",
+    "ru": "относительный"
+  },
+  {
+    "msgid": "relative names",
+    "ru": "относительные имена"
+  },
+  {
+    "msgid": "release",
+    "ru": "release"
+  },
+  {
+    "msgid": "release velocities",
+    "ru": "release velocities"
+  },
+  {
+    "msgid": "released)",
+    "ru": "released)"
+  },
+  {
+    "msgid": "remove channel sample",
+    "ru": "удалить сэмпл канала"
+  },
+  {
+    "msgid": "remove effect plugin",
+    "ru": "удалить плагин эффекта"
+  },
+  {
+    "msgid": "remove target link",
+    "ru": "удалить связь с целью"
+  }
+]

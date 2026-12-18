@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Slice in 1/2 beats",
+    "ru": "Нарезать на 1/2 доли"
+  },
+  {
+    "msgid": "Slice in 1/3 beats",
+    "ru": "Нарезать на 1/3 доли"
+  },
+  {
+    "msgid": "Slice in 1/4 beats",
+    "ru": "Нарезать на 1/4 доли"
+  },
+  {
+    "msgid": "Slice in 1/6 beats",
+    "ru": "Нарезать на 1/6 доли"
+  },
+  {
+    "msgid": "Slice in beats",
+    "ru": "Нарезать по долям"
+  },
+  {
+    "msgid": "Slice map",
+    "ru": "Карта нарезки"
+  },
+  {
+    "msgid": "Slice map mode",
+    "ru": "Режим карты нарезки"
+  },
+  {
+    "msgid": "Slice preview",
+    "ru": "Предпросмотр нарезки"
+  },
+  {
+    "msgid": "Slice stretch",
+    "ru": "Растяжение нарезки"
+  },
+  {
+    "msgid": "Sliced loop",
+    "ru": "Нарезанный луп"
+  },
+  {
+    "msgid": "Slicing...",
+    "ru": "Нарезка..."
+  },
+  {
+    "msgid": "Slicing: %s",
+    "ru": "Нарезка: %s"
+  },
+  {
+    "msgid": "Slide",
+    "ru": "Slide"
+  },
+  {
+    "msgid": "Slide time",
+    "ru": "Время Slide"
+  },
+  {
+    "msgid": "Slide[%d]: %s",
+    "ru": "Slide[%d]: %s"
+  },
+  {
+    "msgid": "Slider",
+    "ru": "Слайдер"
+  },
+  {
+    "msgid": "Sliders",
+    "ru": "Слайдеры"
+  },
+  {
+    "msgid": "Slot",
+    "ru": "Слот"
+  },
+  {
+    "msgid": "Slow",
+    "ru": "Медленно"
+  },
+  {
+    "msgid": "Slow down within loop region",
+    "ru": "Замедление внутри области лупа"
+  },
+  {
+    "msgid": "Slow download...",
+    "ru": "Медленная загрузка..."
+  },
+  {
+    "msgid": "Slower smoothing",
+    "ru": "Более медленное сглаживание"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "The selection must have at least two points and be continuous for the filter tool to work.",
+    "ru": "Для работы инструмента фильтра выделение должно содержать как минимум две точки и быть непрерывным."
+  },
+  {
+    "msgid": "The selection must have at least two points and be continuous for the smoothing tool to work.",
+    "ru": "Для работы инструмента сглаживания выделение должно содержать как минимум две точки и быть непрерывным."
+  },
+  {
+    "msgid": "The settings have not been loaded.",
+    "ru": "Настройки не были загружены."
+  },
+  {
+    "msgid": "The settings may not have been saved.",
+    "ru": "Настройки, возможно, не были сохранены."
+  },
+  {
+    "msgid": "The song is empty. Add one or more clips and try again.",
+    "ru": "Песня пуста. Добавьте один или несколько клипов и попробуйте снова."
+  },
+  {
+    "msgid": "The state wasn't saved.",
+    "ru": "Состояние не было сохранено."
+  },
+  {
+    "msgid": "The tempo for this sample has been detected as |%s| BPM.",
+    "ru": "Темп этого сэмпла был определен как |%s| BPM."
+  },
+  {
+    "msgid": "The tempo for this sample has been kept as |%s| BPM.",
+    "ru": "Темп этого сэмпла оставлен как |%s| BPM."
+  },
+  {
+    "msgid": "The tempo for this sample has been set to |%s| BPM.",
+    "ru": "Темп этого сэмпла был установлен на |%s| BPM."
+  },
+  {
+    "msgid": "The terms of use have changed.",
+    "ru": "Условия использования изменились."
+  },
+  {
+    "msgid": "The terms of use have changed. You have to accept them again.",
+    "ru": "Условия использования изменились. Вам необходимо принять их снова."
+  },
+  {
+    "msgid": "The text typed here is displayed in text effects such as \"TextDraw\".\nMacros [author], [title], [comment] can be used in the text.",
+    "ru": "Текст, введенный здесь, отображается в текстовых эффектах, таких как \"TextDraw\".\nВ тексте можно использовать макросы [author], [title], [comment]."
+  },
+  {
+    "msgid": "The text typed here is displayed in the \"TextTrueType\" effect.",
+    "ru": "Текст, введенный здесь, отображается в эффекте \"TextTrueType\"."
+  },
+  {
+    "msgid": "The trial version can't save samples!",
+    "ru": "Пробная версия не может сохранять сэмплы!"
+  },
+  {
+    "msgid": "The update for %s will be started when the program is closed.",
+    "ru": "Обновление для %s начнется после закрытия программы."
+  },
+  {
+    "msgid": "The update is now downloading...",
+    "ru": "Обновление скачивается..."
+  },
+  {
+    "msgid": "The validation file has been saved.",
+    "ru": "Файл валидации сохранен."
+  },
+  {
+    "msgid": "The venue",
+    "ru": "Место проведения"
+  },
+  {
+    "msgid": "The voice of the Colossus computer",
+    "ru": "Голос компьютера Colossus"
+  },
+  {
+    "msgid": "The |FL Cloud Plugins| application couldn't be opened.",
+    "ru": "Приложение |FL Cloud Plugins| не удалось открыть."
+  },
+  {
+    "msgid": "The |User data folder| appears to be located in a location backed up by |cloud| storage.",
+    "ru": "|Папка пользовательских данных|, по всей видимости, находится в месте, которое резервируется &|облачным| хранилищем."
+  },
+  {
+    "msgid": "The |User data folder| is currently set to:",
+    "ru": "|Папка пользовательских данных| сейчас установлена на:"
+  }
+]

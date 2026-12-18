@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Error|This plugin couldn't be found or opened.",
+    "ru": "Ошибка|Этот плагин не удалось найти или открыть."
+  },
+  {
+    "msgid": "Error|Track count must be between %d and %d.",
+    "ru": "Ошибка|Количество дорожек должно быть в пределах от %d до %d."
+  },
+  {
+    "msgid": "Error|Unable to apply precomputed effects.",
+    "ru": "Ошибка|Не удалось применить предварительно вычисленные эффекты."
+  },
+  {
+    "msgid": "Error|Unable to create folder:%s%s",
+    "ru": "Ошибка|Не удалось создать папку: %s%s"
+  },
+  {
+    "msgid": "Error|Unsupported sample rate.\nNewtime doesn't support sample rates below 11025Hz.",
+    "ru": "Ошибка|Неподдерживаемая частота дискретизации.\nNewtime не поддерживает частоты ниже 11025 Hz."
+  },
+  {
+    "msgid": "Error|Unsupported sample rate.\nNewtone doesn't support sample rates above 192000Hz.",
+    "ru": "Ошибка|Неподдерживаемая частота дискретизации.\nNewtone не поддерживает частоты выше 192000 Hz."
+  },
+  {
+    "msgid": "Error|We ran out of memory while recording.\nRecording has been cancelled.",
+    "ru": "Ошибка|Закончилась память во время записи.\nЗапись была отменена."
+  },
+  {
+    "msgid": "Error|You can add a maximum of %d tracks.",
+    "ru": "Ошибка|Вы можете добавить максимум %d дорожек."
+  },
+  {
+    "msgid": "Error|You cannot upload an audio track to |YouTube|.",
+    "ru": "Ошибка|Вы не можете загрузить аудиодорожку в |YouTube|."
+  },
+  {
+    "msgid": "Error|Your %s did not upload successfully",
+    "ru": "Ошибка|Ваш %s не был успешно загружен"
+  },
+  {
+    "msgid": "Error|Your registration doesn't include a license for this version of %s.",
+    "ru": "Ошибка|Ваша регистрация не включает лицензию для этой версии %s."
+  },
+  {
+    "msgid": "Error||| is not allowed as a template name.",
+    "ru": "Ошибка||| недопустимо в качестве имени шаблона."
+  },
+  {
+    "msgid": "Escape",
+    "ru": "Escape"
+  },
+  {
+    "msgid": "Estimated size:",
+    "ru": "Примерный размер:"
+  },
+  {
+    "msgid": "Euclidean",
+    "ru": "Евклидов"
+  },
+  {
+    "msgid": "Even",
+    "ru": "Чётный"
+  },
+  {
+    "msgid": "Event bus",
+    "ru": "Шина событий"
+  },
+  {
+    "msgid": "Event persistence",
+    "ru": "Постоянство событий"
+  },
+  {
+    "msgid": "Events",
+    "ru": "События"
+  },
+  {
+    "msgid": "Events - LFO",
+    "ru": "События - LFO"
+  },
+  {
+    "msgid": "Events - level scaling",
+    "ru": "События - масштабирование уровня"
+  },
+  {
+    "msgid": "Everyone",
+    "ru": "Все"
+  }
+]

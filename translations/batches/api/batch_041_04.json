@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "To |delete| a plugin from the database, right-click it in the Browser and select |Delete file| from the pop-up menu.",
+    "ru": "Чтобы |удалить| плагин из базы данных, нажмите на него правой кнопкой мыши в Browser и выберите |Delete file| в контекстном меню."
+  },
+  {
+    "msgid": "Toggle browser",
+    "ru": "Переключить Browser"
+  },
+  {
+    "msgid": "Toggle browser and options panel",
+    "ru": "Переключить Browser и панель опций"
+  },
+  {
+    "msgid": "Toggle browser panel",
+    "ru": "Переключить панель Browser"
+  },
+  {
+    "msgid": "Toggle channel mute state",
+    "ru": "Переключить состояние Mute канала"
+  },
+  {
+    "msgid": "Toggle channel solo state",
+    "ru": "Переключить состояние Solo канала"
+  },
+  {
+    "msgid": "Toggle controls panel",
+    "ru": "Переключить панель управления"
+  },
+  {
+    "msgid": "Toggle download",
+    "ru": "Переключить загрузку"
+  },
+  {
+    "msgid": "Toggle mute state",
+    "ru": "Переключить состояние Mute"
+  },
+  {
+    "msgid": "Toggle on release",
+    "ru": "Переключить при отпускании"
+  },
+  {
+    "msgid": "Toggle plugin picker",
+    "ru": "Переключить выбор плагина"
+  },
+  {
+    "msgid": "Toggle project picker",
+    "ru": "Переключить выбор проекта"
+  },
+  {
+    "msgid": "Toggle snap mode",
+    "ru": "Переключить режим Snap"
+  },
+  {
+    "msgid": "Toggle track armed state",
+    "ru": "Переключить состояние готовности дорожки"
+  },
+  {
+    "msgid": "Toggle track enabled state",
+    "ru": "Переключить состояние активности дорожки"
+  },
+  {
+    "msgid": "Toggle track mute lock state",
+    "ru": "Переключить блокировку Mute дорожки"
+  },
+  {
+    "msgid": "Toggle track mute state",
+    "ru": "Переключить состояние Mute дорожки"
+  },
+  {
+    "msgid": "Toggle track solo state",
+    "ru": "Переключить состояние Solo дорожки"
+  },
+  {
+    "msgid": "Token Exchange failed - empty access code",
+    "ru": "Ошибка обмена токеном - пустой код доступа"
+  },
+  {
+    "msgid": "Tolerant",
+    "ru": "Tolerant"
+  },
+  {
+    "msgid": "Tonal",
+    "ru": "Tonal"
+  },
+  {
+    "msgid": "Toolbars",
+    "ru": "Панели инструментов"
+  }
+]

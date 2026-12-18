@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "SharpSkew_H",
+    "ru": "SharpSkew_H"
+  },
+  {
+    "msgid": "SharpSkew_V",
+    "ru": "SharpSkew_V"
+  },
+  {
+    "msgid": "Sharps  - #",
+    "ru": "Диезы  - #"
+  },
+  {
+    "msgid": "Shell",
+    "ru": "Shell"
+  },
+  {
+    "msgid": "Shift",
+    "ru": "Shift"
+  },
+  {
+    "msgid": "Shift down",
+    "ru": "Сдвиг вниз"
+  },
+  {
+    "msgid": "Shift key modifier",
+    "ru": "Модификатор Shift"
+  },
+  {
+    "msgid": "Shift left",
+    "ru": "Сдвиг влево"
+  },
+  {
+    "msgid": "Shift right",
+    "ru": "Сдвиг вправо"
+  },
+  {
+    "msgid": "Shift slices once down",
+    "ru": "Сдвинуть все слайсы на один вниз"
+  },
+  {
+    "msgid": "Shift slices once up",
+    "ru": "Сдвинуть все слайсы на один вверх"
+  },
+  {
+    "msgid": "Shift up",
+    "ru": "Сдвиг вверх"
+  },
+  {
+    "msgid": "Shift+F8",
+    "ru": "Shift+F8"
+  },
+  {
+    "msgid": "Shop|Looks like you already own everything you could buy in this shop.",
+    "ru": "Магазин|Похоже, вы уже владеете всем, что можно купить в этом магазине."
+  },
+  {
+    "msgid": "Shop|Purchase %s, upgrades and plugins.",
+    "ru": "Магазин|Покупайте %s, обновления и плагины."
+  },
+  {
+    "msgid": "Short name",
+    "ru": "Короткое имя"
+  },
+  {
+    "msgid": "Short term",
+    "ru": "Краткосрочный"
+  },
+  {
+    "msgid": "ShortLine",
+    "ru": "ShortLine"
+  },
+  {
+    "msgid": "Show",
+    "ru": "Показать"
+  },
+  {
+    "msgid": "Show &empty patterns",
+    "ru": "Показать &пустые паттерны"
+  },
+  {
+    "msgid": "Show ASIO panel",
+    "ru": "Показать панель ASIO"
+  },
+  {
+    "msgid": "Show FL Studio VSTi window",
+    "ru": "Показать окно FL Studio VSTi"
+  }
+]

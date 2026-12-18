@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "ClassicAlt",
+    "ru": "ClassicAlt"
+  },
+  {
+    "msgid": "ClassicChromed",
+    "ru": "ClassicChromed"
+  },
+  {
+    "msgid": "Claw machine",
+    "ru": "Claw machine"
+  },
+  {
+    "msgid": "Claw machine...",
+    "ru": "Claw machine..."
+  },
+  {
+    "msgid": "Clean up (denoise)",
+    "ru": "Очистка (&denoise)"
+  },
+  {
+    "msgid": "Clean up (denoise)...",
+    "ru": "Очистка (&denoise)..."
+  },
+  {
+    "msgid": "Clear",
+    "ru": "Очистить"
+  },
+  {
+    "msgid": "Clear all",
+    "ru": "Очистить всё"
+  },
+  {
+    "msgid": "Clear editor|Are you sure you want to delete all controls?",
+    "ru": "Очистить редактор|Вы уверены, что хотите удалить все элементы управления?"
+  },
+  {
+    "msgid": "Clear log",
+    "ru": "Очистить лог"
+  },
+  {
+    "msgid": "Clear output",
+    "ru": "Очистить вывод"
+  },
+  {
+    "msgid": "Clear pad",
+    "ru": "Очистить пэд"
+  },
+  {
+    "msgid": "Clear panel",
+    "ru": "Очистить панель"
+  },
+  {
+    "msgid": "Clear|Are you sure you want to delete everything? This can't be undone!",
+    "ru": "Очистить|Вы уверены, что хотите удалить всё? Это действие нельзя отменить!"
+  },
+  {
+    "msgid": "Click \"Open unlock window\" after updating %s or buying new products.",
+    "ru": "Нажмите «Открыть окно разблокировки» после обновления %s или покупки новых продуктов."
+  },
+  {
+    "msgid": "Click Renew if you have updated FL Studio or purchased an upgrade. ",
+    "ru": "Нажмите «Обновить», если вы обновили FL Studio или приобрели апгрейд. "
+  },
+  {
+    "msgid": "Click and drag to move layer",
+    "ru": "Нажмите и перетащите, чтобы переместить слой"
+  },
+  {
+    "msgid": "Click here to update the search results...",
+    "ru": "Нажмите здесь, чтобы обновить результаты поиска..."
+  },
+  {
+    "msgid": "Click here to upgrade!",
+    "ru": "Нажмите здесь, чтобы выполнить апгрейд!"
+  },
+  {
+    "msgid": "Click reduction",
+    "ru": "Нажатие: снижение"
+  },
+  {
+    "msgid": "Click to expand layer",
+    "ru": "Нажмите, чтобы развернуть слой"
+  },
+  {
+    "msgid": "Click to load a sample",
+    "ru": "Нажмите, чтобы загрузить сэмпл"
+  }
+]

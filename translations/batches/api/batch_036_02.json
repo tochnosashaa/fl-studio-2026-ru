@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Selected planes",
+    "ru": "Выбранные плоскости"
+  },
+  {
+    "msgid": "Selected tracks: ",
+    "ru": "Выбранные дорожки: "
+  },
+  {
+    "msgid": "Selection",
+    "ru": "Выделение"
+  },
+  {
+    "msgid": "Selection end",
+    "ru": "Конец выделения"
+  },
+  {
+    "msgid": "Selection start",
+    "ru": "Начало выделения"
+  },
+  {
+    "msgid": "Selector",
+    "ru": "Селектор"
+  },
+  {
+    "msgid": "Self-extracting Archive",
+    "ru": "Самораспаковывающийся архив"
+  },
+  {
+    "msgid": "Semi",
+    "ru": "Полу"
+  },
+  {
+    "msgid": "Semi-transposed",
+    "ru": "Полуперенесенный"
+  },
+  {
+    "msgid": "Semitone",
+    "ru": "Полутон"
+  },
+  {
+    "msgid": "Semitone steps",
+    "ru": "Шаги в полутонах"
+  },
+  {
+    "msgid": "Semitones",
+    "ru": "Полутоны"
+  },
+  {
+    "msgid": "Send MIDI pitch",
+    "ru": "Отправлять MIDI pitch"
+  },
+  {
+    "msgid": "Send MIDI pitch bend range",
+    "ru": "Отправлять диапазон MIDI pitch bend"
+  },
+  {
+    "msgid": "Send MIDI reset",
+    "ru": "Отправлять MIDI reset"
+  },
+  {
+    "msgid": "Send MOD X as polyphonic aftertouch",
+    "ru": "Отправлять MOD X как полифонический aftertouch"
+  },
+  {
+    "msgid": "Send all control values now",
+    "ru": "Отправить все значения управления сейчас"
+  },
+  {
+    "msgid": "Send all notes off",
+    "ru": "Отправить все команды Note Off"
+  },
+  {
+    "msgid": "Send all values now",
+    "ru": "Отправить все значения сейчас"
+  },
+  {
+    "msgid": "Send anonymous usage data",
+    "ru": "Отправлять анонимные данные об использовании"
+  },
+  {
+    "msgid": "Send audio to playlist",
+    "ru": "Отправить аудио в Плейлист"
+  },
+  {
+    "msgid": "Send children to a group",
+    "ru": "Отправить дочерние элементы в группу"
+  }
+]

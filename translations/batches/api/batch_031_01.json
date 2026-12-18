@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Plugin manager opened| The plugin manager has now been opened. Click on the |Find installed plugins| button to perform a deep scan. This process will take a while, but you may continue using %s.",
+    "ru": "Менеджер плагинов открыт| Менеджер плагинов был открыт. Нажмите кнопку |Найти установленные плагины|, чтобы выполнить глубокое сканирование. Этот процесс займет некоторое время, но вы можете продолжать использовать %s."
+  },
+  {
+    "msgid": "Plugin name",
+    "ru": "Название плагина"
+  },
+  {
+    "msgid": "Plugin not found",
+    "ru": "Плагин не найден"
+  },
+  {
+    "msgid": "Plugin not supported",
+    "ru": "Плагин не поддерживается"
+  },
+  {
+    "msgid": "Plugin output properties",
+    "ru": "Свойства вывода плагина"
+  },
+  {
+    "msgid": "Plugin performance monitor",
+    "ru": "Монитор производительности плагина"
+  },
+  {
+    "msgid": "Plugin picker",
+    "ru": "Выбор плагина"
+  },
+  {
+    "msgid": "Plugin search paths",
+    "ru": "Пути поиска плагинов"
+  },
+  {
+    "msgid": "Plugin version",
+    "ru": "Версия плагина"
+  },
+  {
+    "msgid": "Plugin |%s| (%s) has encountered an error and was disabled",
+    "ru": "Плагин |%s| (%s) столкнулся с ошибкой и был отключен"
+  },
+  {
+    "msgid": "PluginButtonPanel",
+    "ru": "PluginButtonPanel"
+  },
+  {
+    "msgid": "PluginForm",
+    "ru": "PluginForm"
+  },
+  {
+    "msgid": "Plugins...",
+    "ru": "Плагины..."
+  },
+  {
+    "msgid": "Plugins: %d, Channels: %d, Mixer Tracks: %d",
+    "ru": "Плагины: %d, Каналы: %d, Дорожки микшера: %d"
+  },
+  {
+    "msgid": "Pogo",
+    "ru": "Pogo"
+  },
+  {
+    "msgid": "Point %d/%d",
+    "ru": "Точка %d/%d"
+  },
+  {
+    "msgid": "Point %d/%d:",
+    "ru": "Точка %d/%d:"
+  },
+  {
+    "msgid": "Pointer",
+    "ru": "Указатель"
+  },
+  {
+    "msgid": "Pointer dent size",
+    "ru": "Размер выемки указателя"
+  },
+  {
+    "msgid": "Pointer on cap",
+    "ru": "Указатель на колпачке"
+  },
+  {
+    "msgid": "Poly",
+    "ru": "Poly"
+  },
+  {
+    "msgid": "Poly aftertouch",
+    "ru": "Poly aftertouch"
+  }
+]

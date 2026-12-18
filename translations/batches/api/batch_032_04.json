@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Recompute tempo map",
+    "ru": "Пересчитать карту темпа"
+  },
+  {
+    "msgid": "Record %s to",
+    "ru": "Записать %s в"
+  },
+  {
+    "msgid": "Record automation",
+    "ru": "Записать автоматизацию"
+  },
+  {
+    "msgid": "Record detected input",
+    "ru": "Записать обнаруженный вход"
+  },
+  {
+    "msgid": "Record to step sequencer",
+    "ru": "Записать в Степ-секвенсор"
+  },
+  {
+    "msgid": "Record when host is playing",
+    "ru": "Записывать при воспроизведении хоста"
+  },
+  {
+    "msgid": "Record/Sampling input",
+    "ru": "Запись/Сэмплирование входа"
+  },
+  {
+    "msgid": "Recorded on %s in %s.",
+    "ru": "Записано на %s в %s."
+  },
+  {
+    "msgid": "Recording aborted|You didn't select an audio input so recording couldn't start.",
+    "ru": "Запись прервана|Вы не выбрали аудиовход, поэтому запись не может начаться."
+  },
+  {
+    "msgid": "Recording feature not available",
+    "ru": "Функция записи недоступна"
+  },
+  {
+    "msgid": "Recording has stopped.",
+    "ru": "Запись остановлена."
+  },
+  {
+    "msgid": "Recording in process|Please stop recording before deleting unused project samples.",
+    "ru": "Идет запись|Пожалуйста, остановите запись перед удалением неиспользуемых сэмплов проекта."
+  },
+  {
+    "msgid": "Recording options dialog",
+    "ru": "Диалог параметров записи"
+  },
+  {
+    "msgid": "Recording precount",
+    "ru": "Предварительный отсчёт записи"
+  },
+  {
+    "msgid": "Recording...",
+    "ru": "Запись..."
+  },
+  {
+    "msgid": "Recording: ",
+    "ru": "Запись: "
+  },
+  {
+    "msgid": "Recording|What would you like to |record|?",
+    "ru": "Запись|Что бы вы хотели |записать|?"
+  },
+  {
+    "msgid": "Red",
+    "ru": "Красный"
+  },
+  {
+    "msgid": "Red average",
+    "ru": "Среднее красное"
+  },
+  {
+    "msgid": "Red/Green/Blue",
+    "ru": "Красный/Зелёный/Синий"
+  },
+  {
+    "msgid": "Red/Orange/Yellow",
+    "ru": "Красный/Оранжевый/Жёлтый"
+  },
+  {
+    "msgid": "Redeem",
+    "ru": "Использовать"
+  }
+]

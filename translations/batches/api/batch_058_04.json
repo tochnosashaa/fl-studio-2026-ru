@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Scale step options",
+    "ru": "|Опции шага гаммы"
+  },
+  {
+    "msgid": "|Scale volume with velocity",
+    "ru": "|Масштабирование громкости через Velocity"
+  },
+  {
+    "msgid": "|Scaling of performance pattern",
+    "ru": "|Масштабирование паттерна исполнения"
+  },
+  {
+    "msgid": "|Score flipper",
+    "ru": "|Отражение нот"
+  },
+  {
+    "msgid": "|Script information",
+    "ru": "|Информация о скрипте"
+  },
+  {
+    "msgid": "|Scroll lock",
+    "ru": "|Блокировка прокрутки"
+  },
+  {
+    "msgid": "|Scroll patch selector down one octave",
+    "ru": "|Прокрутка селектора пресетов на октаву вниз"
+  },
+  {
+    "msgid": "|Scroll patch selector up one octave",
+    "ru": "|Прокрутка селектора пресетов на октаву вверх"
+  },
+  {
+    "msgid": "|Scrolling speed",
+    "ru": "|Скорость прокрутки"
+  },
+  {
+    "msgid": "|Search in presets",
+    "ru": "|Поиск в пресетах"
+  },
+  {
+    "msgid": "|Search in presets by tags",
+    "ru": "|Поиск в пресетах по тегам"
+  },
+  {
+    "msgid": "|Seconds",
+    "ru": "|Секунды"
+  },
+  {
+    "msgid": "|Select",
+    "ru": "|Выбрать"
+  },
+  {
+    "msgid": "|Select X-Y",
+    "ru": "|Выбрать X-Y"
+  },
+  {
+    "msgid": "|Select a ReWire device",
+    "ru": "|Выбрать ReWire устройство"
+  },
+  {
+    "msgid": "|Select a file to be used as a reference for mastering",
+    "ru": "|Выбрать файл для использования в качестве референса для мастеринга"
+  },
+  {
+    "msgid": "|Select a loudness preset",
+    "ru": "|Выбрать пресет громкости"
+  },
+  {
+    "msgid": "|Select a plugin to load it",
+    "ru": "|Выбрать плагин для загрузки"
+  },
+  {
+    "msgid": "|Select a project folder...",
+    "ru": "|Выбрать папку проекта..."
+  },
+  {
+    "msgid": "|Select a wave file",
+    "ru": "|Выбрать wave-файл"
+  },
+  {
+    "msgid": "|Select a wavetable",
+    "ru": "|Выбрать волновой таблицей"
+  },
+  {
+    "msgid": "|Select all clips of selected channels / patterns",
+    "ru": "|Выбрать все клипы выбранных каналов / паттернов"
+  }
+]

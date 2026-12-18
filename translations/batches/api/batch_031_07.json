@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Properties",
+    "ru": "Свойства"
+  },
+  {
+    "msgid": "Properties...",
+    "ru": "Свойства..."
+  },
+  {
+    "msgid": "PrtCtrl",
+    "ru": "PrtCtrl"
+  },
+  {
+    "msgid": "Pulse",
+    "ru": "Импульс"
+  },
+  {
+    "msgid": "Pulse / synthesizer",
+    "ru": "Импульс / синтезатор"
+  },
+  {
+    "msgid": "Pulse length in samples",
+    "ru": "Длительность импульса в сэмплах"
+  },
+  {
+    "msgid": "PunchIn",
+    "ru": "PunchIn"
+  },
+  {
+    "msgid": "PunchOut",
+    "ru": "PunchOut"
+  },
+  {
+    "msgid": "Punches",
+    "ru": "Панчи"
+  },
+  {
+    "msgid": "Purchase",
+    "ru": "Купить"
+  },
+  {
+    "msgid": "Purchase a license or unlock the program with your purchased license",
+    "ru": "Купите лицензию или разблокируйте программу с помощью приобретённой лицензии"
+  },
+  {
+    "msgid": "Purge &unused audio clips",
+    "ru": "&Uдалить неиспользуемые аудиоклипы"
+  },
+  {
+    "msgid": "Purple",
+    "ru": "Фиолетовый"
+  },
+  {
+    "msgid": "Purple/Blue/Cyan",
+    "ru": "Фиолетовый/Синий/Голубой"
+  },
+  {
+    "msgid": "Purpose",
+    "ru": "Назначение"
+  },
+  {
+    "msgid": "Put markers at large grid lines",
+    "ru": "Ставить маркеры на крупные линии сетки"
+  },
+  {
+    "msgid": "Put markers at medium grid lines",
+    "ru": "Ставить маркеры на средние линии сетки"
+  },
+  {
+    "msgid": "Put markers at small grid lines",
+    "ru": "Ставить маркеры на мелкие линии сетки"
+  },
+  {
+    "msgid": "Put undone recordings in the recycle bin",
+    "ru": "Помещать отменённые записи в корзину"
+  },
+  {
+    "msgid": "QUALITY",
+    "ru": "КАЧЕСТВО"
+  },
+  {
+    "msgid": "QUANTIZER",
+    "ru": "КВАНТИЗАТОР"
+  },
+  {
+    "msgid": "Quad front",
+    "ru": "Quad front"
+  }
+]

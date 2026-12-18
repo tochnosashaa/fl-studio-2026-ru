@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "4x bigger increment",
+    "ru": "в 4 раза больший шаг"
+  },
+  {
+    "msgid": "4x smaller increment",
+    "ru": "в 4 раза меньший шаг"
+  },
+  {
+    "msgid": "5  minutes",
+    "ru": "5  минут"
+  },
+  {
+    "msgid": "5.1 center + sub",
+    "ru": "5.1 центр + саб"
+  },
+  {
+    "msgid": "5.1 front",
+    "ru": "5.1 фронт"
+  },
+  {
+    "msgid": "5.1 rear",
+    "ru": "5.1 тыл"
+  },
+  {
+    "msgid": "50 to 100",
+    "ru": "от 50 до 100"
+  },
+  {
+    "msgid": "50px",
+    "ru": "50px"
+  },
+  {
+    "msgid": "512 bands",
+    "ru": "512 полос"
+  },
+  {
+    "msgid": "512 steps",
+    "ru": "512 шагов"
+  },
+  {
+    "msgid": "512-point sinc",
+    "ru": "512-точечный sinc"
+  },
+  {
+    "msgid": "512px",
+    "ru": "512px"
+  },
+  {
+    "msgid": "5th",
+    "ru": "квинта"
+  },
+  {
+    "msgid": "5th +",
+    "ru": "квинта +"
+  },
+  {
+    "msgid": "6 dB/oct",
+    "ru": "6 dB/окт"
+  },
+  {
+    "msgid": "6-point Hermite",
+    "ru": "6-точечный Hermite"
+  },
+  {
+    "msgid": "60  minutes",
+    "ru": "60  минут"
+  },
+  {
+    "msgid": "64 bands",
+    "ru": "64 полосы"
+  },
+  {
+    "msgid": "64 bit",
+    "ru": "64 бит"
+  },
+  {
+    "msgid": "64 steps",
+    "ru": "64 шага"
+  },
+  {
+    "msgid": "64-point sinc",
+    "ru": "64-точечный sinc"
+  },
+  {
+    "msgid": "64Bit float",
+    "ru": "64-бит с плавающей запятой"
+  }
+]

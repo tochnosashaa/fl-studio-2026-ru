@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Flip horizontally",
+    "ru": "|Отразить по горизонтали"
+  },
+  {
+    "msgid": "|Flip vertically",
+    "ru": "|Отразить по вертикали"
+  },
+  {
+    "msgid": "|Flip with spare state (A/B compare)",
+    "ru": "|Переключение с резервным состоянием (сравнение A/B)"
+  },
+  {
+    "msgid": "|Flips / mirrors",
+    "ru": "|Отражение / зеркальное отображение"
+  },
+  {
+    "msgid": "|Focusing plugin windows selects mixer tracks",
+    "ru": "|Фокус на окне плагина выбирает дорожки микшера"
+  },
+  {
+    "msgid": "|Follows modulator pitch shift",
+    "ru": "|Следовать за изменением высоты модулятора"
+  },
+  {
+    "msgid": "|For VST troubleshooting",
+    "ru": "|Для устранения неполадок VST"
+  },
+  {
+    "msgid": "|For plugins that appear too big or small",
+    "ru": "|Для плагинов, которые отображаются слишком большими или маленькими"
+  },
+  {
+    "msgid": "|For plugins that support high quality mode",
+    "ru": "|Для плагинов, поддерживающих режим высокого качества"
+  },
+  {
+    "msgid": "|Force FL Studio to use offline help ",
+    "ru": "|Принудительно использовать офлайн-справку в FL Studio "
+  },
+  {
+    "msgid": "|Force hold delay (bar repeat)",
+    "ru": "|Принудительная задержка удержания (повтор такта)"
+  },
+  {
+    "msgid": "|Formant shift amount",
+    "ru": "|Величина формантного сдвига"
+  },
+  {
+    "msgid": "|Format",
+    "ru": "|Формат"
+  },
+  {
+    "msgid": "|Forward",
+    "ru": "|Вперед"
+  },
+  {
+    "msgid": "|Free the audio device for other applications",
+    "ru": "|Освободить аудиоустройство для других приложений"
+  },
+  {
+    "msgid": "|Freeze editing",
+    "ru": "|Заморозить редактирование"
+  },
+  {
+    "msgid": "|Freeze editing / hide points",
+    "ru": "|Заморозить редактирование / скрыть точки"
+  },
+  {
+    "msgid": "|Freq divider",
+    "ru": "|Делитель частоты"
+  },
+  {
+    "msgid": "|Freq offset (Hz)",
+    "ru": "|Смещение частоты (Hz)"
+  },
+  {
+    "msgid": "|Freq ratio",
+    "ru": "|Соотношение частот"
+  },
+  {
+    "msgid": "|Frequency curve",
+    "ru": "|Кривая частоты"
+  },
+  {
+    "msgid": "|Frequency of extension notes",
+    "ru": "|Частота дополнительных нот"
+  }
+]

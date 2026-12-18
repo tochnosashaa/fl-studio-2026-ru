@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "REVERB MIX",
+    "ru": "РЕВЕРБЕРАЦИЯ MIX"
+  },
+  {
+    "msgid": "REVERSE",
+    "ru": "REVERSE"
+  },
+  {
+    "msgid": "RIAA PREAMP",
+    "ru": "RIAA PREAMP"
+  },
+  {
+    "msgid": "RIGHT TAP",
+    "ru": "RIGHT TAP"
+  },
+  {
+    "msgid": "RING 1x2",
+    "ru": "RING 1x2"
+  },
+  {
+    "msgid": "RINGMOD",
+    "ru": "RINGMOD"
+  },
+  {
+    "msgid": "RM IN * MOD ENV",
+    "ru": "RM IN * MOD ENV"
+  },
+  {
+    "msgid": "RM mix",
+    "ru": "RM mix"
+  },
+  {
+    "msgid": "RMS based A-weighted loudness measurement",
+    "ru": "Измерение громкости на основе RMS с весовой А"
+  },
+  {
+    "msgid": "RMS measurement",
+    "ru": "Измерение RMS"
+  },
+  {
+    "msgid": "ROOM SIZE",
+    "ru": "РАЗМЕР ПОМЕЩЕНИЯ"
+  },
+  {
+    "msgid": "Rail",
+    "ru": "Rail"
+  },
+  {
+    "msgid": "Raised",
+    "ru": "Raised"
+  },
+  {
+    "msgid": "Ramp",
+    "ru": "Ramp"
+  },
+  {
+    "msgid": "Rand. gate",
+    "ru": "Rand. gate"
+  },
+  {
+    "msgid": "Rand. start",
+    "ru": "Rand. start"
+  },
+  {
+    "msgid": "Rand. velo",
+    "ru": "Rand. velo"
+  },
+  {
+    "msgid": "Random (avoid previous)",
+    "ru": "Random (избегать предыдущих)"
+  },
+  {
+    "msgid": "Random Value",
+    "ru": "Random Value"
+  },
+  {
+    "msgid": "Random curve",
+    "ru": "Random curve"
+  },
+  {
+    "msgid": "Random mapping",
+    "ru": "Random mapping"
+  },
+  {
+    "msgid": "Random portamento",
+    "ru": "Random portamento"
+  }
+]

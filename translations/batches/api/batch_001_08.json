@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "&Assign to new Audio track(s)",
+    "ru": "&Назначить на новую аудиодорожку(и)"
+  },
+  {
+    "msgid": "&Assign to new instrument track",
+    "ru": "&Назначить на новую дорожку инструмента"
+  },
+  {
+    "msgid": "&Audio clip(s)",
+    "ru": "&Аудиоклип(ы)"
+  },
+  {
+    "msgid": "&Auto-unarm",
+    "ru": "&Авто-отключение записи"
+  },
+  {
+    "msgid": "&Autodetect",
+    "ru": "&Автоопределение"
+  },
+  {
+    "msgid": "&Automate",
+    "ru": "&Автоматизировать"
+  },
+  {
+    "msgid": "&Automation for last tweaked parameter",
+    "ru": "&Автоматизация для последнего измененного параметра"
+  },
+  {
+    "msgid": "&Behind clips",
+    "ru": "&За клипами"
+  },
+  {
+    "msgid": "&Browse automations",
+    "ru": "&Просмотр автоматизаций"
+  },
+  {
+    "msgid": "&Browse scores",
+    "ru": "&Просмотр партитур в Browser"
+  },
+  {
+    "msgid": "&Browser find...",
+    "ru": "&Поиск в Browser..."
+  },
+  {
+    "msgid": "&Cancel recording",
+    "ru": "&Отменить запись"
+  },
+  {
+    "msgid": "&Cel",
+    "ru": "&Cel"
+  },
+  {
+    "msgid": "&Channel aftertouch",
+    "ru": "&Aftertouch канала"
+  },
+  {
+    "msgid": "&Channel routing",
+    "ru": "&Маршрутизация канала"
+  },
+  {
+    "msgid": "&Channel settings",
+    "ru": "&Настройки канала"
+  },
+  {
+    "msgid": "&Chorus",
+    "ru": "&Chorus"
+  },
+  {
+    "msgid": "&Clips",
+    "ru": "&Клипы"
+  },
+  {
+    "msgid": "&Clone selected",
+    "ru": "&Клонировать выбранное"
+  },
+  {
+    "msgid": "&Collapse all",
+    "ru": "&Свернуть все"
+  },
+  {
+    "msgid": "&Compensate automations",
+    "ru": "&Компенсация автоматизаций"
+  },
+  {
+    "msgid": "&Configure...",
+    "ru": "&Настроить..."
+  }
+]

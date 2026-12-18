@@ -1,0 +1,18 @@
+[
+  {
+    "msgid": "Enter the number of mixer tracks",
+    "ru": "Введите количество дорожек микшера"
+  },
+  {
+    "msgid": "Enter the number of mixer tracks to add",
+    "ru": "Введите количество дорожек микшера, которые нужно добавить"
+  },
+  {
+    "msgid": "Enter the verification code here",
+    "ru": "Введите код подтверждения здесь"
+  },
+  {
+    "msgid": "Enter your 20 digit code",
+    "ru": "Введите ваш 20-значный код"
+  }
+]

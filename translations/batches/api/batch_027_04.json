@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "No input port set (click to auto assign)",
+    "ru": "Входной порт не установлен (нажмите для автоназначения)"
+  },
+  {
+    "msgid": "No input selected",
+    "ru": "Вход не выбран"
+  },
+  {
+    "msgid": "No layer with this name exists: %s",
+    "ru": "Слой с таким именем не найден: %s"
+  },
+  {
+    "msgid": "No limit",
+    "ru": "Без лимита"
+  },
+  {
+    "msgid": "No news at this time.",
+    "ru": "На данный момент новостей нет."
+  },
+  {
+    "msgid": "No parameter",
+    "ru": "Нет параметра"
+  },
+  {
+    "msgid": "No parameter selected",
+    "ru": "Параметр не выбран"
+  },
+  {
+    "msgid": "No plugins were found",
+    "ru": "Плагины не найдены"
+  },
+  {
+    "msgid": "No punches",
+    "ru": "Без ударов"
+  },
+  {
+    "msgid": "No saturation",
+    "ru": "Без сатурации"
+  },
+  {
+    "msgid": "No selection|There are no channels selected.",
+    "ru": "Нет выбора|Каналы не выбраны."
+  },
+  {
+    "msgid": "No shift",
+    "ru": "Без сдвига"
+  },
+  {
+    "msgid": "No smoothing",
+    "ru": "Без сглаживания"
+  },
+  {
+    "msgid": "No snap",
+    "ru": "Без привязки"
+  },
+  {
+    "msgid": "No steps set",
+    "ru": "Шаги не установлены"
+  },
+  {
+    "msgid": "No tempo",
+    "ru": "Темп не задан"
+  },
+  {
+    "msgid": "No thanks",
+    "ru": "Нет, спасибо"
+  },
+  {
+    "msgid": "No time signatures found|No time signatures to import to the pattern.",
+    "ru": "Размеры не найдены|Нечего импортировать в паттерн."
+  },
+  {
+    "msgid": "No video",
+    "ru": "Нет видео"
+  },
+  {
+    "msgid": "No voicing, all aspiration",
+    "ru": "Без вокализации, только придыхание"
+  },
+  {
+    "msgid": "No.",
+    "ru": "Нет."
+  },
+  {
+    "msgid": "Noise",
+    "ru": "Шум"
+  }
+]

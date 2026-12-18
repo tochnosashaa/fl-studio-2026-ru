@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "FL Studio Plugin Scanner",
+    "ru": "FL Studio Plugin Scanner"
+  },
+  {
+    "msgid": "FL Studio Producer Edition",
+    "ru": "FL Studio Producer Edition"
+  },
+  {
+    "msgid": "FL Studio ReWire",
+    "ru": "FL Studio ReWire"
+  },
+  {
+    "msgid": "FL Studio Signature Bundle",
+    "ru": "FL Studio Signature Bundle"
+  },
+  {
+    "msgid": "FL Studio VSTi (click to show/hide)",
+    "ru": "FL Studio VSTi (нажмите, чтобы показать/скрыть)"
+  },
+  {
+    "msgid": "FL Studio Window settings",
+    "ru": "Настройки окна FL Studio"
+  },
+  {
+    "msgid": "FL Studio folder",
+    "ru": "Папка FL Studio"
+  },
+  {
+    "msgid": "FL Studio is in Trial Mode.",
+    "ru": "FL Studio работает в пробном режиме."
+  },
+  {
+    "msgid": "FL Studio should be restarted to avoid follow up errors.",
+    "ru": "Чтобы избежать последующих ошибок, необходимо перезапустить FL Studio."
+  },
+  {
+    "msgid": "FL Studio trial selection",
+    "ru": "Выбор пробной версии FL Studio"
+  },
+  {
+    "msgid": "FL Studio trial selection|What edition of FL Studio do you want to test?",
+    "ru": "Выбор пробной версии FL Studio|Какую редакцию FL Studio вы хотите протестировать?"
+  },
+  {
+    "msgid": "FL Studio trial|Please note that the plugin \"%s\" is not included in the edition you are testing.",
+    "ru": "Пробная версия FL Studio|Пожалуйста, обратите внимание, что плагин \"%s\" не входит в тестируемую редакцию."
+  },
+  {
+    "msgid": "FL path is \"%s\"",
+    "ru": "Путь FL: \"%s\""
+  },
+  {
+    "msgid": "FLAC bit depth",
+    "ru": "Разрядность FLAC"
+  },
+  {
+    "msgid": "FLAC compression",
+    "ru": "Сжатие FLAC"
+  },
+  {
+    "msgid": "FLAC export",
+    "ru": "Экспорт FLAC"
+  },
+  {
+    "msgid": "FLAC only allowed for .mp4 video file extensions",
+    "ru": "FLAC разрешен только для расширений видеофайлов .mp4"
+  },
+  {
+    "msgid": "FLANGER",
+    "ru": "FLANGER"
+  },
+  {
+    "msgid": "FLHintBarForm",
+    "ru": "FLHintBarForm"
+  },
+  {
+    "msgid": "FM IN * MOD ENV",
+    "ru": "FM IN * MOD ENV"
+  },
+  {
+    "msgid": "FOLDERS",
+    "ru": "ПАПКИ"
+  },
+  {
+    "msgid": "FORMANT",
+    "ru": "FORMANT"
+  }
+]

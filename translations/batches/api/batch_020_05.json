@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "HARDNESS",
+    "ru": "ЖЕСТКОСТЬ"
+  },
+  {
+    "msgid": "HARM CLIP",
+    "ru": "HARM CLIP"
+  },
+  {
+    "msgid": "HARM PROT",
+    "ru": "HARM PROT"
+  },
+  {
+    "msgid": "HARM RAND",
+    "ru": "HARM RAND"
+  },
+  {
+    "msgid": "HARMONIZER",
+    "ru": "HARMONIZER"
+  },
+  {
+    "msgid": "HEADSET",
+    "ru": "HEADSET"
+  },
+  {
+    "msgid": "HF Exciter",
+    "ru": "HF Exciter"
+  },
+  {
+    "msgid": "HIGH * HIGH ENV",
+    "ru": "HIGH * HIGH ENV"
+  },
+  {
+    "msgid": "HIGH BAND  ",
+    "ru": "ВЫСОКИЕ ЧАСТОТЫ  "
+  },
+  {
+    "msgid": "HIGH DAMP",
+    "ru": "ВЫСОКИЕ ДЕМПФИР."
+  },
+  {
+    "msgid": "HIGH DAMPING",
+    "ru": "ДЕМПФИРОВАНИЕ ВЧ"
+  },
+  {
+    "msgid": "HIGH GAIN",
+    "ru": "УСИЛЕНИЕ ВЧ"
+  },
+  {
+    "msgid": "HIGH PASS",
+    "ru": "ФВЧ"
+  },
+  {
+    "msgid": "HIGHCUT",
+    "ru": "HIGHCUT"
+  },
+  {
+    "msgid": "HIGHPASS",
+    "ru": "ФВЧ"
+  },
+  {
+    "msgid": "HQ ENVELOPES",
+    "ru": "HQ ОГИБАЮЩИЕ"
+  },
+  {
+    "msgid": "HQ Enhanced",
+    "ru": "HQ Enhanced"
+  },
+  {
+    "msgid": "HQ Legacy",
+    "ru": "HQ Legacy"
+  },
+  {
+    "msgid": "HQ RENDERING",
+    "ru": "HQ РЕНДЕРИНГ"
+  },
+  {
+    "msgid": "HQ WaveShaper",
+    "ru": "HQ WaveShaper"
+  },
+  {
+    "msgid": "HQ envelopes",
+    "ru": "|HQ Огибающие"
+  },
+  {
+    "msgid": "HQ mode",
+    "ru": "HQ режим"
+  }
+]

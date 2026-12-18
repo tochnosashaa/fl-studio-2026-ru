@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|FX Ducking Shape",
+    "ru": "|Форма FX Ducking"
+  },
+  {
+    "msgid": "|FX Flanger Rate",
+    "ru": "|Скорость FX Flanger"
+  },
+  {
+    "msgid": "|FX Flanger Shape",
+    "ru": "|Форма FX Flanger"
+  },
+  {
+    "msgid": "|FX Hi-Pass Rate",
+    "ru": "|Скорость FX Hi-Pass"
+  },
+  {
+    "msgid": "|FX Hi-Pass Shape",
+    "ru": "|Форма FX Hi-Pass"
+  },
+  {
+    "msgid": "|FX Lo-Pass Rate",
+    "ru": "|Скорость FX Lo-Pass"
+  },
+  {
+    "msgid": "|FX Lo-Pass Shape",
+    "ru": "|Форма FX Lo-Pass"
+  },
+  {
+    "msgid": "|FX Panning Rate",
+    "ru": "|Скорость FX Panning"
+  },
+  {
+    "msgid": "|FX Panning Shape",
+    "ru": "|Форма FX Panning"
+  },
+  {
+    "msgid": "|FX Phaser Rate",
+    "ru": "|Скорость FX Phaser"
+  },
+  {
+    "msgid": "|FX Phaser Shape",
+    "ru": "|Форма FX Phaser"
+  },
+  {
+    "msgid": "|FX Reverb Rate",
+    "ru": "|Скорость FX Reverb"
+  },
+  {
+    "msgid": "|FX Reverb Shape",
+    "ru": "|Форма FX Reverb"
+  },
+  {
+    "msgid": "|Fade from left channel to right channel",
+    "ru": "|Затухание из левого канала в правый"
+  },
+  {
+    "msgid": "|Fade out after silence",
+    "ru": "|Затухание после тишины"
+  },
+  {
+    "msgid": "|Fade out speed of displayed events",
+    "ru": "|Скорость затухания отображаемых событий"
+  },
+  {
+    "msgid": "|Faster sample preview (can generate audio glitches)",
+    "ru": "|Ускоренное превью сэмпла (могут возникнуть аудио-артефакты)"
+  },
+  {
+    "msgid": "|Fat (unison) mode",
+    "ru": "|Режим Fat (unison)"
+  },
+  {
+    "msgid": "|Favourites presets",
+    "ru": "|Избранные пресеты"
+  },
+  {
+    "msgid": "|Feedback filter mode",
+    "ru": "|Режим фильтра Feedback"
+  },
+  {
+    "msgid": "|Feedback mode",
+    "ru": "|Режим Feedback"
+  },
+  {
+    "msgid": "|File",
+    "ru": "|Файл"
+  }
+]

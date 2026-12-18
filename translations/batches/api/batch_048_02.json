@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "lblWTRange",
+    "ru": "lblWTRange"
+  },
+  {
+    "msgid": "lblWTSamplerate",
+    "ru": "lblWTSamplerate"
+  },
+  {
+    "msgid": "lblWTSamples",
+    "ru": "lblWTSamples"
+  },
+  {
+    "msgid": "lblWTVelocityLayers",
+    "ru": "lblWTVelocityLayers"
+  },
+  {
+    "msgid": "learn",
+    "ru": "обучить"
+  },
+  {
+    "msgid": "left",
+    "ru": "лево"
+  },
+  {
+    "msgid": "left to mono",
+    "ru": "лево в моно"
+  },
+  {
+    "msgid": "legato",
+    "ru": "legato"
+  },
+  {
+    "msgid": "length %s(%dms)",
+    "ru": "длительность %s(%dms)"
+  },
+  {
+    "msgid": "length (ms)",
+    "ru": "длительность (ms)"
+  },
+  {
+    "msgid": "level",
+    "ru": "уровень"
+  },
+  {
+    "msgid": "level scaling",
+    "ru": "масштабирование уровня"
+  },
+  {
+    "msgid": "lfo",
+    "ru": "LFO"
+  },
+  {
+    "msgid": "lfo ampl",
+    "ru": "амплитуда LFO"
+  },
+  {
+    "msgid": "lhp",
+    "ru": "lhp"
+  },
+  {
+    "msgid": "limit",
+    "ru": "лимит"
+  },
+  {
+    "msgid": "line",
+    "ru": "линия"
+  },
+  {
+    "msgid": "linear",
+    "ru": "линейный"
+  },
+  {
+    "msgid": "link",
+    "ru": "связь"
+  },
+  {
+    "msgid": "lo-cut ctf",
+    "ru": "lo-cut Срез"
+  },
+  {
+    "msgid": "load %s",
+    "ru": "загрузить %s"
+  },
+  {
+    "msgid": "load Loop Starter sample(s)",
+    "ru": "загрузить Loop Starter сэмпл(ы)"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|^d^^Ctrl+F8^Open project / plugin picker",
+    "ru": "|^d^^Ctrl+F8^Открыть выбор проекта / плагина"
+  },
+  {
+    "msgid": "|^d^^Ctrl+F8^Project picker / Plugin picker",
+    "ru": "|^d^^Ctrl+F8^Выбор проекта / выбор плагина"
+  },
+  {
+    "msgid": "|^d^^Ctrl+I ^Wait for input to start playing",
+    "ru": "|^d^^Ctrl+I ^Ждать входной сигнал для начала воспроизведения"
+  },
+  {
+    "msgid": "|^d^^Ctrl+M ^Metronome",
+    "ru": "|^d^^Ctrl+M ^Метроном"
+  },
+  {
+    "msgid": "|^d^^Ctrl+P ^Countdown before recording",
+    "ru": "|^d^^Ctrl+P ^Обратный отсчёт перед записью"
+  },
+  {
+    "msgid": "|^d^^Ctrl+R^Render as audio file...",
+    "ru": "|^d^^Ctrl+R^Рендерить как аудиофайл..."
+  },
+  {
+    "msgid": "|^d^^Ctrl+T ^Typing keyboard to piano keyboard",
+    "ru": "|^d^^Ctrl+T ^Компьютерная клавиатура как пиано-клавиатура"
+  },
+  {
+    "msgid": "|^d^^Ctrl+V^Paste / duplicate",
+    "ru": "|^d^^Ctrl+V^Вставить / продублировать"
+  },
+  {
+    "msgid": "|^d^^Ctrl+Z^Undo / undo history",
+    "ru": "|^d^^Ctrl+Z^Отменить / история отмен"
+  },
+  {
+    "msgid": "|^d^^Ctrl/Shift^Disable send from %s to %s",
+    "ru": "|^d^^Ctrl/Shift^Отключить посыл с %s на %s"
+  },
+  {
+    "msgid": "|^d^^Ctrl/Shift^Enable send from %s to %s",
+    "ru": "|^d^^Ctrl/Shift^Включить посыл с %s на %s"
+  },
+  {
+    "msgid": "|^d^^E^Select",
+    "ru": "|^d^^E^Выбрать"
+  },
+  {
+    "msgid": "|^d^^Enable or disable looping",
+    "ru": "|^d^^Включить или выключить зацикливание"
+  },
+  {
+    "msgid": "|^d^^Enable/disable direct input recording",
+    "ru": "|^d^^Включить/выключить прямую запись входа"
+  },
+  {
+    "msgid": "|^d^^F1^Help / about",
+    "ru": "|^d^^F1^Помощь / о программе"
+  },
+  {
+    "msgid": "|^d^^F2 / F3^Select color (Shift + right click to copy color 2)",
+    "ru": "|^d^^F2 / F3^Выбрать цвет (Shift + ПКМ, чтобы скопировать цвет 2)"
+  },
+  {
+    "msgid": "|^d^^F2 / F3^Select color 2 (Shift + right click to copy color 1)",
+    "ru": "|^d^^F2 / F3^Выбрать цвет 2 (Shift + ПКМ, чтобы скопировать цвет 1)"
+  },
+  {
+    "msgid": "|^d^^F8^Open plugin / project picker",
+    "ru": "|^d^^F8^Открыть выбор плагина / проекта"
+  },
+  {
+    "msgid": "|^d^^F8^Plugin picker / Project picker",
+    "ru": "|^d^^F8^Выбор плагина / выбор проекта"
+  },
+  {
+    "msgid": "|^d^^H ^Slave playback to host",
+    "ru": "|^d^^H ^Синхронизировать воспроизведение с хостом"
+  },
+  {
+    "msgid": "|^d^^Loop mode",
+    "ru": "|^d^^Режим петли"
+  },
+  {
+    "msgid": "|^d^^Pattern length",
+    "ru": "|^d^^Длина паттерна"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "msgid": "Min(Input*1.1,0.5)+Max(Input*1.1,0.6)-0.6",
+    "ru": "Min(Input*1.1,0.5)+Max(Input*1.1,0.6)-0.6"
+  },
+  {
+    "msgid": "Min(Input*1.3,0.5)+Max(Input*1.3,0.8)-0.8",
+    "ru": "Min(Input*1.3,0.5)+Max(Input*1.3,0.8)-0.8"
+  },
+  {
+    "msgid": "Mini piano roll preview",
+    "ru": "Мини-превью Пиано-ролл"
+  },
+  {
+    "msgid": "Mini playlist preview",
+    "ru": "Мини-превью Плейлист"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Less than a minute was spent working on it.",
+    "ru": "На работу над этим было потрачено менее минуты."
+  },
+  {
+    "msgid": "Less warm",
+    "ru": "Менее тёплый"
+  },
+  {
+    "msgid": "Let's get started",
+    "ru": "Приступим"
+  },
+  {
+    "msgid": "Level",
+    "ru": "Уровень"
+  },
+  {
+    "msgid": "Level Scaler",
+    "ru": "Level Scaler"
+  },
+  {
+    "msgid": "Level offsets",
+    "ru": "Смещения уровня"
+  },
+  {
+    "msgid": "Level scaling",
+    "ru": "Масштабирование уровня"
+  },
+  {
+    "msgid": "Levels adjustment",
+    "ru": "Регулировка уровней"
+  },
+  {
+    "msgid": "License",
+    "ru": "Лицензия"
+  },
+  {
+    "msgid": "License has expired",
+    "ru": "Срок действия лицензии истёк"
+  },
+  {
+    "msgid": "License plate",
+    "ru": "Номерной знак"
+  },
+  {
+    "msgid": "License will expire",
+    "ru": "Срок действия лицензии истекает"
+  },
+  {
+    "msgid": "Light",
+    "ru": "Светлый"
+  },
+  {
+    "msgid": "Light mode",
+    "ru": "Светлая тема"
+  },
+  {
+    "msgid": "Light sensor",
+    "ru": "Датчик света"
+  },
+  {
+    "msgid": "Lightness",
+    "ru": "Светлота"
+  },
+  {
+    "msgid": "Like a treble EQ",
+    "ru": "Как EQ высоких частот"
+  },
+  {
+    "msgid": "Lime high pass",
+    "ru": "Lime high pass"
+  },
+  {
+    "msgid": "Lime low pass",
+    "ru": "Lime low pass"
+  },
+  {
+    "msgid": "Limit",
+    "ru": "Лимит"
+  },
+  {
+    "msgid": "Limit CPU usage",
+    "ru": "Ограничить использование CPU"
+  },
+  {
+    "msgid": "Limit to 1 voice per key",
+    "ru": "Ограничить до 1 голоса на клавишу"
+  }
+]

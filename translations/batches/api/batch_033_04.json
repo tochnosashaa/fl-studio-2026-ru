@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Rescan plugins with errors",
+    "ru": "Повторно просканировать плагины с ошибками"
+  },
+  {
+    "msgid": "Rescan previously verified plugins",
+    "ru": "Повторно просканировать ранее проверенные плагины"
+  },
+  {
+    "msgid": "ResendVerificationBtn",
+    "ru": "ResendVerificationBtn"
+  },
+  {
+    "msgid": "Reserved",
+    "ru": "Зарезервировано"
+  },
+  {
+    "msgid": "Reset FL Cloud cache",
+    "ru": "Сбросить кэш FL Cloud"
+  },
+  {
+    "msgid": "Reset after burning to midi|Select what you want to reset:",
+    "ru": "Сброс после записи в midi|Выберите, что вы хотите сбросить:"
+  },
+  {
+    "msgid": "Reset all bands",
+    "ru": "Сбросить все полосы"
+  },
+  {
+    "msgid": "Reset all to their default values",
+    "ru": "Сбросить всё к значениям по умолчанию"
+  },
+  {
+    "msgid": "Reset before processing",
+    "ru": "Сбросить перед обработкой"
+  },
+  {
+    "msgid": "Reset browser cache",
+    "ru": "Сбросить кэш Браузера"
+  },
+  {
+    "msgid": "Reset children",
+    "ru": "Сбросить дочерние элементы"
+  },
+  {
+    "msgid": "Reset clip stretch",
+    "ru": "Сбросить растягивание клипа"
+  },
+  {
+    "msgid": "Reset crossfade tension",
+    "ru": "Сбросить напряжение кроссфейда"
+  },
+  {
+    "msgid": "Reset custom stretch",
+    "ru": "Сбросить пользовательское растягивание"
+  },
+  {
+    "msgid": "Reset defaults",
+    "ru": "Сбросить настройки по умолчанию"
+  },
+  {
+    "msgid": "Reset empty tracks?|Reset all empty playlist tracks in current arrangement? (no undo)",
+    "ru": "Сбросить пустые дорожки?|Сбросить все пустые дорожки Плейлиста в текущей аранжировке? (без возможности отмены)"
+  },
+  {
+    "msgid": "Reset fade times to 0",
+    "ru": "Сбросить время затухания на 0"
+  },
+  {
+    "msgid": "Reset fades",
+    "ru": "Сбросить затухания"
+  },
+  {
+    "msgid": "Reset folder location",
+    "ru": "Сбросить расположение папки"
+  },
+  {
+    "msgid": "Reset history",
+    "ru": "Сбросить историю"
+  },
+  {
+    "msgid": "Reset latency values in mixer",
+    "ru": "Сбросить значения задержки в Микшер"
+  },
+  {
+    "msgid": "Reset offset",
+    "ru": "Сбросить смещение"
+  }
+]

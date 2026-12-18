@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Quit",
+    "ru": "Выход"
+  },
+  {
+    "msgid": "R&eset selected track(s) to default",
+    "ru": "&Сбросить выбранную дорожку(и) по умолчанию"
+  },
+  {
+    "msgid": "RANDOM",
+    "ru": "СЛУЧАЙНО"
+  },
+  {
+    "msgid": "RATE FREQ1",
+    "ru": "RATE FREQ1"
+  },
+  {
+    "msgid": "RATE FREQ2",
+    "ru": "RATE FREQ2"
+  },
+  {
+    "msgid": "REACTIVITY",
+    "ru": "РЕАКТИВНОСТЬ"
+  },
+  {
+    "msgid": "RECENT",
+    "ru": "НЕДАВНИЕ"
+  },
+  {
+    "msgid": "RECORDING",
+    "ru": "ЗАПИСЬ"
+  },
+  {
+    "msgid": "REFERENCE",
+    "ru": "ССЫЛКА"
+  },
+  {
+    "msgid": "REGION SETTINGS",
+    "ru": "НАСТРОЙКИ ОБЛАСТИ"
+  },
+  {
+    "msgid": "RELATION",
+    "ru": "СООТНОШЕНИЕ"
+  },
+  {
+    "msgid": "RELATIVE",
+    "ru": "ОТНОСИТЕЛЬНО"
+  },
+  {
+    "msgid": "RELEASE",
+    "ru": "RELEASE"
+  },
+  {
+    "msgid": "RENDER",
+    "ru": "РЕНДЕР"
+  },
+  {
+    "msgid": "REPEAT",
+    "ru": "ПОВТОРИТЬ"
+  },
+  {
+    "msgid": "RES + RES ENV",
+    "ru": "RES + RES ENV"
+  },
+  {
+    "msgid": "RESONANCE",
+    "ru": "РЕЗОНАНС"
+  },
+  {
+    "msgid": "RESONATOR",
+    "ru": "RESONATOR"
+  },
+  {
+    "msgid": "RETRIG",
+    "ru": "RETRIG"
+  },
+  {
+    "msgid": "RETRIGGER",
+    "ru": "RETRIGGER"
+  },
+  {
+    "msgid": "REVERB",
+    "ru": "РЕВЕРБЕРАЦИЯ"
+  },
+  {
+    "msgid": "REVERB BY :",
+    "ru": "РЕВЕРБЕРАЦИЯ ОТ :"
+  }
+]

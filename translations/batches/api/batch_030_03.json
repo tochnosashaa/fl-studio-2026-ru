@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Phaser offset",
+    "ru": "Смещение Phaser"
+  },
+  {
+    "msgid": "Phaser shape",
+    "ru": "Форма Phaser"
+  },
+  {
+    "msgid": "Phaser to frequency",
+    "ru": "Phaser к частоте"
+  },
+  {
+    "msgid": "Phaser width",
+    "ru": "Ширина Phaser"
+  },
+  {
+    "msgid": "Phases",
+    "ru": "Фазы"
+  },
+  {
+    "msgid": "Photo/video",
+    "ru": "Фото/видео"
+  },
+  {
+    "msgid": "Phrygian",
+    "ru": "Фригийский"
+  },
+  {
+    "msgid": "Piano / keyboard",
+    "ru": "Пианино / клавиатура"
+  },
+  {
+    "msgid": "Piano keyboard preview",
+    "ru": "Предпросмотр клавиш пианино"
+  },
+  {
+    "msgid": "Piano roll -",
+    "ru": "Пиано-ролл -"
+  },
+  {
+    "msgid": "Piano roll - LFO",
+    "ru": "Пиано-ролл - LFO"
+  },
+  {
+    "msgid": "Piano roll - arpeggiator",
+    "ru": "Пиано-ролл - арпеджиатор"
+  },
+  {
+    "msgid": "Piano roll - articulator",
+    "ru": "Пиано-ролл - артикулятор"
+  },
+  {
+    "msgid": "Piano roll - chopper",
+    "ru": "Пиано-ролл - чоппер"
+  },
+  {
+    "msgid": "Piano roll - claw machine",
+    "ru": "Пиано-ролл - игровой автомат"
+  },
+  {
+    "msgid": "Piano roll - flamer",
+    "ru": "Пиано-ролл - flamer"
+  },
+  {
+    "msgid": "Piano roll - generate chord progression",
+    "ru": "Пиано-ролл - генерация последовательности аккордов"
+  },
+  {
+    "msgid": "Piano roll - level scaling",
+    "ru": "Пиано-ролл - масштабирование уровня"
+  },
+  {
+    "msgid": "Piano roll - limiter / transposer",
+    "ru": "Пиано-ролл - лимитер / транспозер"
+  },
+  {
+    "msgid": "Piano roll - quantizer",
+    "ru": "Пиано-ролл - квантизатор"
+  },
+  {
+    "msgid": "Piano roll - randomizer",
+    "ru": "Пиано-ролл - рандомизатор"
+  },
+  {
+    "msgid": "Piano roll - riff machine",
+    "ru": "Пиано-ролл - riff machine"
+  }
+]

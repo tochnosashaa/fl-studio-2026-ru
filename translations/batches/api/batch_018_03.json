@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Find &next",
+    "ru": "Найти &следующий"
+  },
+  {
+    "msgid": "Find &next empty (no naming)",
+    "ru": "Найти &следующий пустой (без имени)"
+  },
+  {
+    "msgid": "Find &next empty...",
+    "ru": "Найти &следующий пустой..."
+  },
+  {
+    "msgid": "Find &previous",
+    "ru": "Найти &предыдущий"
+  },
+  {
+    "msgid": "Find a script editor...",
+    "ru": "Найти редактор скриптов..."
+  },
+  {
+    "msgid": "Find a tool...",
+    "ru": "Найти инструмент..."
+  },
+  {
+    "msgid": "Find event id",
+    "ru": "Найти ID события"
+  },
+  {
+    "msgid": "Find first empty",
+    "ru": "Найти первый пустой"
+  },
+  {
+    "msgid": "Find first next empty pattern",
+    "ru": "Найти первый следующий пустой паттерн"
+  },
+  {
+    "msgid": "Find installed plugins",
+    "ru": "Найти установленные плагины"
+  },
+  {
+    "msgid": "Find it on Google",
+    "ru": "Найти в Google"
+  },
+  {
+    "msgid": "Find media online",
+    "ru": "Найти медиа онлайн"
+  },
+  {
+    "msgid": "Find pitch root...",
+    "ru": "Найти основную тональность..."
+  },
+  {
+    "msgid": "Find samples that match the loop in FL Cloud",
+    "ru": "Найти сэмплы, подходящие к петле в FL Cloud"
+  },
+  {
+    "msgid": "Find similar samples...",
+    "ru": "Найти похожие сэмплы..."
+  },
+  {
+    "msgid": "Finding &deleting channels...",
+    "ru": "Поиск &и удаление каналов..."
+  },
+  {
+    "msgid": "Fine",
+    "ru": "Точный"
+  },
+  {
+    "msgid": "Fine Pitch",
+    "ru": "Точный pitch"
+  },
+  {
+    "msgid": "Fine Tune",
+    "ru": "Тонкая настройка"
+  },
+  {
+    "msgid": "Fine pitch",
+    "ru": "Точный pitch"
+  },
+  {
+    "msgid": "Fine tune (cents)",
+    "ru": "Тонкая настройка (центов)"
+  },
+  {
+    "msgid": "Fingertip control",
+    "ru": "Управление кончиками пальцев"
+  }
+]

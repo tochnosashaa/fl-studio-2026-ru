@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Delete channel",
+    "ru": "Удалить канал"
+  },
+  {
+    "msgid": "Delete channels",
+    "ru": "Удалить каналы"
+  },
+  {
+    "msgid": "Delete children...",
+    "ru": "Удалить дочерние элементы..."
+  },
+  {
+    "msgid": "Delete effect plugin",
+    "ru": "Удалить эффект плагин"
+  },
+  {
+    "msgid": "Delete events",
+    "ru": "Удалить события"
+  },
+  {
+    "msgid": "Delete file...",
+    "ru": "Удалить файл..."
+  },
+  {
+    "msgid": "Delete instrument channel",
+    "ru": "Удалить канал инструмента"
+  },
+  {
+    "msgid": "Delete instrument track|Do you want to delete associated automation channels?",
+    "ru": "Удалить дорожку инструмента|Вы хотите удалить связанные каналы автоматизации?"
+  },
+  {
+    "msgid": "Delete layer",
+    "ru": "Удалить слой"
+  },
+  {
+    "msgid": "Delete layer. Are you sure?",
+    "ru": "Удалить слой. Вы уверены?"
+  },
+  {
+    "msgid": "Delete part after &loop",
+    "ru": "Удалить часть после &петли"
+  },
+  {
+    "msgid": "Delete pattern",
+    "ru": "Удалить паттерн"
+  },
+  {
+    "msgid": "Delete playlist arrangement",
+    "ru": "Удалить аранжировку плейлиста"
+  },
+  {
+    "msgid": "Delete playlist track",
+    "ru": "Удалить дорожку плейлиста"
+  },
+  {
+    "msgid": "Delete preset",
+    "ru": "Удалить пресет"
+  },
+  {
+    "msgid": "Delete selected...",
+    "ru": "Удалить выбранное..."
+  },
+  {
+    "msgid": "Delete space",
+    "ru": "Удалить пустое пространство"
+  },
+  {
+    "msgid": "Delete sub tracks",
+    "ru": "Удалить поддорожки"
+  },
+  {
+    "msgid": "Delete this tab",
+    "ru": "Удалить эту вкладку"
+  },
+  {
+    "msgid": "Delete track",
+    "ru": "Удалить дорожку"
+  },
+  {
+    "msgid": "Delete tracks",
+    "ru": "Удалить дорожки"
+  },
+  {
+    "msgid": "Delete tracks|This will |delete| %d selected mixer track(s). Are you sure?",
+    "ru": "Удалить дорожки|Это |удалит| %d выбранную(ые) дорожку(и) микшера. Вы уверены?"
+  }
+]

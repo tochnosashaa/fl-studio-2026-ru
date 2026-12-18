@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "NORMALIZE",
+    "ru": "НОРМАЛИЗАЦИЯ"
+  },
+  {
+    "msgid": "NOTE SELECT",
+    "ru": "ВЫБОР НОТЫ"
+  },
+  {
+    "msgid": "NOTE: \n- This feature is highly §EXPERIMENTAL§. Please report any issues on Image-Line forums.\n\n- The width/height settings is used during export. With realtime preview it will show the current resolution of the captured window.\n\n- The captured window must be visible in FL Studio to let the Visualizer capture it.",
+    "ru": "ПРИМЕЧАНИЕ: \n- Эта функция является крайне §ЭКСПЕРИМЕНТАЛЬНОЙ§. Пожалуйста, сообщайте о любых проблемах на форумах Image-Line.\n\n- Настройки ширины/высоты используются при экспорте. В режиме предварительного просмотра в реальном времени будет отображаться текущее разрешение захваченного окна.\n\n- Захваченное окно должно быть видно в FL Studio, чтобы Visualizer мог его захватить."
+  },
+  {
+    "msgid": "NOTE:  Do not resave locked projects. The |locked| plugin(s) will be lost.",
+    "ru": "ПРИМЕЧАНИЕ: Не пересохраняйте заблокированные проекты. |Заблокированные| плагины будут потеряны."
+  },
+  {
+    "msgid": "NOTE: Your graphics card does not seem to support the OpenGL extensions:\nGL_EXT_bgra\nGL_ARB_texture_non_power_of_two\nThis may cause the video texture feature not to work correctly.",
+    "ru": "ПРИМЕЧАНИЕ: Ваша видеокарта, похоже, не поддерживает расширения OpenGL:\nGL_EXT_bgra\nGL_ARB_texture_non_power_of_two\nЭто может привести к некорректной работе функции видеотекстур."
+  },
+  {
+    "msgid": "NOTIFICATIONS",
+    "ru": "УВЕДОМЛЕНИЯ"
+  },
+  {
+    "msgid": "NR OF SAMPLES:",
+    "ru": "КОЛ-ВО СЭМПЛОВ:"
+  },
+  {
+    "msgid": "NR. STAGES",
+    "ru": "КОЛ-ВО ЭТАПОВ"
+  },
+  {
+    "msgid": "Name and location",
+    "ru": "Имя и расположение"
+  },
+  {
+    "msgid": "Name for channels",
+    "ru": "Имя для каналов"
+  },
+  {
+    "msgid": "Name for patterns",
+    "ru": "Имя для паттернов"
+  },
+  {
+    "msgid": "Name of new preset",
+    "ru": "Имя нового пресета"
+  },
+  {
+    "msgid": "NameLabel",
+    "ru": "NameLabel"
+  },
+  {
+    "msgid": "Names",
+    "ru": "Имена"
+  },
+  {
+    "msgid": "Names at top",
+    "ru": "Имена вверху"
+  },
+  {
+    "msgid": "Native",
+    "ru": "Нативный"
+  },
+  {
+    "msgid": "Natural",
+    "ru": "Естественный"
+  },
+  {
+    "msgid": "Natural EQ mapping scale",
+    "ru": "Естественная шкала EQ-маппинга"
+  },
+  {
+    "msgid": "Natural EQ mapping weighting",
+    "ru": "Естественный вес EQ-маппинга"
+  },
+  {
+    "msgid": "Natural pitch contour",
+    "ru": "Естественный контур высоты тона"
+  },
+  {
+    "msgid": "Natural scale",
+    "ru": "Естественная шкала"
+  },
+  {
+    "msgid": "Natural weighting",
+    "ru": "Естественный вес"
+  }
+]

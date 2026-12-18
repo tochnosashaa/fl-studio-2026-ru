@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "SMOOTHING TIME",
+    "ru": "ВРЕМЯ СМЕЩЕНИЯ"
+  },
+  {
+    "msgid": "SMP START",
+    "ru": "СТАРТ СЭМПЛА"
+  },
+  {
+    "msgid": "SMPTE (120 fps NONDROP)",
+    "ru": "SMPTE (120 fps NONDROP)"
+  },
+  {
+    "msgid": "SMPTE (23.976 fps DROP)",
+    "ru": "SMPTE (23.976 fps DROP)"
+  },
+  {
+    "msgid": "SMPTE (23.976 fps NONDROP)",
+    "ru": "SMPTE (23.976 fps NONDROP)"
+  },
+  {
+    "msgid": "SMPTE (24 fps NONDROP)",
+    "ru": "SMPTE (24 fps NONDROP)"
+  },
+  {
+    "msgid": "SMPTE (25 fps NONDROP)",
+    "ru": "SMPTE (25 fps NONDROP)"
+  },
+  {
+    "msgid": "SMPTE (29.97 fps DROP)",
+    "ru": "SMPTE (29.97 fps DROP)"
+  },
+  {
+    "msgid": "SMPTE (29.97 fps NONDROP)",
+    "ru": "SMPTE (29.97 fps NONDROP)"
+  },
+  {
+    "msgid": "SMPTE (30 fps NONDROP)",
+    "ru": "SMPTE (30 fps NONDROP)"
+  },
+  {
+    "msgid": "SMPTE (48fps NONDROP)",
+    "ru": "SMPTE (48fps NONDROP)"
+  },
+  {
+    "msgid": "SMPTE (50fps NONDROP)",
+    "ru": "SMPTE (50fps NONDROP)"
+  },
+  {
+    "msgid": "SMPTE (59.94 fps DROP)",
+    "ru": "SMPTE (59.94 fps DROP)"
+  },
+  {
+    "msgid": "SMPTE (59.94 fps NONDROP)",
+    "ru": "SMPTE (59.94 fps NONDROP)"
+  },
+  {
+    "msgid": "SMPTE (60 fps NONDROP)",
+    "ru": "SMPTE (60 fps NONDROP)"
+  },
+  {
+    "msgid": "SMPTE (72 fps NONDROP)",
+    "ru": "SMPTE (72 fps NONDROP)"
+  },
+  {
+    "msgid": "SMPTE (Auto)",
+    "ru": "SMPTE (Auto)"
+  },
+  {
+    "msgid": "SMPTE 120 fps",
+    "ru": "SMPTE 120 fps"
+  },
+  {
+    "msgid": "SMPTE 23.976 fps",
+    "ru": "SMPTE 23.976 fps"
+  },
+  {
+    "msgid": "SMPTE 24 fps",
+    "ru": "SMPTE 24 fps"
+  },
+  {
+    "msgid": "SMPTE 25 fps",
+    "ru": "SMPTE 25 fps"
+  },
+  {
+    "msgid": "SMPTE 29.97 (non-drop)",
+    "ru": "SMPTE 29.97 (non-drop)"
+  }
+]

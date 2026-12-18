@@ -1,0 +1,91 @@
+[
+  {
+    "msgid": "Send data",
+    "ru": "Отправить данные"
+  },
+  {
+    "msgid": "Send loop position",
+    "ru": "Отправить позицию петли"
+  },
+  {
+    "msgid": "Send master sync",
+    "de": "Send master sync",
+    "ru": "Отправить Master sync"
+  },
+  {
+    "msgid": "Send midi out sysex",
+    "ru": "Отправить MIDI out sysex"
+  },
+  {
+    "msgid": "Send new code",
+    "ru": "Отправить новый код"
+  },
+  {
+    "msgid": "Send next to selected channel",
+    "ru": "Отправить следующий на выбранный канал"
+  },
+  {
+    "msgid": "Send note release velocity",
+    "ru": "Отправить Velocity при отпускании ноты"
+  },
+  {
+    "msgid": "Send out generic midi message",
+    "ru": "Отправить общее MIDI сообщение"
+  },
+  {
+    "msgid": "Send out midi message",
+    "ru": "Отправить MIDI сообщение"
+  },
+  {
+    "msgid": "Send out new midi message",
+    "ru": "Отправить новое MIDI сообщение"
+  },
+  {
+    "msgid": "Send pan",
+    "ru": "Отправить панораму"
+  },
+  {
+    "msgid": "Send pan, volume and pitch",
+    "ru": "Отправить панораму, громкость и высоту тона"
+  },
+  {
+    "msgid": "Send param changes",
+    "ru": "Отправить изменения параметров"
+  },
+  {
+    "msgid": "Send pattern instances here",
+    "ru": "Отправлять экземпляры паттернов сюда"
+  },
+  {
+    "msgid": "Send pitch",
+    "ru": "Отправить высоту тона"
+  },
+  {
+    "msgid": "Send pitch bend range",
+    "ru": "Отправить диапазон Pitch bend"
+  },
+  {
+    "msgid": "Send pitch bend range (semitones)",
+    "ru": "Отправить диапазон Pitch bend (полутоны)"
+  },
+  {
+    "msgid": "Send previous to selected channel",
+    "ru": "Отправить предыдущий на выбранный канал"
+  },
+  {
+    "msgid": "Send to piano roll",
+    "ru": "Отправить в Piano Roll"
+  },
+  {
+    "msgid": "Send to playlist as an audio clip",
+    "ru": "Отправить в Playlist как аудиоклип"
+  },
+  {
+    "msgid": "Send to playlist as an audio track",
+    "ru": "Отправить в Playlist как аудиодорожку"
+  },
+  {
+    "msgid": "Send to playlist as an instrument track",
+    "ru": "Отправить в Playlist как дорожку инструмента"
+  }
+]

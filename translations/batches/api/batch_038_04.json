@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "SoftPdl",
+    "ru": "SoftPdl"
+  },
+  {
+    "msgid": "SofterBump",
+    "ru": "SofterBump"
+  },
+  {
+    "msgid": "Softsat",
+    "ru": "Softsat"
+  },
+  {
+    "msgid": "Solfege (do, re, mi, ...)",
+    "ru": "Сольфеджио (do, re, mi, ...)"
+  },
+  {
+    "msgid": "Solid",
+    "ru": "Solid"
+  },
+  {
+    "msgid": "Solid (more contrast)",
+    "ru": "Solid (&nbsp;больше контраста)"
+  },
+  {
+    "msgid": "SolidRulerIn",
+    "ru": "SolidRulerIn"
+  },
+  {
+    "msgid": "SolidRulerOut",
+    "ru": "SolidRulerOut"
+  },
+  {
+    "msgid": "Solo dynamic",
+    "ru": "Solo dynamic"
+  },
+  {
+    "msgid": "Solo fixed",
+    "ru": "Solo fixed"
+  },
+  {
+    "msgid": "Solo layer",
+    "ru": "Solo layer"
+  },
+  {
+    "msgid": "Solo selected track(s)",
+    "ru": "Solo selected track(s)"
+  },
+  {
+    "msgid": "Solo/unsolo track",
+    "ru": "Solo/unsolo track"
+  },
+  {
+    "msgid": "Solved",
+    "ru": "Решено"
+  },
+  {
+    "msgid": "Solved, reload project",
+    "ru": "Решено, перезагрузите проект"
+  },
+  {
+    "msgid": "Some Flash files do not play well inside the VideoPlayer, mostly those:",
+    "ru": "Некоторые Flash-файлы плохо воспроизводятся в VideoPlayer, в основном эти:"
+  },
+  {
+    "msgid": "Some Plugin or Other",
+    "ru": "Какой-то плагин или другое"
+  },
+  {
+    "msgid": "Some of the output files already exist and can't be replaced.",
+    "ru": "Некоторые выходные файлы уже существуют и не могут быть заменены."
+  },
+  {
+    "msgid": "Some tracks are empty|Some tracks produce no audio (or are completely muted).",
+    "ru": "Некоторые дорожки пусты|Некоторые дорожки не воспроизводят аудио (или полностью заглушены)."
+  },
+  {
+    "msgid": "Something went wrong but we don't know what it was.",
+    "ru": "Что-то пошло не так, но мы не знаем, что именно."
+  },
+  {
+    "msgid": "Something went wrong trying to load the plugin settings |%s|.",
+    "ru": "Что-то пошло не так при попытке загрузить настройки плагина |%s|."
+  },
+  {
+    "msgid": "Something went wrong trying to open the plugin |%s|. (%d)",
+    "ru": "Что-то пошло не так при попытке открыть плагин |%s|. (%d)"
+  }
+]

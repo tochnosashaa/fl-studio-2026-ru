@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Target node cannot be a child node of the node to be moved.",
+    "ru": "Целевой узел не может быть дочерним узлом перемещаемого узла."
+  },
+  {
+    "msgid": "Tb",
+    "ru": "Tb"
+  },
+  {
+    "msgid": "Tempo (BPM)",
+    "ru": "Темп (BPM)"
+  },
+  {
+    "msgid": "Tempo based spline",
+    "ru": "Сплайн на основе темпа"
+  },
+  {
+    "msgid": "Tempo detection - %s|Please select the tempo range (in BPM) this sample is the most likely to be in, or choose to keep the tempo this sample is currently assigned to.",
+    "ru": "Определение темпа - %s|Пожалуйста, выберите диапазон темпа (в BPM), в котором вероятнее всего находится этот сэмпл, или выберите сохранение текущего темпа сэмпла."
+  },
+  {
+    "msgid": "Tempo detection|%s",
+    "ru": "Определение темпа|%s"
+  },
+  {
+    "msgid": "Tempo information",
+    "ru": "Информация о темпе"
+  },
+  {
+    "msgid": "Tempo tapper",
+    "ru": "Темпо-таппер"
+  },
+  {
+    "msgid": "Tempo value (BPM)",
+    "ru": "Значение темпа (BPM)"
+  },
+  {
+    "msgid": "Tempo (BPM)",
+    "ru": "Темп (BPM)"
+  },
+  {
+    "msgid": "Tempo-sync",
+    "ru": "Синхронизация темпа"
+  },
+  {
+    "msgid": "Tempo: %s",
+    "ru": "Темп: %s"
+  },
+  {
+    "msgid": "Tension ±0-1 or %",
+    "ru": "Tension ±0-1 или %"
+  },
+  {
+    "msgid": "Tension(Input,-10)",
+    "ru": "Tension(Input,-10)"
+  },
+  {
+    "msgid": "Tension(Input,10)",
+    "ru": "Tension(Input,10)"
+  },
+  {
+    "msgid": "Terms of Use",
+    "ru": "Условия использования"
+  },
+  {
+    "msgid": "TerraBytes",
+    "ru": "TerraBytes"
+  },
+  {
+    "msgid": "Test",
+    "ru": "Тест"
+  },
+  {
+    "msgid": "Test log copied to clipboard",
+    "ru": "Журнал теста скопирован в буфер обмена"
+  },
+  {
+    "msgid": "Test message processing",
+    "ru": "Тест обработки сообщений"
+  },
+  {
+    "msgid": "Test passed",
+    "ru": "Тест пройден"
+  },
+  {
+    "msgid": "Test program expiration",
+    "ru": "Тест истечения срока действия программы"
+  }
+]

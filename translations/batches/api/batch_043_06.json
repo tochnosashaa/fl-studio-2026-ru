@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Vendor",
+    "ru": "Поставщик"
+  },
+  {
+    "msgid": "Verdana",
+    "ru": "Verdana"
+  },
+  {
+    "msgid": "Verification",
+    "ru": "Проверка"
+  },
+  {
+    "msgid": "Verify plugins",
+    "ru": "Проверить плагины"
+  },
+  {
+    "msgid": "Versatile",
+    "ru": "Универсальный"
+  },
+  {
+    "msgid": "Version",
+    "ru": "Версия"
+  },
+  {
+    "msgid": "Version : %s",
+    "ru": "Версия : %s"
+  },
+  {
+    "msgid": "VersionLabel",
+    "ru": "VersionLabel"
+  },
+  {
+    "msgid": "Vertical",
+    "ru": "Вертикальный"
+  },
+  {
+    "msgid": "Vertical fader",
+    "ru": "Вертикальный фейдер"
+  },
+  {
+    "msgid": "Vertical scrolling speed",
+    "ru": "Скорость вертикальной прокрутки"
+  },
+  {
+    "msgid": "Vertical zoom",
+    "ru": "Вертикальный зум"
+  },
+  {
+    "msgid": "Very frequently (every minute & before risky operations)",
+    "ru": "Очень часто (каждую минуту & перед рискованными операциями)"
+  },
+  {
+    "msgid": "VibDel",
+    "ru": "VibDel"
+  },
+  {
+    "msgid": "VibDpth",
+    "ru": "VibDpth"
+  },
+  {
+    "msgid": "VibRate",
+    "ru": "VibRate"
+  },
+  {
+    "msgid": "Vibration",
+    "ru": "Вибрация"
+  },
+  {
+    "msgid": "Vibrator",
+    "ru": "Вибратор"
+  },
+  {
+    "msgid": "Video bitrate",
+    "ru": "Битрейт видео"
+  },
+  {
+    "msgid": "Video codec",
+    "ru": "Видеокодек"
+  },
+  {
+    "msgid": "Video cue points",
+    "ru": "Маркеры видео"
+  },
+  {
+    "msgid": "Video export failed:",
+    "ru": "Ошибка экспорта видео:"
+  }
+]

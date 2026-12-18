@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Song Position Pointer",
+    "ru": "Указатель позиции песни"
+  },
+  {
+    "msgid": "Song Select",
+    "ru": "Выбор песни"
+  },
+  {
+    "msgid": "Song data",
+    "ru": "Данные песни"
+  },
+  {
+    "msgid": "Song has no marker",
+    "ru": "В песне нет маркера"
+  },
+  {
+    "msgid": "Song info",
+    "ru": "Инфо о песне"
+  },
+  {
+    "msgid": "Song jump",
+    "ru": "Переход в песне"
+  },
+  {
+    "msgid": "Song marker jump MIDI channel",
+    "ru": "Переход по маркеру песни MIDI channel"
+  },
+  {
+    "msgid": "Song selection",
+    "ru": "Выбор песни"
+  },
+  {
+    "msgid": "Song time-synced",
+    "ru": "Синхронизация времени песни"
+  },
+  {
+    "msgid": "Song title",
+    "ru": "Название песни"
+  },
+  {
+    "msgid": "Sorry, no video from ZGameEditor Visualizer was generated.",
+    "ru": "Извините, видео из ZGameEditor Visualizer не было создано."
+  },
+  {
+    "msgid": "Sort by",
+    "ru": "Сортировать по"
+  },
+  {
+    "msgid": "Sort by color",
+    "ru": "Сортировать по цвету"
+  },
+  {
+    "msgid": "Sort by mixer track number",
+    "ru": "Сортировать по номеру дорожки микшера"
+  },
+  {
+    "msgid": "Sort by name",
+    "ru": "Сортировать по имени"
+  },
+  {
+    "msgid": "Sort files by",
+    "ru": "Сортировать файлы по"
+  },
+  {
+    "msgid": "SoundCloud",
+    "ru": "SoundCloud"
+  },
+  {
+    "msgid": "Soundcloud",
+    "ru": "SoundCloud"
+  },
+  {
+    "msgid": "Soundfonts",
+    "ru": "Soundfonts"
+  },
+  {
+    "msgid": "Sounds",
+    "ru": "Звуки"
+  },
+  {
+    "msgid": "Source arrangement",
+    "ru": "Исходная аранжировка"
+  },
+  {
+    "msgid": "Spaghetti",
+    "ru": "Spaghetti"
+  }
+]

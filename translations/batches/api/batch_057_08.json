@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Rescale current progression",
+    "ru": "|Пересчитать текущую прогрессию"
+  },
+  {
+    "msgid": "|Rescan all plugins, even if they were already scanned before",
+    "ru": "|Пересканировать все плагины, даже если они уже сканировались ранее"
+  },
+  {
+    "msgid": "|Reset all channels",
+    "ru": "|Сбросить все каналы"
+  },
+  {
+    "msgid": "|Reset all colors",
+    "ru": "|Сбросить все цвета"
+  },
+  {
+    "msgid": "|Reset all controllers (CC #121) and everything",
+    "ru": "|Сбросить все контроллеры (CC #121) и всё остальное"
+  },
+  {
+    "msgid": "|Reset all controls for this property",
+    "ru": "|Сбросить все элементы управления этим свойством"
+  },
+  {
+    "msgid": "|Reset all settings",
+    "ru": "|Сбросить все настройки"
+  },
+  {
+    "msgid": "|Reset all steps",
+    "ru": "|Сбросить все шаги"
+  },
+  {
+    "msgid": "|Reset browser cache",
+    "ru": "|Сбросить кэш Браузера"
+  },
+  {
+    "msgid": "|Reset current channel",
+    "ru": "|Сбросить текущий канал"
+  },
+  {
+    "msgid": "|Reset current color",
+    "ru": "|Сбросить текущий цвет"
+  },
+  {
+    "msgid": "|Reset options to their default state",
+    "ru": "|Сбросить параметры в состояние по умолчанию"
+  },
+  {
+    "msgid": "|Reset python script editor to default",
+    "ru": "|Сбросить редактор python-скриптов до стандартного"
+  },
+  {
+    "msgid": "|Reset the options to their default values",
+    "ru": "|Сбросить параметры до значений по умолчанию"
+  },
+  {
+    "msgid": "|Reset the user data folder to the default location",
+    "ru": "|Сбросить папку пользовательских данных в стандартное расположение"
+  },
+  {
+    "msgid": "|Reset this step",
+    "ru": "|Сбросить этот шаг"
+  },
+  {
+    "msgid": "|Reset to default settings",
+    "ru": "|Сбросить до настроек по умолчанию"
+  },
+  {
+    "msgid": "|Reset to default theme/tweaks",
+    "ru": "|Сбросить тему/настройки до стандартных"
+  },
+  {
+    "msgid": "|Resonance type",
+    "ru": "|Тип резонанса"
+  },
+  {
+    "msgid": "|Restore the previous active state of channels, playlist and mixer tracks and effect slots after solo",
+    "ru": "|Восстановить предыдущее состояние каналов, Плейлиста, дорожек Микшера и слотов Эффектов после Solo"
+  },
+  {
+    "msgid": "|Restricts & transposes",
+    "ru": "|Ограничивает & транспонирует"
+  },
+  {
+    "msgid": "|Resynchronize to taps",
+    "ru": "|Ресинхронизировать по нажатиям"
+  }
+]

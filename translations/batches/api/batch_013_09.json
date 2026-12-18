@@ -1,0 +1,18 @@
+[
+  {
+    "msgid": "Deverb...",
+    "ru": "Deverb..."
+  },
+  {
+    "msgid": "Deverb|This feature is not available in trial.",
+    "ru": "Deverb|Эта функция недоступна в пробной версии."
+  },
+  {
+    "msgid": "Deverb|This feature needs to be downloaded before it can be used.",
+    "ru": "Deverb|Эту функцию необходимо сначала скачать, прежде чем использовать."
+  },
+  {
+    "msgid": "Deverb|This feature requires the latest version of deverb module. Please try \"Repair optional features\" in FL Studio File settings, troubleshooting section.",
+    "ru": "Deverb|Для этой функции требуется последняя версия модуля deverb. Пожалуйста, попробуйте \"Repair optional features\" в настройках FL Studio File, раздел troubleshooting."
+  }
+]

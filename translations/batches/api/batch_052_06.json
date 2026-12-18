@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Current mapping",
+    "ru": "|Текущее назначение"
+  },
+  {
+    "msgid": "|Current palette",
+    "ru": "|Текущая палитра"
+  },
+  {
+    "msgid": "|Current parameter",
+    "ru": "|Текущий параметр"
+  },
+  {
+    "msgid": "|Current project",
+    "ru": "|Текущий проект"
+  },
+  {
+    "msgid": "|Current settings page",
+    "ru": "|Текущая страница настроек"
+  },
+  {
+    "msgid": "|Current snapshot",
+    "ru": "|Текущий снимок"
+  },
+  {
+    "msgid": "|Current time (right click to set)",
+    "ru": "|Текущее время (ПКМ для установки)"
+  },
+  {
+    "msgid": "|Current zone",
+    "ru": "|Текущая зона"
+  },
+  {
+    "msgid": "|Cut by which group?",
+    "ru": "|Прерывать какой группой?"
+  },
+  {
+    "msgid": "|Cut group",
+    "ru": "|Группа прерывания"
+  },
+  {
+    "msgid": "|Cut itself when retriggered",
+    "ru": "|Прерывать себя при повторном запуске"
+  },
+  {
+    "msgid": "|Cut which group?",
+    "ru": "|Какую группу прерывать?"
+  },
+  {
+    "msgid": "|Cycle through sounds",
+    "ru": "|Перебор звуков"
+  },
+  {
+    "msgid": "|DC offset removal",
+    "ru": "|Удаление DC offset"
+  },
+  {
+    "msgid": "|DVD quality",
+    "ru": "|Качество DVD"
+  },
+  {
+    "msgid": "|DW responds to all 16 MIDI channels",
+    "ru": "|DirectWave отвечает на все 16 MIDI каналов"
+  },
+  {
+    "msgid": "|DW responds to program changes on this channel",
+    "ru": "|DirectWave отвечает на смены программ на этом канале"
+  },
+  {
+    "msgid": "|Dashboard presets",
+    "ru": "|Пресеты Dashboard"
+  },
+  {
+    "msgid": "|Deactivate all controls",
+    "ru": "|Деактивировать все элементы управления"
+  },
+  {
+    "msgid": "|Debugging log",
+    "ru": "|Лог отладки"
+  },
+  {
+    "msgid": "|Decay speed",
+    "ru": "|Скорость спада"
+  },
+  {
+    "msgid": "|Decay time",
+    "ru": "|Время спада"
+  }
+]

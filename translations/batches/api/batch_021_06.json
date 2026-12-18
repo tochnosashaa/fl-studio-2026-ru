@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Import MIDI data",
+    "ru": "Импорт MIDI данных"
+  },
+  {
+    "msgid": "Import SYSEX...",
+    "ru": "Импорт SYSEX..."
+  },
+  {
+    "msgid": "Import Yamaha DX7 preset bank",
+    "ru": "Импорт банка пресетов Yamaha DX7"
+  },
+  {
+    "msgid": "Import cue points from wav",
+    "ru": "Импорт точек cue из wav"
+  },
+  {
+    "msgid": "Import from text file...",
+    "ru": "Импорт из текстового файла..."
+  },
+  {
+    "msgid": "Import from text|Are you sure you want to continue loading and delete all controls?",
+    "ru": "Импорт из текста|Вы уверены, что хотите продолжить загрузку и удалить все элементы управления?"
+  },
+  {
+    "msgid": "Import pattern",
+    "ru": "Импорт паттерна"
+  },
+  {
+    "msgid": "Import tags",
+    "ru": "Импорт тегов"
+  },
+  {
+    "msgid": "Import time signatures",
+    "ru": "Импорт музыкальных размеров"
+  },
+  {
+    "msgid": "Import to content library",
+    "ru": "Импорт в библиотеку контента"
+  },
+  {
+    "msgid": "Import wallpaper",
+    "ru": "Импорт обоев"
+  },
+  {
+    "msgid": "Import zero velocity notes",
+    "ru": "Импорт нот с нулевой силой нажатия"
+  },
+  {
+    "msgid": "Important note: not every plugin host supports what's required for the %s plugins to work properly.",
+    "ru": "Важное примечание: не каждый хост плагинов поддерживает функции, необходимые для корректной работы %s плагинов."
+  },
+  {
+    "msgid": "Importing",
+    "ru": "Импорт"
+  },
+  {
+    "msgid": "Improved",
+    "ru": "Улучшено"
+  },
+  {
+    "msgid": "Impulse",
+    "ru": "Импульс"
+  },
+  {
+    "msgid": "In",
+    "ru": "В"
+  },
+  {
+    "msgid": "In quantize",
+    "ru": "В квантизации"
+  },
+  {
+    "msgid": "In:",
+    "ru": "Вход:"
+  },
+  {
+    "msgid": "InRuler",
+    "ru": "InRuler"
+  },
+  {
+    "msgid": "Inactive",
+    "ru": "Неактивен"
+  },
+  {
+    "msgid": "Inc",
+    "ru": "Inc"
+  }
+]

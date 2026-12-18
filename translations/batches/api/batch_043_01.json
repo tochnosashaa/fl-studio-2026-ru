@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Use 32Bit buffer",
+    "ru": "Использовать 32Bit буфер"
+  },
+  {
+    "msgid": "Use Blue",
+    "ru": "Использовать Blue"
+  },
+  {
+    "msgid": "Use CPU",
+    "ru": "Использовать CPU"
+  },
+  {
+    "msgid": "Use FIR downsampling filter",
+    "ru": "Использовать FIR фильтр понижения частоты дискретизации"
+  },
+  {
+    "msgid": "Use FL Studio VSTi instead.",
+    "ru": "Использовать FL Studio VSTi вместо этого."
+  },
+  {
+    "msgid": "Use OpenGL 4x multisample for smoother graphics",
+    "ru": "Использовать OpenGL 4x multisample для более плавной графики"
+  },
+  {
+    "msgid": "Use Shift + mousewheel to nudge clips",
+    "ru": "Используйте Shift + колесико мыши для смещения клипов"
+  },
+  {
+    "msgid": "Use Shift + mousewheel to nudge notes",
+    "ru": "Используйте Shift + колесико мыши для смещения нот"
+  },
+  {
+    "msgid": "Use a dedicated ASIO driver for best results.",
+    "ru": "Для достижения наилучших результатов используйте выделенный ASIO драйвер."
+  },
+  {
+    "msgid": "Use both mouse buttons in step sequencer",
+    "ru": "Использовать обе кнопки мыши в Step Sequencer"
+  },
+  {
+    "msgid": "Use channel declicker",
+    "ru": "Использовать декликкер канала"
+  },
+  {
+    "msgid": "Use colors from the theme to show average frequency content",
+    "ru": "Использовать цвета темы для отображения среднего частотного контента"
+  },
+  {
+    "msgid": "Use current layout when changing presets",
+    "ru": "Использовать текущую раскладку при смене пресетов"
+  },
+  {
+    "msgid": "Use current time signature",
+    "ru": "Использовать текущий размер"
+  },
+  {
+    "msgid": "Use data outside selection",
+    "ru": "Использовать данные вне выделения"
+  },
+  {
+    "msgid": "Use decramped filter",
+    "ru": "Использовать decramped фильтр"
+  },
+  {
+    "msgid": "Use external carrier source instead",
+    "ru": "Использовать внешний источник несущей вместо этого"
+  },
+  {
+    "msgid": "Use final (post master) audio",
+    "ru": "Использовать финальное (post master) аудио"
+  },
+  {
+    "msgid": "Use fixed size buffers",
+    "ru": "Использовать буферы фиксированного размера"
+  },
+  {
+    "msgid": "Use hardware buffer",
+    "ru": "Использовать аппаратный буфер"
+  },
+  {
+    "msgid": "Use lengths",
+    "ru": "Использовать длины"
+  },
+  {
+    "msgid": "Use loop points",
+    "ru": "Использовать точки цикла"
+  }
+]

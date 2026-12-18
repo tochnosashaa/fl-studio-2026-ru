@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Locked",
+    "ru": "Заблокировано"
+  },
+  {
+    "msgid": "Locked:",
+    "ru": "Заблокировано:"
+  },
+  {
+    "msgid": "Locrian",
+    "ru": "Локрийский"
+  },
+  {
+    "msgid": "Log",
+    "ru": "Log"
+  },
+  {
+    "msgid": "Log out all users",
+    "ru": "Выйти из всех учетных записей"
+  },
+  {
+    "msgid": "Log out this user",
+    "ru": "Выйти из этой учетной записи"
+  },
+  {
+    "msgid": "Log out...",
+    "ru": "Выйти..."
+  },
+  {
+    "msgid": "Log scale",
+    "ru": "Логарифмическая шкала"
+  },
+  {
+    "msgid": "Logarithmic",
+    "ru": "Логарифмический"
+  },
+  {
+    "msgid": "Long",
+    "ru": "Длинный"
+  },
+  {
+    "msgid": "LongLine",
+    "ru": "LongLine"
+  },
+  {
+    "msgid": "LongNameLabel",
+    "ru": "LongNameLabel"
+  },
+  {
+    "msgid": "LongestLine",
+    "ru": "Самая длинная строка"
+  },
+  {
+    "msgid": "Look",
+    "ru": "Вид"
+  },
+  {
+    "msgid": "Lookahead",
+    "ru": "Упреждение"
+  },
+  {
+    "msgid": "Loop &step channels",
+    "ru": "Зациклить &step-каналы"
+  },
+  {
+    "msgid": "Loop End",
+    "ru": "Конец цикла"
+  },
+  {
+    "msgid": "Loop Start",
+    "ru": "Начало цикла"
+  },
+  {
+    "msgid": "Loop Type",
+    "ru": "Тип цикла"
+  },
+  {
+    "msgid": "Loop all &channels",
+    "ru": "Зациклить все &каналы"
+  },
+  {
+    "msgid": "Loop end",
+    "ru": "Конец цикла"
+  },
+  {
+    "msgid": "Loop half of regions",
+    "ru": "Зациклить половину регионов"
+  }
+]

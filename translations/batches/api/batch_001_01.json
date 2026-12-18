@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "     Buy plugin",
+    "ru": "     Купить VST"
+  },
+  {
+    "msgid": "     Buy plugins",
+    "ru": "     Купить VST"
+  },
+  {
+    "msgid": " (%d%%)",
+    "ru": " (%d%%)"
+  },
+  {
+    "msgid": " (+%d octave)",
+    "ru": " (+%d октав)"
+  },
+  {
+    "msgid": " (+%d octaves)",
+    "ru": " (+%d октав)"
+  },
+  {
+    "msgid": " (Unlock first)",
+    "ru": " (Сначала разблокируйте)"
+  },
+  {
+    "msgid": " (hybrid)",
+    "ru": " (гибрид)"
+  },
+  {
+    "msgid": " (mastered)",
+    "ru": " (мастеринг)"
+  },
+  {
+    "msgid": " (pitch: ",
+    "ru": " (высота: "
+  },
+  {
+    "msgid": " (processing peaks)",
+    "ru": " (обработка пиков)"
+  },
+  {
+    "msgid": " (the snowflake icon) to continue animation.",
+    "ru": " (иконку снежинки), чтобы продолжить анимацию."
+  },
+  {
+    "msgid": " (waiting)",
+    "ru": " (ожидание)"
+  },
+  {
+    "msgid": " +1 octave",
+    "ru": " +1 октава"
+  },
+  {
+    "msgid": " - %s - band %d",
+    "ru": " - %s - полоса %d"
+  },
+  {
+    "msgid": " - merged",
+    "ru": " - объединено"
+  },
+  {
+    "msgid": " -1 octave",
+    "ru": " -1 октава"
+  },
+  {
+    "msgid": " -120dB",
+    "ru": " -120dB"
+  },
+  {
+    "msgid": " -12dB",
+    "ru": " -12dB"
+  },
+  {
+    "msgid": " -18dB",
+    "ru": " -18dB"
+  },
+  {
+    "msgid": " -30dB",
+    "ru": " -30dB"
+  },
+  {
+    "msgid": " -60dB",
+    "ru": " -60dB"
+  },
+  {
+    "msgid": " -90dB",
+    "ru": " -90dB"
+  }
+]

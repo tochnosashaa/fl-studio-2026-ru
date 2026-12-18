@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "&Unassigned",
+    "ru": "&Не назначено"
+  },
+  {
+    "msgid": "&Undo history",
+    "ru": "&История отмен"
+  },
+  {
+    "msgid": "&Ungroup",
+    "ru": "&Разгруппировать"
+  },
+  {
+    "msgid": "&Unlink",
+    "ru": "&Отвязать"
+  },
+  {
+    "msgid": "&Unlock",
+    "ru": "&Разблокировать"
+  },
+  {
+    "msgid": "&Unlock all playlist tracks from content",
+    "ru": "&Разблокировать все дорожки плейлиста от контента"
+  },
+  {
+    "msgid": "&Unzip all",
+    "ru": "&Развернуть все"
+  },
+  {
+    "msgid": "&Use current time signature from",
+    "ru": "&Использовать текущий размер из"
+  },
+  {
+    "msgid": "&Use existing channel",
+    "ru": "&Использовать существующий канал"
+  },
+  {
+    "msgid": "&Use sample built-in slicing",
+    "ru": "&Использовать встроенную нарезку сэмпла"
+  },
+  {
+    "msgid": "&View editor",
+    "ru": "&Показать редактор"
+  },
+  {
+    "msgid": "&View plugin picker",
+    "ru": "&Показать выбор плагинов"
+  },
+  {
+    "msgid": "&Voicing",
+    "ru": "&Озвучивание"
+  },
+  {
+    "msgid": "&Wave file...",
+    "ru": "&Wave-файл..."
+  },
+  {
+    "msgid": "&White notes",
+    "ru": "&Белые клавиши"
+  },
+  {
+    "msgid": "&Windows shell menu",
+    "ru": "&Контекстное меню Windows"
+  },
+  {
+    "msgid": "&Yes",
+    "ru": "&Да"
+  },
+  {
+    "msgid": "&Zero-cross check slices",
+    "ru": "&Проверить срезы на нулевое пересечение"
+  },
+  {
+    "msgid": "&Zip selected",
+    "ru": "&Свернуть выбранное"
+  },
+  {
+    "msgid": "&Zipped loop package...",
+    "ru": "&Zipped loop package..."
+  },
+  {
+    "msgid": "&Zoom",
+    "ru": "&Зум"
+  },
+  {
+    "msgid": "&padKontrol pads",
+    "ru": "&пэды padKontrol"
+  }
+]

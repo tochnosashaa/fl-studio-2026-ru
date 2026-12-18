@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|^^Decimal^Send note off when this value is set",
+    "ru": "|^^Decimal^Отправлять note off, когда достигнуто это значение"
+  },
+  {
+    "msgid": "|^^Down^GUI-link parts",
+    "ru": "|^^Down^Связать части GUI\n"
+  },
+  {
+    "msgid": "|^^E^Set current position as end time",
+    "ru": "|^^E^Установить текущую позицию как время окончания"
+  },
+  {
+    "msgid": "|^^Enter^Close window",
+    "ru": "|^^Enter^Закрыть окно"
+  },
+  {
+    "msgid": "|^^Enter^Current deck",
+    "ru": "|^^Enter^Текущий дек"
+  },
+  {
+    "msgid": "|^^Enter^Maximize / restore",
+    "ru": "|^^Enter^Развернуть / восстановить"
+  },
+  {
+    "msgid": "|^^Enter^Remaster with new parameters",
+    "ru": "|^^Enter^Ремастеринг с новыми параметрами"
+  },
+  {
+    "msgid": "|^^Enter^Select the mastered file",
+    "ru": "|^^Enter^Выбрать мастер-файл"
+  },
+  {
+    "msgid": "|^^Enter^Start rendering",
+    "ru": "|^^Enter^Начать рендеринг"
+  },
+  {
+    "msgid": "|^^Envelope graph",
+    "ru": "|^^График огибающей"
+  },
+  {
+    "msgid": "|^^Escape^Abort rendering",
+    "ru": "|^^Escape^Прервать рендеринг"
+  },
+  {
+    "msgid": "|^^Escape^Close",
+    "ru": "|^^Escape^Закрыть"
+  },
+  {
+    "msgid": "|^^Escape^Pin",
+    "ru": "|^^Escape^Закрепить"
+  },
+  {
+    "msgid": "|^^F11^Project info",
+    "ru": "|^^F11^Инфо о проекте"
+  },
+  {
+    "msgid": "|^^F11^View project info",
+    "ru": "|^^F11^Показать инфо о проекте"
+  },
+  {
+    "msgid": "|^^F2 / F3^Select color",
+    "ru": "|^^F2 / F3^Выбрать цвет"
+  },
+  {
+    "msgid": "|^^F5^Icon",
+    "ru": "|^^F5^Иконка"
+  },
+  {
+    "msgid": "|^^F5^View playlist",
+    "ru": "|^^F5^Показать плейлист"
+  },
+  {
+    "msgid": "|^^F6^View channel rack",
+    "ru": "|^^F6^Показать рэк каналов"
+  },
+  {
+    "msgid": "|^^F7^View piano roll",
+    "ru": "|^^F7^Показать пиано-ролл"
+  },
+  {
+    "msgid": "|^^F8^^dPlugin picker / Project picker",
+    "ru": "|^^F8^^dВыбор плагина / Выбор проекта"
+  },
+  {
+    "msgid": "|^^F9^View mixer",
+    "ru": "|^^F9^Показать микшер"
+  }
+]

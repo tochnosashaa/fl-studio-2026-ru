@@ -1,0 +1,93 @@
+[
+  {
+    "msgid": "Insert one",
+    "ru": "Вставить один"
+  },
+  {
+    "msgid": "Insert space",
+    "ru": "Вставить пробел"
+  },
+  {
+    "msgid": "Insert tails",
+    "ru": "Вставить хвосты"
+  },
+  {
+    "msgid": "Insert track",
+    "ru": "Вставить дорожку"
+  },
+  {
+    "msgid": "Install for all users",
+    "ru": "Установить для всех пользователей"
+  },
+  {
+    "msgid": "Install license file to unlock FL Studio.",
+    "ru": "Установите файл лицензии, чтобы разблокировать FL Studio."
+  },
+  {
+    "msgid": "Install the current site license for all users on this computer",
+    "ru": "Установить текущую лицензию сайта для всех пользователей на этом компьютере"
+  },
+  {
+    "msgid": "Installation of the license failed.",
+    "ru": "Ошибка установки лицензии."
+  },
+  {
+    "msgid": "Installation successful|%s",
+    "ru": "Установка прошла успешно|%s"
+  },
+  {
+    "msgid": "Instrument playlist track: %s|This playlist track is linked to a channel. Do you want to delete the channel or unlink it?",
+    "ru": "Дорожка инструмента в Плейлисте: %s|Эта дорожка в Плейлисте привязана к каналу. Вы хотите удалить канал или отвязать его?",
+    "de": "Instrument-Playlist-Spur: %s|Diese Playlist-Spur ist mit einem Kanal verknüpft. Den Kanal löschen oder die Verknüpfung a"
+  },
+  {
+    "msgid": "Instrument playlist tracks|Some playlist tracks are linked to channels. Do you want to delete them or unlink them?",
+    "ru": "Дорожки инструмента в Плейлисте|Некоторые дорожки в Плейлисте привязаны к каналам. Вы хотите удалить их или отвязать?",
+    "de": "Instrument Playlist Spuren|Ein paar der Playlist Spuren sind zu Kanälen verbunden. Sollen diese gelöscht oder die Verbin"
+  },
+  {
+    "msgid": "Instrument playlist track|This playlist track is linked to a channel. Do you want to delete it or unlink it?",
+    "ru": "Дорожка инструмента в Плейлисте|Эта дорожка в Плейлисте привязана к каналу. Вы хотите удалить его или отвязать?",
+    "de": "Instrumenten-Playlist-Spur|Diese Playlist-Spur ist mit einem Kanal verlinkt. Löschen oder die Verlinkung aufheben?"
+  },
+  {
+    "msgid": "Instrument track options",
+    "ru": "Опции дорожки инструмента"
+  },
+  {
+    "msgid": "Instrument tracks are not for audio clips.",
+    "ru": "Дорожки инструмента не предназначены для аудиоклипов."
+  },
+  {
+    "msgid": "Instrument tracks are not for audio or automation clips.",
+    "ru": "Дорожки инструмента не предназначены для аудиоклипов или клипов автоматизации."
+  },
+  {
+    "msgid": "Instruments",
+    "ru": "Инструменты"
+  },
+  {
+    "msgid": "Int(Input*25)/24",
+    "ru": "Int(Input*25)/24"
+  },
+  {
+    "msgid": "Int(Input*8)*0.14285714285714285",
+    "ru": "Int(Input*8)*0.14285714285714285"
+  },
+  {
+    "msgid": "Int(Input*9)/8",
+    "ru": "Int(Input*9)/8"
+  },
+  {
+    "msgid": "Integrated",
+    "ru": "Интегрированный"
+  },
+  {
+    "msgid": "InterFill",
+    "ru": "InterFill"
+  },
+  {
+    "msgid": "InterFillIn",
+    "ru": "InterFillIn"
+  }
+]

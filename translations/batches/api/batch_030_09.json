@@ -1,0 +1,18 @@
+[
+  {
+    "msgid": "Plugin database path is \"%s\"",
+    "ru": "Путь к базе данных плагинов: \"%s\""
+  },
+  {
+    "msgid": "Plugin database|Please first |select| or |open| the plugin database subcategory folder(s) that describe this plugin best, then select add to plugin database again.",
+    "ru": "База данных плагинов|Пожалуйста, сначала |выберите| или |откройте| папку(ы) подкатегории базы данных плагинов, которые лучше всего описывают этот плагин, а затем снова выберите «добавить в базу данных плагинов»."
+  },
+  {
+    "msgid": "Plugin is not stereo",
+    "ru": "Плагин не является стерео"
+  },
+  {
+    "msgid": "Plugin manager opened",
+    "ru": "Менеджер плагинов открыт"
+  }
+]

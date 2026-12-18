@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "%d. Insert %d",
+    "ru": "%d. Вставить %d"
+  },
+  {
+    "msgid": "%d:%s steps",
+    "ru": "%d:%s шагов"
+  },
+  {
+    "msgid": "%dh %dm ago",
+    "ru": "%d ч. %d мин. назад"
+  },
+  {
+    "msgid": "%dkbps",
+    "ru": "%dkbps"
+  },
+  {
+    "msgid": "%dm ago",
+    "ru": "%d мин. назад"
+  },
+  {
+    "msgid": "%s #%d name",
+    "ru": "%s #%d имя"
+  },
+  {
+    "msgid": "%s #%d set to %d",
+    "ru": "%s #%d установлено на %d"
+  },
+  {
+    "msgid": "%s %s, %s, %dx2 outputs, %dx2 inputs available",
+    "ru": "Доступно %s %s, %s, %dx2 выходов, %dx2 входов"
+  },
+  {
+    "msgid": "%s (%d PPI/advised scaling: %d%%)",
+    "ru": "%s (%d PPI/рекомендуемое масштабирование: %d%%)"
+  },
+  {
+    "msgid": "%s (Slot %d)",
+    "ru": "%s (Слот %d)"
+  },
+  {
+    "msgid": "%s (beats)",
+    "ru": "%s (доли)"
+  },
+  {
+    "msgid": "%s (consolidated)",
+    "ru": "%s (консолидировано)"
+  },
+  {
+    "msgid": "%s (embedded)",
+    "ru": "%s (встроенный)"
+  },
+  {
+    "msgid": "%s (estimated)",
+    "ru": "%s (оценочно)"
+  },
+  {
+    "msgid": "%s (samples)",
+    "ru": "%s (сэмплы)"
+  },
+  {
+    "msgid": "%s - detect tempo",
+    "ru": "%s - определить темп"
+  },
+  {
+    "msgid": "%s - mono",
+    "ru": "%s - моно"
+  },
+  {
+    "msgid": "%s - stereo",
+    "ru": "%s - стерео"
+  },
+  {
+    "msgid": "%s BPM",
+    "ru": "%s BPM"
+  },
+  {
+    "msgid": "%s Min: %d Max: %d MoveSpeed: %d",
+    "ru": "%s Мин: %d Макс: %d Скорость движения: %d"
+  },
+  {
+    "msgid": "%s TO output port %d",
+    "ru": "%s НА выходной порт %d"
+  },
+  {
+    "msgid": "%s Volt(s)",
+    "ru": "%s В(ольт)"
+  }
+]

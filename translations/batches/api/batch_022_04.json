@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Invalid data",
+    "ru": "Недопустимые данные"
+  },
+  {
+    "msgid": "Invalid data has been spotted in the playlist of this song. It has been corrected.",
+    "ru": "В плейлисте этой песни обнаружены недопустимые данные. Они были исправлены."
+  },
+  {
+    "msgid": "Invalid data|There are invalid notes in this project. Leaving them in the project may lead to unexpected behavior and crashes.",
+    "ru": "Недопустимые данные|В этом проекте есть недопустимые ноты. Их наличие может привести к непредсказуемому поведению и сбоям."
+  },
+  {
+    "msgid": "Invalid event ID",
+    "ru": "Недопустимый ID события"
+  },
+  {
+    "msgid": "Invalid mixer track|This mixer track is automated or controlled by one or more channels. It can't be linked to an audio track.",
+    "ru": "Недопустимая дорожка микшера|Эта дорожка микшера автоматизирована или управляется одним или несколькими каналами. Её нельзя привязать к аудиодорожке."
+  },
+  {
+    "msgid": "Invalid project data folder|This project data folder doesn't exist. The project file may have been moved.\nWhat do you want to do?",
+    "ru": "Недопустимая папка данных проекта|Эта папка данных проекта не существует. Возможно, файл проекта был перемещен.\nЧто вы хотите сделать?"
+  },
+  {
+    "msgid": "Invalid sample",
+    "ru": "Недопустимый сэмпл"
+  },
+  {
+    "msgid": "Invalidate editor",
+    "ru": "Аннулировать редактор"
+  },
+  {
+    "msgid": "Invert",
+    "ru": "Инвертировать"
+  },
+  {
+    "msgid": "Invert grid",
+    "ru": "Инвертировать сетку"
+  },
+  {
+    "msgid": "Invert pencil buttons",
+    "ru": "Инвертировать кнопки карандаша"
+  },
+  {
+    "msgid": "Inverted",
+    "ru": "Инвертировано"
+  },
+  {
+    "msgid": "Inverted increment",
+    "ru": "Инвертированный инкремент"
+  },
+  {
+    "msgid": "Inverted legato",
+    "ru": "Инвертированное legato"
+  },
+  {
+    "msgid": "Inverted log scale",
+    "ru": "Инвертированная логарифмическая шкала"
+  },
+  {
+    "msgid": "Inverted porta",
+    "ru": "Инвертированное porta"
+  },
+  {
+    "msgid": "Is device assigned",
+    "ru": "Устройство назначено"
+  },
+  {
+    "msgid": "Is device midi out assigned",
+    "ru": "MIDI Out устройства назначен"
+  },
+  {
+    "msgid": "Is grid bit assigned",
+    "ru": "Бит сетки назначен"
+  },
+  {
+    "msgid": "Is higlight rectangle defined",
+    "ru": "Прямоугольник выделения определен"
+  },
+  {
+    "msgid": "Is in popup menu",
+    "ru": "Находится в поп-ап меню"
+  },
+  {
+    "msgid": "Is loop recording enabled",
+    "ru": "Петля записи включена"
+  }
+]

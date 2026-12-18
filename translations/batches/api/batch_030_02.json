@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Per voice",
+    "ru": "На голос"
+  },
+  {
+    "msgid": "Percent",
+    "ru": "Процент"
+  },
+  {
+    "msgid": "Percentage",
+    "ru": "Процентное значение"
+  },
+  {
+    "msgid": "Percussive",
+    "ru": "Перкуссионный"
+  },
+  {
+    "msgid": "Perf&ormance",
+    "ru": "Исполнение (&O)"
+  },
+  {
+    "msgid": "Perfect",
+    "ru": "Идеально"
+  },
+  {
+    "msgid": "Perfect all regions",
+    "ru": "Идеально для всех регионов"
+  },
+  {
+    "msgid": "Perform full refresh",
+    "ru": "Выполнить полное обновление"
+  },
+  {
+    "msgid": "Performance",
+    "ru": "Производительность"
+  },
+  {
+    "msgid": "Performance clip progress",
+    "ru": "Прогресс клипа в режиме исполнения"
+  },
+  {
+    "msgid": "Performance data",
+    "ru": "Данные исполнения"
+  },
+  {
+    "msgid": "Performance mode MIDI channel",
+    "ru": "Режим исполнения MIDI канал"
+  },
+  {
+    "msgid": "Performance track progress",
+    "ru": "Прогресс дорожки в режиме исполнения"
+  },
+  {
+    "msgid": "Period",
+    "ru": "Период"
+  },
+  {
+    "msgid": "Permissions error, can't save pack to packs folder!",
+    "ru": "Ошибка прав доступа, не удалось сохранить пак в папку packs!"
+  },
+  {
+    "msgid": "Personality",
+    "ru": "Характер"
+  },
+  {
+    "msgid": "Phase rotation",
+    "ru": "Фазовое вращение"
+  },
+  {
+    "msgid": "Phase: %s",
+    "ru": "Фаза: %s"
+  },
+  {
+    "msgid": "Phaser Freq",
+    "ru": "Phaser Freq"
+  },
+  {
+    "msgid": "Phaser Mix",
+    "ru": "Phaser Mix"
+  },
+  {
+    "msgid": "Phaser mask",
+    "ru": "Маска Phaser"
+  },
+  {
+    "msgid": "Phaser mix",
+    "ru": "Phaser Mix"
+  }
+]

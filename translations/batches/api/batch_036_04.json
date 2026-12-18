@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Send to playlist as audio clip",
+    "ru": "Отправить в плейлист как аудиоклип"
+  },
+  {
+    "msgid": "Send to selected channel",
+    "ru": "Отправить на выбранный канал"
+  },
+  {
+    "msgid": "Send value",
+    "ru": "Отправить значение"
+  },
+  {
+    "msgid": "Send volume",
+    "ru": "Отправить громкость"
+  },
+  {
+    "msgid": "Sends Output",
+    "ru": "Выход посылов"
+  },
+  {
+    "msgid": "Sensitivity",
+    "ru": "Чувствительность"
+  },
+  {
+    "msgid": "Sent to clipboard",
+    "ru": "Скопировано в буфер обмена"
+  },
+  {
+    "msgid": "Separate slices in the stereo field",
+    "ru": "Разделить слайсы в стереополе"
+  },
+  {
+    "msgid": "Separated",
+    "ru": "Разделено"
+  },
+  {
+    "msgid": "Separator",
+    "ru": "Разделитель"
+  },
+  {
+    "msgid": "Separators",
+    "ru": "Разделители"
+  },
+  {
+    "msgid": "Sequence",
+    "ru": "Последовательность"
+  },
+  {
+    "msgid": "Sequence Length: %d",
+    "ru": "Длина последовательности: %d"
+  },
+  {
+    "msgid": "Sequence length",
+    "ru": "Длина последовательности"
+  },
+  {
+    "msgid": "Sequence:",
+    "ru": "Последовательность:"
+  },
+  {
+    "msgid": "Sequencer",
+    "ru": "Секвенсор"
+  },
+  {
+    "msgid": "Sequencing",
+    "ru": "Секвенсирование"
+  },
+  {
+    "msgid": "Sequential",
+    "ru": "Последовательный"
+  },
+  {
+    "msgid": "Ser track volume",
+    "ru": "Установить громкость дорожки"
+  },
+  {
+    "msgid": "Serato CD",
+    "ru": "Serato CD"
+  },
+  {
+    "msgid": "Serato Mk2, Side A",
+    "ru": "Serato Mk2, Side A"
+  },
+  {
+    "msgid": "Serato Mk2, Side B",
+    "ru": "Serato Mk2, Side B"
+  }
+]

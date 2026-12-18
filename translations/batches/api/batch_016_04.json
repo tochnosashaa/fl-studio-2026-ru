@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Error|Grid file is not correctly formatted.",
+    "ru": "Ошибка|Файл сетки имеет неверный формат."
+  },
+  {
+    "msgid": "Error|Installation failed! Please make sure that you logged in as administrator, and reinstall the application.",
+    "ru": "Ошибка|Установка не удалась! Пожалуйста, убедитесь, что вы вошли как администратор, и переустановите приложение."
+  },
+  {
+    "msgid": "Error|Installation of the registration code failed.",
+    "ru": "Ошибка|Не удалось установить регистрационный код."
+  },
+  {
+    "msgid": "Error|It isn't possible to delete mixer tracks during audio recording.",
+    "ru": "Ошибка|Невозможно удалять дорожки Mixer во время записи аудио."
+  },
+  {
+    "msgid": "Error|MP3 stream closing failed",
+    "ru": "Ошибка|Не удалось закрыть MP3-поток"
+  },
+  {
+    "msgid": "Error|Missing file: %s",
+    "ru": "Ошибка|Отсутствует файл: %s"
+  },
+  {
+    "msgid": "Error|Missing folder: %s",
+    "ru": "Ошибка|Отсутствует папка: %s"
+  },
+  {
+    "msgid": "Error|No audio clip channels were %s.",
+    "ru": "Ошибка|Никакие каналы аудиоклипов не были %s."
+  },
+  {
+    "msgid": "Error|No audio clips were %s.",
+    "ru": "Ошибка|Никакие аудиоклипы не были %s."
+  },
+  {
+    "msgid": "Error|No audio clips were found.",
+    "ru": "Ошибка|Аудиоклипы не найдены."
+  },
+  {
+    "msgid": "Error|No available mixer tracks were found.",
+    "ru": "Ошибка|Доступные дорожки Mixer не найдены."
+  },
+  {
+    "msgid": "Error|Not enough available playlist tracks to add a new one.",
+    "ru": "Ошибка|Недостаточно доступных дорожек Playlist, чтобы добавить новую."
+  },
+  {
+    "msgid": "Error|Only effects can be dropped on instrument tracks.",
+    "ru": "Ошибка|На дорожки инструментов можно перетаскивать только Effect."
+  },
+  {
+    "msgid": "Error|Only generators can be used as instrument tracks.",
+    "ru": "Ошибка|В качестве дорожек инструментов можно использовать только Generator."
+  },
+  {
+    "msgid": "Error|Please enter a number between 1 and %d.",
+    "ru": "Ошибка|Пожалуйста, введите число от 1 до %d."
+  },
+  {
+    "msgid": "Error|Script not found",
+    "ru": "Ошибка|Скрипт не найден"
+  },
+  {
+    "msgid": "Error|Select one or more channels to create a layer.",
+    "ru": "Ошибка|Выберите один или несколько каналов, чтобы создать слой."
+  },
+  {
+    "msgid": "Error|Some required files are missing.",
+    "ru": "Ошибка|Некоторые необходимые файлы отсутствуют."
+  },
+  {
+    "msgid": "Error|Something went wrong loading the %s plugin |%s|.",
+    "ru": "Ошибка|Произошла ошибка при загрузке плагина %s |%s|."
+  },
+  {
+    "msgid": "Error|Something went wrong loading the plugin |%s|.",
+    "ru": "Ошибка|Произошла ошибка при загрузке плагина |%s|."
+  },
+  {
+    "msgid": "Error|Something went wrong when backing up channel ",
+    "ru": "Ошибка|Произошла ошибка при резервном копировании канала "
+  },
+  {
+    "msgid": "Error|Something went wrong when backing up plugin ",
+    "ru": "Ошибка|Произошла ошибка при резервном копировании плагина "
+  }
+]

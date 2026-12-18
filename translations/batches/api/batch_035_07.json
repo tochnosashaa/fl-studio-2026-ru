@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Select all patterns",
+    "ru": "Выбрать все паттерны"
+  },
+  {
+    "msgid": "Select all similar clips",
+    "ru": "Выбрать все похожие клипы"
+  },
+  {
+    "msgid": "Select all tracks",
+    "ru": "Выбрать все дорожки"
+  },
+  {
+    "msgid": "Select alternative chord (right click to preview)",
+    "ru": "Выбрать альтернативный аккорд (ПКМ для предпросмотра)"
+  },
+  {
+    "msgid": "Select an edition to trial",
+    "ru": "Выберите издание для пробной версии"
+  },
+  {
+    "msgid": "Select an edition to try",
+    "ru": "Выберите издание для ознакомления"
+  },
+  {
+    "msgid": "Select at least one stem to continue.",
+    "ru": "Выберите хотя бы один стем, чтобы продолжить."
+  },
+  {
+    "msgid": "Select before current selection",
+    "ru": "Выбрать перед текущим выделением"
+  },
+  {
+    "msgid": "Select browser menu item",
+    "ru": "Выбрать пункт меню Браузера"
+  },
+  {
+    "msgid": "Select by &color",
+    "ru": "Выбрать по &цвету"
+  },
+  {
+    "msgid": "Select by selected &source",
+    "ru": "Выбрать по выбранному &источнику"
+  },
+  {
+    "msgid": "Select c&hord",
+    "ru": "Выбрать ак&корд"
+  },
+  {
+    "msgid": "Select camera",
+    "ru": "Выбрать камеру"
+  },
+  {
+    "msgid": "Select channel exclusively",
+    "ru": "Выбрать канал эксклюзивно"
+  },
+  {
+    "msgid": "Select codec to use (only valid for .mp4 extension)",
+    "ru": "Выбрать используемый кодек (только для расширения .mp4)"
+  },
+  {
+    "msgid": "Select color (set Hue, Saturation and Lightness parameters)",
+    "ru": "Выбрать цвет (параметры: Тон, Насыщенность и Светлота)"
+  },
+  {
+    "msgid": "Select color and paste it into HTML text",
+    "ru": "Выбрать цвет и вставить его в HTML-текст"
+  },
+  {
+    "msgid": "Select compressed format",
+    "ru": "Выбрать сжатый формат"
+  },
+  {
+    "msgid": "Select external editor...",
+    "ru": "Выбрать внешний редактор..."
+  },
+  {
+    "msgid": "Select file",
+    "ru": "Выбрать файл"
+  },
+  {
+    "msgid": "Select first channel with notes when the pattern changes",
+    "ru": "Выбирать первый канал с нотами при смене паттерна"
+  },
+  {
+    "msgid": "Select frame rate",
+    "ru": "Выбрать частоту кадров"
+  }
+]

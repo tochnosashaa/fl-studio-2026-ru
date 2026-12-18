@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Thickness",
+    "ru": "|Толщина"
+  },
+  {
+    "msgid": "|This pattern is used in an arrangement.|",
+    "ru": "|Этот паттерн используется в аранжировке.|"
+  },
+  {
+    "msgid": "|Threaded",
+    "ru": "|С использованием потоков"
+  },
+  {
+    "msgid": "|Timbre blending mode",
+    "ru": "|Режим смешивания тембра"
+  },
+  {
+    "msgid": "|Timbre richness",
+    "ru": "|Насыщенность тембра"
+  },
+  {
+    "msgid": "|Time code support",
+    "ru": "|Поддержка таймкода"
+  },
+  {
+    "msgid": "|Time code suppport",
+    "ru": "|Поддержка таймкода"
+  },
+  {
+    "msgid": "|Time distortion",
+    "ru": "|Искажение времени"
+  },
+  {
+    "msgid": "|Time multiplicator",
+    "ru": "|Мультипликатор времени"
+  },
+  {
+    "msgid": "|Time offset",
+    "ru": "|Смещение времени"
+  },
+  {
+    "msgid": "|Time panel",
+    "ru": "|Панель времени"
+  },
+  {
+    "msgid": "|Time scaled by range",
+    "ru": "|Время, масштабированное по диапазону"
+  },
+  {
+    "msgid": "|Time slot",
+    "ru": "|Временной слот"
+  },
+  {
+    "msgid": "|Time stretch",
+    "ru": "|Тайм-стретч"
+  },
+  {
+    "msgid": "|Time stretch (multiplicator)",
+    "ru": "|Тайм-стретч (мультипликатор)"
+  },
+  {
+    "msgid": "|Time stretch (time)",
+    "ru": "|Тайм-стретч (время)"
+  },
+  {
+    "msgid": "|Time stretch absolute length",
+    "ru": "|Тайм-стретч абсолютной длины"
+  },
+  {
+    "msgid": "|Time stretch multiplicator",
+    "ru": "|Мультипликатор тайм-стретча"
+  },
+  {
+    "msgid": "|Time stretch...",
+    "ru": "|Тайм-стретч..."
+  },
+  {
+    "msgid": "|Time stretching mode",
+    "ru": "|Режим тайм-стретча"
+  },
+  {
+    "msgid": "|Time stretching sync",
+    "ru": "|Синхронизация тайм-стретча"
+  },
+  {
+    "msgid": "|Time units",
+    "ru": "|Единицы времени"
+  }
+]

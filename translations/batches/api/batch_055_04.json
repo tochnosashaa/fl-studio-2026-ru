@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|MIDI controls",
+    "ru": "|MIDI элементы управления"
+  },
+  {
+    "msgid": "|MIDI input / output devices",
+    "ru": "|MIDI входные / выходные устройства"
+  },
+  {
+    "msgid": "|MIDI input port number",
+    "ru": "|Номер MIDI входного порта"
+  },
+  {
+    "msgid": "|MIDI output port number",
+    "ru": "|Номер MIDI выходного порта"
+  },
+  {
+    "msgid": "|MIDI port number. Channel different for each layer. Layer \"A\" is 1, \"B\" is 2 etc.",
+    "ru": "|Номер MIDI порта. Канал разный для каждого слоя. Слой \"A\" — это 1, \"B\" — 2 и т. д."
+  },
+  {
+    "msgid": "|MP3 music genres",
+    "ru": "|Жанры музыки MP3"
+  },
+  {
+    "msgid": "|Macro control, sets how \"adventurous\" the generation is",
+    "ru": "|Макро-регулятор, определяет, насколько \"смелой\" будет генерация"
+  },
+  {
+    "msgid": "|Magic dust",
+    "ru": "|Магическая пыль"
+  },
+  {
+    "msgid": "|Main",
+    "ru": "|Main"
+  },
+  {
+    "msgid": "|Main GUI scaling factor",
+    "ru": "|Основной коэффициент масштабирования GUI"
+  },
+  {
+    "msgid": "|Main Pad 1",
+    "ru": "|Main Pad 1"
+  },
+  {
+    "msgid": "|Main Pad 10",
+    "ru": "|Main Pad 10"
+  },
+  {
+    "msgid": "|Main Pad 11",
+    "ru": "|Main Pad 11"
+  },
+  {
+    "msgid": "|Main Pad 12",
+    "ru": "|Main Pad 12"
+  },
+  {
+    "msgid": "|Main Pad 2",
+    "ru": "|Main Pad 2"
+  },
+  {
+    "msgid": "|Main Pad 3",
+    "ru": "|Main Pad 3"
+  },
+  {
+    "msgid": "|Main Pad 4",
+    "ru": "|Main Pad 4"
+  },
+  {
+    "msgid": "|Main Pad 5",
+    "ru": "|Main Pad 5"
+  },
+  {
+    "msgid": "|Main Pad 6",
+    "ru": "|Main Pad 6"
+  },
+  {
+    "msgid": "|Main Pad 7",
+    "ru": "|Main Pad 7"
+  },
+  {
+    "msgid": "|Main Pad 8",
+    "ru": "|Main Pad 8"
+  },
+  {
+    "msgid": "|Main Pad 9",
+    "ru": "|Main Pad 9"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "All Plugins Edition",
+    "ru": "All Plugins Edition"
+  },
+  {
+    "msgid": "All aligned",
+    "ru": "Все выровнены"
+  },
+  {
+    "msgid": "All audio clips",
+    "ru": "Все аудиоклипы"
+  },
+  {
+    "msgid": "All automations",
+    "ru": "Все клипы автоматизации"
+  },
+  {
+    "msgid": "All channels unmuted",
+    "ru": "Включить звук на всех каналах"
+  },
+  {
+    "msgid": "All layer names must be unique for the layer arrange editor to work. Duplicate name: %s",
+    "ru": "Все имена слоев должны быть уникальными для работы редактора расположения слоев. Дубликат имени: %s"
+  },
+  {
+    "msgid": "All notes",
+    "ru": "Все ноты"
+  },
+  {
+    "msgid": "All patterns",
+    "ru": "Все паттерны"
+  },
+  {
+    "msgid": "All playlist track &groups",
+    "ru": "Все &группы дорожек плейлиста"
+  },
+  {
+    "msgid": "All selected playlist tracks are empty. Since empty tracks can't be cloned, there is nothing to do.",
+    "ru": "Все выбранные дорожки плейлиста пусты. Поскольку пустые дорожки нельзя клонировать, делать нечего."
+  },
+  {
+    "msgid": "All tracks",
+    "ru": "Все дорожки"
+  },
+  {
+    "msgid": "All...",
+    "ru": "Все..."
+  },
+  {
+    "msgid": "Allow FL Studio to process keyboard presses when the keyboard focus option is on",
+    "ru": "Разрешить FL Studio обрабатывать нажатия клавиш, когда включена опция фокуса клавиатуры"
+  },
+  {
+    "msgid": "Allow FL Studio to undo when Ctrl+Z is pressed",
+    "ru": "Разрешить FL Studio отмену действий при нажатии Ctrl+Z"
+  },
+  {
+    "msgid": "Allow clips nudging",
+    "ru": "Разрешить перемещение клипов"
+  },
+  {
+    "msgid": "Allow drag and drop of pads",
+    "ru": "Разрешить перетаскивание пэдов"
+  },
+  {
+    "msgid": "Allow resizing from left",
+    "ru": "Разрешить изменение размера слева"
+  },
+  {
+    "msgid": "Allow smart disable",
+    "ru": "Разрешить Smart Disable"
+  },
+  {
+    "msgid": "Allow threaded processing",
+    "ru": "Разрешить многопоточную обработку"
+  },
+  {
+    "msgid": "Allows a narrow band to pass either side of the cutoff",
+    "ru": "Пропускает узкую полосу по обе стороны от среза"
+  },
+  {
+    "msgid": "Allpass",
+    "ru": "Allpass"
+  },
+  {
+    "msgid": "Also delete associated:",
+    "ru": "Также удалить связанные:"
+  }
+]

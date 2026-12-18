@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Trial Edition",
+    "ru": "Пробная версия"
+  },
+  {
+    "msgid": "Trial Limitation",
+    "ru": "Ограничение пробной версии"
+  },
+  {
+    "msgid": "Triangle",
+    "ru": "Треугольник"
+  },
+  {
+    "msgid": "Triangular",
+    "ru": "Треугольный"
+  },
+  {
+    "msgid": "Trigger",
+    "ru": "Триггер"
+  },
+  {
+    "msgid": "Trigger ahead",
+    "ru": "Заблаговременный триггер"
+  },
+  {
+    "msgid": "Trigger live clips",
+    "ru": "Триггер Live-клипов"
+  },
+  {
+    "msgid": "Trigger note",
+    "ru": "Триггер-нота"
+  },
+  {
+    "msgid": "Trim all noise && slice up",
+    "ru": "Обрезать весь шум && нарезать"
+  },
+  {
+    "msgid": "Trim outside selection",
+    "ru": "Обрезать вне выделения"
+  },
+  {
+    "msgid": "Trim selection",
+    "ru": "Обрезать выделение"
+  },
+  {
+    "msgid": "Trim side noise",
+    "ru": "Обрезать боковой шум"
+  },
+  {
+    "msgid": "Trim unused tracks",
+    "ru": "Удалить неиспользуемые дорожки"
+  },
+  {
+    "msgid": "Triple buffer",
+    "ru": "Тройной буфер"
+  },
+  {
+    "msgid": "Triple saw",
+    "ru": "Тройная пила"
+  },
+  {
+    "msgid": "Triple saw 2",
+    "ru": "Тройная пила 2"
+  },
+  {
+    "msgid": "Triplet sequence",
+    "ru": "Триольная последовательность"
+  },
+  {
+    "msgid": "Troll",
+    "ru": "Тролль"
+  },
+  {
+    "msgid": "Troubleshooting",
+    "ru": "Поиск и устранение неисправностей"
+  },
+  {
+    "msgid": "True",
+    "ru": "Истина"
+  },
+  {
+    "msgid": "True stereo",
+    "ru": "Настоящее стерео"
+  },
+  {
+    "msgid": "Trumpet",
+    "ru": "Труба"
+  }
+]

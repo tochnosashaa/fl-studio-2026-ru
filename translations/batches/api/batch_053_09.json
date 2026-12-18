@@ -1,0 +1,18 @@
+[
+  {
+    "msgid": "|Fit beat to project tempo right after loading",
+    "ru": "|Подгонять бит под темп проекта сразу после загрузки"
+  },
+  {
+    "msgid": "|Fixed space",
+    "ru": "|Фиксированный интервал"
+  },
+  {
+    "msgid": "|Flex space",
+    "ru": "|Гибкий интервал"
+  },
+  {
+    "msgid": "|Flip direction on each strum",
+    "ru": "|Менять направление при каждом&брусковом переборе"
+  }
+]

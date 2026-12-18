@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "assign all regions to notes",
+    "ru": "назначить все регионы нотам"
+  },
+  {
+    "msgid": "assign audio track(s) input",
+    "ru": "назначить вход аудиодорожки(с)"
+  },
+  {
+    "msgid": "assign to audio track(s)",
+    "ru": "назначить на аудиодорожку(и)"
+  },
+  {
+    "msgid": "assign to new instrument track",
+    "ru": "назначить на новую дорожку инструмента"
+  },
+  {
+    "msgid": "asym",
+    "ru": "asym"
+  },
+  {
+    "msgid": "at",
+    "ru": "на"
+  },
+  {
+    "msgid": "at %dHz",
+    "ru": "на %dHz"
+  },
+  {
+    "msgid": "at unknown frequency",
+    "ru": "на неизвестной частоте"
+  },
+  {
+    "msgid": "att",
+    "ru": "att"
+  },
+  {
+    "msgid": "audio",
+    "ru": "audio"
+  },
+  {
+    "msgid": "audio clips",
+    "ru": "аудиоклипы"
+  },
+  {
+    "msgid": "aug",
+    "ru": "авг"
+  },
+  {
+    "msgid": "auto",
+    "ru": "авто"
+  },
+  {
+    "msgid": "auto assign mixer track",
+    "ru": "автоназначение дорожки микшера"
+  },
+  {
+    "msgid": "auto assign mixer track(s)",
+    "ru": "автоназначение дорожек микшера"
+  },
+  {
+    "msgid": "auto color mixer track group",
+    "ru": "автораскраска группы дорожек микшера"
+  },
+  {
+    "msgid": "auto map",
+    "ru": "автоназначение"
+  },
+  {
+    "msgid": "auto marker",
+    "ru": "автомаркер"
+  },
+  {
+    "msgid": "auto name clips",
+    "ru": "автоматическое имя клипов"
+  },
+  {
+    "msgid": "auto name playlist track(s)",
+    "ru": "автоматическое имя дорожек плейлиста"
+  },
+  {
+    "msgid": "auto-gain mode",
+    "ru": "режим автоусиления"
+  },
+  {
+    "msgid": "auto-slice",
+    "ru": "автонарезка"
+  }
+]

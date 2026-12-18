@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Nature sounds",
+    "ru": "Звуки природы"
+  },
+  {
+    "msgid": "Navigate browser menu",
+    "ru": "Навигация по меню Браузера\n"
+  },
+  {
+    "msgid": "Neap. minor",
+    "ru": "Неап. минор"
+  },
+  {
+    "msgid": "Neapolitan",
+    "ru": "Неаполитанская"
+  },
+  {
+    "msgid": "Nearest",
+    "ru": "Ближайшая"
+  },
+  {
+    "msgid": "Nerd",
+    "ru": "Ботаник"
+  },
+  {
+    "msgid": "Nerdish male",
+    "ru": "Мужской голос ботаника"
+  },
+  {
+    "msgid": "Never",
+    "ru": "Никогда"
+  },
+  {
+    "msgid": "Never (just remind every 10 minutes)",
+    "ru": "Никогда (только напоминать каждые 10 минут)"
+  },
+  {
+    "msgid": "Never restart",
+    "ru": "Никогда не перезапускать"
+  },
+  {
+    "msgid": "New",
+    "ru": "Новый"
+  },
+  {
+    "msgid": "New %s name",
+    "ru": "Новое имя %s"
+  },
+  {
+    "msgid": "New audio editor",
+    "ru": "Новый аудиоредактор"
+  },
+  {
+    "msgid": "New from &template",
+    "ru": "Новый из &шаблона"
+  },
+  {
+    "msgid": "New key kills all keys",
+    "ru": "Новая клавиша выключает все клавиши"
+  },
+  {
+    "msgid": "New key only kills same key",
+    "ru": "Новая клавиша выключает только ту же клавишу"
+  },
+  {
+    "msgid": "New key releases all keys",
+    "ru": "Новая клавиша отпускает все клавиши"
+  },
+  {
+    "msgid": "New mixer track(s)",
+    "ru": "Новая дорожка(и) Микшера"
+  },
+  {
+    "msgid": "New pattern",
+    "ru": "Новый Паттерн"
+  },
+  {
+    "msgid": "New project",
+    "ru": "Новый проект"
+  },
+  {
+    "msgid": "New tracklist",
+    "ru": "Новый список дорожек"
+  },
+  {
+    "msgid": "New version available",
+    "ru": "Доступна новая версия"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Adjust the position in the editor to where you clicked on the pattern clip",
+    "ru": "Установить позицию в редакторе на место клика по паттерн-клипу"
+  },
+  {
+    "msgid": "Adjustments",
+    "ru": "Настройки"
+  },
+  {
+    "msgid": "Advanced",
+    "ru": "Дополнительно"
+  },
+  {
+    "msgid": "Advanced &edit pitch",
+    "ru": "Дополнительное &изменение высоты тона"
+  },
+  {
+    "msgid": "Advanced &fill...",
+    "ru": "Дополнительное &заполнение..."
+  },
+  {
+    "msgid": "Advanced edit vibrato",
+    "ru": "Дополнительное редактирование вибрато"
+  },
+  {
+    "msgid": "Advanced export settings",
+    "ru": "Расширенные настройки экспорта"
+  },
+  {
+    "msgid": "Advanced fill",
+    "ru": "Дополнительное заполнение"
+  },
+  {
+    "msgid": "Advanced settings",
+    "ru": "Расширенные настройки"
+  },
+  {
+    "msgid": "Adventurous",
+    "ru": "Adventurous"
+  },
+  {
+    "msgid": "Aeolian",
+    "ru": "Aeolian"
+  },
+  {
+    "msgid": "Affects only frequencies around the cutoff",
+    "ru": "Влияет только на частоты в районе среза"
+  },
+  {
+    "msgid": "After redeeming your code, use Unlock with account.",
+    "ru": "После активации кода используйте «Разблокировать с помощью аккаунта»."
+  },
+  {
+    "msgid": "After routing changed",
+    "ru": "После изменения маршрутизации"
+  },
+  {
+    "msgid": "Aftertouch",
+    "ru": "Aftertouch"
+  },
+  {
+    "msgid": "Aftertouch (Wrapper)",
+    "ru": "Aftertouch (Wrapper)"
+  },
+  {
+    "msgid": "Afterwards unlock %s from the |Help| > |Unlock| menu to use the mastering feature.",
+    "ru": "Затем разблокируйте %s через меню |Help| > |Unlock|, чтобы использовать функцию мастеринга."
+  },
+  {
+    "msgid": "Air Bombing",
+    "ru": "Air Bombing"
+  },
+  {
+    "msgid": "Alien",
+    "ru": "Alien"
+  },
+  {
+    "msgid": "Align all channel editors",
+    "ru": "Выровнять все редакторы каналов"
+  },
+  {
+    "msgid": "Align block size",
+    "ru": "Выровнять размер блока"
+  },
+  {
+    "msgid": "Align sub oscillator phase",
+    "ru": "Выровнять фазу суб-осциллятора"
+  }
+]

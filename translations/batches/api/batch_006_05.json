@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Act as regular ReWire device",
+    "ru": "Работать как обычное ReWire устройство"
+  },
+  {
+    "msgid": "Actions",
+    "ru": "Действия"
+  },
+  {
+    "msgid": "Activate",
+    "ru": "Активировать"
+  },
+  {
+    "msgid": "Active Range: Min  = %d%%  Max  = %d%%",
+    "ru": "Активный диапазон: Min  = %d%%  Max  = %d%%"
+  },
+  {
+    "msgid": "Active Sensing",
+    "ru": "Active Sensing"
+  },
+  {
+    "msgid": "Active range: Min = %d%%  Max = %d%%",
+    "ru": "Активный диапазон: Min = %d%%  Max = %d%%"
+  },
+  {
+    "msgid": "Active step indicator",
+    "ru": "Индикатор активного шага"
+  },
+  {
+    "msgid": "Activity",
+    "ru": "Активность"
+  },
+  {
+    "msgid": "Adapt to current tempo",
+    "ru": "Адаптировать к текущему BPM"
+  },
+  {
+    "msgid": "Adapting spectrum...",
+    "ru": "Адаптация спектра..."
+  },
+  {
+    "msgid": "Adaptive",
+    "ru": "Адаптивный"
+  },
+  {
+    "msgid": "Add",
+    "ru": "Добавить"
+  },
+  {
+    "msgid": "Add &plugin",
+    "ru": "Добавить &плагин"
+  },
+  {
+    "msgid": "Add &time signature...",
+    "ru": "Добавить &размер..."
+  },
+  {
+    "msgid": "Add &two...",
+    "ru": "Добавить &два..."
+  },
+  {
+    "msgid": "Add / Change",
+    "ru": "Добавить / Изменить"
+  },
+  {
+    "msgid": "Add NDI",
+    "ru": "Добавить NDI"
+  },
+  {
+    "msgid": "Add Sample(s)",
+    "ru": "Добавить сэмпл(ы)"
+  },
+  {
+    "msgid": "Add Spout",
+    "ru": "Добавить Spout"
+  },
+  {
+    "msgid": "Add Spout (beta)",
+    "ru": "Добавить Spout (beta)"
+  },
+  {
+    "msgid": "Add URL",
+    "ru": "Добавить URL"
+  },
+  {
+    "msgid": "Add WebCam",
+    "ru": "Добавить WebCam"
+  }
+]

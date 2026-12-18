@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Click a key to see the pitch of the voice",
+    "ru": "|Нажмите клавишу, чтобы увидеть высоту голоса"
+  },
+  {
+    "msgid": "|Click for immediate jump",
+    "ru": "|Нажмите для мгновенного перехода"
+  },
+  {
+    "msgid": "|Click removal",
+    "ru": "|Удаление кликом"
+  },
+  {
+    "msgid": "|Click to hide",
+    "ru": "|Нажмите, чтобы скрыть"
+  },
+  {
+    "msgid": "|Click to lock the editor",
+    "ru": "|Нажмите, чтобы заблокировать редактор"
+  },
+  {
+    "msgid": "|Click to preview the sample",
+    "ru": "|Нажмите для предварительного прослушивания сэмпла"
+  },
+  {
+    "msgid": "|Click to read the Image-Line Terms of Use",
+    "ru": "|Нажмите, чтобы прочитать Условия использования Image-Line"
+  },
+  {
+    "msgid": "|Click to read the Image-Line refund policy",
+    "ru": "|Нажмите, чтобы прочитать политику возврата Image-Line"
+  },
+  {
+    "msgid": "|Click to select a note to trigger this pad",
+    "ru": "|Нажмите, чтобы выбрать ноту для запуска этой пэда"
+  },
+  {
+    "msgid": "|Click to unlock the editor",
+    "ru": "|Нажмите, чтобы разблокировать редактор"
+  },
+  {
+    "msgid": "|Click to update your license after buying something from Image-Line.",
+    "ru": "|Нажмите, чтобы обновить лицензию после покупки чего-либо у Image-Line."
+  },
+  {
+    "msgid": "|Clip fine pitch (cents)",
+    "ru": "|Точная настройка высоты клипа (центы)"
+  },
+  {
+    "msgid": "|Clip gain",
+    "ru": "|Усиление клипа"
+  },
+  {
+    "msgid": "|Clip pitch (semitones)",
+    "ru": "|Высота клипа (полутона)"
+  },
+  {
+    "msgid": "|Clipping mode",
+    "ru": "|Режим клиппирования"
+  },
+  {
+    "msgid": "|Close",
+    "ru": "|Закрыть"
+  },
+  {
+    "msgid": "|Coarse bank number (CC #0)",
+    "ru": "|Грубое значение номера банка (CC #0)"
+  },
+  {
+    "msgid": "|Color group / MIDI channel",
+    "ru": "|Цветовая группа / MIDI channel"
+  },
+  {
+    "msgid": "|Color group / MIDI channel %s",
+    "ru": "|Цветовая группа / MIDI channel %s"
+  },
+  {
+    "msgid": "|Color mode",
+    "ru": "|Режим цвета"
+  },
+  {
+    "msgid": "|Color opacity",
+    "ru": "|Прозрачность цвета"
+  },
+  {
+    "msgid": "|Color target",
+    "ru": "|Цель цвета"
+  }
+]

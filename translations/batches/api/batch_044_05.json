@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Wave Candy",
+    "ru": "Wave Candy"
+  },
+  {
+    "msgid": "Wave slice",
+    "ru": "Срез волны"
+  },
+  {
+    "msgid": "Wave visualization",
+    "ru": "Визуализация волны"
+  },
+  {
+    "msgid": "Wave1",
+    "ru": "Волна1"
+  },
+  {
+    "msgid": "Wave2",
+    "ru": "Волна2"
+  },
+  {
+    "msgid": "Wave3",
+    "ru": "Волна3"
+  },
+  {
+    "msgid": "Waveform",
+    "ru": "Форма волны"
+  },
+  {
+    "msgid": "Waveforms",
+    "ru": "Формы волны"
+  },
+  {
+    "msgid": "Waves",
+    "ru": "Волны"
+  },
+  {
+    "msgid": "We have sent a verification code to your e-mail address.",
+    "ru": "Мы отправили код подтверждения на ваш адрес электронной почты."
+  },
+  {
+    "msgid": "We will remind you again in one month.",
+    "ru": "Мы напомним вам через месяц."
+  },
+  {
+    "msgid": "We will remind you again in two months.",
+    "ru": "Мы напомним вам через два месяца."
+  },
+  {
+    "msgid": "We will remind you again next week.",
+    "ru": "Мы напомним вам на следующей неделе."
+  },
+  {
+    "msgid": "We will remind you again tomorrow.",
+    "ru": "Мы напомним вам завтра."
+  },
+  {
+    "msgid": "We've sent instructions to |%s| on how to reset it.",
+    "ru": "Мы отправили инструкции по сбросу на |%s|."
+  },
+  {
+    "msgid": "We've sent instructions to |%s|.",
+    "ru": "Мы отправили инструкции на |%s|."
+  },
+  {
+    "msgid": "Web link",
+    "ru": "Веб-ссылка"
+  },
+  {
+    "msgid": "Welcome to ",
+    "ru": "Добро пожаловать в "
+  },
+  {
+    "msgid": "Welcome to %s",
+    "ru": "Добро пожаловать в %s"
+  },
+  {
+    "msgid": "Welcome to FL Studio",
+    "ru": "Добро пожаловать в FL Studio"
+  },
+  {
+    "msgid": "Welcome to the Chord progression tool",
+    "ru": "Добро пожаловать в инструмент аккордовых последовательностей"
+  },
+  {
+    "msgid": "Well",
+    "ru": "Колодец"
+  }
+]

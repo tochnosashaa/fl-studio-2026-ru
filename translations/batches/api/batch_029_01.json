@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "OutlineDouble",
+    "ru": "OutlineDouble"
+  },
+  {
+    "msgid": "Output %d",
+    "ru": "Выход %d"
+  },
+  {
+    "msgid": "Output format",
+    "ru": "Формат вывода"
+  },
+  {
+    "msgid": "Output from layer %s",
+    "ru": "Вывод из слоя %s"
+  },
+  {
+    "msgid": "Output mapping",
+    "ru": "Маппинг вывода"
+  },
+  {
+    "msgid": "Output meter",
+    "ru": "Индикатор выхода"
+  },
+  {
+    "msgid": "Output name",
+    "ru": "Имя выхода"
+  },
+  {
+    "msgid": "Output noise only",
+    "ru": "Вывод только шума"
+  },
+  {
+    "msgid": "Output note velocity",
+    "ru": "Вывод Velocity нот"
+  },
+  {
+    "msgid": "Output peaks",
+    "ru": "Пики выхода"
+  },
+  {
+    "msgid": "Output port",
+    "ru": "Порт выхода"
+  },
+  {
+    "msgid": "Output range",
+    "ru": "Диапазон выхода"
+  },
+  {
+    "msgid": "Output stereo separation",
+    "ru": "Стереоразделение выхода"
+  },
+  {
+    "msgid": "Output summary",
+    "ru": "Сводка вывода"
+  },
+  {
+    "msgid": "Output volume",
+    "ru": "Громкость выхода"
+  },
+  {
+    "msgid": "Output:",
+    "ru": "Вывод:"
+  },
+  {
+    "msgid": "Overdrive",
+    "ru": "Overdrive"
+  },
+  {
+    "msgid": "Overlap",
+    "ru": "Перекрытие"
+  },
+  {
+    "msgid": "Overlapping time signatures|Do you want to replace the time signature at this position?",
+    "ru": "Перекрывающиеся размеры|Вы хотите заменить размер в этой позиции?"
+  },
+  {
+    "msgid": "Override volatile link...",
+    "ru": "Переопределить временную связь..."
+  },
+  {
+    "msgid": "Overwrite",
+    "ru": "Перезаписать"
+  },
+  {
+    "msgid": "Overwrite all",
+    "ru": "Перезаписать всё"
+  }
+]

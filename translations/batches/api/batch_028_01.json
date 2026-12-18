@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "OUTPUT",
+    "ru": "ВЫХОД"
+  },
+  {
+    "msgid": "OUTPUT FILTER",
+    "ru": "ВЫХОДНОЙ ФИЛЬТР"
+  },
+  {
+    "msgid": "OUTPUT LEVEL",
+    "ru": "УРОВЕНЬ ВЫХОДА"
+  },
+  {
+    "msgid": "OVERDRIVE",
+    "ru": "OVERDRIVE"
+  },
+  {
+    "msgid": "OVERSAMPLE",
+    "ru": "OVERSAMPLE"
+  },
+  {
+    "msgid": "OVERSAMPLING",
+    "ru": "OVERSAMPLING"
+  },
+  {
+    "msgid": "Object not Initialized",
+    "ru": "Объект не инициализирован"
+  },
+  {
+    "msgid": "Occasionally (every 10 minutes)",
+    "ru": "Периодически (каждые 10 минут)"
+  },
+  {
+    "msgid": "Oct",
+    "ru": "Окт"
+  },
+  {
+    "msgid": "Oct +",
+    "ru": "Окт +"
+  },
+  {
+    "msgid": "Oct up",
+    "ru": "Окт вверх"
+  },
+  {
+    "msgid": "Oct up +1",
+    "ru": "Окт вверх +1"
+  },
+  {
+    "msgid": "Oct up +2",
+    "ru": "Окт вверх +2"
+  },
+  {
+    "msgid": "Octave %d",
+    "ru": "Октава %d"
+  },
+  {
+    "msgid": "Octave scale (bipolar)",
+    "ru": "Октавная шкала (биполярная)"
+  },
+  {
+    "msgid": "Octave wrap",
+    "ru": "Октавный wrap"
+  },
+  {
+    "msgid": "Odd",
+    "ru": "Нечётное"
+  },
+  {
+    "msgid": "Off (polyphonic)",
+    "ru": "Выкл. (полифонический)"
+  },
+  {
+    "msgid": "Off (rely on ramping)",
+    "ru": "Выкл. (зависит от ramp)"
+  },
+  {
+    "msgid": "Off / Chromatic",
+    "ru": "Выкл. / Хроматический"
+  },
+  {
+    "msgid": "Off / Note1",
+    "ru": "Выкл. / Note1"
+  },
+  {
+    "msgid": "Offset %d%%",
+    "ru": "Смещение %d%%"
+  }
+]

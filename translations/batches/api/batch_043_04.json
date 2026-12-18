@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "VOICES",
+    "ru": "ГОЛОСА"
+  },
+  {
+    "msgid": "VOL * VOL ENV",
+    "ru": "VOL * VOL ENV"
+  },
+  {
+    "msgid": "VOLUME",
+    "ru": "ГРОМКОСТЬ"
+  },
+  {
+    "msgid": "VOLUME ART",
+    "ru": "ГРОМК. ART"
+  },
+  {
+    "msgid": "VST Plugins",
+    "ru": "VST плагины"
+  },
+  {
+    "msgid": "VST SAMPLER",
+    "ru": "VST сэмплер"
+  },
+  {
+    "msgid": "VST instrument host",
+    "ru": "VST хост инструмента"
+  },
+  {
+    "msgid": "VST instrument sampler",
+    "ru": "VST сэмплер инструмента"
+  },
+  {
+    "msgid": "VST3 effect",
+    "ru": "VST3 эффект"
+  },
+  {
+    "msgid": "VSTI /DXi PORT :",
+    "ru": "VSTI /DXi PORT :"
+  },
+  {
+    "msgid": "VSTi 1 & 2",
+    "ru": "VSTi 1 & 2"
+  },
+  {
+    "msgid": "VU style meter",
+    "ru": "VU-метр"
+  },
+  {
+    "msgid": "Value",
+    "ru": "Значение"
+  },
+  {
+    "msgid": "Value for ",
+    "ru": "Значение для "
+  },
+  {
+    "msgid": "Value for %s",
+    "ru": "Значение для %s"
+  },
+  {
+    "msgid": "Value for automation point",
+    "ru": "Значение для точки автоматизации"
+  },
+  {
+    "msgid": "Value for gain",
+    "ru": "Значение усиления"
+  },
+  {
+    "msgid": "Value must be a number between %d and %d.",
+    "ru": "Значение должно быть числом между %d и %d."
+  },
+  {
+    "msgid": "Value: ",
+    "ru": "Значение: "
+  },
+  {
+    "msgid": "Vanilla all pass",
+    "ru": "Vanilla all pass"
+  },
+  {
+    "msgid": "Vanilla band pass",
+    "ru": "Vanilla band pass"
+  },
+  {
+    "msgid": "Vanilla band stop",
+    "ru": "Vanilla band stop"
+  }
+]

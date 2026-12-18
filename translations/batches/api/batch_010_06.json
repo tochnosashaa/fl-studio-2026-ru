@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Chop in 32nd beats",
+    "ru": "Нарезать на 32-е доли"
+  },
+  {
+    "msgid": "Chop in 8th beats",
+    "ru": "Нарезать на 8-е доли"
+  },
+  {
+    "msgid": "Chop in bars",
+    "ru": "Нарезать на такты"
+  },
+  {
+    "msgid": "Chop in beats",
+    "ru": "Нарезать на доли"
+  },
+  {
+    "msgid": "Chop in half beats",
+    "ru": "Нарезать на половинные доли"
+  },
+  {
+    "msgid": "Chop in quarter beats",
+    "ru": "Нарезать на четвертные доли"
+  },
+  {
+    "msgid": "Chop into regions",
+    "ru": "Нарезать на регионы"
+  },
+  {
+    "msgid": "Chop using sample built-in slicing information",
+    "ru": "Нарезать, используя встроенную информацию о слайсах сэмплов"
+  },
+  {
+    "msgid": "Chop...",
+    "ru": "Нарезка..."
+  },
+  {
+    "msgid": "Chopped into %d pieces",
+    "ru": "Разрезано на %d частей"
+  },
+  {
+    "msgid": "Chord as played",
+    "ru": "Аккорд как сыграно"
+  },
+  {
+    "msgid": "Chord name",
+    "ru": "Название аккорда"
+  },
+  {
+    "msgid": "Chord normalized",
+    "ru": "Нормализованный аккорд"
+  },
+  {
+    "msgid": "Chord progressions create an emotional foundation for your track.\n\n •  Press Play to listen to the progression.\n •  Click Generate to make a new one. \n •  Select the Dice icon and Generate to start fresh.\n\nWhen you are happy, click Accept to return to the Piano roll.",
+    "ru": "Аккордовые последовательности создают эмоциональную основу вашего трека.\n\n •  Нажмите Play, чтобы прослушать последовательность.\n •  Нажмите Generate, чтобы создать новую. \n •  Выберите иконку кубика и Generate, чтобы начать заново.\n\nКогда результат вас устроит, нажмите Accept, чтобы вернуться в Пиано-ролл."
+  },
+  {
+    "msgid": "Chord repeats",
+    "ru": "Повторы аккорда"
+  },
+  {
+    "msgid": "Chorus Send",
+    "ru": "Посыл Chorus"
+  },
+  {
+    "msgid": "Chorus blur",
+    "ru": "Размытие Chorus"
+  },
+  {
+    "msgid": "Chorus color",
+    "ru": "Цвет Chorus"
+  },
+  {
+    "msgid": "Chorus delay",
+    "ru": "Задержка Chorus"
+  },
+  {
+    "msgid": "Chorus depth",
+    "ru": "Глубина Chorus"
+  },
+  {
+    "msgid": "Chorus feedback",
+    "ru": "Обратная связь Chorus"
+  },
+  {
+    "msgid": "Chorus noise",
+    "ru": "Шум Chorus"
+  }
+]

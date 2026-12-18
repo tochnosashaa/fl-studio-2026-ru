@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Pro transient",
+    "ru": "Pro transient"
+  },
+  {
+    "msgid": "Problem",
+    "ru": "Проблема"
+  },
+  {
+    "msgid": "Problems loading the project",
+    "ru": "Проблемы при загрузке проекта"
+  },
+  {
+    "msgid": "Process",
+    "ru": "Процесс"
+  },
+  {
+    "msgid": "Process HF",
+    "ru": "Процесс HF"
+  },
+  {
+    "msgid": "Process LF",
+    "ru": "Процесс LF"
+  },
+  {
+    "msgid": "Process inactive inputs and outputs",
+    "ru": "Обработка неактивных входов и выходов"
+  },
+  {
+    "msgid": "Process map item",
+    "ru": "Обработка элемента карты"
+  },
+  {
+    "msgid": "Process maximum size buffers",
+    "ru": "Обработка буферов максимального размера"
+  },
+  {
+    "msgid": "Process rec event",
+    "ru": "Процесс события записи"
+  },
+  {
+    "msgid": "Processing",
+    "ru": "Обработка"
+  },
+  {
+    "msgid": "Processing amp envelopes...",
+    "ru": "Обработка огибающих амплитуды..."
+  },
+  {
+    "msgid": "Processing layers",
+    "ru": "Обработка слоёв"
+  },
+  {
+    "msgid": "Processing mix envelope...",
+    "ru": "Обработка микс-огибающей..."
+  },
+  {
+    "msgid": "Processing quality",
+    "ru": "Качество обработки"
+  },
+  {
+    "msgid": "Processing scratching envelope...",
+    "ru": "Обработка огибающей скретча..."
+  },
+  {
+    "msgid": "Processing source...",
+    "ru": "Обработка источника..."
+  },
+  {
+    "msgid": "Processing target...",
+    "ru": "Обработка цели..."
+  },
+  {
+    "msgid": "Processing track #%d",
+    "ru": "Обработка дорожки #%d"
+  },
+  {
+    "msgid": "Processing zip file",
+    "ru": "Обработка ZIP-файла"
+  },
+  {
+    "msgid": "Producer",
+    "ru": "Producer"
+  },
+  {
+    "msgid": "Producer Edition",
+    "ru": "Producer Edition"
+  }
+]

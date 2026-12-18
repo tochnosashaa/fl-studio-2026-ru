@@ -1,0 +1,18 @@
+[
+  {
+    "msgid": "^iLoading %s soundfont...",
+    "ru": "^iЗагрузка soundfont %s..."
+  },
+  {
+    "msgid": "abs",
+    "ru": "abs"
+  },
+  {
+    "msgid": "absolute",
+    "ru": "абсолютный"
+  },
+  {
+    "msgid": "absolute names",
+    "ru": "абсолютные имена"
+  }
+]

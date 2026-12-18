@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "UPDATE LOOP B",
+    "ru": "ОБНОВИТЬ LOOP B"
+  },
+  {
+    "msgid": "UPPER MID",
+    "ru": "ВЕРХНЯЯ СРЕДНЯЯ"
+  },
+  {
+    "msgid": "URL: %s",
+    "ru": "URL: %s"
+  },
+  {
+    "msgid": "USE REGIONS",
+    "ru": "ИСПОЛЬЗОВАТЬ РЕГИОНЫ"
+  },
+  {
+    "msgid": "Ugly",
+    "ru": "Уродливо"
+  },
+  {
+    "msgid": "Ultra",
+    "ru": "Ультра"
+  },
+  {
+    "msgid": "Ultrasmooth",
+    "ru": "Ультрагладко"
+  },
+  {
+    "msgid": "Unable to continue loading.",
+    "ru": "Не удалось продолжить загрузку."
+  },
+  {
+    "msgid": "Unable to create folder for MIDI import: %s",
+    "ru": "Не удалось создать папку для импорта MIDI: %s"
+  },
+  {
+    "msgid": "Unable to create folder to save channel state: %s",
+    "ru": "Не удалось создать папку для сохранения состояния канала: %s"
+  },
+  {
+    "msgid": "Unable to create folder to save state: %s",
+    "ru": "Не удалось создать папку для сохранения состояния: %s"
+  },
+  {
+    "msgid": "Unable to create folder: %s%s",
+    "ru": "Не удалось создать папку: %s%s"
+  },
+  {
+    "msgid": "Unable to create folder:%s%s",
+    "ru": "Не удалось создать папку:%s%s"
+  },
+  {
+    "msgid": "Unable to load tree structure, not enough data available.",
+    "ru": "Не удалось загрузить древовидную структуру, недостаточно данных."
+  },
+  {
+    "msgid": "Unable to load tree structure, the format is wrong.",
+    "ru": "Не удалось загрузить древовидную структуру, неверный формат."
+  },
+  {
+    "msgid": "Unable to load tree structure, the version is unknown.",
+    "ru": "Не удалось загрузить древовидную структуру, версия неизвестна."
+  },
+  {
+    "msgid": "Unable to parse text: ",
+    "ru": "Не удалось разобрать текст: "
+  },
+  {
+    "msgid": "Unable to save downloaded update.",
+    "ru": "Не удалось сохранить загруженное обновление."
+  },
+  {
+    "msgid": "Unable to unzip update.",
+    "ru": "Не удалось распаковать обновление."
+  },
+  {
+    "msgid": "Unassign from all arrangements?|This channel will be unassigned from instrument tracks on all arrangements. Proceed?",
+    "ru": "Отвязать от всех аранжировок?|Этот канал будет отвязан от инструментальных дорожек во всех аранжировках. Продолжить?"
+  },
+  {
+    "msgid": "Unassigned plug slot in GetIDName: %d %d",
+    "ru": "Неназначенный слот плагина в GetIDName: %d %d"
+  },
+  {
+    "msgid": "Uncompressed video (best quality but huge output file)",
+    "ru": "Несжатое видео (лучшее качество, но огромный размер файла)"
+  }
+]

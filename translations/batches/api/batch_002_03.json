@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "&From track start",
+    "ru": "&От начала дорожки"
+  },
+  {
+    "msgid": "&Generators in use",
+    "ru": "&Используемые Генераторы"
+  },
+  {
+    "msgid": "&Get latest version",
+    "ru": "&Получить последнюю версию"
+  },
+  {
+    "msgid": "&Get properties",
+    "ru": "&Свойства (&G)"
+  },
+  {
+    "msgid": "&Ghost channels",
+    "ru": "&Призрачные каналы (&G)"
+  },
+  {
+    "msgid": "&Gopher (chat assistant)",
+    "ru": "&Gopher (чат-ассистент) (&G)"
+  },
+  {
+    "msgid": "&Grid color...",
+    "ru": "&Цвет сетки... (&G)"
+  },
+  {
+    "msgid": "&Group",
+    "ru": "&Группировать (&G)"
+  },
+  {
+    "msgid": "&Group with above track",
+    "ru": "&Группировать с дорожкой выше (&G)"
+  },
+  {
+    "msgid": "&Half speed",
+    "ru": "&В два раза медленнее (&H)"
+  },
+  {
+    "msgid": "&Help index",
+    "ru": "&Индекс справки (&H)"
+  },
+  {
+    "msgid": "&HiHat",
+    "ru": "&HiHat (&H)"
+  },
+  {
+    "msgid": "&Hide",
+    "ru": "&Скрыть (&H)"
+  },
+  {
+    "msgid": "&High precision",
+    "ru": "&Высокая точность (&H)"
+  },
+  {
+    "msgid": "&Highlighted notes",
+    "ru": "&Выделенные ноты (&H)"
+  },
+  {
+    "msgid": "&Humanize",
+    "ru": "&Humanize (&H)"
+  },
+  {
+    "msgid": "&Import",
+    "ru": "&Импорт (&I)"
+  },
+  {
+    "msgid": "&Import MIDI file...",
+    "ru": "&Импортировать MIDI файл... (&I)"
+  },
+  {
+    "msgid": "&Init events with this position",
+    "ru": "&Инициализировать события в этой позиции (&I)"
+  },
+  {
+    "msgid": "&Init pattern with these positions",
+    "ru": "&Инициализировать Паттерн в этих позициях (&I)"
+  },
+  {
+    "msgid": "&Init song with these positions",
+    "ru": "&Инициализировать песню в этих позициях (&I)"
+  },
+  {
+    "msgid": "&Init song with this position",
+    "ru": "&Инициализировать песню в этой позиции (&I)"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Get track mute lock state",
+    "ru": "Получить состояние блокировки Mute дорожки"
+  },
+  {
+    "msgid": "Get track mute state",
+    "ru": "Получить состояние Mute дорожки"
+  },
+  {
+    "msgid": "Get track name",
+    "ru": "Получить имя дорожки"
+  },
+  {
+    "msgid": "Get track number",
+    "ru": "Получить номер дорожки"
+  },
+  {
+    "msgid": "Get track pan",
+    "ru": "Получить панораму дорожки"
+  },
+  {
+    "msgid": "Get track peaks",
+    "ru": "Получить пики дорожки"
+  },
+  {
+    "msgid": "Get track plugin ID",
+    "ru": "Получить ID плагина дорожки"
+  },
+  {
+    "msgid": "Get track plugin valid state",
+    "ru": "Получить состояние валидности плагина дорожки"
+  },
+  {
+    "msgid": "Get track recording file name",
+    "ru": "Получить имя файла записи дорожки"
+  },
+  {
+    "msgid": "Get track selected state",
+    "ru": "Получить состояние выбора дорожки"
+  },
+  {
+    "msgid": "Get track solo state",
+    "ru": "Получить состояние Solo дорожки"
+  },
+  {
+    "msgid": "Get track visual activity level",
+    "ru": "Получить визуальный уровень активности дорожки"
+  },
+  {
+    "msgid": "Get track volume",
+    "ru": "Получить громкость дорожки"
+  },
+  {
+    "msgid": "Get tracks count",
+    "ru": "Получить количество дорожек"
+  },
+  {
+    "msgid": "Get tracks info",
+    "ru": "Получить информацию о дорожках"
+  },
+  {
+    "msgid": "Get undo history count",
+    "ru": "Получить количество шагов отмены"
+  },
+  {
+    "msgid": "Get undo history last",
+    "ru": "Получить последний шаг отмены"
+  },
+  {
+    "msgid": "Get undo history position",
+    "ru": "Получить позицию в истории отмены"
+  },
+  {
+    "msgid": "Get undo level",
+    "ru": "Получить уровень отмены"
+  },
+  {
+    "msgid": "Get use metronome",
+    "ru": "Получить состояние использования метронома"
+  },
+  {
+    "msgid": "Giant male",
+    "ru": "Гигантский мужчина"
+  },
+  {
+    "msgid": "GigaBytes",
+    "ru": "GigaBytes"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Check for zero-crossing when editing audio clips",
+    "ru": "|Проверяйте прохождение через ноль при редактировании аудиоклипов"
+  },
+  {
+    "msgid": "|Check to agree to the Image-Line Terms of Use",
+    "ru": "|Установите флажок, чтобы принять Условия использования Image-Line"
+  },
+  {
+    "msgid": "|Choose a custom location for the user data folder",
+    "ru": "|Выберите пользовательский путь для папки пользовательских данных"
+  },
+  {
+    "msgid": "|Choose a name for the exported audio file",
+    "ru": "|Выберите имя для экспортируемого аудиофайла"
+  },
+  {
+    "msgid": "|Choose a performance pattern",
+    "ru": "|Выберите паттерн исполнения"
+  },
+  {
+    "msgid": "|Choose a preset progression",
+    "ru": "|Выберите пресет прогрессии"
+  },
+  {
+    "msgid": "|Choose an algorithm to be used as a reference for mastering",
+    "ru": "|Выберите алгоритм, который будет использоваться в качестве референса для мастеринга"
+  },
+  {
+    "msgid": "|Choose from a preset list of colors",
+    "ru": "|Выберите из предустановленного списка цветов"
+  },
+  {
+    "msgid": "|Choose genre",
+    "ru": "|Выберите жанр"
+  },
+  {
+    "msgid": "|Choose the cloud service to upload to",
+    "ru": "|Выберите облачный сервис для загрузки"
+  },
+  {
+    "msgid": "|Choose the format of the uploaded audio file",
+    "ru": "|Выберите формат загружаемого аудиофайла"
+  },
+  {
+    "msgid": "|Choose to unlock on the website or in the program",
+    "ru": "|Выберите способ разблокировки: на веб-сайте или в программе"
+  },
+  {
+    "msgid": "|Choose what controls the X axis",
+    "ru": "|Выберите, что управляет осью X"
+  },
+  {
+    "msgid": "|Choose what controls the Y axis",
+    "ru": "|Выберите, что управляет осью Y"
+  },
+  {
+    "msgid": "|Choose what to do with created project files",
+    "ru": "|Выберите действие для созданных файлов проекта"
+  },
+  {
+    "msgid": "|Choose where to store project data",
+    "ru": "|Выберите, где хранить данные проекта"
+  },
+  {
+    "msgid": "|Chord strums creator",
+    "ru": "|Создатель аккордовых переборов"
+  },
+  {
+    "msgid": "|Chorus On/Off",
+    "ru": "|Chorus Вкл/Выкл"
+  },
+  {
+    "msgid": "|Chorus effect switch",
+    "ru": "|Переключатель эффекта Chorus"
+  },
+  {
+    "msgid": "|Classic undo, instead of undo/redo on the same shortcut",
+    "ru": "|Классический Undo вместо Undo/Redo на одной горячей клавише"
+  },
+  {
+    "msgid": "|Claw machine...",
+    "ru": "|Claw machine..."
+  },
+  {
+    "msgid": "|Clear sequence",
+    "ru": "|Очистить последовательность"
+  }
+]

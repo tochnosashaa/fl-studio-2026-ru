@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "1 cent",
+    "ru": "1 цент"
+  },
+  {
+    "msgid": "1 event in track",
+    "ru": "1 событие на дорожке"
+  },
+  {
+    "msgid": "1 note",
+    "ru": "1 нота"
+  },
+  {
+    "msgid": "1 plugin found",
+    "ru": "найден 1 плагин"
+  },
+  {
+    "msgid": "1 semitone &up",
+    "ru": "1 полутон &вверх"
+  },
+  {
+    "msgid": "1 semitone d&own",
+    "ru": "1 полутон &вниз"
+  },
+  {
+    "msgid": "1 semitone limit",
+    "ru": "лимит в 1 полутон"
+  },
+  {
+    "msgid": "1 step",
+    "ru": "1 шаг"
+  },
+  {
+    "msgid": "1 minute",
+    "ru": "1 минута"
+  },
+  {
+    "msgid": "1-Input",
+    "ru": "1-Input"
+  },
+  {
+    "msgid": "1. Select a genre",
+    "ru": "1. Выберите жанр"
+  },
+  {
+    "msgid": "1.2 V/Oct",
+    "ru": "1.2 V/Oct"
+  },
+  {
+    "msgid": "1.5 dB/oct",
+    "ru": "1.5 dB/oct"
+  },
+  {
+    "msgid": "1/1 dotted",
+    "ru": "1/1 пунктирная"
+  },
+  {
+    "msgid": "1/1 quint.",
+    "ru": "1/1 квинта"
+  },
+  {
+    "msgid": "1/1 triplet",
+    "ru": "1/1 триоль"
+  },
+  {
+    "msgid": "1/10 increment",
+    "ru": "шаг 1/10"
+  },
+  {
+    "msgid": "1/12 beat",
+    "ru": "1/12 доля"
+  },
+  {
+    "msgid": "1/12 loop",
+    "ru": "петля 1/12"
+  },
+  {
+    "msgid": "1/16 beat",
+    "ru": "1/16 доля"
+  },
+  {
+    "msgid": "1/16 dotted",
+    "ru": "1/16 пунктирная"
+  },
+  {
+    "msgid": "1/16 loop",
+    "ru": "петля 1/16"
+  }
+]

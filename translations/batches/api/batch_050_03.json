@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "smooth mod",
+    "ru": "плавный мод"
+  },
+  {
+    "msgid": "smooth up",
+    "ru": "сгладить"
+  },
+  {
+    "msgid": "smooth up abrupt changes",
+    "ru": "сгладить резкие изменения"
+  },
+  {
+    "msgid": "smoothing",
+    "ru": "сглаживание"
+  },
+  {
+    "msgid": "smoothing acceleration",
+    "ru": "сглаживание ускорения"
+  },
+  {
+    "msgid": "smoothing speed",
+    "ru": "сглаживание скорости"
+  },
+  {
+    "msgid": "snap",
+    "ru": "привязка"
+  },
+  {
+    "msgid": "sonograph",
+    "ru": "сонограф"
+  },
+  {
+    "msgid": "sort channels",
+    "ru": "сортировать каналы"
+  },
+  {
+    "msgid": "sort column",
+    "ru": "сорт. колонка"
+  },
+  {
+    "msgid": "sort pattern(s)",
+    "ru": "сортировать паттерны"
+  },
+  {
+    "msgid": "source channel selection",
+    "ru": "выбор исходного канала"
+  },
+  {
+    "msgid": "spectral random",
+    "ru": "спектральный рандом"
+  },
+  {
+    "msgid": "spectrograph",
+    "ru": "спектрограф"
+  },
+  {
+    "msgid": "spectroman",
+    "ru": "спектроман"
+  },
+  {
+    "msgid": "spectrum",
+    "ru": "спектр"
+  },
+  {
+    "msgid": "speed",
+    "ru": "скорость"
+  },
+  {
+    "msgid": "split by channel",
+    "ru": "разделить по каналам"
+  },
+  {
+    "msgid": "split move",
+    "ru": "разделить и переместить"
+  },
+  {
+    "msgid": "spread",
+    "ru": "распределение"
+  },
+  {
+    "msgid": "stabilized.",
+    "ru": "стабилизировано."
+  },
+  {
+    "msgid": "start",
+    "ru": "старт"
+  }
+]

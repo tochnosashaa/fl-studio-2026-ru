@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Auto name channels",
+    "ru": "Автоматически называть каналы"
+  },
+  {
+    "msgid": "Auto name effect slots",
+    "ru": "Автоматически называть слоты эффектов"
+  },
+  {
+    "msgid": "Auto name playlist tracks",
+    "ru": "Автоматически называть дорожки Плейлиста"
+  },
+  {
+    "msgid": "Auto normalize samples",
+    "ru": "Автоматически нормализовать сэмплы"
+  },
+  {
+    "msgid": "Auto rename",
+    "ru": "Автопереименование"
+  },
+  {
+    "msgid": "Auto rename all",
+    "ru": "Автопереименовать всё"
+  },
+  {
+    "msgid": "Auto resize",
+    "ru": "Автоматический размер"
+  },
+  {
+    "msgid": "Auto scale",
+    "ru": "Автомасштабирование"
+  },
+  {
+    "msgid": "Auto scroll",
+    "ru": "Автопрокрутка"
+  },
+  {
+    "msgid": "Auto scrolling",
+    "ru": "Автоматическая прокрутка"
+  },
+  {
+    "msgid": "Auto select linked modules",
+    "ru": "Автоматически выбирать связанные модули"
+  },
+  {
+    "msgid": "Auto smoothing",
+    "ru": "Автосглаживание"
+  },
+  {
+    "msgid": "Auto switch display filter",
+    "ru": "Автоматическое переключение фильтра дисплея"
+  },
+  {
+    "msgid": "Auto switch to external input only",
+    "ru": "Автопереключение только на внешний вход"
+  },
+  {
+    "msgid": "Auto visual mode",
+    "ru": "Автоматический визуальный режим"
+  },
+  {
+    "msgid": "Auto zip empty channels",
+    "ru": "Автоматически сворачивать пустые каналы"
+  },
+  {
+    "msgid": "Auto zoom in piano roll",
+    "ru": "Автомасштабирование в Piano Roll"
+  },
+  {
+    "msgid": "Auto-arrange modules",
+    "ru": "Автоматически упорядочить модули"
+  },
+  {
+    "msgid": "Auto-collapse layers",
+    "ru": "Автоматически сворачивать слои"
+  },
+  {
+    "msgid": "Auto-create steps for this channel",
+    "ru": "Автоматически создать шаги для этого канала"
+  },
+  {
+    "msgid": "Auto-detect markers|Marker detection will remove all existing markers. Do you want to continue?",
+    "ru": "Автоопределение маркеров|Автоопределение маркеров удалит все существующие маркеры. Продолжить?"
+  },
+  {
+    "msgid": "Auto-hide",
+    "ru": "Автоматически скрывать"
+  }
+]

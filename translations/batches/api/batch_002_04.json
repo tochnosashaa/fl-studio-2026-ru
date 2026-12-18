@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "&Insert",
+    "ru": "&Вставить"
+  },
+  {
+    "msgid": "&Insert one",
+    "ru": "&Вставить один"
+  },
+  {
+    "msgid": "&Insert point at locator",
+    "ru": "&Вставить точку на локаторе"
+  },
+  {
+    "msgid": "&Insert silence",
+    "ru": "&Вставить тишину"
+  },
+  {
+    "msgid": "&Instrument track",
+    "ru": "&Дорожка инструмента"
+  },
+  {
+    "msgid": "&Instrument track(s)",
+    "ru": "&Дорожка(и) инструмента"
+  },
+  {
+    "msgid": "&Invert",
+    "ru": "&Инвертировать"
+  },
+  {
+    "msgid": "&Invert grid",
+    "ru": "&Инвертировать сетку"
+  },
+  {
+    "msgid": "&Invert selection",
+    "ru": "&Инвертировать выделение"
+  },
+  {
+    "msgid": "&Keep aspect ratio",
+    "ru": "&Сохранять соотношение сторон (&K)"
+  },
+  {
+    "msgid": "&Keep labels on screen",
+    "ru": "&Оставлять метки на экране (&K)"
+  },
+  {
+    "msgid": "&Key aftertouch",
+    "ru": "&Key aftertouch (&K)"
+  },
+  {
+    "msgid": "&Key labels",
+    "ru": "&Метки клавиш (&K)"
+  },
+  {
+    "msgid": "&Kick",
+    "ru": "&Kick (&K)"
+  },
+  {
+    "msgid": "&Latency compensation",
+    "ru": "&Компенсация задержки (&L)"
+  },
+  {
+    "msgid": "&Left chord",
+    "ru": "&Левый аккорд (&L)"
+  },
+  {
+    "msgid": "&Link",
+    "ru": "&Связать (&L)"
+  },
+  {
+    "msgid": "&Link to MIDI controller...",
+    "ru": "&Связать с MIDI controller... (&L)"
+  },
+  {
+    "msgid": "&Link to controller...",
+    "ru": "&Связать с controller... (&L)"
+  },
+  {
+    "msgid": "&Link to controllers...",
+    "ru": "&Связать с controllers... (&L)"
+  },
+  {
+    "msgid": "&Load sample...",
+    "ru": "&Загрузить sample... (&L)"
+  },
+  {
+    "msgid": "&Lock",
+    "ru": "&Блокировать (&L)"
+  }
+]

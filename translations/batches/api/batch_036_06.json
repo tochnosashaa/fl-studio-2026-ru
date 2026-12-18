@@ -1,0 +1,111 @@
+[
+  {
+    "msgid": "Set channel name",
+    "ru": "Установить имя канала"
+  },
+  {
+    "msgid": "Set channel pan",
+    "de": "Set channel pan",
+    "ru": "Установить панорамирование канала"
+  },
+  {
+    "msgid": "Set channel selected state",
+    "de": "Set channel selected state",
+    "ru": "Установить состояние выбора канала"
+  },
+  {
+    "msgid": "Set channel volume",
+    "de": "Set channel volume",
+    "ru": "Установить громкость канала"
+  },
+  {
+    "msgid": "Set children",
+    "de": "Kanäle verknüpfen",
+    "ru": "Установить дочерние элементы"
+  },
+  {
+    "msgid": "Set chord inversion",
+    "de": "Akkordumkehrung einstellen",
+    "ru": "Установить инверсию аккорда"
+  },
+  {
+    "msgid": "Set dynamic wallpaper",
+    "de": "Dynamisches Hintergrundbild festlegen",
+    "ru": "Установить динамические обои"
+  },
+  {
+    "msgid": "Set dynamic wallpaper / HTML document...",
+    "de": "Dynamisches Hintergrundbild / HTML-Dokument...",
+    "ru": "Установить динамические обои / HTML-документ..."
+  },
+  {
+    "msgid": "Set first downbeat",
+    "de": "Ersten Downbeat einstellen",
+    "ru": "Установить первую сильную долю"
+  },
+  {
+    "msgid": "Set form focus state",
+    "de": "Set form focus state",
+    "ru": "Установить состояние фокуса формы"
+  },
+  {
+    "msgid": "Set from",
+    "de": "Eingabe über",
+    "ru": "Установить из"
+  },
+  {
+    "msgid": "Set gain to %2.1fdB",
+    "de": "Setze Lautstärke auf %2.1fdB",
+    "ru": "Установить усиление на %2.1fdB"
+  },
+  {
+    "msgid": "Set has meters",
+    "de": "Set has meters",
+    "ru": "Установить наличие индикаторов"
+  },
+  {
+    "msgid": "Set height",
+    "de": "Höhe einstellen",
+    "ru": "Установить высоту"
+  },
+  {
+    "msgid": "Set image wallpaper...",
+    "de": "Hintergrundbild einrichten...",
+    "ru": "Установить изображение обоев..."
+  },
+  {
+    "msgid": "Set in beats",
+    "de": "Eingabe in Schlägen",
+    "ru": "Установить в долях"
+  },
+  {
+    "msgid": "Set in ms",
+    "de": "Eingabe in ms",
+    "ru": "Установить в мс"
+  },
+  {
+    "msgid": "Set in samples",
+    "de": "Eingabe in Samples",
+    "ru": "Установить в сэмплах"
+  },
+  {
+    "msgid": "Set info...",
+    "de": "Info eingeben...",
+    "ru": "Установить инфо..."
+  },
+  {
+    "msgid": "Set last played zone as loop region",
+    "de": "Zuletzt abgespielte Region als Loop festlegen",
+    "ru": "Установить последнюю проигранную зону как область цикла"
+  },
+  {
+    "msgid": "Set loop",
+    "de": "Loop setzen",
+    "ru": "Установить цикл"
+  },
+  {
+    "msgid": "Set loop mode",
+    "de": "Set loop mode",
+    "ru": "Установить режим цикла"
+  }
+]

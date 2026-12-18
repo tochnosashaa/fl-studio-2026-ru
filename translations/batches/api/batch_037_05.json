@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Show plugin picker",
+    "ru": "Показать выбор плагина"
+  },
+  {
+    "msgid": "Show preview",
+    "ru": "Показать превью"
+  },
+  {
+    "msgid": "Show recent changes at the top",
+    "ru": "Показывать последние изменения вверху"
+  },
+  {
+    "msgid": "Show startup splash screen",
+    "de": "Показывать заставочный экран при запуске"
+  },
+  {
+    "msgid": "Show the list of downloads",
+    "ru": "Показать список загрузок"
+  },
+  {
+    "msgid": "Show the news panel",
+    "ru": "Показать панель новостей"
+  },
+  {
+    "msgid": "Show the notifications panel",
+    "ru": "Показать панель уведомлений"
+  },
+  {
+    "msgid": "Show transparency",
+    "ru": "Показать прозрачность"
+  },
+  {
+    "msgid": "Show undo history in the browser when undoing changes",
+    "ru": "Показывать историю отмен в Браузере при отмене изменений"
+  },
+  {
+    "msgid": "Show unknown file types",
+    "ru": "Показывать неизвестные типы файлов"
+  },
+  {
+    "msgid": "Show used",
+    "ru": "Показать использованное"
+  },
+  {
+    "msgid": "Show waveform preview",
+    "ru": "Показать превью формы волны"
+  },
+  {
+    "msgid": "Show when necessary",
+    "ru": "Показывать при необходимости"
+  },
+  {
+    "msgid": "Show window",
+    "ru": "Показать окно"
+  },
+  {
+    "msgid": "Shrink",
+    "ru": "Сжать"
+  },
+  {
+    "msgid": "Shuffle: %d",
+    "ru": "Shuffle: %d"
+  },
+  {
+    "msgid": "Shuffling pattern",
+    "ru": "Перемешивание Паттерна"
+  },
+  {
+    "msgid": "Sickle",
+    "ru": "Sickle"
+  },
+  {
+    "msgid": "Side",
+    "ru": "Сторона"
+  },
+  {
+    "msgid": "Side by side full",
+    "ru": "Рядом (полный экран)"
+  },
+  {
+    "msgid": "Side by side half",
+    "ru": "Рядом (половина экрана)"
+  },
+  {
+    "msgid": "SideDots",
+    "ru": "SideDots"
+  }
+]

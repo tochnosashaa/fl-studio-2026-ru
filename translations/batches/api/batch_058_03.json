@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Sample start articulator group",
+    "ru": "|Группа артикуляторов начала сэмпла"
+  },
+  {
+    "msgid": "|Sample start offset",
+    "ru": "|Смещение начала сэмпла"
+  },
+  {
+    "msgid": "|Saturation",
+    "ru": "|Saturation"
+  },
+  {
+    "msgid": "|Save a thumbnail along with it.|",
+    "ru": "|Сохранить эскиз вместе с ним.|"
+  },
+  {
+    "msgid": "|Save a validation file or open a previously downloaded license file",
+    "ru": "|Сохранить файл валидации или открыть ранее загруженный файл лицензии"
+  },
+  {
+    "msgid": "|Save all plugin options when the plugin is closed",
+    "ru": "|Сохранять все настройки плагина при его закрытии"
+  },
+  {
+    "msgid": "|Save all programs as Cubase presets (fxp)",
+    "ru": "|Сохранить все программы как пресеты Cubase (fxp)"
+  },
+  {
+    "msgid": "|Save changes as a theme",
+    "ru": "|Сохранить изменения как тему"
+  },
+  {
+    "msgid": "|Save channel state as a preset",
+    "ru": "|Сохранить состояние канала как пресет"
+  },
+  {
+    "msgid": "|Save current mixer track as a preset",
+    "ru": "|Сохранить текущую дорожку микшера как пресет"
+  },
+  {
+    "msgid": "|Save current progression as new preset",
+    "ru": "|Сохранить текущую прогрессию как новый пресет"
+  },
+  {
+    "msgid": "|Save current progression as rhythm preset",
+    "ru": "|Сохранить текущую прогрессию как ритм-пресет"
+  },
+  {
+    "msgid": "|Save groove pattern",
+    "ru": "|Сохранить паттерн грува"
+  },
+  {
+    "msgid": "|Save loop markers in audio file",
+    "ru": "|Сохранить маркеры цикла в аудиофайле"
+  },
+  {
+    "msgid": "|Save note markers in audio file",
+    "ru": "|Сохранить маркеры нот в аудиофайле"
+  },
+  {
+    "msgid": "|Save performance pattern",
+    "ru": "|Сохранить паттерн исполнения"
+  },
+  {
+    "msgid": "|Save playlist markers in audio file",
+    "ru": "|Сохранить маркеры плейлиста в аудиофайле"
+  },
+  {
+    "msgid": "|Save plugin options now",
+    "ru": "|Сохранить настройки плагина сейчас"
+  },
+  {
+    "msgid": "|Save your favorite preset along with it.|",
+    "ru": "|Сохранить ваш любимый пресет вместе с ним.|"
+  },
+  {
+    "msgid": "|Scale",
+    "ru": "|Масштаб"
+  },
+  {
+    "msgid": "|Scale dimensions of plugins that appear cut-off on a high resolution screen",
+    "ru": "|Масштабировать размеры плагинов, которые кажутся обрезанными на экране с высоким разрешением"
+  },
+  {
+    "msgid": "|Scale pixels too when possible (200% and over)",
+    "ru": "|Также масштабировать пиксели, если возможно (200% и выше)"
+  }
+]

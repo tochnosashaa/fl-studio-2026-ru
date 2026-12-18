@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "TEMPO LOCKED",
+    "ru": "TEMPO ЗАБЛОКИРОВАНО"
+  },
+  {
+    "msgid": "TEMPO SYNC",
+    "ru": "TEMPO SYNC"
+  },
+  {
+    "msgid": "TEMPO TRIGGER",
+    "ru": "TEMPO TRIGGER"
+  },
+  {
+    "msgid": "TENSION",
+    "ru": "НАПРЯЖЕНИЕ"
+  },
+  {
+    "msgid": "THIS FORM IS NOT INCLUDED IN DLL. ONLY USED FOR COPY PROPERTIES TO Main.StaticParams.",
+    "ru": "ЭТА ФОРМА НЕ ВКЛЮЧЕНА В DLL. ИСПОЛЬЗУЕТСЯ ТОЛЬКО ДЛЯ КОПИРОВАНИЯ СВОЙСТВ В Main.StaticParams."
+  },
+  {
+    "msgid": "THREADED",
+    "ru": "ПОТОКОВОЕ"
+  },
+  {
+    "msgid": "THRESH",
+    "ru": "THRESH"
+  },
+  {
+    "msgid": "THRESHOLD",
+    "ru": "ПОРОГ"
+  },
+  {
+    "msgid": "TIMBRE",
+    "ru": "ТЕМБР"
+  },
+  {
+    "msgid": "TIMECODE TYPE",
+    "ru": "ТИП TIMECODE"
+  },
+  {
+    "msgid": "TO BUFFER",
+    "ru": "В БУФЕР"
+  },
+  {
+    "msgid": "TRACK AMP",
+    "ru": "TRACK AMP"
+  },
+  {
+    "msgid": "TRANCE GATE",
+    "ru": "TRANCE GATE"
+  },
+  {
+    "msgid": "TRANSIENT",
+    "ru": "ТРАНЗИЕНТ"
+  },
+  {
+    "msgid": "TRANSIENT PROCESSING",
+    "ru": "ОБРАБОТКА ТРАНЗИЕНТОВ"
+  },
+  {
+    "msgid": "TRANSIENTS",
+    "ru": "ТРАНЗИЕНТЫ"
+  },
+  {
+    "msgid": "TRANSP",
+    "ru": "TRANSP"
+  },
+  {
+    "msgid": "TRANSP.",
+    "ru": "TRANSP."
+  },
+  {
+    "msgid": "TRANSPORTER",
+    "ru": "TRANSPORTER"
+  },
+  {
+    "msgid": "TRANSPOSE",
+    "ru": "ТРАНСПОЗИЦИЯ"
+  },
+  {
+    "msgid": "TREBLE",
+    "ru": "ВЫСОКИЕ"
+  },
+  {
+    "msgid": "TRIAL VERSION",
+    "ru": "ПРОБНАЯ ВЕРСИЯ"
+  }
+]

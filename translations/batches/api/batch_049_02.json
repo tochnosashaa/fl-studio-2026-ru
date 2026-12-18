@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "paste replace drum",
+    "ru": "вставить замену барабана"
+  },
+  {
+    "msgid": "paste stretch",
+    "ru": "вставить растягивание"
+  },
+  {
+    "msgid": "patcher: %.1f%%",
+    "ru": "Patcher: %.1f%%"
+  },
+  {
+    "msgid": "patcherize channel",
+    "ru": "превратить канал в Patcher"
+  },
+  {
+    "msgid": "patcherize current mixer insert",
+    "ru": "превратить текущий инсерт микшера в Patcher"
+  },
+  {
+    "msgid": "patcherize fx slot ",
+    "ru": "превратить FX slot в Patcher "
+  },
+  {
+    "msgid": "patcherize master mixer insert",
+    "ru": "превратить инсерт Master микшера в Patcher"
+  },
+  {
+    "msgid": "patcherize mixer insert ",
+    "ru": "превратить инсерт микшера в Patcher "
+  },
+  {
+    "msgid": "pattern",
+    "ru": "Паттерн"
+  },
+  {
+    "msgid": "pattern clips",
+    "ru": "клипы паттернов"
+  },
+  {
+    "msgid": "pattern envelope",
+    "ru": "огибающая паттерна"
+  },
+  {
+    "msgid": "pattern instances into clips",
+    "ru": "превратить экземпляры паттернов в клипы"
+  },
+  {
+    "msgid": "pattern length",
+    "ru": "длина паттерна"
+  },
+  {
+    "msgid": "patterns",
+    "ru": "паттерны"
+  },
+  {
+    "msgid": "patterns module",
+    "ru": "модуль паттернов"
+  },
+  {
+    "msgid": "peak",
+    "ru": "пик"
+  },
+  {
+    "msgid": "peak >= 0dB",
+    "ru": "пик >= 0dB"
+  },
+  {
+    "msgid": "peaks",
+    "ru": "пики"
+  },
+  {
+    "msgid": "pencil",
+    "ru": "карандаш"
+  },
+  {
+    "msgid": "percent",
+    "ru": "процент"
+  },
+  {
+    "msgid": "perfect all regions",
+    "ru": "оптимизировать все области"
+  },
+  {
+    "msgid": "phase",
+    "ru": "фаза"
+  }
+]

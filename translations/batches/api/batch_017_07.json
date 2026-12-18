@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Fast fred",
+    "ru": "Fast fred"
+  },
+  {
+    "msgid": "Fast idle",
+    "ru": "Быстрый холостой ход"
+  },
+  {
+    "msgid": "Fast sample preview",
+    "ru": "Быстрый предпросмотр сэмпла"
+  },
+  {
+    "msgid": "Fast scan completed|The plugins found in standard and custom search folders have been added to the Browser in |Plugin database\\Installed|. Plugins have not been verified as working or categorized.",
+    "ru": "Быстрое сканирование завершено|Плагины, найденные в стандартных и пользовательских папках поиска, были добавлены в Браузер в |Plugin database\\Installed|. Работа плагинов не проверялась, категории не назначены."
+  },
+  {
+    "msgid": "Fast talking voice",
+    "ru": "Быстрая речь"
+  },
+  {
+    "msgid": "Faster",
+    "ru": "Быстрее"
+  },
+  {
+    "msgid": "Fastest",
+    "ru": "Быстрее всех"
+  },
+  {
+    "msgid": "Fat",
+    "ru": "Жирный"
+  },
+  {
+    "msgid": "Fat - 8 voices",
+    "ru": "Fat - 8 голосов"
+  },
+  {
+    "msgid": "Fat - detuned",
+    "ru": "Fat - расстроенный"
+  },
+  {
+    "msgid": "Fat - detuned + time offset",
+    "ru": "Fat - расстроенный + временной сдвиг"
+  },
+  {
+    "msgid": "Fat - more detuned",
+    "ru": "Fat - сильнее расстроенный"
+  },
+  {
+    "msgid": "Fat mode",
+    "ru": "Режим Fat"
+  },
+  {
+    "msgid": "Favorite",
+    "ru": "Избранное"
+  },
+  {
+    "msgid": "Favorite: %sBMP / testing %sBPM",
+    "ru": "Избранное: %sBMP / тест %sBPM"
+  },
+  {
+    "msgid": "Favorite: %sBPM / testing %sBMP",
+    "ru": "Избранное: %sBPM / тест %sBMP"
+  },
+  {
+    "msgid": "Features",
+    "ru": "Функции"
+  },
+  {
+    "msgid": "Female",
+    "ru": "Женский"
+  },
+  {
+    "msgid": "Female speech",
+    "ru": "Женская речь"
+  },
+  {
+    "msgid": "Fi&xed bass",
+    "ru": "Фи&ксированный бас"
+  },
+  {
+    "msgid": "File does not exist",
+    "ru": "Файл не существует"
+  },
+  {
+    "msgid": "File does not exist: %s",
+    "ru": "Файл не существует: %s"
+  }
+]

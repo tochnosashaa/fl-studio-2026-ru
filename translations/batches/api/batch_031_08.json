@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Quad rear",
+    "ru": "Quad rear"
+  },
+  {
+    "msgid": "Quantize duration",
+    "ru": "Квантизация длительности"
+  },
+  {
+    "msgid": "Quantize end time",
+    "ru": "Квантизация времени окончания"
+  },
+  {
+    "msgid": "Quantize ending time",
+    "ru": "Квантизация времени окончания"
+  },
+  {
+    "msgid": "Quantize first arpeggiator step",
+    "ru": "Квантизация первого шага арпеджиатора"
+  },
+  {
+    "msgid": "Quantize time",
+    "ru": "Квантизация времени"
+  },
+  {
+    "msgid": "Quantize times",
+    "ru": "Квантизация времени"
+  },
+  {
+    "msgid": "Quantize using main snap value",
+    "ru": "Квантизация по основному значению привязки"
+  },
+  {
+    "msgid": "Quantize...",
+    "ru": "Квантизация..."
+  },
+  {
+    "msgid": "Quarter",
+    "ru": "Четверть"
+  },
+  {
+    "msgid": "Quarter cosine",
+    "ru": "Четверть косинуса"
+  },
+  {
+    "msgid": "Quarter sine",
+    "ru": "Четверть синуса"
+  },
+  {
+    "msgid": "Questions? Ask Gopher",
+    "ru": "Вопросы? Спросите Gopher"
+  },
+  {
+    "msgid": "Queue",
+    "ru": "Очередь"
+  },
+  {
+    "msgid": "Quick chop",
+    "ru": "Быстрая нарезка"
+  },
+  {
+    "msgid": "Quick estimation for short loops",
+    "ru": "Быстрая оценка для коротких циклов"
+  },
+  {
+    "msgid": "Quick legato",
+    "ru": "Быстрое legato"
+  },
+  {
+    "msgid": "Quick map to",
+    "ru": "Быстрое назначение на"
+  },
+  {
+    "msgid": "Quick quantize",
+    "ru": "Быстрая квантизация"
+  },
+  {
+    "msgid": "Quick quantize start times",
+    "ru": "Быстрая квантизация времени начала"
+  },
+  {
+    "msgid": "Quick rename",
+    "ru": "Быстрое переименование"
+  },
+  {
+    "msgid": "Quick rename all...",
+    "ru": "Быстро переименовать всё..."
+  }
+]

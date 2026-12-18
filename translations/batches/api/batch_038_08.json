@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Start new project",
+    "ru": "Создать новый проект"
+  },
+  {
+    "msgid": "Start on input",
+    "ru": "Запуск при появлении сигнала"
+  },
+  {
+    "msgid": "Start over",
+    "ru": "Начать заново"
+  },
+  {
+    "msgid": "Start playback",
+    "ru": "Запустить воспроизведение"
+  },
+  {
+    "msgid": "Start point",
+    "ru": "Точка начала"
+  },
+  {
+    "msgid": "Start recording",
+    "ru": "Начать запись"
+  },
+  {
+    "msgid": "Start recording immediately",
+    "ru": "Начать запись немедленно"
+  },
+  {
+    "msgid": "Start recording when input is detected",
+    "ru": "Начать запись при обнаружении сигнала"
+  },
+  {
+    "msgid": "Start selection",
+    "ru": "Начать выделение"
+  },
+  {
+    "msgid": "Start time",
+    "ru": "Время начала"
+  },
+  {
+    "msgid": "Start time (H:M:S:Frame)",
+    "ru": "Время начала (Ч:М:С:Кадр)"
+  },
+  {
+    "msgid": "Start time (H:M:S:MS)",
+    "ru": "Время начала (Ч:М:С:Мс)"
+  },
+  {
+    "msgid": "Start your free Trial or unlock the program with your purchased license",
+    "ru": "Запустите бесплатную пробную версию или разблокируйте программу с помощью купленной лицензии"
+  },
+  {
+    "msgid": "Start your free trial or unlock the program with your purchased license",
+    "ru": "Запустите бесплатную пробную версию или разблокируйте программу с помощью купленной лицензии"
+  },
+  {
+    "msgid": "Start/stop recording at selection",
+    "ru": "Начать/остановить запись в месте выделения"
+  },
+  {
+    "msgid": "Started as administrator",
+    "ru": "Запущено от имени администратора"
+  },
+  {
+    "msgid": "Starts at octave 2",
+    "ru": "Начинается с октавы 2"
+  },
+  {
+    "msgid": "Starts at octave 3",
+    "ru": "Начинается с октавы 3"
+  },
+  {
+    "msgid": "Starts at octave 4",
+    "ru": "Начинается с октавы 4"
+  },
+  {
+    "msgid": "Starts at octave 5",
+    "ru": "Начинается с октавы 5"
+  },
+  {
+    "msgid": "Starts at octave 6",
+    "ru": "Начинается с октавы 6"
+  },
+  {
+    "msgid": "Startup project",
+    "ru": "Проект при запуске"
+  }
+]

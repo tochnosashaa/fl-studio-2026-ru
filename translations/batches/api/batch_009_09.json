@@ -1,0 +1,18 @@
+[
+  {
+    "msgid": "Can't delete automation point|The automation envelope must have at least two points.",
+    "ru": "Не удалось удалить точку автоматизации|Огибающая автоматизации должна содержать как минимум две точки."
+  },
+  {
+    "msgid": "Can't delete point",
+    "ru": "Не удалось удалить точку"
+  },
+  {
+    "msgid": "Can't delete|Can't delete \"%s\" group as it's used internally.",
+    "ru": "Не удалось удалить|Не удалось удалить группу \"%s\", так как она используется во внутренних процессах."
+  },
+  {
+    "msgid": "Can't drop on an instrument track",
+    "ru": "Нельзя перетащить на дорожку инструмента"
+  }
+]

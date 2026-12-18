@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "&No slicing",
+    "ru": "&Без нарезки"
+  },
+  {
+    "msgid": "&None",
+    "ru": "&Нет"
+  },
+  {
+    "msgid": "&Normalize levels",
+    "ru": "&Нормализовать уровни"
+  },
+  {
+    "msgid": "&Note C0",
+    "ru": "&Нота C0"
+  },
+  {
+    "msgid": "&Note grid highlights",
+    "ru": "&Подсветка сетки нот"
+  },
+  {
+    "msgid": "&Note linking",
+    "ru": "&Связывание нот"
+  },
+  {
+    "msgid": "&Notes",
+    "ru": "&Ноты"
+  },
+  {
+    "msgid": "&Nothing",
+    "ru": "&Ничего"
+  },
+  {
+    "msgid": "&OGG file...",
+    "ru": "&OGG файл..."
+  },
+  {
+    "msgid": "&Off",
+    "ru": "&Выкл"
+  },
+  {
+    "msgid": "&Ok",
+    "ru": "&Ок"
+  },
+  {
+    "msgid": "&On",
+    "ru": "&Вкл"
+  },
+  {
+    "msgid": "&One-click audio recording",
+    "ru": "&Запись аудио в один клик"
+  },
+  {
+    "msgid": "&Online video tutorials",
+    "ru": "&Онлайн видеоуроки"
+  },
+  {
+    "msgid": "&Open automation...",
+    "ru": "&Открыть автоматизацию..."
+  },
+  {
+    "msgid": "&Open in new channel",
+    "ru": "&Открыть в новом канале"
+  },
+  {
+    "msgid": "&Open in new tab",
+    "ru": "&Открыть в новой вкладке"
+  },
+  {
+    "msgid": "&Open mixer track state...",
+    "ru": "&Открыть состояние дорожки микшера..."
+  },
+  {
+    "msgid": "&Open score...",
+    "ru": "&Открыть партитуру..."
+  },
+  {
+    "msgid": "&Open state file...",
+    "ru": "&Открыть файл состояния..."
+  },
+  {
+    "msgid": "&Open...",
+    "ru": "&Открыть..."
+  },
+  {
+    "msgid": "&Order",
+    "ru": "&Порядок"
+  }
+]

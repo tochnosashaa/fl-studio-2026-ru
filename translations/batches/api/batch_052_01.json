@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|CPU priority given to the mixer",
+    "ru": "|Приоритет CPU отдан микшеру"
+  },
+  {
+    "msgid": "|Can move ghost notes around",
+    "ru": "|Можно перемещать ghost-ноты"
+  },
+  {
+    "msgid": "|Can't copy data because the new user data folder is not empty.",
+    "ru": "|Не удается скопировать данные, так как новая папка пользовательских данных не пуста."
+  },
+  {
+    "msgid": "|Cannot send from %s to %s",
+    "ru": "|Невозможно отправить из %s в %s"
+  },
+  {
+    "msgid": "|Captionize",
+    "ru": "|Добавить субтитры"
+  },
+  {
+    "msgid": "|Carrier / modulator location (left / right)",
+    "ru": "|Положение несущей / модулятора (лево / право)"
+  },
+  {
+    "msgid": "|Carrier sidechain input number",
+    "ru": "|Номер входа Sidechain несущей"
+  },
+  {
+    "msgid": "|Carrier tone",
+    "ru": "|Тон несущей"
+  },
+  {
+    "msgid": "|Categorize it.|",
+    "ru": "|Категоризировать.|"
+  },
+  {
+    "msgid": "|Center",
+    "ru": "|Центрировать"
+  },
+  {
+    "msgid": "|Center on playing position",
+    "ru": "|Центрировать по позиции воспроизведения"
+  },
+  {
+    "msgid": "|Center vertically",
+    "ru": "|Центрировать по вертикали"
+  },
+  {
+    "msgid": "|Change sequence rotation",
+    "ru": "|Изменить вращение последовательности"
+  },
+  {
+    "msgid": "|Change the display language in FL Studio",
+    "ru": "|Изменить язык интерфейса в FL Studio"
+  },
+  {
+    "msgid": "|Change the editor background",
+    "ru": "|Изменить фон редактора"
+  },
+  {
+    "msgid": "|Change the way note names are displayed",
+    "ru": "|Изменить способ отображения названий нот"
+  },
+  {
+    "msgid": "|Changing octave also transposes existing chords relatively",
+    "ru": "|Изменение октавы также относительно транспонирует существующие аккорды"
+  },
+  {
+    "msgid": "|Channel Key",
+    "ru": "|Клавиша канала"
+  },
+  {
+    "msgid": "|Channel envelope presets",
+    "ru": "|Пресеты огибающей канала"
+  },
+  {
+    "msgid": "|Channel name will be set to the sample or preset filename",
+    "ru": "|Имя канала будет установлено как имя файла сэмпла или пресета"
+  },
+  {
+    "msgid": "|Channel options",
+    "ru": "|Опции канала"
+  },
+  {
+    "msgid": "|Check for rhythmic content",
+    "ru": "|Проверить на наличие ритмического контента"
+  }
+]

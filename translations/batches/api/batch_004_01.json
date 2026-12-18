@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "-Edit",
+    "ru": "-Правка"
+  },
+  {
+    "msgid": "-Editor mode",
+    "ru": "-Режим редактора"
+  },
+  {
+    "msgid": "-Effect",
+    "ru": "-Эффект"
+  },
+  {
+    "msgid": "-Effects",
+    "ru": "-Эффекты"
+  },
+  {
+    "msgid": "-Envelope",
+    "ru": "-Огибающая"
+  },
+  {
+    "msgid": "-Envelope 1",
+    "ru": "-Огибающая 1"
+  },
+  {
+    "msgid": "-Envelope 2",
+    "ru": "-Огибающая 2"
+  },
+  {
+    "msgid": "-Envelope follower",
+    "ru": "-Envelope follower"
+  },
+  {
+    "msgid": "-Envelope saturation",
+    "ru": "-Насыщение огибающей"
+  },
+  {
+    "msgid": "-Equalizer",
+    "ru": "-Эквалайзер"
+  },
+  {
+    "msgid": "-Error: the file '%s' could not be found. You may have to reinstall %s.",
+    "ru": "-Ошибка: файл '%s' не найден. Возможно, вам потребуется переустановить %s."
+  },
+  {
+    "msgid": "-Export",
+    "ru": "-Экспорт"
+  },
+  {
+    "msgid": "-External tools",
+    "ru": "-Внешние инструменты"
+  },
+  {
+    "msgid": "-Eye candy",
+    "ru": "-Eye candy"
+  },
+  {
+    "msgid": "-FL Cloud",
+    "ru": "-FL Cloud"
+  },
+  {
+    "msgid": "-Fades",
+    "ru": "-Fades"
+  },
+  {
+    "msgid": "-File",
+    "ru": "-Файл"
+  },
+  {
+    "msgid": "-Filter unharmonics",
+    "ru": "-Фильтр негармоник"
+  },
+  {
+    "msgid": "-Flags",
+    "ru": "-Флаги"
+  },
+  {
+    "msgid": "-Frame",
+    "ru": "-Кадр"
+  },
+  {
+    "msgid": "-Gear",
+    "ru": "-Оборудование"
+  },
+  {
+    "msgid": "-Generators",
+    "ru": "-Генераторы"
+  }
+]

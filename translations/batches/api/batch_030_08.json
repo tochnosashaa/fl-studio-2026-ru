@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Please take the time to register your Steam edition",
+    "ru": "Пожалуйста, выделите время, чтобы зарегистрировать вашу версию Steam"
+  },
+  {
+    "msgid": "Please take the time to register your boxed copy",
+    "ru": "Пожалуйста, выделите время, чтобы зарегистрировать вашу коробочную версию"
+  },
+  {
+    "msgid": "Please try again",
+    "ru": "Пожалуйста, попробуйте снова"
+  },
+  {
+    "msgid": "Please try again and report it to Technical Support if the problem persists.",
+    "ru": "Пожалуйста, попробуйте снова, а если проблема сохранится, сообщите об этом в службу технической поддержки."
+  },
+  {
+    "msgid": "Please try again.",
+    "ru": "Пожалуйста, попробуйте снова."
+  },
+  {
+    "msgid": "Please try another sample rate.",
+    "ru": "Пожалуйста, попробуйте другую частоту дискретизации."
+  },
+  {
+    "msgid": "Please try it again. If the problem persistes, report this to Technical Support.",
+    "ru": "Пожалуйста, попробуйте еще раз. Если проблема не исчезнет, сообщите об этом в службу технической поддержки."
+  },
+  {
+    "msgid": "Please try to solve this problem and then hit pause button",
+    "ru": "Пожалуйста, попробуйте решить эту проблему, а затем нажмите кнопку паузы"
+  },
+  {
+    "msgid": "Please tweak the controls you want to link...",
+    "ru": "Пожалуйста, измените параметры, которые вы хотите связать..."
+  },
+  {
+    "msgid": "Please update to newest version.",
+    "ru": "Пожалуйста, обновитесь до последней версии."
+  },
+  {
+    "msgid": "Please update your license to master this track.",
+    "ru": "Пожалуйста, обновите вашу лицензию, чтобы выполнить мастеринг этого трека."
+  },
+  {
+    "msgid": "Please use about screen to register.",
+    "ru": "Пожалуйста, используйте экран «О программе» для регистрации."
+  },
+  {
+    "msgid": "Please use the 64-bit version of FL Studio to perform these operations on large files.",
+    "ru": "Пожалуйста, используйте 64-битную версию FL Studio для выполнения этих операций с большими файлами."
+  },
+  {
+    "msgid": "Please use the latest version of your slicing tool to convert this file to the new format.",
+    "ru": "Пожалуйста, используйте последнюю версию вашего инструмента нарезки, чтобы преобразовать этот файл в новый формат."
+  },
+  {
+    "msgid": "Please wait.",
+    "ru": "Пожалуйста, подождите."
+  },
+  {
+    "msgid": "Pluck",
+    "ru": "Pluck"
+  },
+  {
+    "msgid": "Pluck amount",
+    "ru": "Pluck amount"
+  },
+  {
+    "msgid": "Pluck shape",
+    "ru": "Pluck shape"
+  },
+  {
+    "msgid": "Plucked",
+    "ru": "Plucked"
+  },
+  {
+    "msgid": "PlugList",
+    "ru": "PlugList"
+  },
+  {
+    "msgid": "Plugin crashed when it was opened",
+    "ru": "Плагин аварийно завершил работу при открытии"
+  },
+  {
+    "msgid": "Plugin database",
+    "ru": "База данных плагинов"
+  }
+]

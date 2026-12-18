@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Midi master clock sync offset (milliseconds)",
+    "ru": "|Смещение синхронизации MIDI master clock (в миллисекундах)"
+  },
+  {
+    "msgid": "|Milliseconds",
+    "ru": "|Миллисекунды"
+  },
+  {
+    "msgid": "|Minimap Options",
+    "ru": "|Опции миникарты"
+  },
+  {
+    "msgid": "|Minimize",
+    "ru": "|Свернуть"
+  },
+  {
+    "msgid": "|Minimize the application while rendering. This leaves some CPU for other applications",
+    "ru": "|Сворачивать приложение во время рендеринга. Это освобождает часть CPU для других приложений"
+  },
+  {
+    "msgid": "|Minutes",
+    "ru": "|Минуты"
+  },
+  {
+    "msgid": "|Miscellaneous functions",
+    "ru": "|Разные функции"
+  },
+  {
+    "msgid": "|Mix",
+    "ru": "|Микс"
+  },
+  {
+    "msgid": "|Mixer CPU overload counter",
+    "ru": "|Счётчик перегрузки CPU в Mixer"
+  },
+  {
+    "msgid": "|Mixer layout",
+    "ru": "|Макет Mixer"
+  },
+  {
+    "msgid": "|Mixer options",
+    "ru": "|Опции Mixer"
+  },
+  {
+    "msgid": "|Mod1 destination",
+    "ru": "|Mod1 назначение"
+  },
+  {
+    "msgid": "|Mod1 source",
+    "ru": "|Mod1 источник"
+  },
+  {
+    "msgid": "|Mod2 destination",
+    "ru": "|Mod2 назначение"
+  },
+  {
+    "msgid": "|Mod2 source",
+    "ru": "|Mod2 источник"
+  },
+  {
+    "msgid": "|Mod3 destination",
+    "ru": "|Mod3 назначение"
+  },
+  {
+    "msgid": "|Mod3 source",
+    "ru": "|Mod3 источник"
+  },
+  {
+    "msgid": "|Mod4 destination",
+    "ru": "|Mod4 назначение"
+  },
+  {
+    "msgid": "|Mod4 source",
+    "ru": "|Mod4 источник"
+  },
+  {
+    "msgid": "|Mod5 destination",
+    "ru": "|Mod5 назначение"
+  },
+  {
+    "msgid": "|Mod5 source",
+    "ru": "|Mod5 источник"
+  },
+  {
+    "msgid": "|Mod6 destination",
+    "ru": "|Mod6 назначение"
+  }
+]

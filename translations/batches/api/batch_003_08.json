@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "-Bevel",
+    "ru": "-Bevel"
+  },
+  {
+    "msgid": "-Browser",
+    "ru": "-Браузер"
+  },
+  {
+    "msgid": "-Built-in",
+    "ru": "-Встроенный"
+  },
+  {
+    "msgid": "-Burn to pattern",
+    "ru": "-Записать в паттерн"
+  },
+  {
+    "msgid": "-Bypass track latency compensation",
+    "ru": "-Обход компенсации задержки дорожки"
+  },
+  {
+    "msgid": "-Caption",
+    "ru": "-Подпись"
+  },
+  {
+    "msgid": "-Change chord",
+    "ru": "-Изменить аккорд"
+  },
+  {
+    "msgid": "-Change notes",
+    "ru": "-Изменить ноты"
+  },
+  {
+    "msgid": "-Channel",
+    "ru": "-Канал"
+  },
+  {
+    "msgid": "-Channel Controllers",
+    "ru": "-Контроллеры канала"
+  },
+  {
+    "msgid": "-Channel controls",
+    "ru": "-Управление канала"
+  },
+  {
+    "msgid": "-Choose resolution",
+    "ru": "-Выбрать разрешение"
+  },
+  {
+    "msgid": "-Chord",
+    "ru": "-Аккорд"
+  },
+  {
+    "msgid": "-Chord actions",
+    "ru": "-Действия аккорда"
+  },
+  {
+    "msgid": "-Clip pitch and stretching",
+    "ru": "-Pitch и растягивание клипа"
+  },
+  {
+    "msgid": "-Clip source",
+    "ru": "-Источник клипа"
+  },
+  {
+    "msgid": "-Clipboard",
+    "ru": "-Буфер обмена"
+  },
+  {
+    "msgid": "-Coloring",
+    "ru": "-Раскраска"
+  },
+  {
+    "msgid": "-Content",
+    "ru": "-Содержимое"
+  },
+  {
+    "msgid": "-Control",
+    "ru": "-Управление"
+  },
+  {
+    "msgid": "-Controls",
+    "ru": "-Управление"
+  },
+  {
+    "msgid": "-Copy",
+    "ru": "-Копировать"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "msgid": "Select previous region",
+    "ru": "Выбрать предыдущую область"
+  },
+  {
+    "msgid": "Select reference file",
+    "ru": "Выбрать опорный файл"
+  },
+  {
+    "msgid": "Select region",
+    "ru": "Выбрать область"
+  },
+  {
+    "msgid": "Select region assigned to this key",
+    "ru": "Выбрать область, назначенную на эту клавишу"
+  }
+]

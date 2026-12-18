@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Use Shift + mouse wheel to nudgs clips",
+    "ru": "|Используйте Shift + колесо мыши для смещения клипов"
+  },
+  {
+    "msgid": "|Use both mouse buttons in the step sequencer",
+    "ru": "|Используйте обе кнопки мыши в Step Sequencer"
+  },
+  {
+    "msgid": "|Use envelope",
+    "ru": "|Использовать огибающую"
+  },
+  {
+    "msgid": "|Use faster ramping when cutting notes",
+    "de": "|Используйте более быстрый спад при обрезке нот"
+  },
+  {
+    "msgid": "|Use filter unit 1 as input for envelope follower",
+    "ru": "|Использовать фильтр 1 как вход для Envelope Follower"
+  },
+  {
+    "msgid": "|Use original note lengths",
+    "ru": "|Использовать оригинальную длительность нот"
+  },
+  {
+    "msgid": "|Use sample loop points",
+    "ru": "|Использовать точки цикла сэмпла"
+  },
+  {
+    "msgid": "|Use smaller scrollbars / bigger timeline in editors",
+    "ru": "|Использовать меньшие полосы прокрутки / большую временную шкалу в редакторах"
+  },
+  {
+    "msgid": "|Use the note color list to find random colors for new clips",
+    "ru": "|Используйте список цветов нот, чтобы находить случайные цвета для новых клипов"
+  },
+  {
+    "msgid": "|Use the project name as the folder name",
+    "ru": "|Использовать имя проекта в качестве имени папки"
+  },
+  {
+    "msgid": "|Use this for troubleshooting.",
+    "ru": "|Используйте это для поиска и устранения неисправностей."
+  },
+  {
+    "msgid": "|Use this version of FL Studio for the plugin version",
+    "ru": "|Использовать эту версию FL Studio для версии плагина"
+  },
+  {
+    "msgid": "|Use with a stylus interface",
+    "ru": "|Использовать со стилусом"
+  },
+  {
+    "msgid": "|VST wrapper settings",
+    "ru": "|Настройки VST Wrapper"
+  },
+  {
+    "msgid": "|Value for current key",
+    "ru": "|Значение для текущей клавиши"
+  },
+  {
+    "msgid": "|Value for note off",
+    "ru": "|Значение для Note Off"
+  },
+  {
+    "msgid": "|Variants of the channel's audio",
+    "ru": "|Варианты аудио канала"
+  },
+  {
+    "msgid": "|Vectorscope",
+    "ru": "|Vectorscope"
+  },
+  {
+    "msgid": "|Velocity",
+    "ru": "|Velocity"
+  },
+  {
+    "msgid": "|Velocity / keyboard tracking target",
+    "ru": "|Velocity / цель отслеживания клавиатуры"
+  },
+  {
+    "msgid": "|Velocity destination",
+    "ru": "|Назначение Velocity"
+  },
+  {
+    "msgid": "|Velocity mod 1 source",
+    "ru": "|Источник Velocity mod 1"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "A preset with this name already exists. Do you want to overwrite it?",
+    "ru": "Пресет с таким именем уже существует. Вы хотите его перезаписать?"
+  },
+  {
+    "msgid": "A template with that name already exists",
+    "ru": "Шаблон с таким именем уже существует"
+  },
+  {
+    "msgid": "A&lways ask",
+    "ru": "&Vсегда спрашивать"
+  },
+  {
+    "msgid": "A&udio",
+    "ru": "&Аудио"
+  },
+  {
+    "msgid": "A&uto-create audio clip",
+    "ru": "&Автоматически создавать аудиоклип"
+  },
+  {
+    "msgid": "A/B compare",
+    "ru": "Сравнение A/B"
+  },
+  {
+    "msgid": "ABSOLUTE C4",
+    "ru": "ABSOLUTE C4"
+  },
+  {
+    "msgid": "ABSOLUTE C5",
+    "ru": "ABSOLUTE C5"
+  },
+  {
+    "msgid": "ABSOLUTE C6",
+    "ru": "ABSOLUTE C6"
+  },
+  {
+    "msgid": "ACCENT",
+    "ru": "ACCENT"
+  },
+  {
+    "msgid": "ACCURATE",
+    "ru": "ACCURATE"
+  },
+  {
+    "msgid": "AFTERTOUCH",
+    "ru": "AFTERTOUCH"
+  },
+  {
+    "msgid": "ALT DECAY",
+    "ru": "ALT DECAY"
+  },
+  {
+    "msgid": "ALT x2",
+    "ru": "ALT x2"
+  },
+  {
+    "msgid": "ALT x3",
+    "ru": "ALT x3"
+  },
+  {
+    "msgid": "AMOUNT",
+    "ru": "AMOUNT"
+  },
+  {
+    "msgid": "AMP Attack",
+    "ru": "AMP Attack"
+  },
+  {
+    "msgid": "AMP DECAY",
+    "ru": "AMP DECAY"
+  },
+  {
+    "msgid": "AMP Decay",
+    "ru": "AMP Decay"
+  },
+  {
+    "msgid": "AMP:Fuzz Box",
+    "ru": "AMP:Fuzz Box"
+  },
+  {
+    "msgid": "AMP:Harmonizer",
+    "ru": "AMP:Harmonizer"
+  },
+  {
+    "msgid": "AMP:Phaser",
+    "ru": "AMP:Phaser"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "msgid": "Click to open the download page in a web browser",
+    "ru": "Нажмите, чтобы открыть страницу загрузки в веб-браузере"
+  },
+  {
+    "msgid": "Click to show more information in a web browser",
+    "ru": "Нажмите, чтобы показать больше информации в веб-браузере"
+  },
+  {
+    "msgid": "Click |Continue| to start without your controller. If it is not detected within the next %0:d days, %1:s will revert to %2:s mode.",
+    "ru": "Нажмите |Продолжить|, чтобы начать работу без контроллера. Если он не будет обнаружен в течение следующих %0:d дн., %1:s перейдет в режим %2:s."
+  },
+  {
+    "msgid": "Click |Continue| to start without your controller. If it is not detected within the next %d days, %s will revert to trial mode.",
+    "ru": "Нажмите |Продолжить|, чтобы начать работу без контроллера. Если он не будет обнаружен в течение следующих %d дн., %s перейдет в пробный режим."
+  }
+]

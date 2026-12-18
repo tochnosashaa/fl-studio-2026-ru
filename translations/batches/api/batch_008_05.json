@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Automation editor",
+    "ru": "Редактор автоматизации"
+  },
+  {
+    "msgid": "Automation group: %s",
+    "ru": "Группа автоматизации: %s"
+  },
+  {
+    "msgid": "Automations",
+    "ru": "Автоматизация"
+  },
+  {
+    "msgid": "Autosave",
+    "ru": "Автосохранение"
+  },
+  {
+    "msgid": "Available presets",
+    "ru": "Доступные пресеты"
+  },
+  {
+    "msgid": "Available to buy for owners of FL Studio",
+    "ru": "Доступно для покупки владельцам FL Studio"
+  },
+  {
+    "msgid": "Average",
+    "ru": "Среднее"
+  },
+  {
+    "msgid": "Average mode",
+    "ru": "Режим усреднения"
+  },
+  {
+    "msgid": "Avoid prev.",
+    "ru": "Избегать пред."
+  },
+  {
+    "msgid": "B&ars",
+    "ru": "&Bards"
+  },
+  {
+    "msgid": "BALANCE",
+    "ru": "BALANCE"
+  },
+  {
+    "msgid": "BAND * BAND ENV",
+    "ru": "BAND * BAND ENV"
+  },
+  {
+    "msgid": "BAND LIMIT",
+    "ru": "BAND LIMIT"
+  },
+  {
+    "msgid": "BAND PASS",
+    "ru": "BAND PASS"
+  },
+  {
+    "msgid": "BOUNCING RATE",
+    "ru": "BOUNCING RATE"
+  },
+  {
+    "msgid": "BPM: %8.3f",
+    "ru": "BPM: %8.3f"
+  },
+  {
+    "msgid": "BRIGHTNESS",
+    "ru": "BRIGHTNESS"
+  },
+  {
+    "msgid": "BROWSE",
+    "ru": "ПРОСМОТР"
+  },
+  {
+    "msgid": "BYPASS",
+    "ru": "BYPASS"
+  },
+  {
+    "msgid": "Background",
+    "ru": "Фон"
+  },
+  {
+    "msgid": "Background color",
+    "ru": "Цвет фона"
+  },
+  {
+    "msgid": "Background gradient",
+    "ru": "Градиент фона"
+  }
+]

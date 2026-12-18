@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Bitcrush",
+    "ru": "Bitcrush"
+  },
+  {
+    "msgid": "Bitjam",
+    "ru": "Bitjam"
+  },
+  {
+    "msgid": "Bitrate",
+    "ru": "Bitrate"
+  },
+  {
+    "msgid": "Bits",
+    "ru": "Биты"
+  },
+  {
+    "msgid": "Black",
+    "ru": "Чёрный"
+  },
+  {
+    "msgid": "Black color",
+    "ru": "Чёрный цвет"
+  },
+  {
+    "msgid": "Black knobs offset",
+    "ru": "Смещение чёрных ручек"
+  },
+  {
+    "msgid": "Black notes",
+    "ru": "Чёрные ноты"
+  },
+  {
+    "msgid": "Blend",
+    "ru": "Смешивание"
+  },
+  {
+    "msgid": "Blend recorded notes",
+    "ru": "Смешивание записанных нот"
+  },
+  {
+    "msgid": "Blend recording",
+    "ru": "Смешивание записи"
+  },
+  {
+    "msgid": "Blend with existing data",
+    "ru": "Смешать с существующими данными"
+  },
+  {
+    "msgid": "Blink",
+    "ru": "Мигание"
+  },
+  {
+    "msgid": "Block",
+    "ru": "Блок"
+  },
+  {
+    "msgid": "Block extraction",
+    "ru": "Извлечение блока"
+  },
+  {
+    "msgid": "Blue",
+    "ru": "Синий"
+  },
+  {
+    "msgid": "Blue average",
+    "ru": "Синий средний"
+  },
+  {
+    "msgid": "Blue/White/Red",
+    "ru": "Синий/Белый/Красный"
+  },
+  {
+    "msgid": "Blues",
+    "ru": "Блюз"
+  },
+  {
+    "msgid": "Blur",
+    "ru": "Размытие"
+  },
+  {
+    "msgid": "Blur behind",
+    "ru": "Размытие сзади"
+  },
+  {
+    "msgid": "Blur local mask",
+    "ru": "Локальная маска размытия"
+  }
+]

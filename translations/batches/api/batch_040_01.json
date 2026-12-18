@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Texture",
+    "ru": "Текстура"
+  },
+  {
+    "msgid": "That means you haven't input any notes yet.",
+    "ru": "Это значит, что вы ещё не ввели ни одной ноты."
+  },
+  {
+    "msgid": "The DirectX plugin |%s| can't be found. Please make sure it was installed correctly.",
+    "ru": "DirectX плагин |%s| не найден. Пожалуйста, убедитесь, что он был установлен правильно."
+  },
+  {
+    "msgid": "The Master mixer track is muted",
+    "ru": "Дорожка Master в микшере заглушена"
+  },
+  {
+    "msgid": "The Mixer FX slot it is using was probably disabled.",
+    "ru": "Используемый слот Mixer FX, вероятно, был отключён."
+  },
+  {
+    "msgid": "The VST standard allows hosts to use variable sized buffers, so ask the plugin developer to contact support@image-line.com if this option fixes plugin issues.",
+    "ru": "Стандарт VST позволяет хостам использовать буферы переменного размера, поэтому, если эта опция исправляет проблемы с плагином, попросите разработчика плагина связаться с support@image-line.com."
+  },
+  {
+    "msgid": "The VideoPlayer is meant to score soundtracks for movies and Flash animations.",
+    "ru": "VideoPlayer предназначен для написания саундтреков к фильмам и Flash-анимациям."
+  },
+  {
+    "msgid": "The Wizard will replace your current visualizer settings. Are you sure?",
+    "ru": "Мастер заменит ваши текущие настройки визуализатора. Вы уверены?"
+  },
+  {
+    "msgid": "The application will now close.",
+    "ru": "Приложение будет закрыто."
+  },
+  {
+    "msgid": "The automation envelope must have at least %d point(s).",
+    "ru": "Огибающая автоматизации должна содержать как минимум %d точек(и)."
+  },
+  {
+    "msgid": "The available %s were updated.",
+    "ru": "Доступные %s были обновлены."
+  },
+  {
+    "msgid": "The browser cache is being updated. Please try again later",
+    "ru": "Кэш браузера обновляется. Пожалуйста, попробуйте позже"
+  },
+  {
+    "msgid": "The clips don't have all the same min and max values.",
+    "ru": "Клипы не имеют одинаковых минимальных и максимальных значений."
+  },
+  {
+    "msgid": "The code is incorrect. Check your email and manually enter the code again.",
+    "ru": "Код неверный. Проверьте свою электронную почту и введите код вручную ещё раз."
+  },
+  {
+    "msgid": "The code you entered is incorrect. Please try again.",
+    "ru": "Введённый вами код неверный. Пожалуйста, попробуйте ещё раз."
+  },
+  {
+    "msgid": "The component state wasn't restored.",
+    "ru": "Состояние компонента не было восстановлено."
+  },
+  {
+    "msgid": "The connection to this plugin was lost:",
+    "ru": "Связь с этим плагином была потеряна:"
+  },
+  {
+    "msgid": "The content library folder can't be created",
+    "ru": "Не удалось создать папку библиотеки контента"
+  },
+  {
+    "msgid": "The controller state wasn't restored.",
+    "ru": "Состояние контроллера не было восстановлено."
+  },
+  {
+    "msgid": "The current project needs to be closed and reopened before the sample rate can be changed.",
+    "ru": "Чтобы изменить частоту дискретизации, текущий проект необходимо закрыть и открыть заново."
+  },
+  {
+    "msgid": "The data we collect has changed. Click the More information button to find out what we collect.",
+    "ru": "Данные, которые мы собираем, изменились. Нажмите кнопку «Подробнее», чтобы узнать, что именно мы собираем."
+  },
+  {
+    "msgid": "The device is probably used by another application.",
+    "ru": "Устройство, вероятно, используется другим приложением."
+  }
+]

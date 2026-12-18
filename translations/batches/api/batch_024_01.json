@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Linked to %s",
+    "ru": "Связано с %s"
+  },
+  {
+    "msgid": "Lissajou",
+    "ru": "Lissajou"
+  },
+  {
+    "msgid": "List",
+    "ru": "Список"
+  },
+  {
+    "msgid": "Listening",
+    "ru": "Прослушивание"
+  },
+  {
+    "msgid": "Live",
+    "ru": "Live"
+  },
+  {
+    "msgid": "Live block number to time",
+    "ru": "Преобразовать номер блока Live во время"
+  },
+  {
+    "msgid": "Live display zone",
+    "ru": "Зона отображения Live"
+  },
+  {
+    "msgid": "Live selection",
+    "ru": "Live выбор"
+  },
+  {
+    "msgid": "Live selection start",
+    "ru": "Начало Live выбора"
+  },
+  {
+    "msgid": "Live time to block number",
+    "ru": "Преобразовать время Live в номер блока"
+  },
+  {
+    "msgid": "Lk",
+    "ru": "Lk"
+  },
+  {
+    "msgid": "Lo-Fi",
+    "ru": "Lo-Fi"
+  },
+  {
+    "msgid": "Load &oscillator shape...",
+    "ru": "Загрузить форму &осциллятора..."
+  },
+  {
+    "msgid": "Load Drum patch",
+    "ru": "Загрузить Drum пресет"
+  },
+  {
+    "msgid": "Load DrumKit",
+    "ru": "Загрузить DrumKit"
+  },
+  {
+    "msgid": "Load Patch",
+    "ru": "Загрузить пресет"
+  },
+  {
+    "msgid": "Load a demo project",
+    "ru": "Загрузить демо-проект"
+  },
+  {
+    "msgid": "Load a new preset",
+    "ru": "Загрузить новый пресет"
+  },
+  {
+    "msgid": "Load groove pattern...",
+    "ru": "Загрузить groove паттерн..."
+  },
+  {
+    "msgid": "Load layer from file",
+    "ru": "Загрузить слой из файла"
+  },
+  {
+    "msgid": "Load license file...",
+    "ru": "Загрузить файл лицензии..."
+  },
+  {
+    "msgid": "Load next library program",
+    "ru": "Загрузить следующую программу библиотеки"
+  }
+]

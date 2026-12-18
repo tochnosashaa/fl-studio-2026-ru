@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|^^Ctrl+K^Graph editor",
+    "ru": "|^^Ctrl+K^Графический редактор"
+  },
+  {
+    "msgid": "|^^Ctrl+L^Assign free mixer track",
+    "ru": "|^^Ctrl+L^Назначить свободную дорожку микшера"
+  },
+  {
+    "msgid": "|^^Ctrl+M^Metronome",
+    "ru": "|^^Ctrl+M^Метроном"
+  },
+  {
+    "msgid": "|^^Ctrl+P^Recording precount",
+    "ru": "|^^Ctrl+P^Предварительный отсчёт записи"
+  },
+  {
+    "msgid": "|^^Ctrl+R^Reread structure",
+    "ru": "|^^Ctrl+R^Перечитать структуру"
+  },
+  {
+    "msgid": "|^^Ctrl+R^^dExport > Wave file... / MP3 file...",
+    "ru": "|^^Ctrl+R^^dЭкспорт > Wave файл... / MP3 файл..."
+  },
+  {
+    "msgid": "|^^Ctrl+Shift+S^^dSave as... / Save new version",
+    "ru": "|^^Ctrl+Shift+S^^dСохранить как... / Сохранить новую версию"
+  },
+  {
+    "msgid": "|^^Ctrl+T^Typing keyboard to piano",
+    "ru": "|^^Ctrl+T^Использование клавиатуры как пианино"
+  },
+  {
+    "msgid": "|^^Ctrl+Up^Collapse structure / revert to frozen state",
+    "ru": "|^^Ctrl+Up^Свернуть структуру / вернуть в замороженное состояние"
+  },
+  {
+    "msgid": "|^^Ctrl+V^Paste",
+    "ru": "|^^Ctrl+V^Вставить"
+  },
+  {
+    "msgid": "|^^Ctrl+X^Cut",
+    "ru": "|^^Ctrl+X^Вырезать"
+  },
+  {
+    "msgid": "|^^D^Delete",
+    "ru": "|^^D^Удалить"
+  },
+  {
+    "msgid": "|^^D^Display mode",
+    "ru": "|^^D^Режим отображения"
+  },
+  {
+    "msgid": "|^^D^Pattern page",
+    "ru": "|^^D^Страница паттерна"
+  },
+  {
+    "msgid": "|^^D^Select LFO page",
+    "ru": "|^^D^Выбрать страницу LFO"
+  },
+  {
+    "msgid": "|^^D^Select current MIDI channel",
+    "ru": "|^^D^Выбрать текущий MIDI канал"
+  },
+  {
+    "msgid": "|^^D^Select env page",
+    "ru": "|^^D^Выбрать страницу огибающей"
+  },
+  {
+    "msgid": "|^^D^Select filter page",
+    "ru": "|^^D^Выбрать страницу фильтра"
+  },
+  {
+    "msgid": "|^^D^Select mod matrix page",
+    "ru": "|^^D^Выбрать страницу матрицы модуляции"
+  },
+  {
+    "msgid": "|^^Decimal^Controller maximum value",
+    "ru": "|^^Decimal^Максимальное значение контроллера"
+  },
+  {
+    "msgid": "|^^Decimal^Controller minimum value",
+    "ru": "|^^Decimal^Минимальное значение контроллера"
+  },
+  {
+    "msgid": "|^^Decimal^Controller number",
+    "ru": "|^^Decimal^Номер контроллера"
+  }
+]

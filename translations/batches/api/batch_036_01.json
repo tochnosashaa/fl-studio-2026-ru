@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Select stacked clips",
+    "ru": "Выбрать наложенные клипы"
+  },
+  {
+    "msgid": "Select stacked notes",
+    "ru": "Выбрать наложенные ноты"
+  },
+  {
+    "msgid": "Select the directory where your project data is to be stored...",
+    "ru": "Выберите директорию для хранения данных проекта..."
+  },
+  {
+    "msgid": "Select the folder to consolidate playlist tracks to",
+    "ru": "Выберите папку для консолидации дорожек плейлиста"
+  },
+  {
+    "msgid": "Select the folder where user data should be stored...",
+    "ru": "Выберите папку для хранения пользовательских данных..."
+  },
+  {
+    "msgid": "Select the folder where your project data is to be stored...",
+    "ru": "Выберите папку для хранения данных проекта..."
+  },
+  {
+    "msgid": "Select the folder where your project is to be stored...",
+    "ru": "Выберите папку для сохранения проекта..."
+  },
+  {
+    "msgid": "Select the mixer tracks that the selected channels are routed to",
+    "ru": "Выберите дорожки микшера, на которые направлены выбранные каналы"
+  },
+  {
+    "msgid": "Select the type of audio that should be declipped",
+    "ru": "Выберите тип аудио для устранения клиппирования"
+  },
+  {
+    "msgid": "Select time around selection",
+    "ru": "Выбрать время вокруг выделения"
+  },
+  {
+    "msgid": "Select track",
+    "ru": "Выбрать дорожку"
+  },
+  {
+    "msgid": "Select unused",
+    "ru": "Выбрать неиспользуемые"
+  },
+  {
+    "msgid": "Select what is included when recording audio",
+    "ru": "Выберите, что включать при записи аудио"
+  },
+  {
+    "msgid": "Select what to merge|The source arrangement has both performance and song data. What do you want to merge?",
+    "ru": "Выберите, что объединить|Исходная аранжировка содержит данные как паттерна (performance), так и песни (song). Что вы хотите объединить?"
+  },
+  {
+    "msgid": "Select where to save the image",
+    "ru": "Выберите место для сохранения изображения"
+  },
+  {
+    "msgid": "Select where to save the layer",
+    "ru": "Выберите место для сохранения слоя"
+  },
+  {
+    "msgid": "Select where to save the video",
+    "ru": "Выберите место для сохранения видео"
+  },
+  {
+    "msgid": "Select window",
+    "ru": "Выбрать окно"
+  },
+  {
+    "msgid": "Select zoomed part",
+    "ru": "Выбрать увеличенную часть"
+  },
+  {
+    "msgid": "Selected",
+    "ru": "Выбрано"
+  },
+  {
+    "msgid": "Selected Program",
+    "ru": "Выбранная программа"
+  },
+  {
+    "msgid": "Selected plane",
+    "ru": "Выбранная плоскость"
+  }
+]

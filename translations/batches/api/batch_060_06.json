@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Visual speed",
+    "ru": "|Визуальная скорость"
+  },
+  {
+    "msgid": "|Visualiser",
+    "ru": "|Визуализатор"
+  },
+  {
+    "msgid": "|Voice randomness",
+    "ru": "|Случайность голосов"
+  },
+  {
+    "msgid": "|Volume",
+    "ru": "|Громкость"
+  },
+  {
+    "msgid": "|Volume envelope",
+    "ru": "|Огибающая громкости"
+  },
+  {
+    "msgid": "|Volume panel",
+    "ru": "|Панель громкости"
+  },
+  {
+    "msgid": "|Volume slot",
+    "ru": "|Слот громкости"
+  },
+  {
+    "msgid": "|WAV file format",
+    "ru": "|Формат WAV файла"
+  },
+  {
+    "msgid": "|Warmth",
+    "ru": "|Теплота"
+  },
+  {
+    "msgid": "|Waveform",
+    "ru": "|Форма волны"
+  },
+  {
+    "msgid": "|Waveforms are shown in color",
+    "ru": "|Формы волны отображаются в цвете"
+  },
+  {
+    "msgid": "|What to do with the tail?",
+    "ru": "|Что делать с хвостом?"
+  },
+  {
+    "msgid": "|When / what to record",
+    "ru": "|Когда / что записывать"
+  },
+  {
+    "msgid": "|When disabled, search will be limited to the current folder",
+    "ru": "|Если отключено, поиск будет ограничен текущей папкой"
+  },
+  {
+    "msgid": "|When enabled search will return folders matching search query",
+    "ru": "|Если включено, поиск будет возвращать папки, соответствующие запросу"
+  },
+  {
+    "msgid": "|When enabled the parent folder for content is shown",
+    "ru": "|Если включено, отображается родительская папка содержимого"
+  },
+  {
+    "msgid": "|When enabled, FL Studio will not play sound on startup",
+    "ru": "|Если включено, FL Studio не будет воспроизводить звук при запуске"
+  },
+  {
+    "msgid": "|When enabled, automation clips are created at the playback position",
+    "ru": "|Если включено, клипы автоматизации создаются в позиции воспроизведения"
+  },
+  {
+    "msgid": "|When enabled, the toolbar in plugin windows will not be visible until you open it",
+    "ru": "|Если включено, панель инструментов в окнах плагинов не будет видна, пока вы её не откроете"
+  },
+  {
+    "msgid": "|When should the program ask you to select a data folder for a project",
+    "ru": "|Когда программа должна запрашивать выбор папки данных для проекта"
+  },
+  {
+    "msgid": "|Where should backups be saved",
+    "ru": "|Где сохранять резервные копии"
+  },
+  {
+    "msgid": "|Where to show the help",
+    "ru": "|Где показывать справку"
+  }
+]

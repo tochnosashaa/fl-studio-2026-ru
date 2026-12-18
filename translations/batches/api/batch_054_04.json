@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|High mapping note",
+    "ru": "|Высокая нота маппинга"
+  },
+  {
+    "msgid": "|High note",
+    "ru": "|Высокая нота"
+  },
+  {
+    "msgid": "|High quality (anti aliased oscillators)",
+    "ru": "|Высокое качество (осцилляторы с защитой от алиасинга)"
+  },
+  {
+    "msgid": "|High quality rendering (slow, not realtime)",
+    "ru": "|Высокое качество рендеринга (медленно, не в реальном времени)"
+  },
+  {
+    "msgid": "|Higher values encourage more repeats from one chord to the next.",
+    "ru": "|Более высокие значения способствуют большему количеству повторов от одного аккорда к другому."
+  },
+  {
+    "msgid": "|Highest note to render",
+    "ru": "|Самая высокая нота для рендеринга"
+  },
+  {
+    "msgid": "|Highest partial count",
+    "ru": "|Максимальное количество парциалов"
+  },
+  {
+    "msgid": "|Highest possible quality for offline rendering",
+    "ru": "|Максимально возможное качество для офлайн-рендеринга"
+  },
+  {
+    "msgid": "|Hint panel",
+    "ru": "|Панель подсказок"
+  },
+  {
+    "msgid": "|Hold delay (bar repeat)",
+    "ru": "|Задержка удержания (повтор такта)"
+  },
+  {
+    "msgid": "|Hold duration",
+    "ru": "|Длительность удержания"
+  },
+  {
+    "msgid": "|Hold mode",
+    "ru": "|Режим удержания"
+  },
+  {
+    "msgid": "|Hold shift to also zoom on selection",
+    "ru": "|Удерживайте Shift, чтобы также масштабировать выделение"
+  },
+  {
+    "msgid": "|Hold visualization",
+    "ru": "|Заморозка визуализации"
+  },
+  {
+    "msgid": "|Hours",
+    "ru": "|Часы"
+  },
+  {
+    "msgid": "|How often should backups be created",
+    "ru": "|Как часто должны создаваться резервные копии"
+  },
+  {
+    "msgid": "|How to treat a note or button link",
+    "ru": "|Как обрабатывать связь ноты или кнопки"
+  },
+  {
+    "msgid": "|Hue",
+    "ru": "|Тон"
+  },
+  {
+    "msgid": "|Hue box",
+    "ru": "|Цветовой квадрат"
+  },
+  {
+    "msgid": "|Hue circle",
+    "ru": "|Цветовой круг"
+  },
+  {
+    "msgid": "|Humanize amount",
+    "ru": "|Степень Humanize"
+  },
+  {
+    "msgid": "|Humanizes note levels",
+    "ru": "|Очеловечивание уровней нот"
+  }
+]

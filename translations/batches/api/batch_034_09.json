@@ -1,0 +1,18 @@
+[
+  {
+    "msgid": "Save as image file...",
+    "ru": "Сохранить как файл изображения..."
+  },
+  {
+    "msgid": "Save as template...",
+    "ru": "Сохранить как шаблон..."
+  },
+  {
+    "msgid": "Save as variation will not include the samples in the file even if monolithic mode is on!",
+    "ru": "Сохранение как вариации не будет включать сэмплы в файл, даже если включен монолитный режим!"
+  },
+  {
+    "msgid": "Save as variation...",
+    "ru": "Сохранить как вариацию..."
+  }
+]

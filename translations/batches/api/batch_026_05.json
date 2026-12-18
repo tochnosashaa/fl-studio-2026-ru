@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Module's input level",
+    "ru": "Входной уровень модуля"
+  },
+  {
+    "msgid": "Module's output level",
+    "ru": "Выходной уровень модуля"
+  },
+  {
+    "msgid": "Mole",
+    "ru": "Mole"
+  },
+  {
+    "msgid": "Momentary",
+    "ru": "Мгновенный"
+  },
+  {
+    "msgid": "Monitor",
+    "ru": "Монитор"
+  },
+  {
+    "msgid": "Monitor input",
+    "ru": "Мониторинг входа"
+  },
+  {
+    "msgid": "Monitoring: ",
+    "ru": "Мониторинг: "
+  },
+  {
+    "msgid": "Mono (left only)",
+    "ru": "Моно (только левый)"
+  },
+  {
+    "msgid": "Mono (merged)",
+    "ru": "Моно (смешанный)"
+  },
+  {
+    "msgid": "Mono (right only)",
+    "ru": "Моно (только правый)"
+  },
+  {
+    "msgid": "Mono - Left only",
+    "ru": "Моно — только левый"
+  },
+  {
+    "msgid": "Mono - Merged",
+    "ru": "Моно — смешанный"
+  },
+  {
+    "msgid": "Mono - Right only",
+    "ru": "Моно — только правый"
+  },
+  {
+    "msgid": "Mono channels",
+    "ru": "Моноканалы"
+  },
+  {
+    "msgid": "Mono-to-stereo",
+    "ru": "Моно в стерео"
+  },
+  {
+    "msgid": "Mono/Stereo architecture",
+    "ru": "Моно/стерео архитектура"
+  },
+  {
+    "msgid": "Monochrome",
+    "ru": "Монохромный"
+  },
+  {
+    "msgid": "Monolithic file",
+    "ru": "Монолитный файл"
+  },
+  {
+    "msgid": "Monolithic mode",
+    "ru": "Монолитный режим"
+  },
+  {
+    "msgid": "Monophonic",
+    "ru": "Монофонический"
+  },
+  {
+    "msgid": "Monophonic painting in piano roll",
+    "ru": "Монофоническое рисование в Piano Roll"
+  },
+  {
+    "msgid": "Monospaced",
+    "ru": "Моноширинный"
+  }
+]

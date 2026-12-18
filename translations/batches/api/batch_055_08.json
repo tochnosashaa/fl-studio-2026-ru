@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Mod6 source",
+    "ru": "|Источник Mod6"
+  },
+  {
+    "msgid": "|Mode",
+    "ru": "|Режим"
+  },
+  {
+    "msgid": "|Modulation destination",
+    "ru": "|Цель модуляции"
+  },
+  {
+    "msgid": "|Modulation destination 1",
+    "ru": "|Цель модуляции 1"
+  },
+  {
+    "msgid": "|Modulation destination 2",
+    "ru": "|Цель модуляции 2"
+  },
+  {
+    "msgid": "|Modulation destination 3",
+    "ru": "|Цель модуляции 3"
+  },
+  {
+    "msgid": "|Modulation destination 4",
+    "ru": "|Цель модуляции 4"
+  },
+  {
+    "msgid": "|Modulation destination 5",
+    "ru": "|Цель модуляции 5"
+  },
+  {
+    "msgid": "|Modulation destination 6",
+    "ru": "|Цель модуляции 6"
+  },
+  {
+    "msgid": "|Modulation destination 7",
+    "ru": "|Цель модуляции 7"
+  },
+  {
+    "msgid": "|Modulation destination 8",
+    "ru": "|Цель модуляции 8"
+  },
+  {
+    "msgid": "|Modulation source",
+    "ru": "|Источник модуляции"
+  },
+  {
+    "msgid": "|Modulation source 1",
+    "ru": "|Источник модуляции 1"
+  },
+  {
+    "msgid": "|Modulation source 2",
+    "ru": "|Источник модуляции 2"
+  },
+  {
+    "msgid": "|Modulation source 3",
+    "ru": "|Источник модуляции 3"
+  },
+  {
+    "msgid": "|Modulation source 4",
+    "ru": "|Источник модуляции 4"
+  },
+  {
+    "msgid": "|Modulation source 5",
+    "ru": "|Источник модуляции 5"
+  },
+  {
+    "msgid": "|Modulation source 6",
+    "ru": "|Источник модуляции 6"
+  },
+  {
+    "msgid": "|Modulation source 7",
+    "ru": "|Источник модуляции 7"
+  },
+  {
+    "msgid": "|Modulation source 8",
+    "ru": "|Источник модуляции 8"
+  },
+  {
+    "msgid": "|Modulator sidechain input number",
+    "ru": "|Номер входа сайдчейн модулятора"
+  },
+  {
+    "msgid": "|Modulator unison order",
+    "ru": "|Порядок унисона модулятора"
+  }
+]

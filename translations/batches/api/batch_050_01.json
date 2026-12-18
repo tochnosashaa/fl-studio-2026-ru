@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "sep",
+    "ru": "сен"
+  },
+  {
+    "msgid": "separated",
+    "ru": "разделенный"
+  },
+  {
+    "msgid": "serial",
+    "ru": "последовательный"
+  },
+  {
+    "msgid": "set advanced looping settings",
+    "ru": "установить расширенные настройки зацикливания"
+  },
+  {
+    "msgid": "set audio track input channel",
+    "ru": "установить входной канал аудиодорожки"
+  },
+  {
+    "msgid": "set audio track monitoring option",
+    "ru": "установить параметр мониторинга аудиодорожки"
+  },
+  {
+    "msgid": "set bitmap time",
+    "ru": "установить время Bitmap"
+  },
+  {
+    "msgid": "set clip pitch",
+    "ru": "установить высоту тона клипа"
+  },
+  {
+    "msgid": "set first downbeat",
+    "ru": "установить первый сильный удар"
+  },
+  {
+    "msgid": "set loop type",
+    "ru": "установить тип цикла"
+  },
+  {
+    "msgid": "set mixer track input channel",
+    "ru": "установить входной канал дорожки Микшера"
+  },
+  {
+    "msgid": "set mixer track latency",
+    "ru": "установить задержку дорожки Микшера"
+  },
+  {
+    "msgid": "set mixer track master latency compensation",
+    "ru": "установить компенсацию задержки Master для дорожки Микшера"
+  },
+  {
+    "msgid": "set mixer track monitoring option",
+    "ru": "установить параметр мониторинга дорожки Микшера"
+  },
+  {
+    "msgid": "set mixer track recording option",
+    "ru": "установить параметр записи дорожки Микшера"
+  },
+  {
+    "msgid": "set pattern loop mode",
+    "ru": "установить режим зацикливания Паттерна"
+  },
+  {
+    "msgid": "set performance settings",
+    "ru": "установить настройки производительности"
+  },
+  {
+    "msgid": "set region purpose",
+    "ru": "установить назначение региона"
+  },
+  {
+    "msgid": "set state",
+    "ru": "установить состояние"
+  },
+  {
+    "msgid": "set to",
+    "ru": "установить на"
+  },
+  {
+    "msgid": "set trigger note for %s",
+    "ru": "установить триггерную ноту для %s"
+  },
+  {
+    "msgid": "settings changed",
+    "ru": "настройки изменены"
+  }
+]

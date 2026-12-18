@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Scroll to",
+    "ru": "Прокрутка к"
+  },
+  {
+    "msgid": "Scroller above",
+    "ru": "Прокрутка выше"
+  },
+  {
+    "msgid": "Scrolls to reach time markers",
+    "ru": "Прокрутка к маркерам времени"
+  },
+  {
+    "msgid": "Se&lect",
+    "ru": "&Выбрать"
+  },
+  {
+    "msgid": "Seamless cuts where possible",
+    "ru": "Бесшовные разрезы, где это возможно"
+  },
+  {
+    "msgid": "Search FL Cloud",
+    "ru": "Поиск в FL Cloud"
+  },
+  {
+    "msgid": "Search box on top",
+    "ru": "Поле поиска вверху"
+  },
+  {
+    "msgid": "Search canceled",
+    "ru": "Поиск отменен"
+  },
+  {
+    "msgid": "Search for folders",
+    "ru": "Поиск папок"
+  },
+  {
+    "msgid": "Search media online",
+    "ru": "Поиск медиафайлов онлайн"
+  },
+  {
+    "msgid": "Search time: ",
+    "ru": "Время поиска: "
+  },
+  {
+    "msgid": "Searching for: %s",
+    "ru": "Поиск: %s"
+  },
+  {
+    "msgid": "Seconds",
+    "ru": "Секунд"
+  },
+  {
+    "msgid": "Secs",
+    "ru": "сек"
+  },
+  {
+    "msgid": "Sections",
+    "ru": "Секции"
+  },
+  {
+    "msgid": "Sedge hat",
+    "ru": "Sedge hat"
+  },
+  {
+    "msgid": "See the news on our website...",
+    "ru": "Смотрите новости на нашем сайте..."
+  },
+  {
+    "msgid": "See |Tools>Misc macros>Prepare for MIDI export| to export your current project as a MIDI file.",
+    "ru": "См. |Tools>Misc macros>Prepare for MIDI export|, чтобы экспортировать текущий проект как MIDI-файл."
+  },
+  {
+    "msgid": "Seed",
+    "ru": "Seed"
+  },
+  {
+    "msgid": "Segoe",
+    "ru": "Segoe"
+  },
+  {
+    "msgid": "Sel (beats)",
+    "ru": "Выб. (доли)"
+  },
+  {
+    "msgid": "Select &all",
+    "ru": "Выбрать &все"
+  }
+]

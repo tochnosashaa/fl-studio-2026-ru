@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Error|Bitmap size is incorrect.",
+    "ru": "Ошибка|Неверный размер Bitmap."
+  },
+  {
+    "msgid": "Error|Can't create new playlist track !",
+    "ru": "Ошибка|Не удалось создать новую дорожку в Плейлисте!"
+  },
+  {
+    "msgid": "Error|Cannot locate sample file",
+    "ru": "Ошибка|Не удалось найти файл сэмпла"
+  },
+  {
+    "msgid": "Error|Could not find any FLP project file in this zipped archive.",
+    "ru": "Ошибка|В этом ZIP-архиве не найдено файлов проекта FLP."
+  },
+  {
+    "msgid": "Error|Could not find default empty project.",
+    "ru": "Ошибка|Не удалось найти стандартный пустой проект."
+  },
+  {
+    "msgid": "Error|Could not find enough valid pattern clips or instances to merge.",
+    "ru": "Ошибка|Не найдено достаточно валидных клипов или экземпляров паттернов для объединения."
+  },
+  {
+    "msgid": "Error|Could not find the plugin database folder.",
+    "ru": "Ошибка|Не удалось найти папку базы данных плагинов."
+  },
+  {
+    "msgid": "Error|Could not open MP3 encoding stream...",
+    "ru": "Ошибка|Не удалось открыть поток кодирования MP3..."
+  },
+  {
+    "msgid": "Error|Could not save to the file |%s|.",
+    "ru": "Ошибка|Не удалось сохранить в файл |%s|."
+  },
+  {
+    "msgid": "Error|Could not'nt create the subdirectory.",
+    "ru": "Ошибка|Не удалось создать подпапку."
+  },
+  {
+    "msgid": "Error|Couldn't create the file \"%s\".",
+    "ru": "Ошибка|Не удалось создать файл \"%s\"."
+  },
+  {
+    "msgid": "Error|Couldn't create the main streaming DirectSound buffer.",
+    "ru": "Ошибка|Не удалось создать основной буфер потоковой передачи DirectSound."
+  },
+  {
+    "msgid": "Error|Couldn't save the MIDI file.",
+    "ru": "Ошибка|Не удалось сохранить MIDI-файл."
+  },
+  {
+    "msgid": "Error|Couldn't set the DirectSound notifications",
+    "ru": "Ошибка|Не удалось установить уведомления DirectSound"
+  },
+  {
+    "msgid": "Error|Couldn't set the DirectSound notificationsBe sure you're using at least DirectX 5.",
+    "ru": "Ошибка|Не удалось установить уведомления DirectSound. Убедитесь, что вы используете как минимум DirectX 5."
+  },
+  {
+    "msgid": "Error|Download can not be deleted.",
+    "ru": "Ошибка|Загрузку невозможно удалить."
+  },
+  {
+    "msgid": "Error|Elastique DLL couldn't be opened. Please reinstall the application.",
+    "ru": "Ошибка|Не удалось открыть Elastique DLL. Пожалуйста, переустановите приложение."
+  },
+  {
+    "msgid": "Error|Error during MIDI export.",
+    "ru": "Ошибка|Ошибка при экспорте MIDI."
+  },
+  {
+    "msgid": "Error|Error in hexadecimal notation - use:",
+    "ru": "Ошибка|Ошибка в шестнадцатеричной записи — используйте:"
+  },
+  {
+    "msgid": "Error|Error in the RTF parser.",
+    "ru": "Ошибка|Ошибка в RTF-парсере."
+  },
+  {
+    "msgid": "Error|Error in value.",
+    "ru": "Ошибка|Ошибка в значении."
+  },
+  {
+    "msgid": "Error|Error retrieving device output info",
+    "ru": "Ошибка|Ошибка при получении информации о выходе устройства"
+  }
+]

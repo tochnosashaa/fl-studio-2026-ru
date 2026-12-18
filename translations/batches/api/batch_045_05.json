@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "^Peak meter",
+    "ru": "^Пиковый метр"
+  },
+  {
+    "msgid": "^Starting time",
+    "ru": "^Время начала"
+  },
+  {
+    "msgid": "^Threaded",
+    "ru": "^Многопоточный"
+  },
+  {
+    "msgid": "^Track latency",
+    "ru": "^Задержка дорожки"
+  },
+  {
+    "msgid": "^^ %d events^",
+    "ru": "^^ %d событий^"
+  },
+  {
+    "msgid": "^^ %d notes^",
+    "ru": "^^ %d нот^"
+  },
+  {
+    "msgid": "^^ 1 event^",
+    "ru": "^^ 1 событие^"
+  },
+  {
+    "msgid": "^^ 1 note^",
+    "ru": "^^ 1 нота^"
+  },
+  {
+    "msgid": "^^%d BPM to %d BPM^%s%%",
+    "ru": "^^%d BPM в %d BPM^%s%%"
+  },
+  {
+    "msgid": "^^%d harmonics^%d",
+    "ru": "^^%d гармоник^%d"
+  },
+  {
+    "msgid": "^^%d harmonics^%d%%",
+    "ru": "^^%d гармоник^%d%%"
+  },
+  {
+    "msgid": "^^%d parameters^",
+    "ru": "^^%d параметров^"
+  },
+  {
+    "msgid": "^^%d regions^%s",
+    "ru": "^^%d регионов^%s"
+  },
+  {
+    "msgid": "^^%d%%^Point %d to %d tension",
+    "ru": "^^%d%%^Натяжение точки %d на %d"
+  },
+  {
+    "msgid": "^^%s format^ASIO - Channel group %d",
+    "ru": "^^%s формат^ASIO - группа каналов %d"
+  },
+  {
+    "msgid": "^^%s^Note slide",
+    "ru": "^^%s^Слайд ноты"
+  },
+  {
+    "msgid": "^^%s^Point %d to %d tension",
+    "ru": "^^%s^Натяжение точки %d на %d"
+  },
+  {
+    "msgid": "^^(Internal)",
+    "ru": "^^(Внутренний)"
+  },
+  {
+    "msgid": "^^(no preview)^Edit scratching envelope",
+    "ru": "^^(без превью)^Редактировать огибающую скретча"
+  },
+  {
+    "msgid": "^^(none available)^",
+    "ru": "^^(нет доступных)^"
+  },
+  {
+    "msgid": "^^(right click to configure) ^Unassigned",
+    "ru": "^^(ПКМ для настройки) ^Не назначено"
+  },
+  {
+    "msgid": "^^1 parameter^",
+    "ru": "^^1 параметр^"
+  }
+]

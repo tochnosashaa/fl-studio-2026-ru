@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Background punches",
+    "ru": "Фоновые удары"
+  },
+  {
+    "msgid": "Background rendering",
+    "ru": "Фоновый рендеринг"
+  },
+  {
+    "msgid": "Backup",
+    "ru": "Резервная копия"
+  },
+  {
+    "msgid": "Backward",
+    "ru": "Назад"
+  },
+  {
+    "msgid": "Bad",
+    "ru": "Плохой"
+  },
+  {
+    "msgid": "Baked: %d / %d (%d)",
+    "ru": "Запечено: %d / %d (%d)"
+  },
+  {
+    "msgid": "Bal",
+    "ru": "Bal"
+  },
+  {
+    "msgid": "Balance",
+    "ru": "Баланс"
+  },
+  {
+    "msgid": "Balloon_Full",
+    "ru": "Balloon_Full"
+  },
+  {
+    "msgid": "Balloon_Light",
+    "ru": "Balloon_Light"
+  },
+  {
+    "msgid": "Balloon_Medium",
+    "ru": "Balloon_Medium"
+  },
+  {
+    "msgid": "Band",
+    "ru": "Полоса"
+  },
+  {
+    "msgid": "Band %d",
+    "ru": "Полоса %d"
+  },
+  {
+    "msgid": "Band %d (%s)",
+    "ru": "Полоса %d (%s)"
+  },
+  {
+    "msgid": "Band distribution",
+    "ru": "Распределение полос"
+  },
+  {
+    "msgid": "Band gain multiplier",
+    "ru": "Множитель усиления полосы"
+  },
+  {
+    "msgid": "Band gain offset",
+    "ru": "Смещение усиления полосы"
+  },
+  {
+    "msgid": "Band panning",
+    "ru": "Панорамирование полосы"
+  },
+  {
+    "msgid": "Band pass",
+    "ru": "Полосовой фильтр"
+  },
+  {
+    "msgid": "Band phaser",
+    "ru": "Полосовой фазер"
+  },
+  {
+    "msgid": "Band solo on Shift",
+    "ru": "Solo полосы при Shift"
+  },
+  {
+    "msgid": "Band stop",
+    "ru": "Режекторный фильтр"
+  }
+]

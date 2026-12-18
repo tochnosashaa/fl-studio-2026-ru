@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "mute/unmute/solo playlist track(s)",
+    "ru": "выключить/включить/соло дорожку(и) плейлиста"
+  },
+  {
+    "msgid": "muted",
+    "ru": "выключен"
+  },
+  {
+    "msgid": "name",
+    "ru": "имя"
+  },
+  {
+    "msgid": "name/color/icon channel(s)",
+    "ru": "имя/цвет/иконка канала(ей)"
+  },
+  {
+    "msgid": "name/color/icon effect",
+    "ru": "имя/цвет/иконка эффекта"
+  },
+  {
+    "msgid": "name/color/icon mixer track(s)",
+    "ru": "имя/цвет/иконка дорожки(и) микшера"
+  },
+  {
+    "msgid": "name/color/icon playlist track(s)",
+    "ru": "имя/цвет/иконка дорожки(и) плейлиста"
+  },
+  {
+    "msgid": "new",
+    "ru": "новый"
+  },
+  {
+    "msgid": "next/previous preset",
+    "ru": "следующий/предыдущий пресет"
+  },
+  {
+    "msgid": "no",
+    "ru": "нет"
+  },
+  {
+    "msgid": "no audio editor",
+    "ru": "нет аудиоредактора"
+  },
+  {
+    "msgid": "no bus",
+    "ru": "нет шины"
+  },
+  {
+    "msgid": "no region settings",
+    "ru": "нет настроек региона"
+  },
+  {
+    "msgid": "no saturation",
+    "ru": "нет сатурации"
+  },
+  {
+    "msgid": "no sound",
+    "ru": "нет звука"
+  },
+  {
+    "msgid": "noise rate",
+    "ru": "уровень шума"
+  },
+  {
+    "msgid": "none",
+    "ru": "нет"
+  },
+  {
+    "msgid": "norm",
+    "ru": "норм"
+  },
+  {
+    "msgid": "normal",
+    "ru": "нормальный"
+  },
+  {
+    "msgid": "normalize",
+    "ru": "нормализовать"
+  },
+  {
+    "msgid": "normalize levels",
+    "ru": "нормализовать уровни"
+  },
+  {
+    "msgid": "normalize regions",
+    "ru": "нормализовать регионы"
+  }
+]

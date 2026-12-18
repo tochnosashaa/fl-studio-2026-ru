@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "What do you want to clone along with the track?",
+    "ru": "Что вы хотите клонировать вместе с дорожкой?"
+  },
+  {
+    "msgid": "What should be done with the samples used in this project?",
+    "ru": "Что сделать с сэмплами, использованными в этом проекте?"
+  },
+  {
+    "msgid": "What's new",
+    "ru": "Что нового"
+  },
+  {
+    "msgid": "What's new in %0:s %1:s",
+    "ru": "Что нового в %0:s %1:s"
+  },
+  {
+    "msgid": "Wheel",
+    "ru": "Колесо"
+  },
+  {
+    "msgid": "When",
+    "ru": "Когда"
+  },
+  {
+    "msgid": "When armed",
+    "ru": "Когда активирован"
+  },
+  {
+    "msgid": "When do you want to install version %s?",
+    "ru": "Когда вы хотите установить версию %s?"
+  },
+  {
+    "msgid": "When done",
+    "ru": "По завершении"
+  },
+  {
+    "msgid": "When prompted, allow the application \"CopyLicenseToAllUsers\" to run as administrator.",
+    "ru": "При появлении запроса разрешите приложению \"CopyLicenseToAllUsers\" запуск от имени администратора."
+  },
+  {
+    "msgid": "When recording or not playing",
+    "ru": "При записи или во время остановки воспроизведения"
+  },
+  {
+    "msgid": "When saving unsaved projects only",
+    "ru": "Только при сохранении несохраненных проектов"
+  },
+  {
+    "msgid": "When starting a new project and when saving unsaved projects",
+    "ru": "При запуске нового проекта и при сохранении несохраненных проектов"
+  },
+  {
+    "msgid": "When starting a new project only",
+    "ru": "Только при запуске нового проекта"
+  },
+  {
+    "msgid": "When this scan has finished, all of your installed plugins will be available in the browser inside |Plugin database\\Installed|.",
+    "ru": "Когда сканирование завершится, все установленные плагины будут доступны в Браузере в папке |Plugin database\\Installed|."
+  },
+  {
+    "msgid": "When unchecked, plugins won't have any automatic tags assigned.",
+    "ru": "Если этот параметр снят, плагинам не будут назначены автоматические теги."
+  },
+  {
+    "msgid": "Which channels to import?",
+    "ru": "Какие каналы импортировать?"
+  },
+  {
+    "msgid": "Which controller to import?",
+    "ru": "Какой контроллер импортировать?"
+  },
+  {
+    "msgid": "Which tracks to import?",
+    "ru": "Какие дорожки импортировать?"
+  },
+  {
+    "msgid": "Whiney male",
+    "ru": "Нытье, мужской голос"
+  },
+  {
+    "msgid": "Whispered",
+    "ru": "Шепот"
+  },
+  {
+    "msgid": "Whistle",
+    "ru": "Свист"
+  }
+]

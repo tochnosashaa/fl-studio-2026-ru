@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Error|The |%s| plugin has caused a critical error while saving its state.",
+    "ru": "Ошибка|Плагин |%s| вызвал критическую ошибку при сохранении своего состояния."
+  },
+  {
+    "msgid": "Error|There are no available effect slots on the mixer track.",
+    "ru": "Ошибка|На дорожке микшера нет доступных слотов для эффектов."
+  },
+  {
+    "msgid": "Error|There are no more free playlist tracks.",
+    "ru": "Ошибка|Больше нет свободных дорожек в плейлисте."
+  },
+  {
+    "msgid": "Error|There is no empty effect slot available in the current mixer track, please switch to another.",
+    "ru": "Ошибка|В текущей дорожке микшера нет свободных слотов для эффектов, пожалуйста, переключитесь на другую."
+  },
+  {
+    "msgid": "Error|There was a problem opening the |%s| engine. The plugin won't work properly.",
+    "ru": "Ошибка|Проблема при открытии движка |%s|. Плагин не будет работать корректно."
+  },
+  {
+    "msgid": "Error|There was a problem saving this file. Please report it to Technical Support|.",
+    "ru": "Ошибка|Проблема при сохранении этого файла. Пожалуйста, сообщите об этом в техническую поддержку|."
+  },
+  {
+    "msgid": "Error|There was an error closing the current project.",
+    "ru": "Ошибка|Произошла ошибка при закрытии текущего проекта."
+  },
+  {
+    "msgid": "Error|There was an error getting the state of the VST3 plugin \"%s\".",
+    "ru": "Ошибка|Произошла ошибка при получении состояния VST3 плагина \"%s\"."
+  },
+  {
+    "msgid": "Error|There was an error loading the settings for the plugin \"%s\".",
+    "ru": "Ошибка|Произошла ошибка при загрузке настроек плагина \"%s\"."
+  },
+  {
+    "msgid": "Error|There was an error retrieving the settings from the VST plugin \"%s\". Its settings will not be saved.",
+    "ru": "Ошибка|Произошла ошибка при получении настроек из VST плагина \"%s\". Его настройки не будут сохранены."
+  },
+  {
+    "msgid": "Error|There was an error sending the settings to the vst plugin \"%s\".",
+    "ru": "Ошибка|Произошла ошибка при отправке настроек в VST плагин \"%s\"."
+  },
+  {
+    "msgid": "Error|There was an error setting the state of a VST2 plugin in the VST3 plugin \"%s\".",
+    "ru": "Ошибка|Произошла ошибка при установке состояния VST2 плагина в VST3 плагин \"%s\"."
+  },
+  {
+    "msgid": "Error|There was an error setting the state of the VST3 plugin \"%s\".",
+    "ru": "Ошибка|Произошла ошибка при установке состояния VST3 плагина \"%s\"."
+  },
+  {
+    "msgid": "Error|There was an error writing the settings for the vst plugin \"%s\".",
+    "ru": "Ошибка|Произошла ошибка при записи настроек VST плагина \"%s\"."
+  },
+  {
+    "msgid": "Error|There were no notes to be saved as a sheet file.",
+    "ru": "Ошибка|Не было нот для сохранения в виде файла нотной записи."
+  },
+  {
+    "msgid": "Error|This functionality is not available on macOS yet.",
+    "ru": "Ошибка|Эта функция ещё не доступна на macOS."
+  },
+  {
+    "msgid": "Error|This generator can't be used as an instrument track.",
+    "ru": "Ошибка|Этот генератор нельзя использовать как инструментальную дорожку."
+  },
+  {
+    "msgid": "Error|This generator can't be used as an instrument track. It will be changed to a normal channel.",
+    "ru": "Ошибка|Этот генератор нельзя использовать как инструментальную дорожку. Он будет преобразован в обычный канал."
+  },
+  {
+    "msgid": "Error|This mixer track is already in use as an instrument or audio track.",
+    "ru": "Ошибка|Эта дорожка микшера уже используется как инструментальная или аудиодорожка."
+  },
+  {
+    "msgid": "Error|This name is longer than %d characters. Please use a shorter name.",
+    "ru": "Ошибка|Это имя длиннее %d символов. Пожалуйста, используйте имя покороче."
+  },
+  {
+    "msgid": "Error|This pack is not licensed. ",
+    "ru": "Ошибка|Этот пак не лицензирован. "
+  },
+  {
+    "msgid": "Error|This pack requires a newer version of FLEX. Please update FL Studio",
+    "ru": "Ошибка|Для этого пака требуется более новая версия FLEX. Пожалуйста, обновите FL Studio"
+  }
+]

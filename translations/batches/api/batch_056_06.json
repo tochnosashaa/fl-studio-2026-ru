@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Option key modifier",
+    "ru": "|Модификатор клавиши Option"
+  },
+  {
+    "msgid": "|Optional graphics & animations",
+    "ru": "|Необязательная графика & анимация"
+  },
+  {
+    "msgid": "|Options",
+    "ru": "|Параметры"
+  },
+  {
+    "msgid": "|Options for generation",
+    "ru": "|Параметры генерации"
+  },
+  {
+    "msgid": "|Options menu",
+    "ru": "|Меню параметров"
+  },
+  {
+    "msgid": "|Order",
+    "ru": "|Порядок"
+  },
+  {
+    "msgid": "|Original sample length",
+    "ru": "|Длина оригинального сэмпла"
+  },
+  {
+    "msgid": "|Original sample tempo",
+    "ru": "|Темп оригинального сэмпла"
+  },
+  {
+    "msgid": "|Osc1 +1 Octave",
+    "ru": "|Osc1 +1 октава"
+  },
+  {
+    "msgid": "|Osc1 +2 Octaves",
+    "ru": "|Osc1 +2 октавы"
+  },
+  {
+    "msgid": "|Osc1 Coarse",
+    "ru": "|Osc1 грубая настройка"
+  },
+  {
+    "msgid": "|Osc1 Fine",
+    "ru": "|Osc1 точная настройка"
+  },
+  {
+    "msgid": "|Osc1 On/Off",
+    "ru": "|Osc1 вкл/выкл"
+  },
+  {
+    "msgid": "|Osc1 Pulse Width",
+    "ru": "|Osc1 ширина импульса"
+  },
+  {
+    "msgid": "|Osc1 Warm",
+    "ru": "|Osc1 теплый звук"
+  },
+  {
+    "msgid": "|Osc1 shape",
+    "ru": "|Osc1 форма"
+  },
+  {
+    "msgid": "|Osc2 +1 Octave",
+    "ru": "|Osc2 +1 октава"
+  },
+  {
+    "msgid": "|Osc2 +2 Octaves",
+    "ru": "|Osc2 +2 октавы"
+  },
+  {
+    "msgid": "|Osc2 Coarse",
+    "ru": "|Osc2 грубая настройка"
+  },
+  {
+    "msgid": "|Osc2 Fine",
+    "ru": "|Osc2 точная настройка"
+  },
+  {
+    "msgid": "|Osc2 On/Off",
+    "ru": "|Osc2 вкл/выкл"
+  },
+  {
+    "msgid": "|Osc2 Pulse Width",
+    "ru": "|Osc2 ширина импульса"
+  }
+]

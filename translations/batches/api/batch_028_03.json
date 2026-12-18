@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "On startup, when starting a new project and when saving unsaved projects",
+    "ru": "При запуске, при создании нового проекта и при сохранении несохраненных проектов"
+  },
+  {
+    "msgid": "Once",
+    "ru": "Однажды"
+  },
+  {
+    "msgid": "One",
+    "ru": "Один"
+  },
+  {
+    "msgid": "One octave down",
+    "ru": "На октаву вниз"
+  },
+  {
+    "msgid": "One octave up",
+    "ru": "На октаву вверх"
+  },
+  {
+    "msgid": "One or more filenames already exist. They will be overwritten. Do you want to continue?",
+    "ru": "Один или несколько имен файлов уже существуют. Они будут перезаписаны. Продолжить?"
+  },
+  {
+    "msgid": "One or more pads don't have a valid name or location. This means they won't be saved. Do you want to continue?",
+    "ru": "Один или несколько пэдов не имеют допустимого имени или расположения. Это значит, что они не будут сохранены. Продолжить?"
+  },
+  {
+    "msgid": "One or more pads have the same filename. You have to fix this before continuing.",
+    "ru": "Один или несколько пэдов имеют одинаковые имена файлов. Это нужно исправить перед продолжением."
+  },
+  {
+    "msgid": "One or more required folders in the |User data folder| could not be created. %s will not be able to function correctly until this is fixed.",
+    "ru": "Один или несколько необходимых папок в |папке пользовательских данных| не удалось создать. %s не сможет работать корректно, пока это не будет исправлено."
+  },
+  {
+    "msgid": "One plugin",
+    "ru": "Один плагин"
+  },
+  {
+    "msgid": "One semitone down",
+    "ru": "На один полутон вниз"
+  },
+  {
+    "msgid": "One semitone up",
+    "ru": "На один полутон вверх"
+  },
+  {
+    "msgid": "One shot",
+    "ru": "One shot"
+  },
+  {
+    "msgid": "One-Shot",
+    "ru": "One-Shot"
+  },
+  {
+    "msgid": "One-click audio recording",
+    "ru": "Аудиозапись в один клик"
+  },
+  {
+    "msgid": "One-shot",
+    "ru": "One-shot"
+  },
+  {
+    "msgid": "Online content",
+    "ru": "Онлайн-контент"
+  },
+  {
+    "msgid": "Online content library",
+    "ru": "Библиотека онлайн-контента"
+  },
+  {
+    "msgid": "Online help",
+    "ru": "Онлайн-справка"
+  },
+  {
+    "msgid": "Online registration is easy and could be very helpful",
+    "ru": "Онлайн-регистрация — это просто и может быть очень полезно"
+  },
+  {
+    "msgid": "Only available for Producer Edition or above, or DirectWave.",
+    "ru": "Доступно только в Producer Edition или выше, либо в DirectWave."
+  },
+  {
+    "msgid": "Only available in Producer Edition or above.",
+    "ru": "Доступно только в Producer Edition или выше."
+  }
+]

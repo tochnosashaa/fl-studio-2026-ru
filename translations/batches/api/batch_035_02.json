@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Save plugin version",
+    "ru": "Сохранить версию плагина"
+  },
+  {
+    "msgid": "Save preset",
+    "ru": "Сохранить пресет"
+  },
+  {
+    "msgid": "Save preset &as...",
+    "ru": "Сохранить пресет &как..."
+  },
+  {
+    "msgid": "Save preset as...",
+    "ru": "Сохранить пресет как..."
+  },
+  {
+    "msgid": "Save preset...",
+    "ru": "Сохранить пресет..."
+  },
+  {
+    "msgid": "Save presets...",
+    "ru": "Сохранить пресеты..."
+  },
+  {
+    "msgid": "Save processed sample...",
+    "ru": "Сохранить обработанный сэмпл..."
+  },
+  {
+    "msgid": "Save project bones (channel / effect presets && scores) subdirectory in...",
+    "ru": "Сохранить подпапку project bones (пресеты канала / эффекта && партитуры) в..."
+  },
+  {
+    "msgid": "Save sample",
+    "ru": "Сохранить сэмпл"
+  },
+  {
+    "msgid": "Save sample as 24Bit .wav file...",
+    "ru": "Сохранить сэмпл как 24Bit .wav файл..."
+  },
+  {
+    "msgid": "Save sample as 24bit .wav file...",
+    "ru": "Сохранить сэмпл как 24bit .wav файл..."
+  },
+  {
+    "msgid": "Save sample as...",
+    "ru": "Сохранить сэмпл как..."
+  },
+  {
+    "msgid": "Save sample selection",
+    "ru": "Сохранить выделенный сэмпл"
+  },
+  {
+    "msgid": "Save search result as tab",
+    "ru": "Сохранить результат поиска как вкладку"
+  },
+  {
+    "msgid": "Save single-cycle audio file",
+    "ru": "Сохранить одноцикловый аудиофайл"
+  },
+  {
+    "msgid": "Save still image",
+    "ru": "Сохранить неподвижное изображение"
+  },
+  {
+    "msgid": "Save tempo information",
+    "ru": "Сохранить информацию о темпе"
+  },
+  {
+    "msgid": "Save the project",
+    "ru": "Сохранить проект"
+  },
+  {
+    "msgid": "Save to new project folder...",
+    "ru": "Сохранить в новую папку проекта..."
+  },
+  {
+    "msgid": "Save to the folder",
+    "ru": "Сохранить в папку"
+  },
+  {
+    "msgid": "Save to the project data folder if there is one",
+    "ru": "Сохранить в папку данных проекта, если она существует"
+  },
+  {
+    "msgid": "Save undo",
+    "ru": "Сохранить отмену"
+  }
+]

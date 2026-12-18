@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Fade in curve",
+    "ru": "Кривая нарастания"
+  },
+  {
+    "msgid": "Fade in curve shape",
+    "ru": "Форма кривой нарастания"
+  },
+  {
+    "msgid": "Fade out curve",
+    "ru": "Кривая затухания"
+  },
+  {
+    "msgid": "Fade out curve shape",
+    "ru": "Форма кривой затухания"
+  },
+  {
+    "msgid": "Fade set manually",
+    "ru": "Фейды заданы вручную"
+  },
+  {
+    "msgid": "Fade stereo",
+    "ru": "Стерео фейд"
+  },
+  {
+    "msgid": "Fade-out",
+    "ru": "Затухание"
+  },
+  {
+    "msgid": "Fades",
+    "ru": "Фейды"
+  },
+  {
+    "msgid": "Failed",
+    "ru": "Ошибка"
+  },
+  {
+    "msgid": "Failed accessing device",
+    "ru": "Ошибка доступа к устройству"
+  },
+  {
+    "msgid": "Failed downloading news. Error %d.",
+    "ru": "Ошибка загрузки новостей. Ошибка %d."
+  },
+  {
+    "msgid": "Failed encoding.",
+    "ru": "Ошибка кодирования."
+  },
+  {
+    "msgid": "Failed exporting.",
+    "ru": "Ошибка экспорта."
+  },
+  {
+    "msgid": "Failed opening AudioRestore plugin - not valid.",
+    "ru": "Ошибка открытия плагина AudioRestore — недействителен."
+  },
+  {
+    "msgid": "Failed opening AudioRestore plugin.",
+    "ru": "Ошибка открытия плагина AudioRestore."
+  },
+  {
+    "msgid": "Failed saving.",
+    "ru": "Ошибка сохранения."
+  },
+  {
+    "msgid": "Failed to add a channel",
+    "ru": "Не удалось добавить канал"
+  },
+  {
+    "msgid": "Failed to clone audio track",
+    "ru": "Не удалось клонировать аудиодорожку"
+  },
+  {
+    "msgid": "Failed to clone instrument track",
+    "ru": "Не удалось клонировать дорожку инструмента"
+  },
+  {
+    "msgid": "Failed to clone track",
+    "ru": "Не удалось клонировать дорожку"
+  },
+  {
+    "msgid": "Failed to close",
+    "ru": "Не удалось закрыть"
+  },
+  {
+    "msgid": "Failed to copy license",
+    "ru": "Не удалось скопировать лицензию"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "saved as separate files before the program can be imported.",
+    "ru": "должны быть сохранены как отдельные файлы, прежде чем программа сможет быть импортирована."
+  },
+  {
+    "msgid": "saw",
+    "ru": "пила"
+  },
+  {
+    "msgid": "scale",
+    "ru": "масштабировать"
+  },
+  {
+    "msgid": "scale levels",
+    "ru": "масштабировать уровни"
+  },
+  {
+    "msgid": "score",
+    "ru": "партитура"
+  },
+  {
+    "msgid": "score dumping",
+    "ru": "дамп партитуры"
+  },
+  {
+    "msgid": "score flipping",
+    "ru": "инверсия партитуры"
+  },
+  {
+    "msgid": "score loading",
+    "ru": "загрузка партитуры"
+  },
+  {
+    "msgid": "score log dump",
+    "ru": "дамп лога партитуры"
+  },
+  {
+    "msgid": "scratch (envelope)",
+    "ru": "scratch (огибающая)"
+  },
+  {
+    "msgid": "script: %s",
+    "ru": "скрипт: %s"
+  },
+  {
+    "msgid": "sec",
+    "ru": "сек"
+  },
+  {
+    "msgid": "seconds ago",
+    "ru": "сек. назад"
+  },
+  {
+    "msgid": "section",
+    "ru": "секция"
+  },
+  {
+    "msgid": "select",
+    "ru": "выбрать"
+  },
+  {
+    "msgid": "select %s",
+    "ru": "выбрать %s"
+  },
+  {
+    "msgid": "select preset",
+    "ru": "выбрать пресет"
+  },
+  {
+    "msgid": "selection",
+    "ru": "выделение"
+  },
+  {
+    "msgid": "self-conv",
+    "ru": "self-conv"
+  },
+  {
+    "msgid": "self: %d samples",
+    "ru": "self: %d сэмплов"
+  },
+  {
+    "msgid": "semi-transposed",
+    "ru": "полуперенесенный"
+  },
+  {
+    "msgid": "semitone",
+    "ru": "полутон"
+  }
+]

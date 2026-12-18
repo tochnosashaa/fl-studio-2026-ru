@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "|Show items with any tags",
+    "ru": "|Показывать элементы с любыми тегами"
+  },
+  {
+    "msgid": "|Show keyboard",
+    "ru": "|Показать клавиатуру"
+  },
+  {
+    "msgid": "|Show level markers",
+    "ru": "|Показать маркеры уровня"
+  },
+  {
+    "msgid": "|Show main input peaks",
+    "ru": "|Показать пики основного входа"
+  },
+  {
+    "msgid": "|Show mixer track routing in channel rack",
+    "ru": "|Показать маршрутизацию дорожек Mixer в Channel Rack"
+  },
+  {
+    "msgid": "|Show more information about the editions and compare them",
+    "ru": "|Показать больше информации об изданиях и сравнить их"
+  },
+  {
+    "msgid": "|Show note labels",
+    "ru": "|Показать названия нот"
+  },
+  {
+    "msgid": "|Show or hide pitch editor",
+    "ru": "|Показать или скрыть редактор высоты тона"
+  },
+  {
+    "msgid": "|Show or hide the FX panel",
+    "ru": "|Показать или скрыть FX панель"
+  },
+  {
+    "msgid": "|Show output peaks",
+    "ru": "|Показать пики выхода"
+  },
+  {
+    "msgid": "|Show output spectrogram",
+    "ru": "|Показать спектрограмму выхода"
+  },
+  {
+    "msgid": "|Show pads",
+    "ru": "|Показать пэды"
+  },
+  {
+    "msgid": "|Show parameter connections",
+    "ru": "|Показать связи параметров"
+  },
+  {
+    "msgid": "|Show password",
+    "ru": "|Показать пароль"
+  },
+  {
+    "msgid": "|Show peaks on editor",
+    "ru": "|Показать пики в редакторе"
+  },
+  {
+    "msgid": "|Show plugin editor",
+    "ru": "|Показать редактор плагина"
+  },
+  {
+    "msgid": "|Show preset list",
+    "ru": "|Показать список пресетов"
+  },
+  {
+    "msgid": "|Show preview keyboard",
+    "ru": "|Показать клавиатуру предварительного просмотра"
+  },
+  {
+    "msgid": "|Show script tabs",
+    "ru": "|Показать вкладки скриптов"
+  },
+  {
+    "msgid": "|Show the aboutbox (click on it to close it)",
+    "ru": "|Показать окно «О программе» (нажмите на него, чтобы закрыть)"
+  },
+  {
+    "msgid": "|Show the output folder in a file browser",
+    "ru": "|Показать папку вывода в браузере файлов"
+  },
+  {
+    "msgid": "|Show window",
+    "ru": "|Показать окно"
+  }
+]

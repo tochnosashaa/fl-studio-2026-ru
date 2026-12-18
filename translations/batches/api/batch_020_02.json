@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Glass",
+    "ru": "Стекло"
+  },
+  {
+    "msgid": "Glass effect",
+    "ru": "Эффект стекла"
+  },
+  {
+    "msgid": "Glide",
+    "ru": "Glide"
+  },
+  {
+    "msgid": "GlissandoBtn",
+    "ru": "GlissandoBtn"
+  },
+  {
+    "msgid": "Global",
+    "ru": "Глобальный"
+  },
+  {
+    "msgid": "Global EQ",
+    "ru": "Глобальный EQ"
+  },
+  {
+    "msgid": "Global LFO amount",
+    "ru": "Глобальная глубина LFO"
+  },
+  {
+    "msgid": "Global LFO phase",
+    "ru": "Глобальная фаза LFO"
+  },
+  {
+    "msgid": "Global LFO speed",
+    "ru": "Глобальная скорость LFO"
+  },
+  {
+    "msgid": "Global envelope attack scale",
+    "ru": "Глобальный масштаб атаки огибающей"
+  },
+  {
+    "msgid": "Global envelope attack time",
+    "ru": "Глобальное время атаки огибающей"
+  },
+  {
+    "msgid": "Global envelope decay scale",
+    "ru": "Глобальный масштаб спада огибающей"
+  },
+  {
+    "msgid": "Global envelope release scale",
+    "ru": "Глобальный масштаб затухания огибающей"
+  },
+  {
+    "msgid": "Global envelope sustain offset",
+    "ru": "Глобальный офсет сустейна огибающей"
+  },
+  {
+    "msgid": "Global link settings",
+    "ru": "Глобальные настройки связи"
+  },
+  {
+    "msgid": "Global transport",
+    "ru": "Глобальный транспорт"
+  },
+  {
+    "msgid": "Glockenspiel",
+    "ru": "Глокеншпиль"
+  },
+  {
+    "msgid": "Glossy",
+    "ru": "Глянцевый"
+  },
+  {
+    "msgid": "Glow",
+    "ru": "Свечение"
+  },
+  {
+    "msgid": "GlowDot",
+    "ru": "GlowDot"
+  },
+  {
+    "msgid": "Glowing lights",
+    "ru": "Светящиеся огни"
+  },
+  {
+    "msgid": "Glowstick",
+    "ru": "Glowstick"
+  }
+]

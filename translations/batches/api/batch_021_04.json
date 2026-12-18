@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "IMPACT",
+    "ru": "IMPACT"
+  },
+  {
+    "msgid": "IMPORTANT!",
+    "ru": "ВАЖНО!"
+  },
+  {
+    "msgid": "IN/OUT DIFFERENCE",
+    "ru": "РАЗНИЦА ВХОД/ВЫХОД"
+  },
+  {
+    "msgid": "INPUT FILTER",
+    "ru": "ВХОДНОЙ ФИЛЬТР"
+  },
+  {
+    "msgid": "INS %d",
+    "ru": "ИНС %d"
+  },
+  {
+    "msgid": "INSTALLED",
+    "ru": "УСТАНОВЛЕНО"
+  },
+  {
+    "msgid": "INTERNAL",
+    "ru": "ВНУТРЕННИЙ"
+  },
+  {
+    "msgid": "INV FEEDBACK",
+    "ru": "INV FEEDBACK"
+  },
+  {
+    "msgid": "INVERT",
+    "ru": "ИНВЕРТИРОВАТЬ"
+  },
+  {
+    "msgid": "INVERT POLARITY",
+    "ru": "ИНВЕРТИРОВАТЬ ПОЛЯРНОСТЬ"
+  },
+  {
+    "msgid": "INVERT WET",
+    "ru": "ИНВЕРТИРОВАТЬ WET"
+  },
+  {
+    "msgid": "ITU-R BS.1770 based loudness measurement",
+    "ru": "Измерение громкости на основе ITU-R BS.1770\n"
+  },
+  {
+    "msgid": "Icons only",
+    "ru": "Только иконки"
+  },
+  {
+    "msgid": "Identification",
+    "ru": "Идентификация"
+  },
+  {
+    "msgid": "If it has to be unlocked, please make sure that you unlocked it correctly.",
+    "ru": "Если его нужно разблокировать, убедитесь, что вы разблокировали его правильно."
+  },
+  {
+    "msgid": "If you believe this sample should not be tempo-synchronized, select no tempo.",
+    "ru": "Если вы считаете, что этот сэмпл не должен синхронизироваться с темпом, выберите «нет темпа»."
+  },
+  {
+    "msgid": "If you didn't receive a code, click the |Send new code| button.",
+    "ru": "Если вы не получили код, нажмите кнопку |Отправить новый код|."
+  },
+  {
+    "msgid": "If you didn't receive this e-mail, please check your spam folder or log in to your account.",
+    "ru": "Если вы не получили это письмо, пожалуйста, проверьте папку со спамом или войдите в свой аккаунт."
+  },
+  {
+    "msgid": "If you select No, the moved marker will be shifted to the right.",
+    "ru": "Если вы выберете «Нет», перемещенный маркер будет сдвинут вправо."
+  },
+  {
+    "msgid": "If you simply wish to synchronize this sample with the project, select the project's tempo.",
+    "ru": "Если вы просто хотите синхронизировать этот сэмпл с проектом, выберите темп проекта."
+  },
+  {
+    "msgid": "If you wish to install the %s VSTi plugin, please select the folder in which your other VSTi plugins are...",
+    "ru": "Если вы хотите установить плагин %s VSTi, пожалуйста, выберите папку, в которой находятся ваши другие VSTi плагины..."
+  },
+  {
+    "msgid": "Ignore host selection",
+    "ru": "Игнорировать выбор хоста"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Device used by another application ",
+    "ru": "Устройство используется другим приложением "
+  },
+  {
+    "msgid": "Diagnostics",
+    "ru": "Диагностика"
+  },
+  {
+    "msgid": "Diapason",
+    "ru": "Diapason"
+  },
+  {
+    "msgid": "Different filter solo types are used depending on the target Band filter type",
+    "ru": "Используются разные типы соло-фильтров в зависимости от типа полосового фильтра цели"
+  },
+  {
+    "msgid": "Diffusion",
+    "ru": "Диффузия"
+  },
+  {
+    "msgid": "DigiWheel",
+    "ru": "DigiWheel"
+  },
+  {
+    "msgid": "Digit",
+    "ru": "Цифра"
+  },
+  {
+    "msgid": "DigitWheel",
+    "ru": "DigitWheel"
+  },
+  {
+    "msgid": "Digits",
+    "ru": "Цифры"
+  },
+  {
+    "msgid": "Dimen",
+    "ru": "Dimen"
+  },
+  {
+    "msgid": "Diminished",
+    "ru": "Уменьшенный"
+  },
+  {
+    "msgid": "DirectSound devices",
+    "ru": "Устройства DirectSound"
+  },
+  {
+    "msgid": "DirectSound properties",
+    "ru": "Свойства DirectSound"
+  },
+  {
+    "msgid": "DirectWave Instrument rendering",
+    "ru": "Рендеринг инструмента DirectWave"
+  },
+  {
+    "msgid": "DirectWave VSTi",
+    "ru": "DirectWave VSTi"
+  },
+  {
+    "msgid": "Directories",
+    "ru": "Директории"
+  },
+  {
+    "msgid": "Directory is empty!",
+    "ru": "Директория пуста!"
+  },
+  {
+    "msgid": "Disable routing?|Some plugins use this track route. These plugins might no longer output audio to the correct track if this route is disabled.",
+    "ru": "Отключить маршрутизацию?|Некоторые плагины используют маршрут этой дорожки. Если этот маршрут будет отключен, эти плагины могут перестать выводить аудио на правильную дорожку."
+  },
+  {
+    "msgid": "Disable sync",
+    "ru": "Отключить синхронизацию"
+  },
+  {
+    "msgid": "Disarm selected track(s)",
+    "ru": "Снять с вооружения выбранную(ые) дорожку(и)"
+  },
+  {
+    "msgid": "Discard",
+    "ru": "Отбросить"
+  },
+  {
+    "msgid": "Discard changes",
+    "ru": "Отбросить изменения"
+  }
+]

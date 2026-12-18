@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "MODULATION ",
+    "ru": "МОДУЛЯЦИЯ "
+  },
+  {
+    "msgid": "MODULATION 1",
+    "ru": "МОДУЛЯЦИЯ 1"
+  },
+  {
+    "msgid": "MODULATION 2",
+    "ru": "МОДУЛЯЦИЯ 2"
+  },
+  {
+    "msgid": "MONITOR",
+    "ru": "МОНИТОР"
+  },
+  {
+    "msgid": "MONO \nVOICE",
+    "ru": "МОНО \nГОЛОС"
+  },
+  {
+    "msgid": "MONO INPUT",
+    "ru": "МОНО ВХОД"
+  },
+  {
+    "msgid": "MORPHING EQUALIZER",
+    "ru": "МОРФИНГ-ЭКВАЛАЙЗЕР"
+  },
+  {
+    "msgid": "MOUSE MAT",
+    "ru": "МЫШИНЫЙ КОВРИК"
+  },
+  {
+    "msgid": "MOVE RATE",
+    "ru": "СКОРОСТЬ ДВИЖЕНИЯ"
+  },
+  {
+    "msgid": "MOVEMENT",
+    "ru": "ДВИЖЕНИЕ"
+  },
+  {
+    "msgid": "MP&3 file...",
+    "ru": "MP&3 файл..."
+  },
+  {
+    "msgid": "MP3 bitrate",
+    "ru": "Битрейт MP3"
+  },
+  {
+    "msgid": "MP3 export",
+    "ru": "Экспорт MP3"
+  },
+  {
+    "msgid": "MST:Chorus",
+    "ru": "MST:Chorus"
+  },
+  {
+    "msgid": "MST:Dub Delay",
+    "ru": "MST:Dub Delay"
+  },
+  {
+    "msgid": "MST:Flanger",
+    "ru": "MST:Flanger"
+  },
+  {
+    "msgid": "MST:Leslie",
+    "ru": "MST:Leslie"
+  },
+  {
+    "msgid": "MST:Multi tap",
+    "ru": "MST:Multi tap"
+  },
+  {
+    "msgid": "MST:Phaser",
+    "ru": "MST:Phaser"
+  },
+  {
+    "msgid": "MST:Tremolo",
+    "ru": "MST:Tremolo"
+  },
+  {
+    "msgid": "MTC 24 fps",
+    "ru": "MTC 24 fps"
+  },
+  {
+    "msgid": "MTC 24 fps (film)",
+    "ru": "MTC 24 fps (кино)"
+  }
+]

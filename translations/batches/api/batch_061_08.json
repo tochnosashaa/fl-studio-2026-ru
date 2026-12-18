@@ -1,0 +1,66 @@
+[
+  {
+    "msgid": "|^d^^PgUp/PgDn^Channel display filter",
+    "ru": "|^d^^PgUp/PgDn^Фильтр отображения каналов"
+  },
+  {
+    "msgid": "|^d^^S ^Display waveform / spectrum",
+    "ru": "|^d^^S ^Отображать форму волны / спектр"
+  },
+  {
+    "msgid": "|^d^^ScrLk^Scrolls to reach time markers",
+    "ru": "|^d^^ScrLk^Прокрутка к маркерам времени"
+  },
+  {
+    "msgid": "|^d^^Set loop point",
+    "ru": "|^d^^Установить точку цикла"
+  },
+  {
+    "msgid": "|^d^^Shift+Ctrl+S^Save as... / save new version",
+    "ru": "|^d^^Shift+Ctrl+S^Сохранить как... / сохранить новую версию"
+  },
+  {
+    "msgid": "|^d^^Shift+F^Show fade editing controls",
+    "ru": "|^d^^Shift+F^Показать элементы управления редактированием фейдов"
+  },
+  {
+    "msgid": "|^d^^Space ^Stop",
+    "ru": "|^d^^Space ^Стоп"
+  },
+  {
+    "msgid": "|^d^^Space^Stop",
+    "ru": "|^d^^Space^Стоп"
+  },
+  {
+    "msgid": "|^d^^Z ^Zoom",
+    "ru": "|^d^^Z ^Масштаб"
+  },
+  {
+    "msgid": "|^d^^shift^Replace the channel's sample",
+    "ru": "|^d^^shift^Заменить сэмпл канала"
+  },
+  {
+    "msgid": "|^d^h^^No undo ^Generate random preset",
+    "ru": "|^d^h^^Без отмены ^Сгенерировать случайный пресет"
+  },
+  {
+    "msgid": "|^h^^Unsafe^Cursors scaling factor",
+    "ru": "|^h^^Unsafe^Коэффициент масштабирования курсоров"
+  },
+  {
+    "msgid": "|dB range",
+    "ru": "|Диапазон dB"
+  },
+  {
+    "msgid": "|effects target",
+    "ru": "|Цель эффектов"
+  },
+  {
+    "msgid": "Opacity   Object",
+    "ru": "Прозрачность   Объект"
+  },
+  {
+    "msgid": "nudge +",
+    "ru": "сдвиг +"
+  }
+]

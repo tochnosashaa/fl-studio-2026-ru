@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "algorithm",
+    "ru": "алгоритм"
+  },
+  {
+    "msgid": "all",
+    "ru": "все"
+  },
+  {
+    "msgid": "all effects",
+    "ru": "все эффекты"
+  },
+  {
+    "msgid": "all keys",
+    "ru": "все клавиши"
+  },
+  {
+    "msgid": "also for rendertargets",
+    "ru": "также для целей рендеринга"
+  },
+  {
+    "msgid": "alt",
+    "ru": "alt"
+  },
+  {
+    "msgid": "alternate dual",
+    "ru": "альтернативный dual"
+  },
+  {
+    "msgid": "alternate dual / quad",
+    "ru": "альтернативный dual / quad"
+  },
+  {
+    "msgid": "alternate triple",
+    "ru": "альтернативный triple"
+  },
+  {
+    "msgid": "alternate triple / penta",
+    "ru": "альтернативный triple / penta"
+  },
+  {
+    "msgid": "amount",
+    "ru": "количество"
+  },
+  {
+    "msgid": "amp",
+    "ru": "amp"
+  },
+  {
+    "msgid": "amt",
+    "ru": "amt"
+  },
+  {
+    "msgid": "analyze audio file",
+    "ru": "анализировать аудиофайл"
+  },
+  {
+    "msgid": "and the plugin(s) will be ignored.",
+    "ru": "и плагин(и) будут проигнорированы."
+  },
+  {
+    "msgid": "any arrangement",
+    "ru": "любая аранжировка"
+  },
+  {
+    "msgid": "apr",
+    "ru": "apr"
+  },
+  {
+    "msgid": "are",
+    "ru": "являются"
+  },
+  {
+    "msgid": "arpeggiator",
+    "ru": "арпеджиатор"
+  },
+  {
+    "msgid": "arrangement module",
+    "ru": "модуль аранжировки"
+  },
+  {
+    "msgid": "articulate",
+    "ru": "артикулировать"
+  },
+  {
+    "msgid": "articulators",
+    "ru": "артикуляторы"
+  }
+]

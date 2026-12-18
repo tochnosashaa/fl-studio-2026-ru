@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Offset all levels by value",
+    "ru": "Сместить все уровни на значение"
+  },
+  {
+    "msgid": "Offset all levels by value and increment offset",
+    "ru": "Сместить все уровни на значение и увеличить смещение"
+  },
+  {
+    "msgid": "Offset\\x0B",
+    "ru": "Смещение\\x0B"
+  },
+  {
+    "msgid": "Ogg Vorbis export",
+    "ru": "Экспорт Ogg Vorbis"
+  },
+  {
+    "msgid": "Ogun homepage",
+    "ru": "Главная страница Ogun"
+  },
+  {
+    "msgid": "Ok",
+    "ru": "Ok"
+  },
+  {
+    "msgid": "Ok, might buy later...",
+    "ru": "Ok, возможно, куплю позже..."
+  },
+  {
+    "msgid": "Old license|%s needs to be unlocked. Please re-enter your account login details in the unlock window.",
+    "ru": "Старая лицензия|%s требует разблокировки. Пожалуйста, повторно введите данные вашей учетной записи в окне разблокировки."
+  },
+  {
+    "msgid": "Old projects",
+    "ru": "Старые проекты"
+  },
+  {
+    "msgid": "Old woman",
+    "ru": "Old woman"
+  },
+  {
+    "msgid": "Omni",
+    "ru": "Omni"
+  },
+  {
+    "msgid": "Omni - ",
+    "ru": "Omni - "
+  },
+  {
+    "msgid": "Omni - %s",
+    "ru": "Omni - %s"
+  },
+  {
+    "msgid": "Omni preview MIDI channel",
+    "ru": "Предпросмотр Omni MIDI channel"
+  },
+  {
+    "msgid": "On (FLAC Compressed)",
+    "ru": "Вкл. (сжатие FLAC)"
+  },
+  {
+    "msgid": "On (Uncompressed)",
+    "ru": "Вкл. (без сжатия)"
+  },
+  {
+    "msgid": "On demand",
+    "ru": "По запросу"
+  },
+  {
+    "msgid": "On desktop",
+    "ru": "На рабочем столе"
+  },
+  {
+    "msgid": "On input",
+    "ru": "При вводе"
+  },
+  {
+    "msgid": "On over",
+    "ru": "При наведении"
+  },
+  {
+    "msgid": "On play",
+    "ru": "При воспроизведении"
+  },
+  {
+    "msgid": "On press",
+    "ru": "При нажатии"
+  }
+]

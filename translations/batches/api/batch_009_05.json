@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "Browser refreshed due to activity in monitored folders",
+    "ru": "Браузер обновлен из-за активности в отслеживаемых папках"
+  },
+  {
+    "msgid": "Browser view\\x0B",
+    "ru": "Вид Браузера\\x0B"
+  },
+  {
+    "msgid": "Buffer length %dsmp (%dms)",
+    "ru": "Длина буфера %dsmp (%dms)"
+  },
+  {
+    "msgid": "Buffer offset",
+    "ru": "Смещение буфера"
+  },
+  {
+    "msgid": "Building block",
+    "ru": "Строительный блок"
+  },
+  {
+    "msgid": "Bulge_H",
+    "ru": "Bulge_H"
+  },
+  {
+    "msgid": "Bulge_V",
+    "ru": "Bulge_V"
+  },
+  {
+    "msgid": "Burn MIDI to",
+    "ru": "Записать MIDI в"
+  },
+  {
+    "msgid": "Burn all looping channels",
+    "ru": "Записать все зацикленные каналы"
+  },
+  {
+    "msgid": "Burn selected channels",
+    "ru": "Записать выбранные каналы"
+  },
+  {
+    "msgid": "Burn selected loops to pattern",
+    "ru": "Записать выбранные петли в паттерн"
+  },
+  {
+    "msgid": "Burn to pattern",
+    "ru": "Записать в паттерн"
+  },
+  {
+    "msgid": "Burning",
+    "ru": "Запись..."
+  },
+  {
+    "msgid": "Bus isn't mapped",
+    "ru": "Шина не назначена"
+  },
+  {
+    "msgid": "Button",
+    "ru": "Кнопка"
+  },
+  {
+    "msgid": "Button caption",
+    "ru": "Надпись на кнопке"
+  },
+  {
+    "msgid": "Button1",
+    "ru": "Button1"
+  },
+  {
+    "msgid": "Buttons",
+    "ru": "Кнопки"
+  },
+  {
+    "msgid": "Buy",
+    "ru": "Купить"
+  },
+  {
+    "msgid": "Buy ",
+    "ru": "Купить "
+  },
+  {
+    "msgid": "Buy %s",
+    "ru": "Купить %s"
+  },
+  {
+    "msgid": "Buy %s...",
+    "ru": "Купить %s..."
+  }
+]

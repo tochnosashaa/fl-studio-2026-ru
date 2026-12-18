@@ -1,0 +1,90 @@
+[
+  {
+    "msgid": "-Other options",
+    "ru": "-Другие параметры"
+  },
+  {
+    "msgid": "-Output track offset",
+    "ru": "-Смещение выходной дорожки"
+  },
+  {
+    "msgid": "-Pad",
+    "ru": "-Пэд"
+  },
+  {
+    "msgid": "-Palette",
+    "ru": "-Палитра"
+  },
+  {
+    "msgid": "-Panel",
+    "ru": "-Панель"
+  },
+  {
+    "msgid": "-Panic",
+    "ru": "-Паника"
+  },
+  {
+    "msgid": "-Parameters",
+    "ru": "-Параметры"
+  },
+  {
+    "msgid": "-Peak meter",
+    "ru": "-Пиковый метр"
+  },
+  {
+    "msgid": "-Per clip settings",
+    "ru": "-Настройки для каждого клипа"
+  },
+  {
+    "msgid": "-Piano roll",
+    "ru": "-Пиано-ролл"
+  },
+  {
+    "msgid": "-Piano roll notes",
+    "ru": "-Ноты Пиано-ролл"
+  },
+  {
+    "msgid": "-Pitch",
+    "ru": "-Высота тона"
+  },
+  {
+    "msgid": "-Plane(s)",
+    "ru": "-Плоскость(и)"
+  },
+  {
+    "msgid": "-Position",
+    "ru": "-Позиция"
+  },
+  {
+    "msgid": "-Position sync",
+    "ru": "-Синхронизация позиции"
+  },
+  {
+    "msgid": "-Precision",
+    "ru": "-Точность"
+  },
+  {
+    "msgid": "-Precount duration",
+    "ru": "-Длительность предсчета"
+  },
+  {
+    "msgid": "-Presets",
+    "ru": "-Пресеты"
+  },
+  {
+    "msgid": "-Press",
+    "ru": "-Нажать"
+  },
+  {
+    "msgid": "-Processing",
+    "ru": "-Обработка"
+  },
+  {
+    "msgid": "-Program",
+    "ru": "-Программа"
+  },
+  {
+    "msgid": "-Program mode",
+    "ru": "-Режим программы"
+  }
+]
