@@ -70,8 +70,9 @@ fl-studio-2026-ru/
 │   ├── moe_pack.py            # сборка .moe из словаря
 │   ├── moe_unpack.py          # расшифровка .moe -> .mo, статистика
 │   ├── mo_dump.py             # дамп расшифрованного MO из памяти FL
-│   ├── install_moe.py         # установка пакета в FL (UAC, бэкап, ACL)
+│   ├── install_moe.py         # установка пакетов в FL (UAC, бэкап, ACL)
 │   ├── toggle.py              # глобальный хоткей RU/EN
+│   ├── setup_startup.py       # автозагрузка переключателя при входе в Windows
 │   ├── api_translate_run.py   # пакетный прогон перевода через API
 │   ├── finalize_api.py        # валидация и мердж переводов
 │   ├── repair_hard.py         # авто/ручные исправления hard-fail строк
@@ -105,19 +106,21 @@ fl-studio-2026-ru/
 и следовать [`docs/QUICKSTART.md`](docs/QUICKSTART.md). Кратко:
 
 ```powershell
-# из распакованного архива с ru.moe, en.moe и install_moe.py
+# из распакованного архива с ru.moe, en.moe, install_moe.py и setup_startup.py
 python install_moe.py --moe ru.moe --en en.moe
 # затем в FL Studio: Options -> General settings -> Language -> German
-# (русский пакет лежит в слоте de), перезапустить FL Studio
+# (пакеты лежат в слоте de; стартует английский пакет, поэтому интерфейс
+#  остаётся английским, а не немецким), перезапустить FL Studio
+
+# запустить переключатель и добавить его в автозагрузку Windows
+python setup_startup.py --start
 ```
 
-После установки доступен тумблер RU/EN:
-
-```powershell
-python toggle.py                 # хоткей Ctrl+Alt+Shift+L
-python toggle.py --switch-once   # переключить один раз
-python tools/quiz.py             # тренажёр терминов
-```
+После этого **Ctrl+Alt+Shift+L** переключает RU/EN (в репозитории —
+`python tools/setup_startup.py --start` или `python tools/toggle.py`).
+Хоткей работает, только пока запущен `toggle.py`. Разовое переключение без
+хоткея: `python toggle.py --switch-once`. Тренажёр терминов:
+`python tools/quiz.py`.
 
 ---
 
@@ -144,14 +147,16 @@ python tools/moe_pack.py --key research/moe_key.bin `
   --base-mo research/de_plain.mo `
   --dict translations/messages_en.json --out build/en.moe
 
-# 3. Установить (UAC, бэкап de.moe.orig, ACL для тумблера)
+# 3. Установить (UAC, бэкап de.moe.orig, ACL для тумблера).
+#    По умолчанию стартует английский пакет; --start ru включит русский сразу.
 python tools/install_moe.py --moe build/ru.moe --en build/en.moe
 
 # 4. FL Studio -> Options -> General settings -> Language -> German
-#    (русский пакет лежит в слоте de), перезапустить
+#    (пакеты лежат в слоте de; интерфейс остаётся английским), перезапустить
 
-# 5. Переключатель RU/EN по хоткею Ctrl+Alt+Shift+L
-python tools/toggle.py
+# 5. Переключатель RU/EN по хоткею Ctrl+Alt+Shift+L + автозагрузка
+python tools/setup_startup.py --start
+#    или вручную в консоли: python tools/toggle.py
 
 # 6. Тренажёр терминов
 python tools/quiz.py

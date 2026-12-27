@@ -1,17 +1,19 @@
-"""Install a built ``.moe`` pack into FL Studio (needs administrator rights).
+"""Install language packs into FL Studio (needs administrator rights).
 
 The tool is deliberately conservative:
 
 * makes a one-time backup ``<slot>.moe.orig`` next to the original;
-* puts the Russian pack into an existing language slot (default ``de``);
-* stores an English (untranslated) pack next to it as ``<slot>.moe.en``
-  so ``tools/toggle.py`` can flip between RU and EN without a rebuild;
+* stores the Russian and English packs as ``<slot>.moe.ru`` and
+  ``<slot>.moe.en``;
+* activates one of them as ``<slot>.moe`` (``--start ru`` by default,
+  ``--start en`` to get English first);
 * optionally grants the current user write access to the ``Languages``
-  folder, so later toggles do not require elevation.
+  folder, so ``tools/toggle.py`` works without elevation.
 
 Examples::
 
     python tools/install_moe.py --moe build/ru.moe --en build/en.moe
+    python tools/install_moe.py --moe ru.moe --en en.moe --start en
     python tools/install_moe.py --moe build/ru.moe --slot fr --no-acl
 """
 
@@ -49,6 +51,8 @@ def main() -> int:
     ap.add_argument("--moe", default="build/ru.moe")
     ap.add_argument("--en", default="build/en.moe")
     ap.add_argument("--slot", default="de", choices=SLOTS)
+    ap.add_argument("--start", default="en", choices=("ru", "en"),
+                    help="which language to activate first (default: en)")
     ap.add_argument("--no-acl", action="store_true", help="do not touch folder permissions")
     args = ap.parse_args()
 
@@ -65,6 +69,7 @@ def main() -> int:
             "--moe", args.moe,
             "--en", args.en,
             "--slot", args.slot,
+            "--start", args.start,
         ]
         if args.no_acl:
             elevated.append("--no-acl")
@@ -74,11 +79,15 @@ def main() -> int:
     if not Path(args.moe).exists():
         print(f"pack not found: {args.moe}", file=sys.stderr)
         return 2
+    if not Path(args.en).exists():
+        print(f"English pack not found: {args.en}", file=sys.stderr)
+        return 2
 
     lang_dir = Path(args.fl_folder) / "System" / "Languages"
     target = lang_dir / f"{args.slot}.moe"
     backup = lang_dir / f"{args.slot}.moe.orig"
-    english = lang_dir / f"{args.slot}.moe.en"
+    ru_master = lang_dir / f"{args.slot}.moe.ru"
+    en_master = lang_dir / f"{args.slot}.moe.en"
 
     if not target.exists():
         print(f"language slot not found: {target}", file=sys.stderr)
@@ -87,12 +96,19 @@ def main() -> int:
     if not backup.exists():
         shutil.copy2(target, backup)
         print(f"backup: {backup}")
+    else:
+        print(f"backup already exists: {backup}")
 
-    shutil.copy2(args.moe, target)
-    print(f"installed: {args.moe} -> {target}")
-    if Path(args.en).exists():
-        shutil.copy2(args.en, english)
-        print(f"english pack: {english}")
+    shutil.copy2(args.moe, ru_master)
+    shutil.copy2(args.en, en_master)
+    print(f"russian pack: {ru_master}")
+    print(f"english pack: {en_master}")
+
+    start_master = ru_master if args.start == "ru" else en_master
+    tmp = lang_dir / f"{args.slot}.moe.tmp"
+    shutil.copy2(start_master, tmp)
+    tmp.replace(target)
+    print(f"active pack: {target} ({args.start.upper()})")
 
     if not args.no_acl:
         user = getpass.getuser()
@@ -101,8 +117,14 @@ def main() -> int:
         print(f"acl for {user}: {'ok' if r.returncode == 0 else r.stderr.strip()}")
 
     print()
-    print("Done. Start FL Studio: Options -> General settings -> Language -> German")
-    print("(the Russian pack lives in that slot).")
+    print("Done. In FL Studio choose: Options -> General settings -> Language -> German")
+    print("(the language packs live in the 'de' slot).")
+    if args.start == "en":
+        print("The interface will stay in ENGLISH; switch to Russian with the hotkey.")
+    else:
+        print("The interface will switch to RUSSIAN.")
+    print("Start the hotkey listener: python tools/toggle.py  (Ctrl+Alt+Shift+L).")
+    print("Autostart at login: python tools/setup_startup.py --start")
     return 0
 
 
